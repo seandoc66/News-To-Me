@@ -1,0 +1,598 @@
+{
+  "generatedAt": "2026-12-01T05:07:54Z",
+  "config": {
+    "sections": {
+      "local": {
+        "min": 1,
+        "max": 3,
+        "sources": [
+          {
+            "name": "El Progreso",
+            "url": "https://www.elprogreso.es"
+          },
+          {
+            "name": "20minutos",
+            "url": "https://www.20minutos.es"
+          }
+        ]
+      },
+      "national": {
+        "min": 3,
+        "max": 5,
+        "sources": [
+          {
+            "name": "Europa Press",
+            "url": "https://www.europapress.es"
+          },
+          {
+            "name": "El Mundo",
+            "url": "https://www.elmundo.es"
+          },
+          {
+            "name": "elDiario.es",
+            "url": "https://www.eldiario.es"
+          },
+          {
+            "name": "20minutos",
+            "url": "https://www.20minutos.es"
+          },
+          {
+            "name": "infoLibre",
+            "url": "https://www.infolibre.es"
+          }
+        ]
+      },
+      "northernIreland": {
+        "min": 1,
+        "max": 1,
+        "sources": [
+          {
+            "name": "BBC News",
+            "url": "https://www.bbc.co.uk/news/northern-ireland"
+          },
+          {
+            "name": "Belfast Telegraph",
+            "url": "https://www.belfasttelegraph.co.uk"
+          },
+          {
+            "name": "Belfast News Letter",
+            "url": "https://www.newsletter.co.uk"
+          }
+        ]
+      },
+      "global": {
+        "min": 4,
+        "max": 8,
+        "sources": [
+          {
+            "name": "BBC News",
+            "url": "https://www.bbc.co.uk/news/world"
+          },
+          {
+            "name": "Al Jazeera",
+            "url": "https://www.aljazeera.com"
+          },
+          {
+            "name": "DW",
+            "url": "https://www.dw.com"
+          },
+          {
+            "name": "France 24",
+            "url": "https://www.france24.com"
+          },
+          {
+            "name": "Wired",
+            "url": "https://www.wired.com"
+          }
+        ]
+      },
+      "tech": {
+        "min": 5,
+        "max": 5,
+        "sources": [
+          {
+            "name": "CNBC",
+            "url": "https://www.cnbc.com"
+          },
+          {
+            "name": "The Register",
+            "url": "https://www.theregister.com"
+          },
+          {
+            "name": "Ars Technica",
+            "url": "https://arstechnica.com"
+          },
+          {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com"
+          },
+          {
+            "name": "Euronews",
+            "url": "https://www.euronews.com"
+          }
+        ]
+      },
+      "ai": {
+        "min": 4,
+        "max": 7,
+        "sources": [
+          {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com"
+          },
+          {
+            "name": "Wired",
+            "url": "https://www.wired.com"
+          },
+          {
+            "name": "Ars Technica",
+            "url": "https://arstechnica.com"
+          },
+          {
+            "name": "The Verge",
+            "url": "https://www.theverge.com"
+          },
+          {
+            "name": "Axios",
+            "url": "https://www.axios.com"
+          }
+        ]
+      }
+    }
+  },
+  "articles": [
+    {
+      "id": "2026-12-01-local-001",
+      "category": "local",
+      "headline": "Lugo repite como segundo feudo del PP en España: 49,93% del voto y victoria en 64 de 67 concellos",
+      "subtitle": "Solo Ourense supera el respaldo popular en la provincia, que cede ligeramente respecto a 2023 mientras el BNG sube 3,13 puntos y Vox se queda sin escaño por Lugo.",
+      "body": "El PP volvió a ganar este 29N en 64 de los 67 concellos de la provincia de Lugo y convirtió de nuevo al territorio en uno de sus grandes bastiones nacionales. Con el 49,93% de los votos, Lugo fue la segunda provincia española con mayor apoyo al partido de Alberto Núñez Feijóo, solo por detrás del 50,30% de Ourense y por delante del 47,2% de Salamanca. Hace tres años los papeles estaban invertidos: Lugo lideraba con el 50,53%.\n\nEl PSOE solo fue la fuerza más votada en A Ribeira de Piquín, Pedrafita do Cebreiro y Negueira de Muñiz. Los populares se impusieron incluso en municipios gobernados por alcaldes socialistas, como A Fonsagrada, Burela, Castroverde y Antas de Ulla, una divergencia entre el voto municipal y el general que El Progreso atribuye a que en estas elecciones el sentido del voto no siguió el patrón de las municipales de hace un año.\n\nEl retroceso popular es leve, de 0,31 puntos, y el del PSOE, de 0,54. Quien más creció fue el BNG, con 3,13 puntos, aunque sigue sin escaño por Lugo: ni sumando los 1.550 sufragios de Frente Amplio, los 396 de Frente Obrero y los 313 de Podemos habría alcanzado el umbral. Vox ganó 1,21 puntos y se quedó en el 7,2%, menos de la mitad de su media nacional.\n\nLa participación alcanzó el 78,97%, con 207.646 votos emitidos de un censo de 256.985 personas. Superó el 80% en una veintena de municipios, con Cervo (84,60%) y Friol (84,55%) a la cabeza, y fue más baja en Cervantes (68,83%) y Negueira de Muñiz (68,88%). Los mayores porcentajes del PP se registraron en Paradela (68,48%), Carballedo (67,15%), Guntín (66,10%) y Friol (64,78%).",
+      "sources": [
+        {
+          "name": "El Progreso",
+          "url": "https://www.elprogreso.es/comarcas/lugo-repite-29n-como-uno-grandes-bastiones-nacionales-pp-solo-superado-ourense/202612010500002017779.html"
+        },
+        {
+          "name": "El Progreso",
+          "url": "https://www.elprogreso.es/comarcas/pp-gana-64-concellos-psoe-tres-bng-crece-suficiente-25n/202611300133142017530.html"
+        },
+        {
+          "name": "20minutos",
+          "url": "https://www.20minutos.es/galicia/resultados-galicia-elecciones-generales-2026-voto-gallegos-29n_7063286_0.html"
+        }
+      ],
+      "publishedAt": "2026-12-01T05:10:00Z",
+      "imageURL": "/images/2026-12-01-local-001.jpg"
+    },
+    {
+      "id": "2026-12-01-local-002",
+      "category": "local",
+      "headline": "Galicia confina otra vez las gallinas en 40 concellos por la gripe aviar, con Ribadeo, Trabada y Xove afectados",
+      "subtitle": "El Ministerio de Agricultura reactiva desde el jueves las medidas preventivas en zonas de especial riesgo y vigilancia y prohíbe criar aves de corral al aire libre.",
+      "body": "El Ministerio de Agricultura volverá a aplicar desde este jueves, 3 de diciembre, medidas preventivas en las zonas de especial riesgo y de especial vigilancia ante el aumento del riesgo por la evolución de la gripe aviar. En Galicia alcanza a 40 municipios, tres de ellos de la provincia de Lugo.\n\nEn la zona de especial riesgo figura Xove; en la de especial vigilancia, Ribadeo y Trabada. La medida afecta tanto a explotaciones comerciales como a las de autoconsumo y busca reducir el riesgo de transmisión del virus entre aves domésticas y silvestres. Entre las restricciones está la prohibición de criar aves de corral al aire libre.\n\nEl grueso de los concellos afectados se concentra en Pontevedra, con 21 municipios, entre ellos Cambados, O Grove, A Illa de Arousa, Sanxenxo, Poio y Vilagarcía de Arousa. En A Coruña son doce, como Ordes, Cerceda, Ribeira y Ortigueira, y en Ourense, cinco.\n\nFuera de las zonas delimitadas, el Ministerio pide a las comunidades autónomas que refuercen la vigilancia pasiva, con observación regular de las aves y comunicación inmediata de cualquier sospecha a los servicios veterinarios oficiales, además de mantener la bioseguridad en todo el territorio.",
+      "sources": [
+        {
+          "name": "El Progreso",
+          "url": "https://www.elprogreso.es/galicia/ribadeo-trabada-xove/202611301911332017738.html"
+        },
+        {
+          "name": "20minutos",
+          "url": "https://www.20minutos.es/galicia/las-gallinas-volveran-estar-confinadas-40-ayuntamientos-gallegos-ante-aumento-riesgo-gripe-aviar_7067867_0.html"
+        },
+        {
+          "name": "20minutos",
+          "url": "https://www.20minutos.es/nacional/espana-reactiva-prevencion-gripe-aviar-confina-las-aves-mil-municipios_7067757_0.html"
+        }
+      ],
+      "publishedAt": "2026-12-01T05:12:00Z",
+      "imageURL": "/images/2026-12-01-local-002.jpg"
+    },
+    {
+      "id": "2026-12-01-national-001",
+      "category": "national",
+      "headline": "Sánchez dimite como líder del PSOE y deja el partido en manos de una gestora",
+      "subtitle": "El presidente del Gobierno en funciones no recogerá su acta de diputado ni seguirá al frente de la Internacional Socialista tras perder cinco escaños y quedarse sin opción de gobernar.",
+      "body": "Pedro Sánchez dimitió este lunes como secretario general del PSOE, un día después de que los socialistas perdieran cinco escaños y quedaran en segunda posición, sin posibilidad de revalidar el Gobierno. Una comisión gestora quedará al frente del partido, según confirmaron a Europa Press fuentes de Ferraz, y el propio Sánchez lo ratificó en una comparecencia sin preguntas en la sede de la calle Ferraz.\n\nAñadió que tampoco recogerá el acta de diputado en el Congreso y que dejará la presidencia de la Internacional Socialista. «Todo esto lo hago por coherencia, por responsabilidad con el país y con mi organización», dijo. «Ayer, al valorar los resultados, dije que este final también debe ser un nuevo principio. Hoy doy el primer paso para que este gran partido, que ha sobrevivido a dictaduras, a exilios y a derrotas mucho más duras que esta, vuelva a ponerse en pie».\n\nSe definió como «uno más», un militante que trabajará «con lealtad, donde sea requerido y sin pedir nada a cambio». El resultado de las urnas, con una mayoría de PP y Vox de 186 diputados, fue a su juicio «inequívoco», y advirtió de que «ignorarlo no es una opción».\n\nHizo un breve repaso de sus ocho años y medio en La Moncloa —desde la moción de censura de 2018, la pandemia y las guerras de Ucrania e Irán— y defendió que entrega una España con «los mejores resultados económicos y sociales de su historia reciente».\n\nEl PSOE abre ahora la elección de la gestora y la sucesión. Según El Mundo, el dirigente que pilotará la transición formará una gestora que podría postularse a dirigir el partido, con Óscar Puente, Pilar Alegría, Salvador Illa y Emiliano García-Page como referentes de un relevo que la formación no tiene «consolidado».",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/nacional/noticia-sanchez-dimite-psoe-estara-dirigido-comision-gestora-20261130114053.html"
+        },
+        {
+          "name": "elDiario.es",
+          "url": "https://www.eldiario.es/politica/sanchez-anuncia-dimision-lider-psoe-derrota-electoral_1_13704800.html"
+        },
+        {
+          "name": "20minutos",
+          "url": "https://www.20minutos.es/nacional/una-comision-gestora-tomara-las-riendas-psoe-tras-dimision-sanchez-que-consiste-que-precedentes-hay_7067658_0.html"
+        },
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/elecciones/elecciones-generales/2026/12/01/6b0df1aae85ecee1348b459c.html"
+        }
+      ],
+      "publishedAt": "2026-12-01T05:20:00Z",
+      "imageURL": "/images/2026-12-01-national-001.jpg"
+    },
+    {
+      "id": "2026-12-01-national-002",
+      "category": "national",
+      "headline": "Feijóo prepara tres baterías de reformas para sus primeros días y negociará después con Vox",
+      "subtitle": "El PP prevé aprobar rebajas fiscales, cambios en vivienda y una auditoría del gasto antes de mediados de enero, mientras Abascal evita aclarar si exigirá entrar en el Gobierno.",
+      "body": "Alberto Núñez Feijóo ha empezado a trabajar en su primer mes de Gobierno antes de abrir la negociación con Santiago Abascal. Según fuentes del PP consultadas por El Mundo, el arranque se articulará en tres «baterías» de reformas inmediatas: fiscalidad, vivienda y regeneración institucional. Su equipo de confianza ya se ha puesto en contacto con La Moncloa para organizar el traspaso de poderes, y el nuevo Gabinete se espera para mediados de enero.\n\nEn vivienda figuran tres medidas: bajar el IVA del 10% al 4% para menores de 40 años en su primera vivienda, una reforma exprés de la Ley de Suelo para agilizar los trámites urbanísticos y avales del 100% a las hipotecas de los jóvenes. En el primer mes se aprobará además un aumento de las deducciones por hijo a cargo, la deflactación de la tarifa del IRPF y la declaración «vitalicia» de las ayudas a familias numerosas.\n\nEl tercer bloque es la regeneración institucional: despolitizar organismos como el CIS, RTVE, la agencia Efe, la CNMC o la Fiscalía General del Estado, y reformar la ley del CGPJ para que los jueces elijan a doce vocales, aunque sin la misma prisa que el resto de medidas. Una auditoría del gasto público determinará dónde se aplica la tijera.\n\n«Este Gobierno va en serio. Feijóo es un político gestor y eso se va a notar desde el primer día; va a empezar a saco», resume a El Mundo un dirigente de Génova. Este lunes está citada la Junta Directiva Nacional, a la que acudirán también Rajoy y Aznar.\n\nEl acuerdo con Vox sigue abierto. Abascal ha evitado despejar si pedirá entrar en el Ejecutivo, aunque ha prometido que su partido hará valer sus votos, y en la dirección popular admiten que deberán ceder ante la ultraderecha en materia de subvenciones.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/elecciones/elecciones-generales/2026/11/30/6b0db2c9e85ece8f438b459e.html"
+        },
+        {
+          "name": "20minutos",
+          "url": "https://www.20minutos.es/nacional/feijoo-sentara-las-bases-derribo-muro-ante-cupula-pp-mientras-vox-no-descarta-ningun-escenario_7067761_0.html"
+        },
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/nacional/noticia-abascal-evita-despejar-si-vox-entrara-gobierno-pp-promete-haran-valer-votos-20261130130909.html"
+        }
+      ],
+      "publishedAt": "2026-12-01T05:25:00Z",
+      "imageURL": "/images/2026-12-01-national-002.jpg"
+    },
+    {
+      "id": "2026-12-01-national-003",
+      "category": "national",
+      "headline": "El precio que pone Vox: 112.000 millones de recorte, «remigración» y un choque con Bruselas",
+      "subtitle": "El responsable económico de la ultraderecha, José María Figaredo, calcula el tijeretazo sobre 224.000 millones de partidas «a revisar», mientras la Comisión Europea avisa de que la «prioridad nacional» vulnera la ley.",
+      "body": "Vox llega a la negociación con el PP con tres exigencias que complican el acuerdo. La primera es presupuestaria: su portavoz económico, José María Figaredo, dijo a Bloomberg que hay «en torno a 224.000 millones de euros que revisar» y que un recorte «moderado» del 50% eliminaría 112.000 millones de gasto público, a los que sumó más de 80.000 millones en rebajas fiscales. La cifra equivale a todo lo que las administraciones españolas dedican a sanidad.\n\nEn Génova descartan un recorte masivo a las comunidades autónomas y ciñen el ajuste a las duplicidades, aunque reconocen que tendrán que ceder en subvenciones. Feijóo no ha desautorizado públicamente a Figaredo ni durante la campaña ni después del 29N.\n\nLa segunda exigencia es migratoria. El plan de «remigración» de Vox puede generar tensión en las conversaciones de coalición, según los analistas consultados por France 24, que lo sitúan entre los puntos donde el entendimiento con el PP puede atascarse.\n\nLa tercera es de encaje europeo. La Comisión Europea considera que la «prioridad nacional» que reclama Abascal vulnera la legislación comunitaria, según recoge infoLibre. El líder de Vox ha reclamado a Feijóo «prioridad nacional, remigración y rebajas fiscales» sin aclarar si las convierte en condición para investirle.",
+      "sources": [
+        {
+          "name": "elDiario.es",
+          "url": "https://www.eldiario.es/economia/vox-pone-alcance-motosierra-200-000-millones-recortes-bienestar-rebajas-fiscales-ricos_1_13681204.html"
+        },
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/en/vox-repatriation-scheme-may-create-some-tension-in-pp-coalition-talks-expert-says"
+        },
+        {
+          "name": "infoLibre",
+          "url": "https://www.infolibre.es/politica/comision-europea-considera-prioridad-nacional-pp-vox-vulnera-ley_1_2241474.html"
+        }
+      ],
+      "publishedAt": "2026-12-01T05:30:00Z",
+      "imageURL": "/images/2026-12-01-national-003.jpg"
+    },
+    {
+      "id": "2026-12-01-northernIreland-001",
+      "category": "northernIreland",
+      "headline": "Stormont budget deadlock: Burnham warns 'people won't get paid' as talks resume",
+      "subtitle": "The Prime Minister has promised more negotiations this week but refused to promise extra money, while the DUP warns of a 'Christmas crisis' and nurses prepare industrial action over unpaid awards.",
+      "body": "Almost eight months after the executive should have set a budget for this financial year, Stormont and the UK government remain deadlocked, and the Prime Minister has warned that public-sector pay is at risk. Appearing before the Liaison Committee in Westminster on Monday, Andy Burnham said he would hold more talks this week \"in the spirit of finding a resolution\" but refused to promise more money.\n\nAsked whether Whitehall had prepared its own budget bill in case the Assembly fails to pass one, Burnham said \"things are in the balance a little\" and added: \"We do have to understand the severity of the situation in relation to people being paid, as there is a risk people won't get paid if this isn't sorted.\" He also said it would be wrong of him to claim the process would simply mean more money.\n\nThe executive insists it cannot balance the books without additional resource and flexibility. London has repeated that its offer of an extra £1.5bn over the next three years is the limit. Last Tuesday Burnham declined a joint request from First Minister Michelle O'Neill and deputy First Minister Emma Little-Pengelly for a meeting, and Finance Minister John O'Dowd said on Monday that his position remained \"resolute\".\n\nDUP leader Gavin Robinson said the Prime Minister and Northern Ireland Secretary Sir Chris Bryant face a \"fundamental choice\" between a deal and political instability. He accused Sir Chris of \"silence\" three weeks after departments submitted their figures, and warned that without talks this week and next \"we're all going to be at Hillsborough for Christmas\". Nurses begin industrial action later this week over the failure to implement their 2026-27 pay award.",
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/ck7v28jye2jvo"
+        },
+        {
+          "name": "Belfast Telegraph",
+          "url": "https://www.belfasttelegraph.co.uk/news/northern-ireland/prime-minister-warns-that-people-wont-get-paid-if-stormont-fails-to-set-budget/a/165296562.html"
+        },
+        {
+          "name": "Belfast News Letter",
+          "url": "https://www.newsletter.co.uk/news/politics/fundamental-choice-for-pm-and-sir-chris-bryant-over-budget-or-instability-9382802"
+        }
+      ],
+      "publishedAt": "2026-12-01T05:40:00Z",
+      "imageURL": "/images/2026-12-01-northernIreland-001.jpg"
+    },
+    {
+      "id": "2026-12-01-global-001",
+      "category": "global",
+      "headline": "Estonia closes its border with Russia for six months and tells Moscow to end the war",
+      "subtitle": "Tallinn shut its road and pedestrian crossings after an arson attack on a defence firm it blames on Russian military intelligence, leaving families in Narva to choose which side of the frontier to live on.",
+      "body": "Estonia closed its road and pedestrian border crossings with Russia on Monday for at least six months, citing national security. Interior Minister Igor Taro said the frontier would reopen if Russia ended its war in Ukraine and stopped what Tallinn calls aggressive actions against European countries.\n\nMoscow accused Estonia of trying to erect a new Iron Curtain. Government spokesperson Maria Zakharova said Russia would retaliate with \"political and diplomatic measures\", and the Kremlin rejected the trigger for the closure: an attempted arson attack on the Viimsi premises of defence company Threod Systems on the night of 14 November. Eight Latvian residents were detained, and Estonian ministers, including Foreign Minister Margus Tsahkna, said the raid was organised by Russia's military intelligence agency.\n\nThe crossings had been heavily restricted since 2022, but exemptions remained for people visiting close relatives or travelling on humanitarian grounds. In Narva, the border city where ethnic Russians make up a large share of the population, the last day of operation drew queues of one-way travellers. Authorities announced the plan on 15 November and the government approved it five days later.\n\n\"I might even have moved completely to join my children in St Petersburg, but can you really decide on a move in two weeks?\" said Galina, 82, carrying grocery bags. \"You have to sell your flat, sort out all your affairs here, your belongings. I know that when elderly people move, they do not live long afterwards.\"",
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/ck0531v1551yo"
+        },
+        {
+          "name": "DW",
+          "url": "https://www.dw.com/en/estonia-shuts-border-with-russia-over-alleged-russian-sabotage-plot/a-80102441"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/30-11-sv-estonia-russia-border-closures"
+        }
+      ],
+      "publishedAt": "2026-12-01T05:45:00Z",
+      "imageURL": "/images/2026-12-01-global-001.jpg"
+    },
+    {
+      "id": "2026-12-01-global-002",
+      "category": "global",
+      "headline": "Los Angeles declares emergency as a 'life-threatening' storm heads for the burn scars",
+      "subtitle": "Officials ordered evacuations for 215 homes in areas scorched by last year's Palisades, Hurst and Sunset fires, warning that Tuesday's rain could trigger mud and debris flows with little notice.",
+      "body": "Los Angeles declared a state of emergency on Monday as a powerful winter storm bore down on Southern California, with forecasters warning of life-threatening flash flooding, damaging winds and possibly tornadoes.\n\n\"Angelenos need to take this storm very seriously,\" Mayor Karen Bass said. Evacuation orders took effect at 18:00 local time for roughly 215 properties in burn-scar areas hit by the Palisades, Hurst and Sunset fires last year, where scorched ground repels water and turns into mud and debris flows. The mayor urged residents to work from home on Tuesday and stay off the roads.\n\nThe National Weather Service projected a high risk of excessive rainfall on Tuesday, with up to 4in (10cm) along the coast — \"an extreme amount of water in a 24 hour period\". It warned of rock slides on mountain and canyon roads and a high risk of dangerous debris flows in recent burn areas, with a flood watch spanning all of Southern California until Tuesday night.\n\n\"Tomorrow is not a routine rainy day,\" meteorologist Ariel Cohen said. \"In a storm like this, you may not have to travel very far to go from manageable conditions to dangerous or even deadly conditions.\" The heaviest rain is expected on Tuesday afternoon and evening. The region was shaken by a 5.0-magnitude earthquake over the weekend and saw record high tides flood coastal areas last week.",
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cvze760e47ddo"
+        },
+        {
+          "name": "DW",
+          "url": "https://www.dw.com/en/california-braced-for-life-threatening-flooding-as-storm-approaches/a-80102667"
+        },
+        {
+          "name": "Wired",
+          "url": "https://www.wired.com/story/los-angeles-faces-flash-flooding-from-massive-storm/"
+        }
+      ],
+      "publishedAt": "2026-12-01T05:50:00Z",
+      "imageURL": "/images/2026-12-01-global-002.jpg"
+    },
+    {
+      "id": "2026-12-01-global-003",
+      "category": "global",
+      "headline": "US judge halts Nidal Hasan's firing-squad execution two days before it was due",
+      "subtitle": "The Fort Hood attacker must be allowed a first round of federal review, the court ruled, delaying what would have been the first US military execution in more than 60 years until at least June 2027.",
+      "body": "A federal judge in Kansas paused the execution of Nidal Hasan on Monday, two days before the former army psychiatrist was due to be shot by a military firing squad — what would have been the first US military execution in more than 60 years.\n\nHasan, who admits killing 13 unarmed soldiers and wounding 32 others at Fort Hood in 2009, is representing himself with support from the ACLU. He is trying to file a habeas petition arguing that his constitutional rights were violated by \"unlawful command influence\" from President Donald Trump and Defence Secretary Pete Hegseth, \"who are driven by unlawful racial and religious animus\". The judge set a deadline of 1 June 2027 for filing it.\n\nJudge Tony Mattivi found that Hasan had not deliberately delayed, writing that \"without a stay the Army will execute him before any court can consider his claims\". He said Hasan must be allowed to argue that his punishment was \"driven by a bigoted animus of Constitutional dimension\".\n\nAttorney General Todd Blanche said the government had appealed the \"last-minute\" order, arguing that Hasan \"offers no justification for his delay in filing a habeas petition\". Plans to livestream the 3 December execution had already been cancelled by Trump after widespread backlash. Hasan, paralysed from the chest down since officers shot him in 2009, followed Monday's hearing from a wheelchair.",
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cw30gv1myq3vo"
+        },
+        {
+          "name": "DW",
+          "url": "https://www.dw.com/en/us-judge-pauses-execution-of-fort-hood-shooter/a-80102571"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/11/30/us-judge-temporarily-halts-execution-of-fort-hood-shooter-nidal-hasan"
+        }
+      ],
+      "publishedAt": "2026-12-01T05:52:00Z",
+      "imageURL": "/images/2026-12-01-global-003.jpg"
+    },
+    {
+      "id": "2026-12-01-global-004",
+      "category": "global",
+      "headline": "Paris court upholds Sarkozy's five-year sentence over Gaddafi money",
+      "subtitle": "The appeal ruling calls the offence 'unprecedented in the history of the Fifth Republic', but the former president will not return to prison while he takes the case to France's highest court.",
+      "body": "A Paris appeals court rejected Nicolas Sarkozy's appeal on Monday and upheld his five-year sentence for attempting to obtain money from Muammar Gaddafi to fund his 2007 presidential campaign. The judges said the offence was \"unprecedented in the history of the Fifth Republic\" and that Sarkozy had played a \"decisive role\" in a scheme of which he was the \"sole beneficiary\".\n\nSarkozy, 71, was convicted of criminal association last year and served 20 days before his case reached the appeal court. Monday's ruling will not send him back to prison: he intends to appeal again at the Court of Cassation, and the sentence cannot be enforced until that court rules. The appeal judges also acquitted him of corruption on the grounds that he enjoyed presidential immunity at the time.\n\nThe prosecution argued there was a conspiracy to raise funds from the late Libyan leader; the defence insisted there was no evidence that any money ever entered campaign coffers. Sarkozy became the first former French head of state since wartime leader Philippe Pétain to serve prison time, and has been convicted in two other cases — overspending in his failed 2012 re-election bid, and trying to extract favours from a judge.\n\nHe and his wife, Carla Bruni-Sarkozy, are due to stand trial next year over charges stemming from the election-finance conviction, which centre on the retraction of testimony by a key witness. Both deny wrongdoing.",
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cmp3vxqnk3p4o"
+        },
+        {
+          "name": "DW",
+          "url": "https://www.dw.com/en/france-appeals-court-upholds-sarkozy-s-5-year-conspiracy-jail-term/a-80098612"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/court-rejects-sarkozy-appeal-in-libya-financing-case"
+        }
+      ],
+      "publishedAt": "2026-12-01T05:55:00Z",
+      "imageURL": "/images/2026-12-01-global-004.jpg"
+    },
+    {
+      "id": "2026-12-01-global-005",
+      "category": "global",
+      "headline": "Chile arrests 14 French athletes over a stunt at the Atacama Giant",
+      "subtitle": "Police accuse the Shinzo Run Club of desecrating a protected archaeological site during an ultra-endurance relay, prompting Chile's culture minister to call the episode 'unacceptable'.",
+      "body": "Police in Chile have arrested 14 French athletes accused of desecrating a protected archaeological site in the Atacama Desert, home to the Atacama Giant — a 119m-long (390ft) humanoid geoglyph thought to be between 600 and 1,000 years old and the largest of its kind in the world.\n\nFootage posted on social media on Monday showed members of the Shinzo Run Club, linked to sportswear brand Shinzo Paris, waving a branded flag at the site during The Speed Project, an ultra-endurance relay race across the desert. Inspector Jorge Cárdenas of Chile's Investigative Police confirmed the arrests of 14 foreign nationals.\n\nShinzo Paris said it had made an \"error\" and \"deeply regrets having misinterpreted the access restrictions to the site\", adding that it recognises it \"may not have fully understood the cultural significance of this symbol or the sensitivities surrounding its use\". The company insisted the team never stepped on the geoglyph, touched or altered it, or left rubbish. Its Instagram account, which had 234,000 followers, has since been deleted.\n\n\"What happened at the Giant of Tarapacá is unacceptable. It is a national monument, and damaging it is a crime,\" culture minister Francisco Undurraga wrote on X, adding that the National Monuments Council had filed a complaint. La Tercera reported that the defendants would have a detention hearing by video link, with prosecutors seeking to extend their detention until Wednesday.",
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cwe9kdjzex99o"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/1/french-athletes-face-charges-over-trespassing-on-chilean-geoglyph-site"
+        },
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/en/chile-arrests-14-french-athletes-over-geoglyph-trespassing"
+        }
+      ],
+      "publishedAt": "2026-12-01T05:58:00Z",
+      "imageURL": "/images/2026-12-01-global-005.jpg"
+    },
+    {
+      "id": "2026-12-01-tech-001",
+      "category": "tech",
+      "headline": "Jensen Huang faces Congress over a China spy scandal as Nvidia tightens chip tracking",
+      "subtitle": "The Nvidia chief testifies behind closed doors on Tuesday and in public before the Senate Banking Committee on Thursday, days after the company ordered some overseas cloud customers to track its AI chips.",
+      "body": "Jensen Huang goes to Capitol Hill on Tuesday for closed-door transcribed interviews with House committees about a sex-and-espionage scandal involving China that has rattled markets and raised national-security questions about one of the world's most valuable companies. On Thursday he is due to testify in public before the Senate Banking Committee.\n\nAt the centre of the case are allegations that Nvidia's advanced AI chips reached China through Megaspeed, a Singapore-based company formerly led by Alice Huang, whom US intelligence reportedly suspects of working for Beijing. Lawmakers are expected to ask how Nvidia complied with semiconductor export law, and what sensitive information Huang may have shared with her.\n\nHuang was reinstated 11 days after resigning over multiple affairs, one of them with the suspected spy. His return has intensified demands from both parties for answers and for tougher export controls. The House Intelligence Committee has been dropped from Tuesday's session, a move Democrats called an attempt to spare a close ally of President Donald Trump, who said on Sunday: \"we want to protect our geniuses\".\n\nAhead of the hearings, Nvidia announced an overhaul of its export-control policy, including a requirement that some overseas cloud customers track the location of its powerful AI chips. \"We are expanding our compliance programs and safeguards while working with Congress and the Administration to protect American technology,\" Huang said. It is a notable shift for a chief executive who spent years lobbying Washington for a lighter touch on China.",
+      "sources": [
+        {
+          "name": "Euronews",
+          "url": "https://www.euronews.com/2026/12/01/nvidias-jensen-huang-faces-us-congress-for-questioning-over-spy-scandal"
+        },
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/11/30/jensen-huang-congress-hearings-nvidia-china.html"
+        },
+        {
+          "name": "The Register",
+          "url": "https://www.theregister.com/public-sector/2026/11/30/nvidia-cracks-down-on-chinese-chip-smuggling-with-new-gpu-tracking-mandate/5313464"
+        },
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/tech-policy/2026/11/nvidia-ceo-faces-congressional-grilling-on-china-spying-megaspeed-trump-ties/"
+        }
+      ],
+      "publishedAt": "2026-12-01T06:00:00Z",
+      "imageURL": "/images/2026-12-01-tech-001.jpg"
+    },
+    {
+      "id": "2026-12-01-tech-002",
+      "category": "tech",
+      "headline": "Britain says the DWP hack was AI-assisted, as Canada and the FBI brace for the same",
+      "subtitle": "Andy Burnham told MPs there have been more AI-assisted cyber attacks reported this month than in the previous six combined, while Ottawa warned that some government websites may go offline.",
+      "body": "A cyber attack that forced the Department for Work and Pensions to take its online pensions and benefits systems offline was probably carried out using AI tools, Prime Minister Andy Burnham told the Commons Liaison Committee on Monday, citing the \"speed and nature of the activity\" and the subsequent investigation.\n\nMillions have been unable to access DWP online accounts since Thursday evening. Internal systems were restored over the weekend, but Work and Pensions Secretary Pat McFadden said public-facing services will return only when it is \"safe and secure\". He said there was no evidence that personal data had been taken, that an expert-led review would follow, and that 1,400 extra staff had been deployed to answer phone queries.\n\nBurnham said more AI-assisted attacks had been reported to the National Cyber Security Centre this month than in the previous six combined, and set out four principles for keeping AI under human control. \"We're at the tipping point where it could tip into a technology that creates significant harm,\" he said, adding that AI could still be \"a major force for good\" if the guardrails hold.\n\nThe incident is not isolated. Canada said some government websites may go offline after an AI-enabled attack, and the FBI has launched a programme to counter AI-driven intrusions, according to Axios. Earlier this month an operation secured tens of thousands of internet-connected fridges and freezers at UK supermarket warehouses after attacks across Europe spoiled tonnes of food.",
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cm0evxd9x850o"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/30/uk-says-cyberattack-on-welfare-department-was-ai-enabled/"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/economy/2026/12/1/canada-says-some-websites-may-go-offline-amid-ai-enabled-cyberattacks"
+        },
+        {
+          "name": "Axios",
+          "url": "https://www.axios.com/2026/11/30/fbi-program-ai-cyberattacks"
+        }
+      ],
+      "publishedAt": "2026-12-01T06:03:00Z",
+      "imageURL": "/images/2026-12-01-tech-002.jpg"
+    },
+    {
+      "id": "2026-12-01-tech-003",
+      "category": "tech",
+      "headline": "Apple pays news publishers for Siri answers, taking the collaborative route through the AI copyright war",
+      "subtitle": "CNN, the Guardian, the BBC, the Washington Post and Condé Nast are among the outlets whose reporting will feed Siri AI, with publishers paid from a revenue pool rather than left to sue.",
+      "body": "Apple said on Monday it had struck a series of partnerships with news publishers that will let Siri AI give more up-to-date answers. Terms were not disclosed, but The Information reported that publishers are paid from a revenue pool, and Apple said their reporting will be folded into Siri's \"broad world knowledge\".\n\nThe launch group runs from the Associated Press, the BBC, CNN, Condé Nast, the Guardian, Hearst, the Los Angeles Times, the Telegraph, the Washington Post and USA Today to local titles such as The Arizona Republic, The Detroit News and The Indianapolis Star. Apple said more publishers would be added over time and that Siri will link to its sources when it answers.\n\nThe approach contrasts with the litigation engulfing other AI developers over their use of copyrighted material. OpenAI, Google, Meta, Microsoft, Amazon, Perplexity, Mistral and Anthropic have all signed publisher agreements rather than relying on unlicensed crawling; Anthropic struck its first, with the Associated Press, this month.\n\nFor Apple the deals are also reputational repair. Siri spent years behind AI chatbots, and the upgraded version shipped in September with iOS 27 finally made it conversational and able to draw on what is on the user's screen. News is one of the few content categories where a wrong or stale answer is immediately obvious, which makes licensed feeds worth paying for.",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/"
+        },
+        {
+          "name": "The Register",
+          "url": "https://www.theregister.com/ai-and-ml/2026/11/30/siri-ai-will-start-regurgitating-news-articles-from-major-publishers/5313439"
+        },
+        {
+          "name": "Variety",
+          "url": "https://variety.com/2026/biz/news/apple-siri-ai-news-outlets-deals-cnn-conde-nast-la-times-1236960843"
+        }
+      ],
+      "publishedAt": "2026-12-01T06:06:00Z",
+      "imageURL": "/images/2026-12-01-tech-003.jpg"
+    },
+    {
+      "id": "2026-12-01-ai-001",
+      "category": "ai",
+      "headline": "Anthropic's lattice result does not break today's encryption, but it dents the post-quantum plan",
+      "subtitle": "Cryptographers stress that nothing protecting Signal, bank accounts or wallets is broken; the finding concerns the lattice-based schemes governments have bet on for the quantum era.",
+      "body": "After a week of rumours, the shape of Anthropic's cryptographic research is clear enough to calm — and to worry. The work concerns lattice-based cryptography, the family of post-quantum schemes that standards bodies and governments have spent years migrating to as protection against future quantum computers.\n\nThe caveat matters enormously. The findings apply to a hypothetical world in which a quantum computer capable of codebreaking already exists, something most cryptographers expect is years away at least. \"For a lay person, there's nothing they need to immediately worry about,\" Martin Albrecht, a professor of cryptography at King's College London, told Wired.\n\nRumours had it that Anthropic had broken RSA or the security of major cryptocurrencies. It has not. A group of cryptographers calling themselves the Cryptography Incident Review Group set up a website with a placeholder for a forthcoming statement, and clues — including a deleted reference to an MIT conference event — pointed at lattices before the paper itself circulated.\n\nThe practical question is agility. \"In cryptography, strong becomes weak and you need to remove the old and bring in the new,\" said Davi Ottenheimer, who maintains tools tracking post-quantum readiness. \"If you have a lattice attack and it comes true, we have lattice cryptographers saying there's a Plan B, there's a Plan C.\" Hamming Quasi-Cyclic and SPHINCS+ are among the alternatives already standardised.",
+      "sources": [
+        {
+          "name": "Wired",
+          "url": "https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/"
+        },
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world"
+        },
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/11/30/nx-s1-6058206/anthropic-ai-lattice-advanced-encryption"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/economy/2026/12/1/anthropic-unveils-algorithm-that-could-theoretically-break-post-quantum-enc"
+        }
+      ],
+      "publishedAt": "2026-12-01T06:10:00Z",
+      "imageURL": "/images/2026-12-01-ai-001.jpg"
+    },
+    {
+      "id": "2026-12-01-ai-002",
+      "category": "ai",
+      "headline": "Anthropic pushes its next frontier model to January and asks governments to police the frontier",
+      "subtitle": "Dario Amodei delayed pre-training by at least six weeks and moved more than 100 researchers onto alignment and security work, then published a bill that would let regulators block models outright.",
+      "body": "Anthropic has delayed pre-training of its next model by at least six weeks, from November to January, to buy time to \"improve the security guarding its model weights and the quality of its alignment\", chief executive Dario Amodei wrote in the second part of his essay We Must Pace the Frontier.\n\nAmodei said the delay was not a response to any specific safety or security incident but an attempt to hold the company to a \"higher standard\". More than 100 technical staff working on reinforcement learning, pre-training and inference — the teams that push the frontier — have been moved onto alignment, security, monitoring and safeguards. Smaller internal research has not been paused, which Amodei said would recover only part of the lost time.\n\nThe company is also hunting vulnerabilities in its own systems, building highly restricted compute clusters for sensitive models, cleaning training data and RL environments, and replacing third-party software with its own.\n\nAmodei restated his call for legislation to block \"the training or deployment of models that reach certain capability thresholds without corresponding improvements in safety and security\", overseen by a body such as CAISSI, the Center for Advancing Innovation and Standards for Super Intelligence. He wants mandatory risk assessments, third-party testing, embedded government evaluators and a \"speed limit\" on recursive self-improvement. Anthropic has opposed broader pre-harm enforcement in the past, and the critic Andrew Bullock of CivAI predicted it will keep doing so in practice.",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/"
+        },
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/"
+        },
+        {
+          "name": "Dario Amodei",
+          "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2"
+        }
+      ],
+      "publishedAt": "2026-12-01T06:13:00Z",
+      "imageURL": "/images/2026-12-01-ai-002.jpg"
+    },
+    {
+      "id": "2026-12-01-ai-003",
+      "category": "ai",
+      "headline": "OpenAI echoes the call to slow superintelligence, without the government",
+      "subtitle": "Hours after Amodei published a detailed bill, Altman and Brockman proposed 'evolving limits' on how smart superintelligence becomes relative to people — and named no enforcer.",
+      "body": "A few hours after Amodei published his legislative blueprint, OpenAI chief executive Sam Altman and president Greg Brockman published a post in a similar spirit, with far fewer details and no mention of government involvement.\n\nAltman and Brockman propose \"evolving limits on how smart superintelligence becomes relative to people\", shifting as confidence in safety, security and alignment grows. \"Even if we succeed in building perfectly aligned AI, something vastly beyond our understanding may also be beyond our control,\" they wrote.\n\nThey do suggest companies should have to demonstrate sufficient safeguards relative to successive capability thresholds, arguing that \"shared safety standards are essential to ensuring that progress can continue without putting those who exercise greater caution at a competitive disadvantage\". Their proposed yardstick is perplexity, a measure of how well a model predicts text. OpenAI's chief scientist, Jakub Pachocki, concedes that the metric is hard to compare across labs and misses gains from chain-of-thought reasoning, and the figures OpenAI published come from its own internal codebase, so outsiders cannot verify them.\n\nBoth companies point to a pause as evidence of seriousness. The difference is what prompted it: Anthropic says its six-week delay is not a reaction to a safety incident, while OpenAI's pause in September on training and evaluating its most capable models was. OpenAI said that decision carried \"a real competitive cost\".",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/"
+        },
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/"
+        },
+        {
+          "name": "Axios",
+          "url": "https://www.axios.com/2026/11/30/new-essay-pacing-ai-delay"
+        }
+      ],
+      "publishedAt": "2026-12-01T06:16:00Z",
+      "imageURL": "/images/2026-12-01-ai-003.jpg"
+    },
+    {
+      "id": "2026-12-01-ai-004",
+      "category": "ai",
+      "headline": "Google decouples search history from AI training after privacy complaints",
+      "subtitle": "The company is backing out of a July policy that let it train models on search history unless users deleted it entirely, and will roll out a separate opt-out worldwide over the coming months.",
+      "body": "Google is backing away from a policy change announced earlier this year that let it train its AI models on users' search history unless they turned search history off altogether. The July rule covered activity across Search, Maps, Shopping, Flights, Hotels, News and Translate.\n\nOn Monday the company said it would decouple search history from AI training, so users can keep recording and viewing the history attached to their account without handing it over as training data. Previously an opt-out existed but was not a standalone control, making the choice all or nothing. A brief post on Google's corporate blog said the new setting lets people opt out of having future activity in Search services used to train generative models, and that it would roll out globally over the coming months.\n\nGoogle gave no reason for the reversal. The policy had drawn criticism from the Electronic Frontier Foundation and the Consumer Federation of America, which argued it shifted the burden of protecting personal data onto consumers. It also followed a possible legal fight: in August the consumer-protection firm Migliaccio & Rathod announced an investigation into whether Google had trained generative models on users' images, files, audio, video and other media without clear consent. Google did not immediately respond to a request for comment.",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/"
+        },
+        {
+          "name": "Google",
+          "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/"
+        },
+        {
+          "name": "Engadget",
+          "url": "https://www.engadget.com/2331512/google-is-adding-a-new-way-to-opt-out-of-its-ai-training-programs/"
+        }
+      ],
+      "publishedAt": "2026-12-01T06:19:00Z",
+      "imageURL": "/images/2026-12-01-ai-004.jpg"
+    },
+    {
+      "id": "2026-12-01-ai-005",
+      "category": "ai",
+      "headline": "OpenAI's GPT-6.2 identified the artist behind an 1808 sketchbook in 20 minutes",
+      "subtitle": "The model connected a footnote in a doctoral thesis on French Revolution refugees to journals digitised in two archives, convincing the historian who set the task that AI has reached the maths moment of 11 months ago.",
+      "body": "OpenAI's newest model spent 20 minutes in historical archives and identified the unknown artist behind a sketchbook depicting colonial Canada — a find the historian who set the task describes as a warning as much as a triumph.\n\nMark Humphries, a professor at Wilfrid Laurier University in Waterloo, Ontario, had advance access to ChatGPT 6.2 Astra while testing questions about primary sources from the fur-trade era. For most, the model offered qualified guesses. For an anonymous sketchbook recording what its author saw along the Great Lakes in 1808, it landed on a name: the Vicomte de Chabot, an obscure French nobleman.\n\n\"This looks an awful lot like where math was 11 months ago,\" Humphries told TechCrunch. \"Right now, that's what intrigues me the most and frightens me, quite frankly.\"\n\nThe route to the answer is the interesting part. Astra found a footnote in a 2014 doctoral thesis about refugees from the French Revolution which referenced Chabot's journals. Those journals had been digitised in two archives but were effectively unknown to Canadian and fur-trade historians. Humphries checked them and found a diary entry describing the painting of one of the sketchbook's images.\n\n\"Fur trade historians, Canadian historians, would never read that,\" he said. \"What AI was able to do is triangulate.\" He rated the find significant but probably not career-making for a historian: the point is the method, not the sketchbook.",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/"
+        },
+        {
+          "name": "Simon Willison",
+          "url": "https://simonwillison.net/2026/Nov/24/astra-historical-mystery/"
+        },
+        {
+          "name": "Generative History",
+          "url": "https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical"
+        }
+      ],
+      "publishedAt": "2026-12-01T06:22:00Z",
+      "imageURL": "/images/2026-12-01-ai-005.jpg"
+    }
+  ]
+}

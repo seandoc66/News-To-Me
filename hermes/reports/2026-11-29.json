@@ -1,0 +1,28 @@
+{
+  "date": "2026-11-29",
+  "published": false,
+  "publishedAt": null,
+  "sections": {
+    "present": ["national", "global", "tech"],
+    "missing": ["local", "northernIreland", "ai"]
+  },
+  "storiesWithoutPhoto": [
+    { "id": "2026-11-29-tech-001", "section": "tech" }
+  ],
+  "validatorWarnings": [],
+  "validatorErrors": [
+    "The edition was never merged or validated: every subprocess spawn on the host failed with BlockingIOError: [Errno 35] Resource temporarily unavailable, so node, git and curl could not run at all. merge-sections.mjs and publish-and-push.mjs were never reached, and docs/latest.json was not touched."
+  ],
+  "workarounds": [
+    "Terminal tool failed on every invocation (5 separate probes, all EAGAIN) and search_files failed the same way; only in-process tools (read_file, write_file) and network tools worked.",
+    "RSS feeds were fetched through web_extract instead of curl. Reading the raw XML through the extractor returns real article URLs and works — this is why any sourcing was possible at all.",
+    "RSS returned by web_extract supplied real, dated article URLs for BBC News, BBC News NI, Belfast Telegraph, TechCrunch, Al Jazeera, Hacker News, El Progreso and Europa Press. The El Pais and RTVE feeds are both stale (2020 and 2022 content) and were not usable.",
+    "northernIreland was left empty deliberately: BBC News NI carried the E. coli nursery outbreak, but a targeted search could not surface story-specific links from a second and third NI outlet, and validate.mjs hard-fails on fewer than three sources per article.",
+    "ai was left empty deliberately: the best-sourced AI story I could assemble (the shared robots.txt opt-out token) dates from 30 October, a month before this edition, and the fresher items were single-source.",
+    "local was left empty: El Progreso supplied usable Lugo story URLs but no second outlet for the same stories within the research budget.",
+    "El Correo Gallego's RSS returns headlines with no URLs, so it cannot be cited."
+  ],
+  "needsHumanAttention": true,
+  "humanAttentionReason": "The host could not spawn subprocesses at all during this run (BlockingIOError EAGAIN on every terminal and ripgrep call). Because node and git were unreachable, the edition could not be merged, validated, published or even committed, and this report is written but NOT committed. Section drafts for national, global and tech are on disk at drafts/2026-11-29/, so the 07:30 fallback publisher can assemble and ship them if the machine has recovered by then.",
+  "notes": "5 stories drafted: national 1, global 3, tech 1. Four of the five carry a photoCandidate taken from the publishing outlet's own page (BBC iChef for national; Al Jazeera/AFP and Al Jazeera/Getty for two global stories; AFP via Al Jazeera for Myanmar). The tech story has no photo, so the batch is at 20% missing, under the 50% hard-fail threshold. None of the drafted JSON has been through validate.mjs, so word counts, the Spanish/English split and the photo fetches are unconfirmed. If the fallback publishes, check the report it writes rather than trusting this one."
+}
