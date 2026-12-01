@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-01",
+  "published": true,
+  "publishedAt": "2026-12-01T05:07:54Z",
+  "sections": {
+    "present": ["local", "national", "northernIreland", "global", "tech", "ai"],
+    "missing": []
+  },
+  "storiesWithoutPhoto": [],
+  "validatorWarnings": [
+    "articles[2].body (2026-12-01-national-001) paragraph 2 is 81 words — over 80",
+    "articles[15].body (2026-12-01-ai-002) paragraph 4 is 84 words — over 80",
+    "articles[16].body (2026-12-01-ai-003) paragraph 3 is 90 words — over 80",
+    "articles[17].body (2026-12-01-ai-004) paragraph 2 is 87 words — over 80",
+    "articles[17].body (2026-12-01-ai-004) paragraph 3 is 82 words — over 80"
+  ],
+  "validatorErrors": [],
+  "workarounds": [
+    "First publish attempt failed validation: national-001 was 330 words of prose (cap 300). Trimmed three sentences from the Ferraz paragraphs, re-merged and re-published.",
+    "Tech section shipped 3 stories against a pinned 5. Only three tech stories had three or more independent sources on the day: the Nvidia/Congress scandal, the AI-enabled cyberattacks on the DWP and Canada, and Apple's Siri news deals. Every other tech item (Valve's Steam Next Fest cancellation, Automattic layoffs, Allstate's outage, Nuvacore, Amazon's agent suite) had one or two outlets only. Did not pad.",
+    "Two The Register URLs 404'd on verification because the story IDs were missing from the slug (/5313464 and /5313439); recovered the correct URLs from the fetched RSS feed rather than dropping the sources.",
+    "One France 24 URL for the Chile geoglyph story was constructed rather than taken from the feed and would have 404'd; replaced with the feed's canonical link. France 24 returns 403 to curl generally, which is a bot block and not a dead link.",
+    "national-002 shipped with no photoCandidate and no og:image readable from El Mundo; fetch-photos.mjs auto-discovered one from the article's phantom CDN.",
+    "Dropped a duplicate Axios citation shared by ai-002 and ai-003 and used Dario Amodei's own essay as the third source for ai-002 instead."
+  ],
+  "needsHumanAttention": false,
+  "humanAttentionReason": null,
+  "notes": "Election follow-through edition: the whole national section, both local stories and part of global are the aftermath of the 29N general election (Sánchez's resignation, Feijóo's first-100-days plan, Vox's price for a deal, plus how the vote landed in Lugo province). Output languages respected: local and national in Spanish, northernIreland/global/tech/ai in English. All 19 articles carry a photo. 16 RSS feeds were fetched for discovery and no web_search budget was spent on local, national, northernIreland or global."
+}
