@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-02",
+  "published": true,
+  "publishedAt": "2026-12-02T05:07:19Z",
+  "sections": {
+    "present": ["local", "national", "northernIreland", "global", "tech", "ai"],
+    "missing": []
+  },
+  "storiesWithoutPhoto": [],
+  "validatorWarnings": [],
+  "validatorErrors": [],
+  "workarounds": [
+    "Tech shipped 4 stories against a pinned 5. Only four tech items on the day had three independent sources: Huang's congressional testimony, the BAAJA energy bill, SpaceX's orbital chips and ty 1.0. Every other tech story in the feeds (Neuralink, Bird/Bolt, Meta's IRL app, the Authenticator lockout bug, itch.io's festival) had a single outlet, so nothing was padded in.",
+    "Local shipped 1 story (range 1-3): the HULA assault conviction was the only Lugo story with a third independent source. The pharmacy double-robbery case had El Progreso only and was dropped rather than padded with unrelated citations.",
+    "Hacker News' Algolia API was used to find the discussion links that serve as third sources for ty 1.0 and Google's AI-training opt-out; it costs no web_search budget.",
+    "Six URLs return 403/401 to curl — MarketWatch, OHCHR, Times of Israel, ABS-CBN, News Letter and the Reuters syndication on wtaq.com. All are bot blocks, not dead links, and all load in a browser.",
+    "Global ran 4 stories (range 4-8): Michael Caine's death and the El Salvador mass trial were considered but skipped — the first had only two outlets in the feeds, and search coverage of the Salvadoran trial returned April 2026 material about a different case, which risked a factual error."
+  ],
+  "needsHumanAttention": false,
+  "humanAttentionReason": null,
+  "notes": "Post-election, post-obituary edition. Buffett's death at 96 leads global; the UN Lebanon report and the West Bank church arson carry the rest. National is entirely the two succession stories — PP-Vox negotiation pacing and the PSOE's split over when to replace Sánchez — plus the Mauritania shipwreck, which Spanish outlets are covering as a Canary route story. Tech is dominated by Jensen Huang's first Capitol Hill appearance; ai carries Amazon's first open-weights model, Anthropic's lattice-crypto finding, Google's new training opt-out and the Character.AI data auction. Output languages respected: local and national in Spanish, the other four in English. 17 of 17 articles carry a photo. 20 RSS feeds fetched; 13 web_search calls spent of the 15 allowed."
+}
