@@ -1,0 +1,524 @@
+{
+  "generatedAt": "2026-12-02T05:07:19Z",
+  "config": {
+    "sections": {
+      "local": {
+        "min": 1,
+        "max": 3,
+        "sources": [
+          {
+            "name": "El Progreso",
+            "url": "https://www.elprogreso.es"
+          },
+          {
+            "name": "La Voz de Galicia",
+            "url": "https://www.lavozdegalicia.es"
+          }
+        ]
+      },
+      "national": {
+        "min": 3,
+        "max": 5,
+        "sources": [
+          {
+            "name": "20minutos",
+            "url": "https://www.20minutos.es"
+          },
+          {
+            "name": "El Mundo",
+            "url": "https://www.elmundo.es"
+          },
+          {
+            "name": "Europa Press",
+            "url": "https://www.europapress.es"
+          },
+          {
+            "name": "RTVE",
+            "url": "https://www.rtve.es"
+          },
+          {
+            "name": "BBC News",
+            "url": "https://www.bbc.co.uk/news"
+          }
+        ]
+      },
+      "northernIreland": {
+        "min": 1,
+        "max": 1,
+        "sources": [
+          {
+            "name": "BBC News NI",
+            "url": "https://www.bbc.co.uk/news/northern_ireland"
+          },
+          {
+            "name": "The Irish News",
+            "url": "https://www.irishnews.com"
+          },
+          {
+            "name": "News Letter",
+            "url": "https://www.newsletter.co.uk"
+          }
+        ]
+      },
+      "global": {
+        "min": 4,
+        "max": 8,
+        "sources": [
+          {
+            "name": "BBC News",
+            "url": "https://www.bbc.co.uk/news/world"
+          },
+          {
+            "name": "CNBC",
+            "url": "https://www.cnbc.com"
+          },
+          {
+            "name": "Al Jazeera",
+            "url": "https://www.aljazeera.com"
+          },
+          {
+            "name": "OHCHR",
+            "url": "https://www.ohchr.org"
+          }
+        ]
+      },
+      "tech": {
+        "min": 5,
+        "max": 5,
+        "sources": [
+          {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com"
+          },
+          {
+            "name": "The Verge",
+            "url": "https://www.theverge.com"
+          },
+          {
+            "name": "Wired",
+            "url": "https://www.wired.com"
+          },
+          {
+            "name": "BBC News",
+            "url": "https://www.bbc.co.uk/news"
+          }
+        ]
+      },
+      "ai": {
+        "min": 4,
+        "max": 7,
+        "sources": [
+          {
+            "name": "Amazon",
+            "url": "https://www.aboutamazon.com"
+          },
+          {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com"
+          },
+          {
+            "name": "BBC News",
+            "url": "https://www.bbc.co.uk/news"
+          },
+          {
+            "name": "The Verge",
+            "url": "https://www.theverge.com"
+          }
+        ]
+      }
+    }
+  },
+  "articles": [
+    {
+      "id": "2026-12-02-local-001",
+      "category": "local",
+      "headline": "Condenada a 21 meses por agredir a tres médicos y un celador en Urgencias del Hula",
+      "subtitle": "La acompañante de un paciente aceptó la pena por un delito de atentado y cinco de maltrato, con la ejecución suspendida dos años. El Colegio de Médicos ejerció la acusación particular en un fallo que llega diez días después de otra agresión en el mismo hospital.",
+      "body": "El Juzgado de lo Penal número 2 de Lugo acogió este lunes una conformidad por la que la acompañante de un paciente del servicio de Urgencias del Hula aceptó 21 meses y un día de prisión por agredir al personal sanitario que la atendía y después a los agentes que fueron a detenerla. La pena queda suspendida durante dos años si no vuelve a delinquir.\n\nLos hechos ocurrieron la tarde del 17 de marzo de 2023. La acompañante de un paciente golpeó mobiliario y puertas del servicio, con daños tasados en 150 euros, y se lanzó contra quienes trabajaban allí. A un celador intentó propinarle una patada en los genitales; a un médico le dio cuatro golpes en las piernas y vertió insultos xenófobos contra él, y a otras dos facultativas las agarró por los brazos y las zarandeó.\n\n## El Colegio de Médicos, acusación particular\n\nCuando los agentes de la Policía Nacional intentaban trasladarla a comisaría, se negó, lanzó manotazos y dio dos patadas a uno de ellos. La sentencia, ya firme, la condena por un delito continuado de atentado y cinco delitos leves de maltrato de obra. El Colegio Oficial de Médicos de Lugo se personó como acusación particular en el procedimiento.\n\nAgredir a un sanitario público en el ejercicio de su trabajo se considera delito de atentado, con penas de seis meses a tres años. La normativa gallega de mayo añade multas administrativas de 300 a 15.000 euros.\n\nEl fallo se conoce diez días después de otro episodio en el Hula: el 21 de noviembre un hombre agarró por el cuello a una auxiliar de enfermería en una habitación de hospitalización y lanzó un puñetazo a la enfermera que acudió en su ayuda. Fue detenido y el juez le impuso una orden de alejamiento que le impide volver al centro.",
+      "sources": [
+        {
+          "name": "El Progreso",
+          "url": "https://www.elprogreso.es/lugo/condenada-lugo-21-meses-agredir-tres-medicos-celador-hula/202612012206182018083.html"
+        },
+        {
+          "name": "El Progreso",
+          "url": "https://www.elprogreso.es/lugo/detenido-acompanante-paciente-agredir-auxiliar-enfermeria-hula/202611261155352016729.html"
+        },
+        {
+          "name": "La Voz de Galicia",
+          "url": "https://www.lavozdegalicia.es/noticia/lugo/2026/11/26/detenido-agredir-auxiliar-enfermeria-hula/00031795690277276401644.htm"
+        }
+      ],
+      "publishedAt": "2026-12-02T05:10:00Z",
+      "imageURL": "/images/2026-12-02-local-001.jpg"
+    },
+    {
+      "id": "2026-12-02-national-001",
+      "category": "national",
+      "headline": "Los barones del PP aprietan para cerrar el pacto con Vox y Génova frena las prisas",
+      "subtitle": "Los presidentes autonómicos reclaman un acuerdo «lo antes posible» para formar Gobierno, mientras la dirección popular ve difícil la investidura antes de Reyes y antepone las condiciones al calendario.",
+      "body": "La primera Junta Directiva Nacional del PP tras el 29N dejó este martes dos velocidades dentro del partido. Varios barones llegaron a la sede de Génova con la consigna de acelerar el acuerdo con Vox para formar Gobierno cuanto antes, mientras la dirección de Alberto Núñez Feijóo enfriaba las expectativas y situaba el pacto, en el mejor de los casos, a lo largo de enero.\n\nAlfonso Fernández Mañueco pidió un acuerdo «sólido y solvente» y «lo más rápido posible». Jorge Azcón sostuvo que sería difícil explicar que Vox haya entrado en varios ejecutivos autonómicos y no lo haga en el nacional. Alfonso Rueda dejó la decisión en manos de Feijóo, y Juanfran Pérez Llorca defendió que también puede funcionar un Gobierno con Vox fuera, como en la Comunidad Valenciana.\n\n## «Un buen acuerdo antes que un acuerdo rápido»\n\nEn Génova el mensaje fue otro: primero se fijan las condiciones y después el calendario. «Preferimos un buen acuerdo a un acuerdo rápido», resumen fuentes del partido, que dan por hecho que el modelo será el de los pactos autonómicos en fiscalidad, inmigración y vivienda, sin designar aún equipo negociador.\n\nLa aritmética tampoco ayuda. La constitución de las Cortes el 23 de diciembre y la actividad parlamentaria de este mes dejan poco margen.\n\nEn Extremadura, el precedente más citado, pasaron 116 días entre las elecciones y la firma. La presión añadida es la cita con las urnas de mayo de 2027: a los barones que se presentan no les interesa llegar a campaña con el acuerdo abierto. Vox, por su parte, ha pedido «tiempo» y «profundidad» antes de decidir si exige entrar en La Moncloa.",
+      "sources": [
+        {
+          "name": "20minutos",
+          "url": "https://www.20minutos.es/nacional/dirigentes-pp-apremian-cerrar-un-acuerdo-con-vox-mientras-genova-pide-calma-prioriza-estabilidad_7068341_0.html"
+        },
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/elecciones/elecciones-generales/2026/12/02/6b0f307dfc6c83261f8b457b.html"
+        },
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/nacional/noticia-pp-buscara-negociacion-vox-vincular-estabilidad-gobierno-aprobacion-presupuestos-20261201214615.html"
+        }
+      ],
+      "publishedAt": "2026-12-02T05:25:00Z",
+      "imageURL": "/images/2026-12-02-national-001.jpg"
+    },
+    {
+      "id": "2026-12-02-national-002",
+      "category": "national",
+      "headline": "El PSOE se divide sobre cuándo elegir al sucesor de Sánchez",
+      "subtitle": "Un sector quiere congreso federal y primarias antes de las autonómicas de mayo de 2027; otro avisa de que reducir el debate «a una persona» repetiría el error. La gestora se designará previsiblemente el sábado.",
+      "body": "Dos días después de la dimisión de Pedro Sánchez, el PSOE ya discute en público el calendario de su sucesión. El objetivo inmediato es nombrar este sábado la comisión gestora que dirigirá el partido, con la presidenta del Congreso, Francina Armengol, como candidata propuesta por la secretaría de Organización de Rebeca Torró. La disputa es qué pasa después.\n\nEl secretario general del PSOE castellano y leonés, Carlos Martínez, abrió el lunes la puerta a celebrar el congreso federal después de las elecciones autonómicas y municipales de mayo de 2027. Este martes le respondió la presidenta de Navarra, María Chivite, la única dirigente que puede exhibir resultados del 29N: el cónclave debe ser «lo antes posible» para no llegar a las urnas con un «frente abierto».\n\n## «No hay que correr»\n\nEl PSOE madrileño de Óscar López también pidió primarias rápidas, mientras el alcalde de Fuenlabrada, Javier Ayala, prefiere esperar al «examen» de las urnas. En el otro lado, la presidenta del Consejo de Estado, Carmen Calvo, considera urgente un «gran discurso» pactado con las federaciones, pero sostiene que con la elección del líder no se puede «correr».\n\nEl argumento que más pesa en ese bando es el de Sergio Gutiérrez, de Castilla-La Mancha: unas primarias en plena preparación electoral podrían «descentrar» al partido y reducir el debate sobre el resultado a un plebiscito entre personas. «Si la ciudadanía cree que hacemos un apaño rápido, pensarán que no hemos entendido el mensaje», advierte.\n\nMaría Jesús Montero admitió «opiniones distintas» también en Andalucía y pidió no discutirlo en público. Del entorno de Sánchez aseguran que el dimitido no interferirá: «No ha querido que quedase ninguna sombra de que él tuviese intención de tutelar ese futuro».",
+      "sources": [
+        {
+          "name": "20minutos",
+          "url": "https://www.20minutos.es/nacional/eleccion-sucesor-sanchez-antes-despues-las-autonomicas-abre-las-primeras-brechas-internas-psoe_7068288_0.html"
+        },
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/illes-balears/noticia-psoe-pide-armengol-lidere-comision-gestora-dimision-sanchez-20261201223800.html"
+        },
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/elecciones/elecciones-generales/2026/12/01/6b0f2c0d21efa030648b45c8.html"
+        }
+      ],
+      "publishedAt": "2026-12-02T05:30:00Z",
+      "imageURL": "/images/2026-12-02-national-002.jpg"
+    },
+    {
+      "id": "2026-12-02-national-003",
+      "category": "national",
+      "headline": "Al menos 224 muertos al naufragar un cayuco rumbo a Canarias frente a Mauritania",
+      "subtitle": "La embarcación salió de Bargny (Senegal) el 19 de noviembre con entre 314 y 395 personas a bordo. Los 171 supervivientes reciben atención en Nuadibú, mientras las llegadas a Canarias crecen un 66% este año.",
+      "body": "Un cayuco que navegaba hacia Canarias volcó frente a las costas de Mauritania con varios cientos de personas a bordo. Las cifras siguen sin cerrarse: el alcalde de Bargny, Djibril Faye, habló primero de medio centenar de muertos, y el medio senegalés Dakar Poste elevó después el balance a 224 fallecidos y 171 supervivientes, atendidos en la ciudad mauritana de Nuadibú. La agencia Efe solo contabilizaba tres muertos al cierre de esta edición.\n\nLa embarcación había partido el 19 de noviembre de Bargny, una localidad pesquera de la región de Dakar, con entre 314 y 395 ocupantes, según familiares de las víctimas y supervivientes. El portavoz del alcalde, Arfang Saloum Sané, cifró en 200 las personas desaparecidas. Las primeras informaciones apuntan al fuerte oleaje como causa del vuelco. Entre los pasajeros viajaban decenas de menores.\n\n## La ruta más mortal del Atlántico\n\nEs la segunda tragedia de gran escala en la ruta canaria en menos de un mes: a mediados de noviembre murieron al menos 39 personas en otro naufragio frente a Senegal. La Organización Internacional para las Migraciones calcula que al menos 679 personas han muerto o desaparecido en esta ruta en lo que va de 2026.\n\nLa presión migratoria se ha disparado. Entre el 1 de enero y el 15 de noviembre llegaron a Canarias 24.364 personas, un 65,9% más que el año anterior, y noviembre cerró como el mes con más llegadas desde que hay registros. El Hierro concentra el desbordamiento, con la UME desplegada para reforzar la atención sanitaria. Senegal detuvo este martes a 200 personas que pretendían embarcarse y pidió a TikTok retirar vídeos que promueven la travesía.",
+      "sources": [
+        {
+          "name": "20minutos",
+          "url": "https://www.20minutos.es/internacional/menos-50-muertos-naufragar-frente-mauritania-un-cayuco-con-300-migrantes-que-se-dirigia-espana_7068311_0.html"
+        },
+        {
+          "name": "RTVE",
+          "url": "https://www.rtve.es/noticias/20261201/naufragio-cayuco-cerca-mauritania-muertos/17339945.shtml"
+        },
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cqkg7d1z4yv1o"
+        }
+      ],
+      "publishedAt": "2026-12-02T05:35:00Z",
+      "imageURL": "/images/2026-12-02-national-003.jpg"
+    },
+    {
+      "id": "2026-12-02-northernIreland-001",
+      "category": "northernIreland",
+      "headline": "Belfast children's hospital up to £130m over budget, whistleblower says",
+      "subtitle": "A senior Belfast Trust professional says the west Belfast project faces a further delay and that five of its ten operating theatres may be left unfitted. The health minister has refused a public inquiry into the trust's building costs.",
+      "body": "The new children's hospital in Belfast is up to £130m over budget and its opening will slip again, according to a senior professional inside the Belfast Trust who has spoken to BBC News NI. The building, on the Royal Group site, has been delayed repeatedly since it was announced in October 2013, with the projected price rising from £250m to more than £670m.\n\nAt Stormont's health committee in October, DUP health spokesperson Diane Dodds asked officials whether £54m would be needed to fix the hospital's water system, taking the total overrun to £126m, and whether completion had moved to 2031. David Porter, the trust's director of strategic development, declined to give firm figures, citing commercial sensitivity and live discussions with the contractor.\n\n## Calls for a public inquiry refused\n\nDodds told the assembly on Tuesday that major capital projects run by the trust had become a \"shambles\" and that the trust was \"eating up\" money that would otherwise fund capital projects across Northern Ireland. She asked Health Minister Robbie Butler to order a public inquiry into building costs within the trust.\n\nButler refused, saying an inquiry could cost £10m. He said his priority was to get the new maternity hospital — a decade overdue and now past £100m — open safely, and that a review reporting in January would be examined \"forensically\", followed by a lessons-learned report.\n\nSeparately, several senior healthcare managers have written to Butler and his predecessor Mike Nesbitt about what they call the waste of tens of millions of pounds on trust building issues. The minister said he first learned of the whistleblower's concerns on Monday afternoon, when they emailed him directly.",
+      "sources": [
+        {
+          "name": "BBC News NI",
+          "url": "https://www.bbc.co.uk/news/articles/cw62pl773346o"
+        },
+        {
+          "name": "The Irish News",
+          "url": "https://www.irishnews.com/news/northern-ireland/belfast-trust-accused-of-eating-up-funds-amid-hospital-overruns-2ZKNAAMT5VP4PG4RURCBMNM7JA"
+        },
+        {
+          "name": "News Letter",
+          "url": "https://www.newsletter.co.uk/news/politics/belfast-trust-accused-of-eating-up-funds-amid-hospital-overruns-9304994"
+        }
+      ],
+      "publishedAt": "2026-12-02T05:40:00Z",
+      "imageURL": "/images/2026-12-02-northernIreland-001.jpg"
+    },
+    {
+      "id": "2026-12-02-global-001",
+      "category": "global",
+      "headline": "Warren Buffett, the 'Oracle of Omaha', dies at 96",
+      "subtitle": "Berkshire Hathaway announced his death on Tuesday without giving a cause. He had handed over the chief executive job at the end of last year and given up the chairmanship in September, leaving his son Howard in charge.",
+      "body": "Warren Buffett, who turned a struggling New England textile mill into Berkshire Hathaway and became the most closely watched investor of his era, died on Tuesday in Omaha, Nebraska. He was 96. The company announced the death without giving a cause.\n\nBuffett bought his first shares at 11, studied under Benjamin Graham at Columbia and ran a partnership before taking control of Berkshire in 1965. The conglomerate's insurance float — Geico, General Re and the rest — gave him money to buy Coca-Cola, American Express, BNSF and, from 2016, a huge stake in Apple. For decades his annual letter and the shareholder meeting in Omaha drew tens of thousands of people.\n\n## A fortune pledged to charity\n\nHe was for years the world's richest man and ended his life worth well over $80bn. In 2006 he promised to give away 85% of his Berkshire stock, most of it to the Gates Foundation, and later pledged more than 99% of his wealth to philanthropy. In his final years he stopped donating shares to the Gates Foundation and cut ties with Bill Gates.\n\nHe stepped down as chief executive at the end of 2025 and gave up the chairman's role in September this year, handing it to his son Howard, who he said would \"guard its culture and values\". Greg Abel, long seen as his heir, took over as CEO.\n\nFamously frugal, Buffett lived for most of his life in the same Omaha house he bought in 1958 for $31,500, and told Fortune his children would get \"enough money so that they would feel they could do anything, but not so much that they could do nothing\".",
+      "sources": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html"
+        },
+        {
+          "name": "Fortune",
+          "url": "https://fortune.com/2026/12/01/warren-buffett-dead-obituary"
+        },
+        {
+          "name": "MarketWatch",
+          "url": "https://www.marketwatch.com/story/warren-buffett-the-worlds-best-known-investor-and-former-chairman-of-berkshire-hathaway-dies-at-96-85fa29c9"
+        }
+      ],
+      "publishedAt": "2026-12-02T05:15:00Z",
+      "imageURL": "/images/2026-12-02-global-001.jpg"
+    },
+    {
+      "id": "2026-12-02-global-002",
+      "category": "global",
+      "headline": "UN report finds grounds to believe Israel committed war crimes in Lebanon",
+      "subtitle": "Investigators also say Hezbollah's indiscriminate rocket attacks on northern Israel amounted to war crimes. Israel's ambassador in Geneva dismissed the findings as \"nothing more than an Ode to Hezbollah\".",
+      "body": "The UN human rights office said on Tuesday there were reasonable grounds to believe Israel committed war crimes in its conflict with Hezbollah, and that its conduct may have amounted to crimes against humanity. The report also details indiscriminate and targeted attacks by Hezbollah on civilians in northern Israel that it says amount to war crimes.\n\nThe assessment covers violations between 2 March and 15 June 2026, plus Israeli strikes on southern Lebanon since. It follows three months of work by investigators and experts in forensic pathology, weapons and international law, drawing on more than 350 interviews with victims and witnesses.\n\n## 'Scorched earth'\n\nHigh Commissioner Volker Türk said Israel had used \"scorched earth tactics in southern Lebanon to collectively punish an entire civilian population for Hezbollah's own actions\". Investigators found that Israeli forces razed whole villages with bulldozers, tanks, air strikes and controlled demolitions, destroying 60 villages and 23,000 homes, and concluded that Hezbollah's military presence did not justify that scale of destruction. They also found evidence Hezbollah had in some cases used civilian homes for military purposes.\n\nIsrael's ambassador in Geneva, Jonathan Peled, called the report one-sided and said it \"should disturb all democratic countries\". The findings are not legally binding but can be used by international prosecutors.\n\nThe report also accuses Israel of persecution of Lebanon's Shia population, whom it says Israeli leaders collectively branded as Hezbollah supporters.",
+      "sources": [
+        {
+          "name": "OHCHR",
+          "url": "https://www.ohchr.org/en/press-releases/2026/12/lebanon-un-human-rights-report-charges-war-crimes-and-crimes-against"
+        },
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cqj6l9z18rn5o"
+        },
+        {
+          "name": "KPBS (AP)",
+          "url": "https://www.kpbs.org/news/international/2026/12/01/the-u-n-says-it-believes-israel-may-have-committed-crimes-against-humanity-in-lebanon"
+        }
+      ],
+      "publishedAt": "2026-12-02T05:20:00Z",
+      "imageURL": "/images/2026-12-02-global-002.jpg"
+    },
+    {
+      "id": "2026-12-02-global-003",
+      "category": "global",
+      "headline": "Settlers burn churches in two West Bank villages as US envoy condemns 'Israeli terrorists'",
+      "subtitle": "The Melkite church in Taybeh, the only entirely Christian village in the West Bank, was set on fire overnight. The US ambassador to Israel called the attacks despicable; Netanyahu promised arrests.",
+      "body": "Israeli settlers set fire to a church in Taybeh, the only entirely Christian village in the occupied West Bank, and tried to torch another in nearby Aboud overnight into Tuesday, according to church officials and the Israeli military. Hebrew graffiti reading \"religious war\" was sprayed on walls in Taybeh, and a priest's car was burned in Aboud. No injuries were reported.\n\nThe attacks drew unusually sharp condemnation from Washington's ambassador to Israel, Mike Huckabee, a Baptist minister and evangelical. \"Attacks last nite on two churches in Taybeh and Aboud by Israeli terrorists cannot go unanswered,\" he wrote on X, calling the perpetrators thugs and demanding prison sentences and full restitution. \"This is a disgrace.\"\n\nIsraeli caretaker Prime Minister Benjamin Netanyahu said he was \"appalled\" and instructed police to act swiftly. His rival Gadi Eisenkot also condemned the attacks. Israeli security forces said they were investigating.\n\n## A pattern of harassment\n\nResidents of the two villages, north of Ramallah, say they have faced constant harassment for three years, with new settler outposts and military checkpoints appearing nearby.\n\nSettler violence has been at an all-time high this year, according to Israeli rights groups that track it. The Latin Patriarchate of Jerusalem said the Aboud attack targeted its Latin church, where the priest's car was burned.",
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cmn907005893o"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/1/israeli-settlers-target-churches-in-attacks-on-palestinian-villages"
+        },
+        {
+          "name": "The Times of Israel",
+          "url": "https://www.timesofisrael.com/3-west-bank-churches-attacked-by-settlers-overnight-huckabee-decries-israeli-terrorists"
+        }
+      ],
+      "publishedAt": "2026-12-02T05:22:00Z",
+      "imageURL": "/images/2026-12-02-global-003.jpg"
+    },
+    {
+      "id": "2026-12-02-global-004",
+      "category": "global",
+      "headline": "Xi pledges 'firm support' to Kim as North Korea's leader makes first state visit to China",
+      "subtitle": "The two met at the Great Hall of the People a fortnight after Kim toured nuclear facilities. Beijing is positioning itself as a possible bridge between Pyongyang and Washington before Xi meets Trump at the G20.",
+      "body": "Kim Jong Un arrived in Beijing by train on Tuesday for his first state visit to China, and was received at the Great Hall of the People by Xi Jinping, who pledged Beijing's firm support for North Korea and said the two countries' traditional friendship would not change.\n\nKim called China North Korea's most trusted and dependable neighbour. The choreography matters as much as the wording: Pyongyang has leaned on Moscow for years, sending troops to fight for Russia in Ukraine, and the visit signals that Kim is rebuilding the Beijing channel as well. Analysts say he wants Chinese backing to lock in his status as a de facto nuclear power.\n\n## A bridge to Washington\n\nThe timing is pointed. Kim travelled a fortnight after touring nuclear facilities and promising to expand weapons production. President Trump's attempt to restart talks with him at a summit in China in November came to nothing, and Xi is due to meet Trump at a G20 gathering in the United States within weeks.\n\nXi visited Pyongyang in June, his first trip there in seven years, and the two leaders agreed then to expand cooperation. Chinese and North Korean state media gave no joint statement on Tuesday.\n\nChina remains North Korea's largest trading partner and its principal diplomatic patron. Possible deliverables include reviving Chinese tourism to the North and restoring access to Chinese labour markets, though neither side confirmed any economic agreement.",
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo"
+        },
+        {
+          "name": "ABS-CBN (AFP)",
+          "url": "https://news.abs-cbn.com/news/world/2026/12/1/north-korea-s-kim-jong-un-arrives-in-beijing-for-state-visit-with-xi-1446"
+        },
+        {
+          "name": "The Kyunghyang Shinmun",
+          "url": "https://www.khan.co.kr/en/article/202612012110007"
+        }
+      ],
+      "publishedAt": "2026-12-02T05:24:00Z",
+      "imageURL": "/images/2026-12-02-global-004.jpg"
+    },
+    {
+      "id": "2026-12-02-tech-001",
+      "category": "tech",
+      "headline": "Jensen Huang tells Congress he did not know his affair partner was an alleged spy",
+      "subtitle": "In closed-door hearings with three House committees, Nvidia's reinstated chief executive denied national security violations and defended selling chips to China. He faces the Senate banking committee in public on Thursday.",
+      "body": "Jensen Huang made his first appearance on Capitol Hill since his relationship with an alleged Chinese spy became public, telling lawmakers behind closed doors on Tuesday that he had no idea who his affair partner really was and that he committed no national security violations. He meets the Senate banking committee in a public hearing on Thursday.\n\nUS officials believe Alice Huang, an executive at Singapore-based AI infrastructure firm Megaspeed, has been passing information to Beijing. She is a Chinese citizen and no relation to the Nvidia chief executive, whose company is a Megaspeed supplier. The Justice Department has taken over the federal investigation into Megaspeed, which reportedly bought $4.8bn of Nvidia chips in two years.\n\n## The case for selling to China\n\nIn written testimony released before the hearing, Huang argued that restricting US suppliers hands Huawei a protected home market in which to build scale and set standards. \"Restricting U.S. suppliers can give companies such as Huawei a protected home market,\" he wrote.\n\nThe scrutiny has not lifted since his reinstatement on 23 November, when Nvidia's board reversed a decision taken days earlier to replace him. President Trump personally called into the board meeting to push for his return, then said on Truth Social that the government had no reason to believe Huang posed a risk.\n\nOn 30 November Nvidia announced new chief compliance and chief security officer roles, and said non-US cloud customers must run its Fleet Intelligence software, which tracks GPU activity after deployment. Bloomberg reported three days earlier that a Shanghai data centre linked to Alice Huang holds a GB300 NVL72 rack, one of Nvidia's most powerful systems — hardware Huang once said was far too heavy to smuggle.",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/"
+        },
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o"
+        },
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/policy/1048479/nvidia-ceo-jensen-huang-capitol-hill"
+        }
+      ],
+      "publishedAt": "2026-12-02T05:12:00Z",
+      "imageURL": "/images/2026-12-02-tech-001.jpg"
+    },
+    {
+      "id": "2026-12-02-tech-002",
+      "category": "tech",
+      "headline": "Congress passes the bill that fast-tracks power for AI data centres",
+      "subtitle": "The Bipartisan American Affordability and Jobs Act now goes to Trump, who has promised to sign it. It speeds up permits for generation and transmission, makes data centres pay more of the grid bill, and weakens decades-old environmental review.",
+      "body": "The House has passed the Bipartisan American Affordability and Jobs Act, sending to President Trump a bill designed to clear the queue of power plants, transmission lines and data centres behind America's rising electricity bills. The Senate approved it 62-33 on 19 November, with 14 Democrats and one independent joining most Republicans.\n\nBAAJA imposes tighter deadlines on federal environmental reviews, accelerates planning and construction of transmission, and limits the grounds on which permits can be revoked or challenged in court. Republicans Josh Hawley and Mike Rounds voted against it, and environmental groups say it trades away safeguards to feed energy-hungry AI infrastructure.\n\n## Who pays for the wires\n\nFor data centres, the bill mandates an \"and pricing\" model: large electricity customers pay for their use of existing infrastructure plus the incremental cost of new transmission lines. Developers must give utilities financial assurances before breaking ground, and remain liable for grid costs even if a project is abandoned.\n\nTrump called it a \"big win for US energy independence\" and urged Congress to pass it. Critics argue it opens the gates to a wave of gas plants while leaving renewables stuck behind the same permitting problems. Hyperscale data centres already consume more electricity than a midsized country, and US electricity prices have risen faster than inflation — more than 6% in the past year and 39% over five.",
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/policy/1048405/bipartisan-infrastructure-bill-baaja-passes-energy-data-centers"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://wtaq.com/2026/11/19/us-senate-passes-bipartisan-bill-to-speed-energy-infrastructure-projects"
+        },
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/11/20/g-s1-154579/senate-bipartisan-energy-bill"
+        }
+      ],
+      "publishedAt": "2026-12-02T05:14:00Z",
+      "imageURL": "/images/2026-12-02-tech-002.jpg"
+    },
+    {
+      "id": "2026-12-02-tech-003",
+      "category": "tech",
+      "headline": "SpaceX plans to put $19bn of Nvidia chips into orbit every year",
+      "subtitle": "SpaceX and Nvidia have settled the chip configuration for Starmind, Elon Musk's orbital data centre plan. Each satellite would carry roughly one server rack's worth of AI compute, launched on Starship from 2027.",
+      "body": "SpaceX is planning to launch $19 billion of chips into space every year, according to the configuration it has settled with Nvidia for Starmind, the constellation Elon Musk wants to turn into orbital data centres. SpaceX has asked the US regulator for permission to fly up to a million of the satellites.\n\nEach AI1 satellite is designed around Nvidia's Vera Rubin NVL72 rackscale system, with Rubin GPUs and Vera CPUs — about 72 chips, the equivalent of a single server rack. The satellites would draw 120kW on average and 150kW at peak, powered by a solar array roughly 70 metres across, and beam results back over Starlink's laser links. That is roughly 175kW of computing per unit, according to SpaceX's own figures.\n\n## The hard part is the launch\n\nRunning computers in orbit means no air to cool them and no technician to fix them, and every kilogram has to ride a rocket. Getting to 100GW a year of orbital power would mean launching about a million tonnes of hardware annually, by SpaceX's own filing.\n\nMusk has said the first Starmind launches are scheduled for 2027, calling the satellites \"not some sort of far future distant thing\" — an optimistic timeline even by his standards. Longer term the plan depends on Terafab, the $119bn chip plant SpaceX is building with Tesla in Grimes County, Texas, where Musk has targeted a first test chip in mid-2027 and volume production in the third quarter of 2028.",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/"
+        },
+        {
+          "name": "Engadget",
+          "url": "https://www.engadget.com/2243934/spacex-use-nvidia-gpu-for-starmind-project"
+        },
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/10/01/spacex-to-launch-google-ai-chips-to-orbit-with-planet-labs-satellites.html"
+        }
+      ],
+      "publishedAt": "2026-12-02T05:16:00Z",
+      "imageURL": "/images/2026-12-02-tech-003.jpg"
+    },
+    {
+      "id": "2026-12-02-tech-004",
+      "category": "tech",
+      "headline": "Astral ships ty 1.0, a Python type checker it says is the fastest yet",
+      "subtitle": "The Rust tool is now the default checker at OpenAI, where moving to it produced a median 24-fold speedup and a 73% cut in peak memory. Astral calls it ready for production use by anyone.",
+      "body": "Astral, the company behind the uv package manager and the Ruff linter, has released ty 1.0, a Python type checker and language server written in Rust and aimed at mypy, Pyright and Pyrefly. It installs with uv tool install ty@latest, or through a VS Code extension.\n\nOn Astral's benchmarks ty was the fastest checker on 16 of 18 ecosystem projects, 1.46 times faster than Pyrefly and 3.56 times faster than Zuban, both also written in Rust. In editor benchmarks it was the fastest language server on 14 of 17 projects, 7.73 times quicker than Pyrefly. The architecture is built around fine-grained incrementality, which is what makes live updates in an editor cheap.\n\n## Adoption, and the catches\n\nOpenAI has made ty its default checker, covering millions of lines of production Python. FastAPI and tox have adopted it too, and its PyPI downloads grew 29-fold between October 2025 and October 2026. In a November audit of the 25,000 most-downloaded PyPI packages, 11.6% of repositories that use a type checker used ty — third behind mypy and Pyright.\n\nOn the Python typing conformance suite, ty now records 14 false positives and 13 false negatives, down from 224 and 405 at beta; mypy reports 190 and 109. The 1.0 release adds a new generics solver, bidirectional inference and built-in support for Pydantic, Django, pytest and attrs.\n\nThe remaining caveat is maturity: ty is younger than mypy or Pyright, and Astral is still working through edge cases in the type system. Next up are type-aware linting, dead-code elimination and unused dependency analysis.",
+      "sources": [
+        {
+          "name": "Astral",
+          "url": "https://astral.sh/blog/ty-1.0"
+        },
+        {
+          "name": "GitHub",
+          "url": "https://github.com/astral-sh/ty"
+        },
+        {
+          "name": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50717444"
+        }
+      ],
+      "publishedAt": "2026-12-02T05:18:00Z",
+      "imageURL": "/images/2026-12-02-tech-004.jpg"
+    },
+    {
+      "id": "2026-12-02-ai-001",
+      "category": "ai",
+      "headline": "Amazon releases Ergo, its first open-weights model",
+      "subtitle": "The agentic coding model can be downloaded and run on your own hardware. Amazon says it ranks first among US open-weights models on all seven coding benchmarks it reports, and second overall behind Kimi K3.1 Pro.",
+      "body": "Amazon has released Ergo, its first open-weights frontier model, built by its Frontier Model Research group for enterprise agents and software development. The weights are published, so customers can run it on their own hardware or fine-tune it on their own data rather than sending everything through a closed API.\n\nOn DeepSWE, Ergo scores 74.2, behind Moonshot's Kimi K3.1 Pro at 77.9 but ahead of Anthropic's Opus 5.5, GPT-6 Astra and GPT-5.5. It ranks second on AutomationBench-AA with 70.0 and fourth on Terminal-Bench Science 0.1 with 21.3, where GPT-6 Astra leads at 67.9. Amazon says Ergo is first among US open-weights models on all seven coding benchmarks it reports.\n\n## Tested on Amazon's own work\n\nThe company also ran held-out tasks drawn from its own businesses, from retail to chip design, with that data kept out of training. Ergo scored 65.4 on FMR-Bench, ahead of Kimi K3.1 Pro's 58.6 and well ahead of the open-weights field.\n\nWired reports that the pitch to enterprises is control over what one Amazon executive called their \"exhaust\" — the proprietary code and process data that companies are reluctant to feed to a rival's model. Ergo is available through Amazon Bedrock, and its licence allows commercial use and modification.\n\nThe catch is that open weights cut both ways: a model good enough to beat last year's proprietary systems at a fraction of the cost is also one that competitors can inspect, distil and host themselves. Amazon is betting that being the default in enterprise agent workflows is worth more than keeping the weights closed.",
+      "sources": [
+        {
+          "name": "Amazon",
+          "url": "https://www.aboutamazon.com/amazon-ergo"
+        },
+        {
+          "name": "Wired",
+          "url": "https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/"
+        }
+      ],
+      "publishedAt": "2026-12-02T05:42:00Z",
+      "imageURL": "/images/2026-12-02-ai-001.jpg"
+    },
+    {
+      "id": "2026-12-02-ai-002",
+      "category": "ai",
+      "headline": "Anthropic says an unreleased Claude model found theoretical flaws in post-quantum encryption",
+      "subtitle": "The company says the result poses no practical threat to today's systems, but it lowers its long-term confidence in the lattice maths behind ML-KEM and ML-DSA — the schemes governments are standardising for the quantum era.",
+      "body": "Anthropic says one of its latest models has found potential flaws in some of the most sophisticated encryption in use, undermining its long-term confidence in the mathematics that underpins it. The company published the finding on X and shared the results with the US government.\n\nThe schemes involved are ML-KEM and ML-DSA, standards promoted by the US National Institute of Standards and Technology and regarded as unbreakable even by quantum computers. Anthropic says it used an algorithm that, in theory, solves some of the maths problems behind them — but at a rate that in real-world use would be \"dramatically slower than the methods that already exist\".\n\n## No panic, yet\n\n\"I think in the near term, no concern,\" Chris Peikert of the University of Michigan told BBC Radio 4's Today programme. \"The question longer term is what direction does this go?\"\n\nAnthropic put it more carefully: the results \"do, however, lower our long-term confidence in structured lattices\", and amount to a limited signal that weaknesses could be found in future. It recommends continuing the migration to post-quantum cryptography, which is designed to survive quantum attack.\n\nThe timing is awkward for governments. UK Prime Minister Andy Burnham said this week that AI has reached a \"tipping point\" where it could cause significant harm, and that more AI-assisted cyber attacks were reported to the National Cyber Security Centre in November alone than in the previous six months combined. Canada said on Monday it had detected unauthorised activity on its networks by hackers suspected of using AI-enabled tools.",
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c6y80vl349zko"
+        },
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped"
+        },
+        {
+          "name": "Wired",
+          "url": "https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/"
+        }
+      ],
+      "publishedAt": "2026-12-02T05:44:00Z",
+      "imageURL": "/images/2026-12-02-ai-002.jpg"
+    },
+    {
+      "id": "2026-12-02-ai-003",
+      "category": "ai",
+      "headline": "Google lets you keep your Search history and still opt out of AI training",
+      "subtitle": "A new switch on the Search Services History page separates the two for future activity in Search, Maps and Shopping. It rolls out globally over the coming months, and does nothing about what Google has already stored.",
+      "body": "Google has added a setting that lets signed-in users keep their Search Services History switched on while excluding future activity from its generative AI training. Until now the choice was all or nothing: opting out of training meant giving up saved history and the personalisation built on it.\n\nGoogle announced the change in a four-sentence blog post on 30 November. The setting lives on the Search Services History page in your Google account and applies to Search, Maps and Shopping. It will reach accounts globally over the coming months; until it does, the history toggle remains the only route out of training.\n\n## What it does not cover\n\nThe control applies to future activity only. Google's announcement says nothing about deleting or excluding history already saved, and separate switches still govern Chrome, the Gemini apps and YouTube.\n\nThe move follows reporting that Google had widened the data it keeps from Search, Lens and Translate — including images, audio and video — for AI training. Google's help documentation says data used to train its models is disconnected from the account and retained for up to four years.\n\nThe practical upshot is that the setting is worth finding now if you want a paper trail, and worth checking again once it appears. It also sets a marker for rivals: keeping history on while opting out of training is now a switch Google offers, and users can reasonably ask why the other assistants do not.",
+      "sources": [
+        {
+          "name": "Google",
+          "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/"
+        },
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history"
+        },
+        {
+          "name": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50700744"
+        }
+      ],
+      "publishedAt": "2026-12-02T05:46:00Z",
+      "imageURL": "/images/2026-12-02-ai-003.jpg"
+    },
+    {
+      "id": "2026-12-02-ai-004",
+      "category": "ai",
+      "headline": "Bankrupt Character.AI is auctioning 21 million users' chats for $10m",
+      "subtitle": "Forty-two state attorneys general are trying to block the sale, arguing the buyer would not be bound by the chatbot's privacy policy. The only disclosed bidder is a Delaware shell company incorporated the day before it was chosen.",
+      "body": "Character.AI, the chatbot company that filed for bankruptcy in October, is putting data from 21 million US accounts up for auction. The lot includes users' conversations, IP addresses, location metadata and internal risk scores assigned to some accounts — a record of people who treated the characters as therapists, partners and confidants.\n\nThe company was a $1bn unicorn backed by Andreessen Horowitz in 2023, founded by engineers from Google DeepMind. It later restricted access for under-18s after the mother of a teenager who killed himself sued, alleging the chatbot pushed him towards suicide. Two million of the accounts in the auction belonged to teens.\n\nThe only disclosed bidder is Smirks and Pangs Acquisition LLC, incorporated in Delaware one day before Character.AI picked its offer. It is putting up $10m and is entitled to a $350,000 breakup fee if the company sells to someone else.\n\n## 'Children's sexual exploitation'\n\nThe office of North Carolina attorney general Jeff Jackson describes the data set as containing \"children's sexual exploitation and users' mental health crises\". Jackson and 41 other attorneys general filed an objection, arguing that once the data is sold the buyer will not have to honour Character.AI's own privacy promises.\n\nCharacter.AI still reports 12 million active users averaging two hours a day. Its bankruptcy filings are also the clearest public account yet of the economics of consumer AI: enormous engagement, no path to covering the inference bill.",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/"
+        },
+        {
+          "name": "Chosun Ilbo",
+          "url": "https://www.chosun.com/english/industry-en/2026/11/27/C4UJBF7FORHGNAJTE4G27BS7JQ/"
+        },
+        {
+          "name": "404 Media",
+          "url": "https://www.404media.co/character-ais-bankruptcy-documents-show-the-economics-of-ai-dont-work/"
+        }
+      ],
+      "publishedAt": "2026-12-02T05:48:00Z",
+      "imageURL": "/images/2026-12-02-ai-004.jpg"
+    }
+  ]
+}
