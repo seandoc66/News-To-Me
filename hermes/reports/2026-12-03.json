@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-03",
+  "published": true,
+  "publishedAt": "2026-12-03T05:05:00Z",
+  "sections": {
+    "present": ["local", "national", "northernIreland", "global", "tech", "ai"],
+    "missing": []
+  },
+  "storiesWithoutPhoto": [],
+  "validatorWarnings": [],
+  "validatorErrors": [],
+  "workarounds": [
+    "elpais.com/rss/elpais/portada.xml and rtve.es/rss/temas_noticias.xml both served stale cached feeds (El País items dated Feb 2020, RTVE June 2022). National section was built from El Mundo, Europa Press, ABC, La Vanguardia, Público, RTVE article pages and El Correo Gallego instead.",
+    "Belfast Telegraph's northern-ireland RSS returned HTTP 308 with no redirect followed; NI section drawn from BBC News NI, News Letter, Belfast Live and The Irish News via news search.",
+    "venturebeat.com/feed/ returned HTTP 429 (rate limited) on the first pass; VentureBeat article pages were read directly instead and used as sources for the Gemini 4 and post-quantum stories.",
+    "The Sarria photoCandidate (El Progreso's own og:image for the article) returns 404 unless a Referer header is sent; fetch-photos.mjs retrieved it successfully (433KB), so the story shipped with its real photo.",
+    "Two paragraph-length warnings (85 and 81 words) appeared on the first publish; both bodies were re-broken at the sentence boundary, merged and re-published, and the second validation passed with zero warnings."
+  ],
+  "needsHumanAttention": false,
+  "humanAttentionReason": null,
+  "notes": "23 stories across all six sections, 23/23 with photos, no validator warnings. Two commits: 0a396e7 (first publish) superseded by fd27399 (paragraph re-break). Live feed verified against raw.githubusercontent.com (HTTP 200, 60KB, all image paths present). Link verification: all source URLs returned 200 except deliberate bot-blocks (Bloomberg, AP, NSA, Chicago Tribune, News Letter, Seatrade, Firstpost, Gadgets360, Mezha), which are 403-to-curl but resolve in a browser. Photo sourcing: all 23 photos came from the cited articles' own pages."
+}
