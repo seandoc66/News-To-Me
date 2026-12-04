@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T05:04:30Z",
+  "generatedAt": "2026-12-04T05:04:53Z",
   "config": {
     "sections": {
       "local": {
@@ -11,20 +11,16 @@
             "url": "https://www.elprogreso.es"
           },
           {
+            "name": "El Correo Gallego",
+            "url": "https://www.elcorreogallego.es"
+          },
+          {
             "name": "La Voz de Galicia",
             "url": "https://www.lavozdegalicia.es"
           },
           {
-            "name": "El Mundo",
-            "url": "https://www.elmundo.es"
-          },
-          {
-            "name": "El Confidencial",
-            "url": "https://www.elconfidencial.com"
-          },
-          {
-            "name": "Cadena SER Lugo",
-            "url": "https://cadenaser.com"
+            "name": "Galicia Confidencial",
+            "url": "https://gcdiario.com"
           }
         ]
       },
@@ -41,16 +37,8 @@
             "url": "https://www.europapress.es"
           },
           {
-            "name": "El Español",
-            "url": "https://www.elespanol.com"
-          },
-          {
-            "name": "RTVE",
-            "url": "https://www.rtve.es"
-          },
-          {
-            "name": "El Correo Gallego",
-            "url": "https://www.elcorreogallego.es"
+            "name": "20minutos",
+            "url": "https://www.20minutos.es"
           }
         ]
       },
@@ -63,16 +51,12 @@
             "url": "https://www.bbc.co.uk/news/northern_ireland"
           },
           {
+            "name": "Belfast Telegraph",
+            "url": "https://www.belfasttelegraph.co.uk"
+          },
+          {
             "name": "News Letter",
             "url": "https://www.newsletter.co.uk"
-          },
-          {
-            "name": "The Irish News",
-            "url": "https://www.irishnews.com"
-          },
-          {
-            "name": "Belfast Live",
-            "url": "https://www.belfastlive.co.uk"
           }
         ]
       },
@@ -82,31 +66,19 @@
         "sources": [
           {
             "name": "BBC",
-            "url": "https://www.bbc.co.uk/news/world"
+            "url": "https://www.bbc.com/news/world"
           },
           {
-            "name": "The Guardian",
-            "url": "https://www.theguardian.com/world"
+            "name": "Al Jazeera",
+            "url": "https://www.aljazeera.com"
           },
           {
-            "name": "RTÉ",
-            "url": "https://www.rte.ie/news/world/"
+            "name": "France 24",
+            "url": "https://www.france24.com"
           },
           {
-            "name": "AP",
-            "url": "https://apnews.com"
-          },
-          {
-            "name": "Naval News",
-            "url": "https://www.navalnews.com"
-          },
-          {
-            "name": "The War Zone",
-            "url": "https://www.twz.com"
-          },
-          {
-            "name": "Cape Times",
-            "url": "https://www.capetimes.co.za"
+            "name": "Euronews",
+            "url": "https://www.euronews.com"
           }
         ]
       },
@@ -119,20 +91,24 @@
             "url": "https://techcrunch.com"
           },
           {
+            "name": "CNBC",
+            "url": "https://www.cnbc.com/technology"
+          },
+          {
+            "name": "BBC News",
+            "url": "https://www.bbc.co.uk/news/technology"
+          },
+          {
             "name": "The Verge",
             "url": "https://www.theverge.com"
           },
           {
-            "name": "Wired",
-            "url": "https://www.wired.com"
+            "name": "Engadget",
+            "url": "https://www.engadget.com"
           },
           {
-            "name": "The Guardian",
-            "url": "https://www.theguardian.com/technology"
-          },
-          {
-            "name": "MacRumors",
-            "url": "https://www.macrumors.com"
+            "name": "Ars Technica",
+            "url": "https://arstechnica.com"
           }
         ]
       },
@@ -141,28 +117,20 @@
         "max": 7,
         "sources": [
           {
-            "name": "OpenAI",
-            "url": "https://openai.com"
+            "name": "BBC News",
+            "url": "https://www.bbc.co.uk/news/technology"
           },
           {
-            "name": "NSA",
-            "url": "https://www.nsa.gov"
+            "name": "CNBC",
+            "url": "https://www.cnbc.com/technology"
           },
           {
-            "name": "VentureBeat",
-            "url": "https://venturebeat.com"
+            "name": "Artificial Analysis",
+            "url": "https://artificialanalysis.ai"
           },
           {
-            "name": "The Verge",
-            "url": "https://www.theverge.com"
-          },
-          {
-            "name": "TechCrunch",
-            "url": "https://techcrunch.com"
-          },
-          {
-            "name": "Wired",
-            "url": "https://www.wired.com"
+            "name": "Hacker News",
+            "url": "https://news.ycombinator.com"
           }
         ]
       }
@@ -170,541 +138,466 @@
   },
   "articles": [
     {
-      "id": "2026-12-03-local-001",
+      "id": "2026-12-04-local-001",
       "category": "local",
-      "headline": "La Xunta dice que las plantas de baterías de Chantada no saldrán adelante si dañan a los vecinos",
-      "subtitle": "Lorenzana defiende en el Parlamento tramitar los tres proyectos por separado, mientras el BNG exige una evaluación conjunta y una veintena de residentes de Merlán y Pesqueiras siguen la sesión desde la tribuna.",
-      "body": "La conselleira de Economía e Industria, María Jesús Lorenzana, aseguró este miércoles en el Parlamento gallego que las plantas de baterías proyectadas en Chantada no saldrán adelante si generan algún tipo de impacto sobre los vecinos. Lo dijo en respuesta a una pregunta del diputado del BNG por Lugo, Iago Suárez, en una sesión a la que asistieron algo más de veinte residentes de Merlán y Pesqueiras, las parroquias donde se prevén las instalaciones.\n\nLos tres proyectos —GRX Belesar I y GRX Belesar II, de Grenergy, y Bess Belesar, de Bess Development 11— se tramitan por separado. Lorenzana defendió esa vía: cada plan es distinto y la Xunta tiene la obligación de tramitar todos los que reciba. Añadió que sería «imposible» cerrar el procedimiento antes de completar los trámites que exige la ley y que hacerlo sería «un delito».\n\nEl BNG reclama una evaluación conjunta. Suárez subrayó que las tres plantas se concentran en dos parroquias, sobre un terreno muy reducido y con características semejantes, y aclaró que su formación no se opone a las instalaciones sino a su ubicación en núcleos de población. En el caso de Bess Belesar, en exposición pública desde el 13 de octubre, la Xunta contabiliza 339 alegaciones; a otro de los proyectos se presentaron 750.\n\nEl diputado preguntó también por la candidatura de la Ribeira Sacra a Patrimonio Mundial. La conselleira respondió que uno de los informes encargados analiza precisamente esa posible afección.",
-      "sources": [
-        {
-          "name": "El Progreso",
-          "url": "https://www.elprogreso.es/ribeira-sacra/xunta-garantiza-plantas-baterias-chantada/202612022055172018286.html"
-        },
-        {
-          "name": "El Progreso",
-          "url": "https://www.elprogreso.es/ribeira-sacra/presentadas-750-alegaciones-plantas-baterias-proyectadas-chantada/202611260500002016664.html"
-        },
-        {
-          "name": "Cadena SER Lugo",
-          "url": "https://cadenaser.com/galicia/2026/09/15/despues-de-altri-las-plantas-de-biogas-o-las-baterias-que-pretenden-instalarse-en-chantada-reabren-el-debate-sobre-la-desproteccion-ante-proyectos-industriales-invasivos-radio-lugo/"
-        }
-      ],
-      "publishedAt": "2026-12-03T05:40:00Z",
-      "imageURL": "/images/2026-12-03-local-001.jpg"
-    },
-    {
-      "id": "2026-12-03-local-002",
-      "category": "local",
-      "headline": "El Hula somete a más de 60 pacientes de origen venezolano a un test genético antes de operarlos",
-      "subtitle": "Anestesiología aplica desde principios de año un protocolo para detectar la mutación mitocondrial mtND4, vinculada a secuelas neurológicas graves con ciertos anestésicos. Ninguna de las pruebas hechas en Lugo ha dado positivo.",
-      "body": "El servicio de Anestesiología del Hula ha solicitado ya más de 60 pruebas genéticas a pacientes con ascendencia venezolana por línea materna que están en lista de espera quirúrgica. El objetivo es detectar la mutación mitocondrial mtND4 —conocida como el gen venezolano— antes de intervenir y evitar complicaciones neurológicas graves asociadas a determinados anestésicos.\n\nEl protocolo lo impulsó a principios de este año el jefe de Anestesiología, Francisco Pardo, después de que se documentaran en todo el mundo casos de secuelas severas, e incluso muertes, en personas con esa variante que recibieron ciertos fármacos. Ninguna de las pruebas realizadas en Lugo hasta ahora ha dado positivo; faltan por conocer 19 resultados y un paciente rechazó hacerse el test.\n\nLas muestras se envían a la Fundación Genómica de Santiago, que tarda entre diez y catorce días en devolver el resultado. Pardo sostiene que aplazar una operación ese tiempo no tiene consecuencias para el paciente, incluso en cirugía tumoral. En las urgencias que no admiten demora, el criterio de las sociedades científicas es evitar los anestésicos inhalados, los que han mostrado más riesgo.\n\nLa Agencia Española de Medicamentos y Productos Sanitarios emitió hace unos días una alerta sobre el sevoflurano en esta población. Los anestesiólogos lucenses llevaban tiempo siguiendo el asunto, pero hasta ahora no estaba estandarizado qué prueba debía pedirse.",
-      "sources": [
-        {
-          "name": "El Progreso",
-          "url": "https://www.elprogreso.es/lugo/hula-hizo-test-genetico-mas-60-pacientes-ascendencia-venezolana-poder-operarlos/202612030500002018265.html"
-        },
-        {
-          "name": "El Mundo",
-          "url": "https://www.elmundo.es/salud/2026/11/30/6b0d39b0e4d4d8027d8b459c.html"
-        },
-        {
-          "name": "El Confidencial",
-          "url": "https://www.elconfidencial.com/salud/2026-05-09/anestesia-riesgo-letal-mutacion-genetica_4352389/"
-        }
-      ],
-      "publishedAt": "2026-12-03T05:45:00Z",
-      "imageURL": "/images/2026-12-03-local-002.jpg"
-    },
-    {
-      "id": "2026-12-03-local-003",
-      "category": "local",
-      "headline": "El sector cárnico de Sarria llama a llenar el pleno que exige reabrir el matadero",
-      "subtitle": "Ganaderos y carniceros piden respuestas sobre los 175.924 euros que dejó de ingresar el Concello entre 2019 y 2023 y rechazan que el déficit anual de 200.000 euros justifique el cierre.",
-      "body": "El sector cárnico de Sarria ha llamado a ganaderos, carniceros, familias y vecinos a acudir este jueves al pleno extraordinario convocado a las 19.30 horas para exigir la reapertura del matadero, cerrado desde hace más de medio año.\n\nLa sesión la pidieron los tres grupos de la oposición —PP, PSOE y BNG— para que el gobierno local de Camiña explique las causas del cierre, las actuaciones realizadas desde entonces y el grado de cumplimiento de los acuerdos plenarios. También para instar a reabrir un servicio que el gremio considera estratégico para el municipio.\n\nLos profesionales califican de «inaceptable» que el alcalde, Claudio Garrido, se escude en el déficit —unos 200.000 euros al año, según el gobierno— sin aclarar antes las irregularidades detectadas en la gestión. Reclaman respuestas sobre los 175.924 euros que dejaron de ingresar las arcas municipales entre 2019 y 2023 por sacrificios realizados en las instalaciones.\n\nEse desajuste entre las reses sacrificadas y las tasas liquidadas es objeto de un procedimiento judicial y ha llegado también al Tribunal de Contas. El gremio pregunta por qué el déficit justifica el cierre cuando la recaudación del propio servicio sigue sin esclarecerse.",
-      "sources": [
-        {
-          "name": "El Progreso",
-          "url": "https://www.elprogreso.es/sarria/sector-carnico-chama-asistir-ao-pleno-esixir-reapertura-do-matadoiro/202612022302122018300.html"
-        },
-        {
-          "name": "La Voz de Galicia",
-          "url": "https://www.lavozdegalicia.es/noticia/lugo/sarria/2026/11/17/pp-psoe-bng-frente-comun-sarria-fuerzan-pleno-extraordinario-reabrir-matadero/00031794920546027680712.htm"
-        },
-        {
-          "name": "La Voz de Galicia",
-          "url": "https://www.lavozdegalicia.es/noticia/lugo/sarria/2024/11/14/400-personasprotestan-sarria-cierre-matadero-jugamos-/00031731588281290554838.htm"
-        }
-      ],
-      "publishedAt": "2026-12-03T05:50:00Z",
-      "imageURL": "/images/2026-12-03-local-003.jpg"
-    },
-    {
-      "id": "2026-12-03-national-001",
-      "category": "national",
-      "headline": "La UCO pide investigar a Sánchez por dirigir la «organización criminal» de las cloacas",
-      "subtitle": "Un informe de 154 páginas reúne 22 episodios que sitúan al presidente en funciones en la trama del caso Leire Díez. Sánchez lo niega: «No me he reunido nunca con las personas que se refieren».",
-      "body": "La Unidad Central Operativa de la Guardia Civil ha remitido a la Audiencia Nacional un informe de 154 páginas que sitúa a Pedro Sánchez en el centro de la trama conocida como las cloacas del PSOE y propone al juez Santiago Pedraz abrir una investigación contra él. El documento, que reúne 22 secuencias de hechos, sostiene que el presidente en funciones tuvo «un papel relevante y de responsabilidad» en relación con la «organización criminal» que se investiga.\n\nSegún el informe, Sánchez habría sido «al menos uno de los destinatarios y beneficiarios últimos» de la actividad del grupo, habría tenido conocimiento de ella y habría participado en la toma de decisiones. Los agentes apoyan esa conclusión en conversaciones privadas, grabaciones, anotaciones manuscritas y declaraciones de testigos, con la exdirigente socialista Leire Díez y el empresario Javier Pérez Dolset como figuras centrales.\n\nSánchez negó su implicación en un comunicado. Aseguró haber conocido el informe «con tanto estupor como desagrado» y calificó de «absolutamente falsas» las valoraciones que se le atribuyen. «Yo no me he reunido nunca con las personas que se refieren en ese informe», afirmó, y añadió que nadie le comunicó los supuestos planes descritos.\n\nComo presidente en funciones, Sánchez sigue aforado ante el Tribunal Supremo, de modo que solo el Alto Tribunal puede abrirle una investigación formal. Pedraz ha pedido a la Fiscalía Anticorrupción que informe sobre si procede remitirle una exposición razonada con los indicios recogidos.",
-      "sources": [
-        {
-          "name": "El Mundo",
-          "url": "https://www.elmundo.es/espana/2026/12/02/6b105f46e9cf4a2b6f8b45ca.html"
-        },
-        {
-          "name": "Europa Press",
-          "url": "https://www.europapress.es/nacional/noticia-sanchez-niega-implicacion-caso-leire-senalamiento-uco-20261202195017.html"
-        },
-        {
-          "name": "El Español",
-          "url": "https://www.elespanol.com/espana/20261203/guardia-civil-documenta-folios-episodios-indican-sanchez-dirigio-organizacion-criminal/1003744481071_0.html"
-        },
-        {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/02/pedro-sanchez-denies-role-in-alleged-plot-targeting-corruption-investigations"
-        }
-      ],
-      "publishedAt": "2026-12-03T05:55:00Z",
-      "imageURL": "/images/2026-12-03-national-001.jpg"
-    },
-    {
-      "id": "2026-12-03-national-002",
-      "category": "national",
-      "headline": "Armengol acepta presidir la gestora del PSOE con Torró como número dos",
-      "subtitle": "La presidenta del Congreso pilotará el partido hasta el congreso extraordinario que elija al sucesor de Sánchez. La gestora se constituye el sábado y tendrá un mandato de 90 días prorrogables.",
-      "body": "Francina Armengol, presidenta del Congreso y líder de los socialistas baleares, ha aceptado presidir la comisión gestora que dirigirá el PSOE hasta la elección de un nuevo secretario general. Respondió afirmativamente a la propuesta que le trasladó la secretaria de Organización, Rebeca Torró, en nombre de todos los barones territoriales.\n\nArmengol ha reunido en torno a sí un consenso poco habitual apenas dos días después de la dimisión de Pedro Sánchez. Torró será la coordinadora de la gestora, aceptada también por unanimidad por los dirigentes autonómicos. El órgano se constituirá el sábado en la reunión del Comité Federal en Madrid.\n\nSegún los estatutos, su mandato será de 90 días prorrogables. El objetivo principal es conducir al partido hasta un congreso extraordinario y celebrar primarias para elegir al sucesor de Sánchez, que será además el líder de la oposición al Gobierno del PP y Vox.\n\nLos secretarios generales han destacado el perfil de consenso y de diálogo de Armengol para encabezar la transición. La elección cierra, al menos de momento, la disputa sobre el calendario del congreso que había dividido a las federaciones durante la jornada del miércoles.",
+      "headline": "Fly2Galicia se queda sin avión: 946 pasajeros esperan su reembolso",
+      "subtitle": "La aerolínea gallega no llegó a despegar el 1 de diciembre. La operadora rumana Flyyo rompió el contrato por impagos y el Instituto Galego de Consumo acumula ya un centenar de consultas y diez reclamaciones.",
+      "body": "Fly2Galicia no ha operado todavía ningún vuelo. La compañía que iba a estrenar ocho rutas desde el aeropuerto de Santiago de Compostela el 1 de diciembre suspendió sus primeras salidas horas antes del estreno, y la operadora rumana Flyyo confirmó después que no pondría aviones en Lavacolla porque la comercializadora gallega no había pagado lo pactado en el contrato de fletamento.\n\nEl recuento que maneja la Xunta habla de 946 pasajeros y 17 tripulantes de cabina afectados. Las rutas comprometidas unían Santiago con Alicante, Bruselas, Granada, Milán-Malpensa, Múnich, Praga, Venecia y Zaragoza, con 17 frecuencias semanales previstas para el arranque de la temporada de invierno.\n\n## Un centenar de consultas al Consumo gallego\n\nEl Instituto Galego do Consumo e da Competencia recibió en tres días más de cien consultas por teléfono, correo electrónico y en persona, además de diez reclamaciones formales que la Xunta estudia antes de decidir si abre expediente. El organismo desplazó personal a la terminal el martes, cuando los viajeros comprobaron que no había ningún mostrador de la compañía en el aeropuerto.\n\nLa versión de la empresa y la de su operadora no coinciden. Fly2Galicia atribuye la suspensión a la retirada de la portuguesa White Airways y al incumplimiento de la intermediaria Stellavia, que entró en concurso de acreedores; Flyyo sostiene lo contrario, que no cobró los pagos debidos. El promotor del proyecto, Gueorgui Iavorov Popov, admite que no puede asegurar que los vuelos se reanuden el 20 de diciembre y dice ser víctima de una posible estafa.\n\nEl Ayuntamiento de Santiago había suspendido en septiembre toda relación con la marca por los vínculos con Israel de Flyyo que había señalado Associated Press. Sumar Galicia llevó el caso al Ministerio de Consumo.",
+      "imageURL": "/images/2026-12-04-local-001.jpg",
       "sources": [
         {
           "name": "El Correo Gallego",
-          "url": "https://www.elcorreogallego.es/espana/2026/12/02/francina-armengol-acepta-presidir-gestora-psoe-137120228.html"
+          "url": "https://www.elcorreogallego.es/santiago/2026/12/03/instituto-consumo-xunta-centenar-reclamaciones-afectados-fly2galicia-santiago-137161587.html"
+        },
+        {
+          "name": "Galicia Confidencial",
+          "url": "https://gcdiario.com/economia/615852-la-aerolinea-flyyo-no-operara-vuelos-de-fly2galicia-en-santiago-por-impagos-y-pide-a-pasajeros-no-acudir-al-aeropuerto"
         },
         {
           "name": "ABC",
-          "url": "https://www.abc.es/espana/via-armengol-impone-gestora-psoe-torro-coordinadora-20261202191134-nt.html"
-        },
-        {
-          "name": "RTVE",
-          "url": "https://www.rtve.es/noticias/20261202/francina-armengol-presidira-gestora-del-psoe/17342021.shtml"
+          "url": "https://www.abc.es/espana/galicia/fly2galicia-cancela-vuelos-dia-comenzar-operar-aeropuerto-20261130225050-nt.html"
         }
       ],
-      "publishedAt": "2026-12-03T05:58:00Z",
-      "imageURL": "/images/2026-12-03-national-002.jpg"
+      "publishedAt": "2026-12-04T06:10:00Z"
     },
     {
-      "id": "2026-12-03-national-003",
-      "category": "national",
-      "headline": "Tezanos dimite al frente del CIS y seguirá en el cargo hasta que tome posesión el nuevo Gobierno",
-      "subtitle": "El sociólogo, de 80 años, presenta su carta de dimisión después de que Feijóo anunciara que su destitución sería una de sus primeras medidas y de que el PP cuestionara los sondeos del 29N.",
-      "body": "José Félix Tezanos ha presentado su dimisión como presidente del Centro de Investigaciones Sociológicas, aunque permanecerá en el puesto hasta que tome posesión el nuevo Gobierno, según anunció el propio organismo. La carta se entregará al titular del Ministerio de la Presidencia en cuanto se produzca su nombramiento.\n\nEl relevo estaba cantado. Alberto Núñez Feijóo había adelantado que destituir a Tezanos sería una de sus primeras decisiones al llegar a La Moncloa, y el PP promovió incluso una comisión de investigación en el Senado sobre su gestión. Los populares cuestionaban sus encuestas y su método de estimación de voto.\n\nEl detonante inmediato fue el 29N. La última encuesta del CIS, publicada antes de las generales, situaba al PSOE ocho puntos por encima del PP y descartaba una mayoría absoluta de PP y Vox, justo lo contrario de lo que reflejaron las urnas.\n\nTezanos, de 80 años, ha manifestado su intención de recibir al nuevo responsable del organismo para facilitar un traspaso ordenado de funciones. El sociólogo socialista se limitará hasta entonces a garantizar el funcionamiento ordinario del centro.",
+      "id": "2026-12-04-local-002",
+      "category": "local",
+      "headline": "As Saamasas reanuda las obras: 90 viviendas y un Mercadona para 2027",
+      "subtitle": "La urbanización junto al Miño vuelve a moverse tras 25 años de bloqueos, doce de ellos en los tribunales. Los promotores calculan que la urbanización estará terminada en la primavera de 2027.",
+      "body": "Las obras de urbanización de As Saamasas, en la Avenida dos Deportes y el entorno de A Cheda, la N-6 y el río Miño, se han reactivado este otoño después de años de obstáculos administrativos y judiciales. La promotora Bipahura calcula que la actuación estará concluida en la primavera de 2027 y que el nuevo barrio sumará alrededor de 90 viviendas.\n\nLa pieza comercial del proyecto es un Mercadona sobre una parcela de 3.200 metros cuadrados. El edificio tendrá dos plantas de aparcamiento, una planta comercial de unos 3.000 metros cuadrados y media planta más, hasta rondar los 10.500 metros cuadrados construidos en total.\n\n## Doce años de pleitos\n\nRaúl Ferreirós, responsable de la promotora, resume el historial: una paralización administrativa, un contencioso que la empresa ganó y un recorrido posterior por el Tribunal Superior que se llevó doce años de litigios, más otros tres en los que el Concello no ejecutó la sentencia. La tramitación se retomó en 2018 con un proyecto nuevo, que no obtuvo respuesta de Urbanismo hasta 2022.\n\nEntre medias cambió el escenario: la cesión del tramo de la N-6 desde el puente nuevo convirtió esa vía en urbana y obligó a replantear los accesos. Los promotores esperan ahora que se cierre la expropiación y el proyecto de compensación, paso que también condiciona que Mercadona pueda presentar su propio proyecto.\n\nEn el terreno se está trabajando en los accesos a la gasolinera Galp, que deberían quedar listos este mes. El resto lo ejecutará la empresa Canarga, de A Coruña, en los meses siguientes si el tiempo acompaña.",
+      "imageURL": "/images/2026-12-04-local-002.jpg",
       "sources": [
         {
-          "name": "Europa Press",
-          "url": "https://www.europapress.es/nacional/noticia-tezanos-dimite-presidente-cis-dice-seguira-cargo-llegue-nuevo-gobierno-20261202123310.html"
+          "name": "El Progreso",
+          "url": "https://www.elprogreso.es/lugo/obras-urbanizacion-cheda-reanudan-vista-puesta-primavera-2027/202612031357342018397.html"
         },
         {
-          "name": "La Vanguardia",
-          "url": "https://www.lavanguardia.com/politica/20261202/11698942/jose-felix-tezanos-cursa-carta-dimision-presidente-cis.html"
-        },
-        {
-          "name": "Público",
-          "url": "https://www.publico.es/politica/tezanos-dimite-presidente-cis.html"
-        }
-      ],
-      "publishedAt": "2026-12-03T06:00:00Z",
-      "imageURL": "/images/2026-12-03-national-003.jpg"
-    },
-    {
-      "id": "2026-12-03-national-004",
-      "category": "national",
-      "headline": "Vox se da todo diciembre para cerrar el pacto de gobierno con el PP",
-      "subtitle": "Garriga exige negociaciones «rápidas» y un acuerdo programático antes de repartir cargos, con la «remigración», la desregulación y las rebajas fiscales como bases. El PP pide discreción.",
-      "body": "Vox se ha concedido todo el mes de diciembre para cerrar la negociación con el PP y formar gobierno tras las elecciones del 29N. Su secretario general, Ignacio Garriga, ha insistido en que las conversaciones deben ser «rápidas» para completar el desalojo de Pedro Sánchez de La Moncloa.\n\nLa formación quiere replicar el método de los pactos suscritos este año en Extremadura, Aragón, Castilla y León y Andalucía: fijar primero las políticas y después los cargos. «Lo primero es hablar de programa, después el gobierno», señaló Garriga, que aseguró que Vox lleva «mucho tiempo planificando este momento» y tiene «cientos de documentos preparados».\n\nLas bases que pone sobre la mesa son la prioridad nacional, la reducción de burocracia, las rebajas fiscales y la llamada «remigración». Su portavoz en las conversaciones, Ainhoa García Flórez, sostiene que «hay mucho trabajo hecho» por los acuerdos autonómicos previos.\n\nEl PP, por su parte, ha reconocido contactos y reclama discreción para no entorpecer el proceso. Los populares reivindican el 72% de los votos del cambio y descartan tanto una abstención del PSOE como firmar cheques en blanco a sus socios.",
-      "sources": [
-        {
-          "name": "Europa Press",
-          "url": "https://www.europapress.es/nacional/noticia-vox-espera-culminar-negociaciones-formar-gobierno-pp-diciembre-20261202151116.html"
-        },
-        {
-          "name": "RTVE",
-          "url": "https://www.rtve.es/noticias/20261202/pp-vox-reconocen-contactos-apelan-discrecion-negociacion-tenemos-buscar-formula/17340446.shtml"
+          "name": "El Progreso",
+          "url": "https://www.elprogreso.es/lugo/urbanizacion-saamasas-coge-ritmo-calles-casi-acabadas-chales-obra/202506031021201883768.html"
         },
         {
           "name": "La Voz de Galicia",
-          "url": "https://www.lavozdegalicia.es/noticia/espana/2026/12/03/vox-elige-rostro-amable-negociacion-pp/0003_202612G3P7992.htm"
+          "url": "https://www.lavozdegalicia.es/noticia/lugo/lugo/2024/02/12/parte-urbanizacion-proyecta-as-saamasas-lugo-destinarse-pisos-tutelados-residencia/00031707736794263250708.htm"
+        },
+        {
+          "name": "La Voz de Galicia",
+          "url": "https://www.lavozdegalicia.es/noticia/lugo/lugo/2023/09/06/primeros-pasos-nueva-urbanizacion-lugo-80-viviendas-gran-mercadona/00031693993595824122719.htm"
         }
       ],
-      "publishedAt": "2026-12-03T06:02:00Z",
-      "imageURL": "/images/2026-12-03-national-004.jpg"
+      "publishedAt": "2026-12-04T06:15:00Z"
     },
     {
-      "id": "2026-12-03-northernIreland-001",
+      "id": "2026-12-04-national-001",
+      "category": "national",
+      "headline": "PP y Vox negocian un pacto de legislatura con los Presupuestos como eje",
+      "subtitle": "Feijóo y Abascal quieren cerrar el acuerdo antes de Navidad y el PP propone que las cuentas públicas sean su columna vertebral: hasta cinco presupuestos para dar estabilidad a toda la legislatura.",
+      "body": "El PP y Vox han empezado a negociar un acuerdo de legislatura con los Presupuestos Generales del Estado como pieza central. La primera reunión entre Alberto Núñez Feijóo y Santiago Abascal se celebró el miércoles en un hotel de Madrid, tres días después de las elecciones del 29N, en las que ambos partidos sumaron más de 180 diputados y 14 millones de votos.\n\nSegún ha podido saber El Mundo, los populares plantearán que Vox garantice su apoyo a cuatro presupuestos, e incluso a un quinto que quedaría preparado en septiembre de 2030 para el ejercicio siguiente. En la práctica bastarían tres, los de 2027, 2028 y 2029, porque el PP contempla una única prórroga de las cuentas. El modelo imita los pactos de estabilidad que ya funcionan en comunidades gobernadas en coalición.\n\n## Negociadores sin foco\n\nLas dos formaciones han designado un equipo negociador reducido, que trabajará sobre el programa de gobierno y sobre la posibilidad de que Vox entre en el Ejecutivo. Han acordado discreción total y no señalar a los negociadores para rebajar la presión: solo ha trascendido el nombre de Ainhoa García Flórez como portavoz de Vox.\n\nVox no ha aclarado todavía si pedirá carteras o se limitará a sostener al PP desde fuera, y aplaza esa decisión hasta cerrar el programa.\n\n## Investidura en enero\n\nEl calendario lo puso este jueves el presidente del Senado, Pedro Rollán, que sitúa la investidura entre el 15 y el 20 de enero, un plazo que él mismo califica de ambicioso por los festivos de Navidad y Reyes. Las Cortes se constituyen el 23 de diciembre. Rollán sostiene que la mayoría absoluta en Congreso y Senado permitirá legislar \"en tiempo exprés\".",
+      "imageURL": "/images/2026-12-04-national-001.jpg",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/espana/2026/12/03/6b11c2bee9cf4a72198b45a4.html"
+        },
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/nacional/noticia-feijoo-abascal-vieron-miercoles-empezar-negociar-gobierno-esperan-sea-mas-pronto-posible-20261203110837.html"
+        },
+        {
+          "name": "20minutos",
+          "url": "https://www.20minutos.es/nacional/presidente-senado-espera-que-investidura-feijoo-sea-entre-15-20-enero-es-un-timing-ambicioso_7069496_0.html"
+        }
+      ],
+      "publishedAt": "2026-12-04T06:20:00Z"
+    },
+    {
+      "id": "2026-12-04-national-002",
+      "category": "national",
+      "headline": "El PSOE estrena gestora el día 9 dividido por cuándo elegir al sucesor de Sánchez",
+      "subtitle": "La comisión que presidirá Armengol se designa este sábado y se reúne el miércoles, con un mandato abierto de tres a nueve meses. Las federaciones se parten entre esperar a mayo o acelerar el congreso.",
+      "body": "El PSOE designa este sábado en el Comité Federal la gestora que pilotará la sucesión de Pedro Sánchez. La presidirá Francina Armengol, presidenta del Congreso y líder de los socialistas baleares, y su primera reunión será el miércoles 9 de diciembre, según fuentes socialistas citadas por Europa Press.\n\nLa composición se cerró por unanimidad entre todos los líderes territoriales, con representación de cada federación. Lo que sigue abierto es la duración del mandato, que las fuentes consultadas dejan en una horquilla de tres a nueve meses para no comprometerse antes de tiempo.\n\n## Esperar a mayo o ir en marzo\n\nEl debate enfrenta a quienes quieren un congreso extraordinario rápido, en marzo, y a quienes prefieren que la sucesión espere a las elecciones municipales y autonómicas del 23 de mayo de 2027. En el primer grupo están el núcleo duro de Sánchez y parte de la dirección, además de las federaciones de Madrid, Navarra y Euskadi. En el segundo, Castilla-La Mancha, Castilla y León, Asturias y la mayoría de alcaldes, que se juegan el cargo en las urnas.\n\nLas divisiones han aflorado también dentro de los territorios que se consideraban alineados con Ferraz. En la Ejecutiva andaluza, cuatro provincias se posicionaron contra abrir la sucesión antes de los comicios y las otras cuatro no aclararon su preferencia. En Valencia, los dirigentes de las tres provincias reclamaron lo contrario que la ministra Diana Morant.\n\nEl alcalde de Fuenlabrada, Javier Ayala, ha advertido de que un relevo en la Secretaría General antes de pasar \"el examen de la ciudadanía\" sería \"precipitado\". Con la correlación actual, las primarias se aplazan salvo giro de última hora.",
+      "imageURL": "/images/2026-12-04-national-002.jpg",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/nacional/noticia-gestora-psoe-celebrara-primera-reunion-dia-tendra-mandato-amplio-tres-nueve-meses-20261203143935.html"
+        },
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/espana/2026/12/03/6b11bd1a21efa08a2b8b4578.html"
+        },
+        {
+          "name": "20minutos",
+          "url": "https://www.20minutos.es/nacional/psoe-se-divide-por-eleccion-lider-estos-son-los-que-quieren-hacerlo-antes-las-urnas-mayo-los-que-prefieren-despues_7069169_0.html"
+        }
+      ],
+      "publishedAt": "2026-12-04T06:25:00Z"
+    },
+    {
+      "id": "2026-12-04-national-003",
+      "category": "national",
+      "headline": "Anticorrupción pide interrogar a Cerdán, Díez y Dolset antes de decidir sobre Sánchez",
+      "subtitle": "La Fiscalía insta al juez Pedraz a agotar la instrucción en enero antes de elevar al Supremo una exposición razonada sobre el presidente en funciones, que está aforado.",
+      "body": "La Fiscalía Anticorrupción ha pedido al juez Santiago Pedraz, instructor del caso Leire Díez, que tome declaración como investigados a Santos Cerdán, exsecretario de Organización del PSOE, a la exmilitante Leire Díez y al empresario Javier Pérez Dolset antes de resolver si dirige la causa contra Pedro Sánchez.\n\nEn un escrito al que ha tenido acceso Europa Press, las fiscales sostienen que primero deben practicarse esas diligencias para determinar si existen indicios de responsabilidad criminal contra un aforado. El informe de la UCO de la Guardia Civil apunta a una presunta participación del presidente del Gobierno en funciones en la trama que se investiga.\n\n## El filtro del aforamiento\n\nEl aforamiento impide al juez investigar directamente a Sánchez: si aprecia indicios fundados, debe elevar una exposición razonada a la Sala Segunda del Tribunal Supremo. La Fiscalía recuerda que ese escrito exige \"una base indiciaria suficiente, objetiva y debidamente motivada, que exceda de las meras sospechas\".\n\nPor eso pide agotar la instrucción \"en todo aquello que no causase indefensión al aforado\". Según el calendario que maneja el juzgado, las tres comparecencias se producirán en enero.\n\nEl magistrado estudia además si atribuye responsabilidad penal al PSOE como persona jurídica por los delitos que se imputan a Cerdán y a la gerente del partido, Ana María Fuentes. Para ello quiere comprobar los poderes reales del exdirigente, quién autorizó y ejecutó los pagos, si hubo controles internos y si la formación obtuvo algún beneficio.",
+      "imageURL": "/images/2026-12-04-national-003.jpg",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/nacional/noticia-anticorrupcion-pide-juez-tome-declaracion-cerdan-leire-diez-perez-dolset-antes-decidir-sanchez-20261203134742.html"
+        },
+        {
+          "name": "20minutos",
+          "url": "https://www.20minutos.es/nacional/los-equilibrios-las-fiscales-juez-aforamiento-les-impide-investigar-sanchez-ir-supremo-exige-indicios-solidos_7069413_0.html"
+        },
+        {
+          "name": "El Correo Gallego",
+          "url": "https://www.elcorreogallego.es/espana/2026/12/03/cerdan-nego-testigo-juez-implicacion-137163292.html"
+        }
+      ],
+      "publishedAt": "2026-12-04T06:30:00Z"
+    },
+    {
+      "id": "2026-12-04-northernIreland-001",
       "category": "northernIreland",
-      "headline": "Belfast council apologises for hosting the launch of Ulster Resistance 40 years ago",
-      "subtitle": "A Sinn Féin motion names the Ulster Hall and the civic chain worn by then lord mayor Sammy Wilson. The DUP says any suggestion it endorsed terrorism is 'entirely without foundation'.",
-      "body": "Belfast City Council has voted to apologise for its role in the founding of the loyalist Ulster Resistance group four decades ago, when a council-owned building hosted the organisation's first meeting and the lord mayor of the day attended in his civic capacity.\n\nThe motion was tabled by Sinn Féin at Tuesday's monthly meeting of the 60-member council and carried after an hour-long debate. It states that the council apologises for the events which saw Ulster Resistance established in a council-owned facility and further apologises for the attendance of the lord mayor and the use of the civic chain of office.\n\n## What happened in 1986\n\nUlster Resistance was formed to oppose the 1985 Anglo-Irish Agreement, which gave Dublin a consultative say in Northern Ireland affairs for the first time. Senior DUP figures, including the then party leader Ian Paisley, attended a private meeting at the Ulster Hall on 10 November 1986. The lord mayor at the time was the DUP's Sammy Wilson.\n\nThe parties disagree sharply on what that history means. Sinn Féin says the group imported weapons used to kill more than 90 people, 38 of them in Belfast, and called the vote an important moment for the city. The DUP's group leader on the council, Sarah Bunting, said any implication that DUP representatives engaged in, endorsed or knew of criminal activity was entirely without foundation, adding that the party has consistently rejected violence from every paramilitary group.\n\nUnionists and the Alliance Party accused Sinn Féin of rank hypocrisy in bringing the motion, according to the News Letter, arguing that the party's own record does not equip it to lecture others on paramilitarism.",
+      "headline": "Stormont budget talks hit 'crunch time' with departments close to running dry",
+      "subtitle": "O'Neill and Little-Pengelly met Andy Burnham on Thursday with no budget agreed eight months into the financial year. The DUP says Westminster now accepts it will have to step in.",
+      "body": "Northern Ireland's first and deputy first ministers met the prime minister on Thursday over a budget that still has not been agreed eight months into the financial year. Michelle O'Neill and Emma Little-Pengelly held separate short meetings with Andy Burnham before a joint session that also included Northern Ireland Secretary Sir Chris Bryant and Jayne Brady, head of the civil service.\n\nAfterwards O'Neill described the state of play as \"crunch time\". The Belfast Telegraph reported both ministers as upbeat, but no revised funding offer was announced.\n\n## What is at stake\n\nThe executive has been operating under contingency arrangements since the budget deadline passed in March, which lets departments spend up to 95% of last year's funding. Ministers have said a UK government offer of about £1.5bn spread over three years does not go far enough to let them set a budget.\n\nDUP leader Gavin Robinson said it now looks as though Westminster \"realises that they're going to have to step in\". He warned there is a \"real-world likelihood\" that departments will have no money left next month, while arguing that this would not mean schools and hospitals physically closing.\n\nThe Economist has estimated the province is heading for an overspend of roughly £1bn in 2026/27. Burnham said this week there was \"a risk people won't get paid if this isn't sorted\", but also that it would be wrong of him to promise that more money would follow.",
+      "imageURL": "/images/2026-12-04-northernIreland-001.jpg",
       "sources": [
         {
           "name": "BBC News NI",
-          "url": "https://www.bbc.co.uk/news/articles/cklyexwxxv6jo"
+          "url": "https://www.bbc.co.uk/news/articles/cm4gn4j8415eo"
         },
         {
           "name": "News Letter",
-          "url": "https://www.newsletter.co.uk/news/politics/belfast-council-to-apologise-for-1980s-ulster-resistance-event-sinn-fein-praise-important-moment-in-city-history-but-unionists-and-alliance-accuse-them-of-rank-hypocrisy-9388606"
+          "url": "https://www.newsletter.co.uk/news/politics/uk-government-now-knows-it-needs-to-step-in-over-budget-impasse-says-gavin-robinson-9436217"
         },
         {
-          "name": "Belfast Live",
-          "url": "https://www.belfastlive.co.uk/news/belfast-news/belfast-council-apologises-involvement-formation-34996678"
+          "name": "Belfast Telegraph",
+          "url": "https://www.belfasttelegraph.co.uk/news/politics/oneill-and-little-pengelly-upbeat-after-crunch-time-ni-budget-talks-with-burnham/a/165526058.html"
         }
       ],
-      "publishedAt": "2026-12-03T06:05:00Z",
-      "imageURL": "/images/2026-12-03-northernIreland-001.jpg"
+      "publishedAt": "2026-12-04T06:35:00Z"
     },
     {
-      "id": "2026-12-03-global-001",
+      "id": "2026-12-04-global-001",
       "category": "global",
-      "headline": "Russian drones damage German embassy and Kyiv opera house as 25 die across Ukraine",
-      "subtitle": "At least ten people were killed in the capital, where an orchestra member was among the dead. Berlin said its embassy staff were unhurt and accused Moscow of having no interest in talks.",
-      "body": "Russian drone strikes damaged the German embassy and the National Opera in central Kyiv on Wednesday, part of a wave of attacks across Ukraine that officials said killed at least 25 people and injured more than 90.\n\nAt least ten people died in the capital and dozens were hurt. Fires burned in the Shevchenkivskyi district around the opera house and the embassy, and Kyiv's mayor, Vitaliy Klitschko, said falling drone debris set cars alight. An 80-year-old member of the opera's orchestra was killed, prompting the company to suspend performances.\n\nGermany said the embassy facade was damaged but no one was injured. Foreign Minister Johann Wadephul said the attack showed what lay behind Putin's talk of a willingness to negotiate: \"This man doesn't want to negotiate, he wants to keep bombing.\" The strike came a day after the British ambassador's residence in Kyiv was damaged, which drew a protest from London.\n\nEarlier on Wednesday, six people were killed and 34 injured in a Russian strike on the main bus terminal in Kharkiv. Officials reported four deaths in the Zaporizhzhia region, three in Odesa, one at a petrol station in Poltava and one in Slovyansk. President Volodymyr Zelensky called the campaign deliberate Russian terror.\n\nSeparately, US Secretary of State Marco Rubio warned that the war risked spreading into neighbouring countries, as Moscow again urged western diplomats to leave the Ukrainian capital.",
+      "headline": "Edmundo González ends two years of exile and returns to Venezuela",
+      "subtitle": "The man many see as the rightful winner of the 2024 election landed to chants of \"elections now\", greeted by María Corina Machado, who wants a vote next year.",
+      "body": "Edmundo González Urrutia returned to Venezuela on Thursday, ending two years of exile in Spain and landing to a hero's welcome from supporters who regard him as the legitimate winner of the 2024 presidential election.\n\nThe 77-year-old former diplomat was met at the airport outside Caracas by María Corina Machado, the Nobel Peace Prize laureate who herself came back from exile in October, and by crowds chanting \"elections now\". Before leaving Madrid he said he was returning \"with great enthusiasm and joy\" and with hope of restoring the country's democratic institutions.\n\n## A country reshaped\n\nGonzález fled after being threatened with arrest for claiming victory over Nicolás Maduro, who was removed from power by US troops in January. Venezuela is now largely under American influence, and the political transition is being run without the opposition at the table.\n\nThe National Assembly has announced it will repeal the law that barred opposition figures from holding public office, the measure used to keep Machado off the ballot two years ago. The opposition wants elections in July 2027, when Machado is expected to run; the authorities say they are committed to a vote but have not set a date.\n\n\"I am the custodian of a mandate that belongs to the Venezuelan people,\" González said in a video message. He credited the US intervention with producing change but warned that much remains to be done. Machado has called a rally on Saturday, billed as a \"pilgrimage of hope\".",
+      "imageURL": "/images/2026-12-04-global-001.jpg",
       "sources": [
         {
           "name": "BBC",
-          "url": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo"
+          "url": "https://www.bbc.co.uk/news/articles/c3702117kdj5o"
         },
         {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/02/germany-rejects-call-nato-shoot-down-russian-missiles-over-ukraine"
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/3/venezuelan-opposition-figure-edmundo-gonzalez-returns-from-exile"
         },
         {
-          "name": "RTÉ",
-          "url": "https://www.rte.ie/news/world/2026/1203/1601518-ukraine-russia-strike/"
+          "name": "France 24",
+          "url": "https://www.france24.com/en/americas/20261204-venezuela-opposition-figure-gonz%C3%A1lez-returns-home-after-two-years-in-exile"
         }
       ],
-      "publishedAt": "2026-12-03T06:10:00Z",
-      "imageURL": "/images/2026-12-03-global-001.jpg"
+      "publishedAt": "2026-12-04T06:40:00Z"
     },
     {
-      "id": "2026-12-03-global-002",
+      "id": "2026-12-04-global-002",
       "category": "global",
-      "headline": "Supreme Court split over state bans on assault-style rifles",
-      "subtitle": "The justices spent two hours on whether AR-15s are protected by the Second Amendment. The Trump administration argued to strike down bans in 11 states and Washington DC.",
-      "body": "The US Supreme Court heard oral arguments on Wednesday in a case that could strike down bans on assault-style rifles in 11 states and the District of Columbia, and the nine justices appeared divided.\n\nOver more than two hours they questioned lawyers on precedent, historical gun regulation, the technical details of semi-automatic rifles and the purposes for which people use them. The US solicitor general, John Sauer, took part for the Trump administration and argued in favour of invalidating the laws.\n\nPeter Patterson, representing the challengers, said tens of millions of Americans own AR-15-style rifles and that there was no history of categorically banning arms typically used by law-abiding citizens for lawful purposes. \"The solution to violence is to arm the law-abiding, not to disarm them,\" he said.\n\nSeveral liberal justices pushed back. Sonia Sotomayor said the rifle's effectiveness was not in hunting or self-defence, which she described as infrequent uses, but in killing people quickly. The weapons have featured in mass shootings at schools in Texas and Connecticut and at a music festival in Las Vegas.\n\nJoseph Blocher, a professor at Duke University School of Law, said at least a plurality of the justices were reaching for answers, noting the court had never before heard argument on whether a whole class of firearm is protected. A ruling is expected by the end of June.",
+      "headline": "Russian strike hits Kyiv shopping centre as air defences are overwhelmed",
+      "subtitle": "Four people were killed and 12 wounded in Obolon, minutes after the all-clear. A day earlier 25 died across Ukraine and a drone killed a musician inside the opera house.",
+      "body": "At least four people were killed and 12 wounded when a Russian strike hit the roof of a shopping centre in Kyiv's Obolon district on Thursday morning, minutes after an air-raid alert had been lifted.\n\nThe attack came a day after 25 people were killed across Ukraine, with the centre of the capital among the areas targeted. On Wednesday evening a Russian drone struck the National Opera House during a rehearsal, killing an 80-year-old double bass player in its orchestra and damaging the facade. The front of the German embassy was also hit; Germany summoned Russia's ambassador, and ambassador Boris Ruge said at least one person died outside the building.\n\n## Interceptors and patience\n\nPresident Volodymyr Zelensky called the campaign \"absolutely deliberate, brazen and vile Russian terror\". The volume of drones and missiles has stretched Ukrainian air defences, sending residents into metro stations and disrupting daily life in the capital.\n\nZelensky said in a video address that Kyiv is \"still waiting for the Pentagon's sign-off on anti-ballistic interceptors\" for Patriot systems, and appealed for faster deliveries: \"Please accelerate defence deliveries — our lives depend on this.\" US Secretary of State Marco Rubio said Washington is looking to European allies to help supply Ukraine, and repeated that the war must end with a sustainable peace and security guarantees.",
+      "imageURL": "/images/2026-12-04-global-002.jpg",
       "sources": [
         {
           "name": "BBC",
-          "url": "https://www.bbc.co.uk/news/articles/c3174x15x75wo"
+          "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo"
         },
         {
-          "name": "AP",
-          "url": "https://apnews.com/live/supreme-court-assault-weapons-ban-arguments-updates"
+          "name": "France 24",
+          "url": "https://www.france24.com/en/video/20261203-4-killed-as-kyiv-mall-takes-direct-russian-hit-in-third-straight-day-of-strikes"
         },
         {
-          "name": "Chicago Tribune",
-          "url": "https://www.chicagotribune.com/2026/12/02/supreme-court-assault-weapons-bans/"
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/3/zelenskyy-pushes-for-interceptors-as-russian-attacks-intensify"
         }
       ],
-      "publishedAt": "2026-12-03T06:12:00Z",
-      "imageURL": "/images/2026-12-03-global-002.jpg"
+      "publishedAt": "2026-12-04T06:45:00Z"
     },
     {
-      "id": "2026-12-03-global-003",
+      "id": "2026-12-04-global-003",
       "category": "global",
-      "headline": "EU naval force boards suspected Russian shadow-fleet tanker in the Arabian Sea",
-      "subtitle": "Operation Atalanta stopped the flagless Soufia 1 on Tuesday, the first boarding of its kind in the region. Shipping data shows the vessel has carried Iranian as well as Russian crude.",
-      "body": "European Union naval forces have boarded a tanker suspected of belonging to Russia's shadow fleet in the Arabian Sea, in what the EU describes as the first operation of its kind in the region.\n\nThe vessel, named Soufia 1, was stopped on Tuesday by Operation Atalanta, the EU's anti-piracy mission, which normally operates in the western Indian Ocean and the Red Sea. The force said the ship was flagless, meaning it is not registered with any country. The EU's foreign policy chief, Kaja Kallas, said the bloc was tightening the net around Moscow's shadow fleet.\n\nThe tanker has been sanctioned by the UK, the US and the EU over its role in Russian oil exports. Analysis of shipping data by BBC Verify, drawing on TankerTrackers.com, shows it has also carried nearly three million barrels of Iranian crude and 2.2 million barrels of Russian crude since January 2021, mostly to ports in China.\n\nThe Royal United Services Institute, a military think tank, says such fleets operate outside the rules governing most maritime traffic, flying false flags, spoofing tracking signals, falsifying manifests and transferring cargo between ships to disguise its origin. Western governments accuse Russia of using the practice to evade sanctions imposed after the full-scale invasion of Ukraine in 2022.",
+      "headline": "Record El Niño to peak within weeks, with disruption running into 2027",
+      "subtitle": "The UN's weather agency says the 2026-27 event is the strongest since modern records began in 1950. Britain is heading for one of its warmest years, after its warmest spring.",
+      "body": "The strongest El Niño ever measured is expected to peak in December or January and to keep distorting weather well into 2027, the World Meteorological Organization said on Thursday.\n\nThe UN agency says the 2026-27 event is unprecedented in the era of modern records, which began in 1950, and that its forecast carries near-total confidence. \"We are running out of superlatives,\" secretary-general Celeste Saulo told reporters in Geneva. \"This El Niño will hurt. It is already hurting.\"\n\n## A year of extremes in Britain\n\nThe pattern has already shaped a remarkable year in the UK. Spring was the warmest on record across England and Wales, and 2026 is increasingly likely to rank among the country's warmest years, even though November was the first colder-than-average month since January.\n\nThe year opened with Storm Goretti, which brought a rare red warning for the Isles of Scilly and gusts of 99mph, the strongest there in almost 50 years, leaving around 50,000 homes without power. Drought and wildfires followed in the summer.\n\nThe WMO's warning is that the peak is not the end of the story: the consequences for rainfall, harvests and heat are expected to persist after the Pacific pattern begins to weaken, which is why agencies are treating 2027 as part of the same event.",
+      "imageURL": "/images/2026-12-04-global-003.jpg",
       "sources": [
         {
           "name": "BBC",
-          "url": "https://www.bbc.co.uk/news/articles/ckvg2j1ze5xzo"
+          "url": "https://www.bbc.co.uk/weather/articles/ck4gn6504462o"
         },
         {
-          "name": "Naval News",
-          "url": "https://www.navalnews.com/naval-news/2026/12/operation-atalanta-boards-first-russian-shadow-fleet-tanker/"
+          "name": "Euronews",
+          "url": "https://www.euronews.com/2026/12/03/strongest-el-nino-on-record-set-to-peak-in-coming-weeks-un-warns"
         },
         {
-          "name": "Seatrade Maritime",
-          "url": "https://www.seatrade-maritime.com/security/eu-naval-forces-board-shadow-fleet-tanker-in-arabian-sea"
+          "name": "France 24",
+          "url": "https://www.france24.com/en/video/20261203-super-el-ni%C3%B1o-and-climate-change-fuel-fears-of-extreme-australian-summer"
         }
       ],
-      "publishedAt": "2026-12-03T06:14:00Z",
-      "imageURL": "/images/2026-12-03-global-003.jpg"
+      "publishedAt": "2026-12-04T06:50:00Z"
     },
     {
-      "id": "2026-12-03-global-004",
+      "id": "2026-12-04-global-004",
       "category": "global",
-      "headline": "Pentagon says China tested a space-based weapon that can hit satellites",
-      "subtitle": "The test took place in low Earth orbit in late October, according to reporting the Pentagon did not dispute. Beijing says it opposes the weaponisation of space; Washington has tested its own orbital weapons.",
-      "body": "China recently tested a space-based weapon system, according to the Pentagon, which said the event showed that space is now treated as a warfighting domain.\n\nThe Pentagon gave no details of the test. Reuters, citing anonymous sources, reported that China tested a kinetic weapon able to strike a satellite with a missile or projectile, in low Earth orbit in late October. \"This event demonstrates that space is broadly recognised and treated as a warfighting domain,\" the Pentagon said, adding that Beijing is actively developing capabilities that threaten US national security interests.\n\nChina's foreign ministry said Beijing has always upheld the peaceful use of outer space and opposes any arms race or weaponisation of space. Asked about the test, President Donald Trump said the United States was looking into it and added: \"We're testing a lot of things in space, also.\"\n\nWashington has long warned about Chinese and Russian efforts to militarise space, even as it has done the same. In September the US acknowledged for the first time that it had tested a space weapon, with the secretary of the Air Force, Troy Meink, describing an on-orbit device as necessary to protect US forces.\n\nThe Trump administration has made space-based capabilities a core part of its planned Golden Dome missile defence system, and a previous executive order set out a role for the Space Force in attacking as well as defending.",
+      "headline": "Salvadoran troops help Haiti retake a gang-held district of the capital",
+      "subtitle": "A seaborne operation seized a power plant and the coastguard headquarters in Carrefour, held by gangs for more than two years. Bukele says his forces \"neutralised all threats\".",
+      "body": "Salvadoran troops and Haitian security forces seized control of a power facility and the coastguard headquarters in Carrefour, a densely populated coastal suburb of Port-au-Prince that had been under gang control for more than two years.\n\nThe operation was launched by sea on Wednesday. President Nayib Bukele announced the result on social media on Thursday, saying his forces had \"neutralised all threats\" and that \"we're just getting started\". Carrefour is dominated by the Ti Bois gang, led by a figure known as Krisla.\n\n## A wider push\n\nEl Salvador sent 2,500 troops to Haiti in October after four of its personnel went missing in a gang attack, widening an intervention that Haitian residents have largely welcomed. Other forces have stepped up in parallel: the Haitian army says it retook the National Penitentiary, the country's largest prison, and the UN-backed security mission reported 40 arrests near the main international airport.\n\nPrime Minister Alix Didier Fils-Aime called the offensive a new phase in the fight against the Viv Ansanm coalition and stressed the need to hold recaptured territory.\n\nQuestions remain about cost, duration and coordination, with no official accounting from either government and no public plan for what follows. Analysts and Haitian civil figures say the foreign forces should be creating the conditions for the country to organise its own elections, scheduled for July 2027.",
+      "imageURL": "/images/2026-12-04-global-004.jpg",
       "sources": [
         {
-          "name": "BBC",
-          "url": "https://www.bbc.co.uk/news/articles/cqzjr0mk9g1do"
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/4/salvadoran-troops-in-haiti-seize-critical-infrastructure-from-gangs"
         },
         {
-          "name": "Business Standard",
-          "url": "https://www.business-standard.com/world-news/pentagon-confirms-china-tested-space-based-weapon-system-in-october-126120200077_1.html"
+          "name": "France 24",
+          "url": "https://www.france24.com/en/americas/20261203-salvadoran-soldiers-in-haiti-a-pr-stunt-for-bukele-or-actual-progress-on-the-ground"
         },
         {
-          "name": "The War Zone",
-          "url": "https://www.twz.com/space/pentagon-aware-of-chinese-space-based-weapon-test"
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/salvadorans-join-haitian-forces-to-retake-strategic-sites-from-gangs"
         }
       ],
-      "publishedAt": "2026-12-03T06:16:00Z",
-      "imageURL": "/images/2026-12-03-global-004.jpg"
+      "publishedAt": "2026-12-04T06:55:00Z"
     },
     {
-      "id": "2026-12-03-global-005",
-      "category": "global",
-      "headline": "South African police investigate funeral fraud after 122 bodies found in Cape Town",
-      "subtitle": "Ten of the bodies were in shared coffins at two cemeteries and the rest at a storage site. Investigators believe some families were given ashes and cremation certificates for people never cremated.",
-      "body": "South African police have opened an investigation after 122 bodies were found at several locations in Cape Town in what they suspect is a funeral parlour fraud scheme.\n\nThe bodies were discovered over a two-week period in November. Ten were found in shared coffins at two cemeteries and the remainder at a storage facility in the city. Police have identified 30 of them and say another 30 cannot currently be identified because they are at an advanced stage of decomposition.\n\nFour fraud cases have been opened and one person has been arrested. The Western Cape's deputy provincial commissioner, Major General Bongani Maqashalala, said the suspect led officers to some of the bodies. Six were found buried in a single coffin at Maitland Cemetery, Cape Town's largest, and four at Kuils River Cemetery to the east of the city. Those discoveries led police to the storage facility.\n\nInvestigators believe some of the bodies had been cremated two years ago but were later found at the facility. Maqashalala said families had received ashes and cremation certificates that were obviously fraudulent, and that the parlours were being investigated for misrepresenting facts to relatives.\n\nA task team has been set up. The arrested suspect has been released on bail and the case postponed until January 2027. South Africa has seen a rise in funeral insurance fraud in recent years, though allegations against parlours themselves are unusual.",
-      "sources": [
-        {
-          "name": "BBC",
-          "url": "https://www.bbc.co.uk/news/articles/ck7v2mqd93mgo"
-        },
-        {
-          "name": "Cape Times",
-          "url": "https://capetimes.co.za/news/2026-12-02-western-cape-police-investigate-122-bodies-and-alleged-funeral-parlour-fraud/"
-        },
-        {
-          "name": "Politicsweb",
-          "url": "https://www.politicsweb.co.za/news/122-bodies-found-in-cape-town-demands-answers-and-accountability-lisa-schickerling"
-        }
-      ],
-      "publishedAt": "2026-12-03T06:18:00Z",
-      "imageURL": "/images/2026-12-03-global-005.jpg"
-    },
-    {
-      "id": "2026-12-03-tech-001",
+      "id": "2026-12-04-tech-001",
       "category": "tech",
-      "headline": "Apple stores run short of iPhone Duo screens as cracks pile up",
-      "subtitle": "Replacement parts for the foldable are scarce at retail, weeks after Apple switched from swapping whole units to repairing them. The $1,999 phone is still outselling rival foldables.",
-      "body": "Apple's retail stores are running short of replacement screens for the iPhone Duo, according to Bloomberg, the latest problem in a rocky launch for the company's first foldable.\n\nThe phone has suffered a run of cracked inner displays that Apple has described as affecting a small minority of devices. The company initially replaced entire units when customers reported the fault, then moved to a repair programme.\n\nAs owners keep arriving with cracked screens, stores have frequently lacked the parts to fix them. An internal memo cited by Bloomberg said the shortage would be resolved soon and set out options for staff: supply a new device, order parts, or ask the customer to wait.\n\nOwners have reported other defects too, including what appears to be bubbling or a protrusion from the hinge beneath the screen, and enclosures that come loose or sit out of alignment. Shipping estimates, which had slipped into 2027 on the first day of pre-orders, have since recovered to mid-to-late December.\n\nNone of this has dented demand. The Duo is outselling Samsung's foldables, research shows, despite a starting price above $1,999. Apple is under pressure to open new revenue streams as it absorbs rising memory costs driven by the AI build-out, under chief executive John Ternus.",
+      "headline": "Huang admits Nvidia chips were smuggled to China in a bruising Senate hearing",
+      "subtitle": "The Nvidia chief executive told senators he believes computers built with his company's AI chips are being shipped into China, and even Republican allies spent three hours attacking him.",
+      "body": "Jensen Huang conceded on Thursday that Nvidia's AI chips have been reaching China through smuggling, in a three-hour Senate Banking Committee hearing in which lawmakers from both parties accused him of lying, arrogance and endangering national security.\n\n\"Regretfully, I do believe that computers are being smuggled with our chips in it,\" Huang told the panel. He insisted the problem lay with customers rather than Nvidia, describing a supply chain of computer makers, data centres and cloud providers that he called \"fairly large and complex\" and blaming it for what he called \"leakages\".\n\n## No refuge on the right\n\nThere was no partisan shelter for a witness who counts the president as an ally. Chairman Tim Scott cut him off mid-opening statement and called the idea of selling advanced chips to China a \"colossal\" mistake. Katie Britt concluded his errors came from \"arrogance\", and Elizabeth Warren said he had lied to Congress and should be prosecuted.\n\nDonald Trump intervened from Truth Social during the hearing to praise Huang, who was reinstated as chief executive 11 days after resigning over an affair with Alice Huang, a Megaspeed executive accused of links to Chinese intelligence. Huang denied passing on sensitive information or knowing she was a spy, and said Nvidia's own investigation, including site visits in Malaysia, found no evidence the company diverted chips to China.\n\nSenators made clear the session opened their inquiry rather than closing it.",
+      "imageURL": "/images/2026-12-04-tech-001.jpg",
       "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo"
+        },
         {
           "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/02/apples-rocky-iphone-duo-rollout-continues-with-screen-shortage-at-retail-stores/"
+          "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/"
+        },
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/03/jensen-huang-senate-testimony-takeaways.html"
         },
         {
           "name": "The Verge",
-          "url": "https://www.theverge.com/tech/1049165/iphone-duo-hinge-issues-repairs"
-        },
-        {
-          "name": "MacRumors",
-          "url": "https://www.macrumors.com/2026/12/02/iphone-duo-repair-parts-shortage/"
+          "url": "https://www.theverge.com/tech/1049951/jensen-huang-congress-testimony-biggest-moments"
         }
       ],
-      "publishedAt": "2026-12-03T06:20:00Z",
-      "imageURL": "/images/2026-12-03-tech-001.jpg"
+      "publishedAt": "2026-12-04T07:00:00Z"
     },
     {
-      "id": "2026-12-03-tech-002",
+      "id": "2026-12-04-tech-002",
       "category": "tech",
-      "headline": "Twitch chief executive Dan Clancy to step down after nearly four years",
-      "subtitle": "Clancy, who took over in 2023 after co-founder Emmett Shear, will stay until a successor is found. He says the platform is now on a healthier footing and he wants time to stream himself.",
-      "body": "Dan Clancy is stepping down as chief executive of Twitch, he announced in a blog post on Wednesday. He will remain in the role until the company finds a successor.\n\nClancy joined Twitch in 2019 and became chief executive in 2023, taking over from co-founder Emmett Shear after serving as president. He inherited a business in financial difficulty and cut hundreds of jobs within his first days in the role, with another round of layoffs following a year later.\n\nIn his note he argued the platform is now in a very different place. \"When I took on the role of CEO, there was a lot of work we needed to do to put Twitch on a healthy path, so that it could be a sustainable business for many years to come,\" he wrote, adding that he remains bullish about the company's future.\n\nHe said the job had consumed much of his time and energy and that he now wants to pursue other interests, including the effect of technology on society and how people connect. He does not plan to leave the Twitch community, and is looking forward to having more time to stream himself.\n\nThe announcement leaves Twitch searching for a leader at a moment when livestreaming's cultural reach is arguably wider than its commercial returns.",
+      "headline": "Tesla and SpaceX are racing to announce a merger before Christmas",
+      "subtitle": "The two companies are in \"heated negotiations\" over an all-share tie-up that would be the largest deal ever, with Tesla's board chair leading its side of the talks.",
+      "body": "Tesla and SpaceX are trying to agree terms on a merger before Christmas, with the two companies in \"heated negotiations\", according to CNBC's David Faber. Tesla held its annual shareholder meeting in Austin on Thursday with investors hoping for detail on the deal.\n\nRobyn Denholm, Tesla's board chair, told the meeting that no agreement has been reached and that she is leading the company's special committee in the talks. Shareholders re-elected Denholm, Elon Musk and JB Straubel as directors and approved Musk's 2025 pay package on an advisory basis, but the Verge reported that they lavished praise on Musk and his robots while steering clear of the merger question.\n\nThe arithmetic is extraordinary. SpaceX carries a market capitalisation of about $1.9tn against Tesla's $1.7tn; Musk holds roughly 80% of SpaceX's voting power and about 20% of Tesla's shares. A deal needs a majority of Tesla's outstanding shares, and would create the biggest corporate combination on record.\n\nIt also carries national security complications: Tesla manufactures at scale in China, while SpaceX draws much of its revenue from US defence contracts. Investors see the exchange ratio — how many Tesla shares each SpaceX share converts into — as the number that will decide whether this happens. SpaceX went public in June and absorbed Musk's xAI in February in a deal valuing the combined company at $1.25tn.",
+      "imageURL": "/images/2026-12-04-tech-002.jpg",
       "sources": [
         {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/03/tesla-spacex-merger-talk.html"
+        },
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/03/tesla-sa.html"
+        },
+        {
           "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/02/twitch-ceo-dan-clancy-is-stepping-down-after-nearly-four-years-at-the-helm/"
+          "url": "https://techcrunch.com/2026/12/03/tesla-and-spacex-arent-merging-yet-we-cannot-guarantee-that-we-will/"
         },
         {
-          "name": "Dexerto",
-          "url": "https://www.dexerto.com/twitch/twitch-ceo-dan-clancy-says-hes-stepping-down-and-plans-to-stream-more-3433458/"
-        },
-        {
-          "name": "Storyboard18",
-          "url": "https://www.storyboard18.com/brand-makers/twitch-ceo-dan-clancy-announces-plans-to-step-down-ws-l-115972.htm"
+          "name": "The Verge",
+          "url": "https://www.theverge.com/transportation/1049833/tesla-shareholder-meeting-spacex-merger-silence"
         }
       ],
-      "publishedAt": "2026-12-03T06:22:00Z",
-      "imageURL": "/images/2026-12-03-tech-002.jpg"
+      "publishedAt": "2026-12-04T07:05:00Z"
     },
     {
-      "id": "2026-12-03-tech-003",
+      "id": "2026-12-04-tech-003",
       "category": "tech",
-      "headline": "Flock cuts 28% of staff as cities turn against its licence-plate cameras",
-      "subtitle": "The surveillance firm, which has roughly 100,000 cameras installed across the US, is shedding some 350 jobs two months after an 18% buyout. It faces protests and lawsuits over police misuse.",
-      "body": "Flock, the company behind a network of licence-plate-reading cameras used by police departments across the United States, is laying off 28% of its staff, about 350 people.\n\nThe cuts were announced in an internal email on Wednesday that the company later published. \"It's no secret that the past year has been the most challenging we've faced,\" it read. \"Some of these challenges are industry-wide, and some are specific to Flock.\" The company cited slower growth in 2026 and said it had already trimmed software, travel and events spending.\n\nThe reductions follow a voluntary buyout in October that shrank the company by 18%, or roughly 270 employees. Together the two moves amount to a drastic contraction in two months.\n\nFlock has become a focal point for privacy campaigners. Around 100,000 of its cameras are installed nationwide, and investigations have found officers using the system improperly, in some cases to track romantic interests or ex-partners; dozens have been fired or arrested. Cities have begun dropping the technology, and the company faces a class action in California alleging breaches of state privacy law, alongside suits against police departments that use its products.\n\nFlock said it is working on features designed to protect against abuse, but offered no further comment.",
+      "headline": "California sues Kalshi as New York wins a restraining order against it",
+      "subtitle": "Two state attorneys general moved against the prediction market in the same week, arguing that event contracts on sports are gambling with a different label.",
+      "body": "California's attorney general has sued Kalshi for running \"an illegal sports gambling platform\", hours after New York won a court order barring the company from offering sports betting to anyone under 21 in the state.\n\nRob Bonta, California's attorney general, argued that the prediction market is circumventing state regulation. \"Rebranding illegal sports gambling as a prediction market does not legitimize Kalshi's operations which have effectively placed a casino inside consumers' pockets,\" he said. Sports betting is illegal in California.\n\nIn New York, the state Supreme Court in Manhattan granted a temporary restraining order sought by Governor Kathy Hochul and Attorney General Letitia James, who sued in July. Hochul said that in New York City alone, users aged 18 to 20 had lost $9m on the platform this year; the state's gambling age is 21, while Kalshi admits users from 18.\n\nKalshi's defence is jurisdictional. It says it is a regulated exchange overseen by the Commodity Futures Trading Commission and does not need state gambling licences, a position the CFTC has backed by suing Arizona, Illinois and Connecticut over their own actions. That argument has weakened in the Ninth Circuit, which covers California and has suggested sports contracts are probably not federally regulated swaps.",
+      "imageURL": "/images/2026-12-04-tech-003.jpg",
       "sources": [
         {
+          "name": "Engadget",
+          "url": "https://www.engadget.com/2334382/california-is-suing-kalshi-for-illegal-sports-gambling-platform/"
+        },
+        {
+          "name": "Engadget",
+          "url": "https://www.engadget.com/2334163/new-york-wins-court-order-blocking-kalshi-for-users-under-21/"
+        },
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/tech-policy/2026/12/court-forces-kalshi-to-stop-offering-underage-sports-gambling-in-new-york/"
+        }
+      ],
+      "publishedAt": "2026-12-04T07:10:00Z"
+    },
+    {
+      "id": "2026-12-04-tech-004",
+      "category": "tech",
+      "headline": "YouTube TV passes $90 a month with its sixth price rise since launch",
+      "subtitle": "Google raised the base plan by $7 to $89.99, two years after the last increase. The service has gone from $35 a month in 2017 to nearly three times that.",
+      "body": "YouTube TV's standard plan now costs $89.99 a month, up $7, in the service's first price rise since December 2024 and its sixth since launching at $35 in 2017. Google has begun notifying existing subscribers; new customers pay the higher rate immediately.\n\nThe base plan carries more than 100 channels and up to six household accounts. Google has spent the past year adding cheaper genre-specific packages — a sports plan at $72 and a non-sports bundle at $62 — which look increasingly like the products the company actually wants people to buy.\n\nThe timing is not accidental. The increase lands in the final weeks of the NFL regular season, with the playoffs starting just as the new prices take effect, when subscribers are least likely to cancel. Rivals have moved the same way: Hulu with Live TV now costs $99.99 a month with ads.\n\nFor a service pitched a decade ago as an escape from the cable bundle, the arithmetic has become hard to ignore. At $90, YouTube TV is within a few dollars of the traditional packages it was meant to replace, before the cost of broadband is counted.",
+      "imageURL": "/images/2026-12-04-tech-004.jpg",
+      "sources": [
+        {
+          "name": "Engadget",
+          "url": "https://www.engadget.com/2335101/youtube-tvs-base-plan-now-costs-90-per-month-after-the-latest-price-hike/"
+        },
+        {
+          "name": "9to5Google",
+          "url": "https://9to5google.com/2026/12/03/youtube-tv-standard-plan-90-price-hike"
+        },
+        {
           "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/02/flock-to-lay-off-28-percent-of-its-staff/"
+          "url": "https://techcrunch.com/2026/12/03/youtube-tvs-base-plan-price-is-increasing-by-7/"
+        }
+      ],
+      "publishedAt": "2026-12-04T07:15:00Z"
+    },
+    {
+      "id": "2026-12-04-tech-005",
+      "category": "tech",
+      "headline": "Nvidia's own lawyer contradicted Huang, Republican chairman says",
+      "subtitle": "Tim Teter's closed-door testimony on the Megaspeed scandal differed from his chief executive's account, deepening a week that has already cost Nvidia's shares 3.6%.",
+      "body": "Nvidia's general counsel told a House committee things that contradicted what its chief executive had said a day earlier, the chairman of the Foreign Affairs Committee has said, widening a scandal that has already dragged on the company's share price.\n\nAsked whether Tim Teter's closed-door testimony conflicted with Jensen Huang's, Representative Brian Mast replied: \"Yes, absolutely.\" Mast and John Moolenaar, a Michigan Republican, described the lawyer as forthright and said he never appeared evasive or invoked the Fifth Amendment, an assessment they pointedly contrasted with Huang's.\n\nMast said Huang had shown \"wilful blindness\" about how Nvidia's advanced semiconductors reached China. Teter also told lawmakers that the woman at the centre of the affair, Alice Huang, had asked Jensen Huang for a job, according to CNBC.\n\nHuang spent nearly twelve hours behind closed doors on Tuesday before Thursday's public Senate hearing. Nvidia shares fell about 3.6% on Wednesday, unwinding the gains made when reports of his testimony first emerged.\n\nAlice Huang, who is not related to Jensen Huang, is a former executive at Megaspeed, the Singapore-based Nvidia customer that investigators suspect of moving chips into China. She is alleged to have worked with Chinese intelligence; Beijing has dismissed the claims as \"groundless speculation\". Huang resigned last month when the affairs became public and was reinstated 11 days later.",
+      "imageURL": "/images/2026-12-04-tech-005.jpg",
+      "sources": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/02/nvidia-tim-teter-jensen-huang-china-congress.html"
+        },
+        {
+          "name": "Engadget",
+          "url": "https://www.engadget.com/2334570/us-lawmakers-say-nvidia-lawyer-absolutely-contradicted-jensen-huangs-testimony/"
+        },
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno"
         },
         {
           "name": "Wired",
-          "url": "https://www.wired.com/story/flock-cuts-hundreds-of-jobs-as-cities-abandon-its-license-plate-readers/"
-        },
-        {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/technology/2026/dec/02/flock-job-cuts-surveillance-backlash"
+          "url": "https://www.wired.com/story/jensen-huangs-story-keeps-changing/"
         }
       ],
-      "publishedAt": "2026-12-03T06:24:00Z",
-      "imageURL": "/images/2026-12-03-tech-003.jpg"
+      "publishedAt": "2026-12-04T07:20:00Z"
     },
     {
-      "id": "2026-12-03-tech-004",
-      "category": "tech",
-      "headline": "Perplexity fended off a two-week attack run by an autonomous AI agent",
-      "subtitle": "The intruder spent days harvesting credentials before trying to hijack the company's Amazon Bedrock account. A command server left exposed online gave investigators an unusually full picture.",
-      "body": "Perplexity has disclosed that it spent the first week of November fighting off an AI-powered cyberattack, in a detailed postmortem published on Wednesday.\n\nThe pattern was familiar in outline: the attacker spent several days quietly collecting credentials, then began hammering the company's servers with attempts at privilege escalation, trying to gain enough access to take over its Amazon Bedrock account.\n\nWhat made the campaign unusual was the visibility it gave defenders. Perplexity located one of the command-and-control servers directing the attack after it had been left exposed to the internet, giving the company a remarkably complete view of how the operation was run. The attack used an open-source harness called Cairn, similar to the Artex tool that has caused problems across the industry in recent weeks.\n\nAt least two other companies were targeted in the same way. Neither is named in the report; they appear only as \"Company A\" and \"Company B\". In each case the objective was to compromise accounts with access to frontier AI models.\n\nPerplexity says it repelled the intrusion. The episode is nonetheless a marker of how much of security officers' time is now going on defending against automated agents rather than human intruders.",
-      "sources": [
-        {
-          "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/"
-        },
-        {
-          "name": "Decrypt",
-          "url": "https://decrypt.co/384444/perplexity-fended-off-autonomous-ai-hacker-using-ai"
-        },
-        {
-          "name": "Firstpost",
-          "url": "https://www.firstpost.com/tech/perplexity-says-it-stopped-a-two-week-ai-cyberattack-targeting-amazon-bedrock-credentials-how-did-it-fight-back-14064260.html"
-        }
-      ],
-      "publishedAt": "2026-12-03T06:26:00Z",
-      "imageURL": "/images/2026-12-03-tech-004.jpg"
-    },
-    {
-      "id": "2026-12-03-tech-005",
-      "category": "tech",
-      "headline": "Mastodon redesign puts custom feeds at the centre of its app",
-      "subtitle": "The 5.0 update rebrands lists as custom feeds and pins them to the sidebar, betting that users want smaller, self-curated timelines rather than a single algorithmic river.",
-      "body": "Mastodon is rolling out a redesign that promotes its list feature, renaming it \"custom feeds\" and pinning it to the sidebar of the app.\n\nThe open-source, decentralised network has long offered lists as a way to group accounts you follow. The 5.0 update makes them easier to create and use: a button lets you name a feed and add members, with controls over whether replies from members appear, whether only replies to other members do, or whether replies to anyone on the service are included.\n\nThe change reflects a wider shift across social platforms towards giving users tools to step outside the main feed. Threads is leaning on interest-based communities, while Bluesky offers feed-building through its spin-off project Attie. Mastodon's approach is less ambitious about building a separate product and more about simplifying what it already had.\n\nThe redesign also includes a pop-out composer and plainer visibility labels, with \"quiet public\" renamed \"Hide from Search Results\" so a post can stay public without being searchable.\n\nTaken together, the changes push Mastodon towards feeling like a set of small, personal networks organised around a topic or a group of people, an alternative to the broad public square that X still tries to be.",
-      "sources": [
-        {
-          "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/02/mastodon-redesigns-its-app-putting-custom-feeds-in-the-spotlight/"
-        },
-        {
-          "name": "The Verge",
-          "url": "https://www.theverge.com/tech/1048839/mastodon-redesign-5-update"
-        },
-        {
-          "name": "Mezha",
-          "url": "https://mezha.net/eng/news/mezha-954bf04a91e605a41ff082fe_mastodon_rolls_out/"
-        }
-      ],
-      "publishedAt": "2026-12-03T06:28:00Z",
-      "imageURL": "/images/2026-12-03-tech-005.jpg"
-    },
-    {
-      "id": "2026-12-03-ai-001",
+      "id": "2026-12-04-ai-001",
       "category": "ai",
-      "headline": "NSA tells agencies to move to post-quantum encryption now, and the AI labs back it",
-      "subtitle": "A joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle endorses the guidance. Cryptographers read the advisory as a warning that 256-bit elliptic curves are weaker than assumed.",
-      "body": "The US National Security Agency has published an advisory urging operators of national security systems to make an \"immediate transition\" to post-quantum cryptography, and the biggest technology companies have lined up behind it.\n\nA joint statement released the same day by Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle says the signatories strongly support the guidance and are working to help organisations and governments implement NIST's post-quantum standards as quickly as possible.\n\nFor cryptography engineers, the wording carries more than the usual compliance nudge. Filippo Valsorda, a security engineer, reads the advisory as implying that 256-bit elliptic curves — P-256, X25519 and Ed25519 — are likely broken or significantly weaker than previously thought. RSA and P-384 might serve as a stopgap, he argues, but the algorithms to move to are ML-DSA and ML-KEM, sooner than most migration plans assumed.\n\nValsorda also pushed back on last week's excitement over a lattice result from Anthropic, calling it completely theoretical and saying it should if anything increase confidence in the labs rather than trigger panic. VentureBeat reported that the NSA cited AI-driven discoveries in its warning, while one cryptographer suggested the threat may not require quantum computers at all.\n\nThe practical consequence is a migration timetable pulled forward, for governments and for anyone whose software has to talk to them.",
+      "headline": "An AI lab's cryptanalysis result sends bitcoin to a two-year low",
+      "subtitle": "Anthropic's models found a shortcut in maths underpinning a post-quantum encryption scheme. Bitcoin fell 12% in a day as eight technology giants issued an urgent call to upgrade.",
+      "body": "Bitcoin fell about 12% in 24 hours to $52,380, a two-year low, after Anthropic said its models had found a way to solve maths problems that underpin a family of encryption known as lattice-based cryptography — one of the leading candidates for protecting data against quantum computers.\n\nThe reaction spread well beyond crypto. Eight major technology firms, among them OpenAI, Anthropic, Microsoft and Google, urged organisations to move to stronger encryption \"as soon as possible\". Shares in cybersecurity companies and in Anthropic itself rose on the warning, while researchers conceded that a scheme many had counted on may need to be replaced.\n\n## Earthquake, then audit\n\n\"Major earthquake\" is how Amir Shavitt, head of research at Zafran Security, described it to CNBC. Chris Krebs, former director of the US Cybersecurity and Infrastructure Security Agency, put the practical position more bluntly: \"If you, as a system owner, are not already on a roadmap towards post-quantum cryptography you're behind the game.\"\n\nThe same day, the White House said it had agreed a timeline with six leading AI companies for voluntary standards, including commitments to form an internal safety team, hire an external auditor and put technical controls in place by 31 December 2026. Signatories included Google, Meta, Nvidia, OpenAI and Anthropic.\n\nExperts caution that no one has demonstrated a practical break of the encryption protecting ordinary traffic today. The concern is that a mathematical weakness found by a model can be industrialised long before the systems relying on it are replaced.",
+      "imageURL": "/images/2026-12-04-ai-001.jpg",
       "sources": [
         {
-          "name": "NSA",
-          "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/"
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cw5y12262y5no"
         },
         {
-          "name": "OpenAI",
-          "url": "https://openai.com/index/joint-statement-post-quantum-cryptography/"
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/03/ai-cybersecurity-post-quantum-encryption.html"
         },
-        {
-          "name": "Filippo Valsorda",
-          "url": "https://words.filippo.io/nsa-advisory/"
-        },
-        {
-          "name": "VentureBeat",
-          "url": "https://venturebeat.com/security/nsa-cites-ai-discoveries-in-encryption-warning-as-a-cryptographer-says-the-threat-may-not-require-quantum-computers"
-        }
-      ],
-      "publishedAt": "2026-12-03T06:30:00Z",
-      "imageURL": "/images/2026-12-03-ai-001.jpg"
-    },
-    {
-      "id": "2026-12-03-ai-002",
-      "category": "ai",
-      "headline": "Google's Gemini 4 Live speaks three times faster and can watch a live camera feed",
-      "subtitle": "The voice model is pitched at real-time assistants that interrupt when something changes in what they see, and it lands days before Google's smart glasses go on sale on 10 December.",
-      "body": "Google has launched Gemini 4 Live, a new version of its voice model that the company says responds three times faster than the previous generation.\n\nAlongside it, Google is offering developers a \"proactive video\" option that lets the assistant analyse a live camera feed or a shared screen and alert the user when something changes, rather than waiting to be asked.\n\nThe company says Aira, a service that connects blind and low-vision users with remote visual interpreters, is already testing the feature to describe surroundings and identify objects as they enter the frame. It is available now in AI Studio and through the Gemini Live API.\n\nThe update also speeds up Gemini 4 Live Translate, cutting translation wait times from more than three seconds to about two. Developers can adjust how long the model \"thinks\" before answering, keeping a conversation moving while it works on something in the background, and can pick from more than 2,000 preset voices. Users in the Gemini app get voices with local accents from the US, UK, India, Indonesia, South Korea and Brazil.\n\nThe timing matters: Google's smart glasses launch on 10 December and will use Gemini to identify objects, give directions and translate speech. Search Live is also gaining spoken answers to sit alongside on-screen text and images.",
-      "sources": [
-        {
-          "name": "The Verge",
-          "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch"
-        },
-        {
-          "name": "VentureBeat",
-          "url": "https://venturebeat.com/technology/google-unveils-gemini-4-live-and-live-translate-undercutting-elevenlabs-and-flagship-openai-voice-models-by-3x"
-        },
-        {
-          "name": "Gadgets360",
-          "url": "https://www.gadgets360.com/ai/news/gemini-4-live-translate-models-launched-features-availability-google-12410412"
-        }
-      ],
-      "publishedAt": "2026-12-03T06:32:00Z",
-      "imageURL": "/images/2026-12-03-ai-002.jpg"
-    },
-    {
-      "id": "2026-12-03-ai-003",
-      "category": "ai",
-      "headline": "Sanders declares AI a national emergency and asks Congress to act",
-      "subtitle": "In a Senate floor speech the Vermont senator quoted Hinton and Bengio and called for basic safeguards, pointing to local ballots where voters rejected 46 of 47 measures on AI data centres.",
-      "body": "Senator Bernie Sanders used a Senate floor speech on Wednesday to declare artificial intelligence a national emergency and to demand that Congress act before the technology is deployed further.\n\n\"Right now, we are dealing with a product that leading experts warn could potentially wipe out all of humanity, and Congress is allowing that product to be developed and deployed without even the most basic safeguards,\" Sanders said. He asked what the job of legislators was in protecting people in the United States and beyond.\n\nMuch of the speech was given over to quoting the researchers who built the field, including Yoshua Bengio and Geoffrey Hinton, in what appeared to be a calculation that their words would carry further with colleagues than his own. \"I understand that some people call me an alarmist, and that I'm anti-innovation and anti-progress,\" he said. \"I would rather be safe than sorry.\"\n\nThe intervention lands in a week when AI is unusually present on Capitol Hill. Nvidia chief executive Jensen Huang spent nearly twelve hours before House committee leaders on Tuesday answering questions about his relationship with an alleged Chinese spy and about chip diversion to China, and is due before the Senate Banking Committee on Thursday.\n\nSanders also cited the ballot box, noting that Americans voted on 47 measures related to AI data centres this year and that only one favouring their development passed.",
-      "sources": [
-        {
-          "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/"
-        },
-        {
-          "name": "The New Republic",
-          "url": "https://newrepublic.com/post/218536/bernie-sanders-declares-ai-national-emergency"
-        },
-        {
-          "name": "IBTimes UK",
-          "url": "https://www.ibtimes.co.uk/bernie-sanders-ai-national-emergency-human-control-1836399"
-        }
-      ],
-      "publishedAt": "2026-12-03T06:34:00Z",
-      "imageURL": "/images/2026-12-03-ai-003.jpg"
-    },
-    {
-      "id": "2026-12-03-ai-004",
-      "category": "ai",
-      "headline": "Jeff Dean's Discovery Loop raises a $1.2bn seed round",
-      "subtitle": "Four months after leaving Google, the former chief scientist has pulled in Radical Ventures and Khosla Ventures plus more than 200 angels, among them Hinton, LeCun and Doudna.",
-      "body": "Discovery Loop, the startup Jeff Dean founded after leaving Google in August, has raised a $1.2 billion seed round — an extraordinary sum for a company that has not yet said what it will sell.\n\nThe round was led by Radical Ventures and Khosla Ventures, with Lightspeed, Kleiner Perkins, Doerr Capital and Google's parent Alphabet also participating. More than 200 angel investors joined, among them Geoffrey Hinton, Yann LeCun, John Hennessy, Jennifer Doudna, Fei-Fei Li, Raquel Urtasun and Vint Cerf.\n\nDean, Google's former chief scientist, founded the company with Sanjay Ghemawat, Quoc Le and Oriol Vinyals. He said the team was swamped with thousands of applications and hired 43 people after about 400 interviews, many of them held in a coffee shop. The recruits include winners of the ACM Prize in Computing and International Olympiad in Informatics medallists.\n\nHe gave few details of the products the company hopes to sell, repeating only that, as a public benefit corporation, it wants to bring the benefits of science and technology to the world faster. The implication is AI-driven research whose results could become products.\n\nWhat the team has built so far is infrastructure: its own scalable version control system and distributed file system, put together with agents.",
-      "sources": [
-        {
-          "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/"
-        },
-        {
-          "name": "SiliconANGLE",
-          "url": "https://siliconangle.com/2026/12/02/jeff-deans-discovery-loop-raises-1-2b-seed-round-to-accelerate-scientific-research/"
-        },
-        {
-          "name": "CASRAI",
-          "url": "https://casrai.org/news/discovery-loop-1-2-billion-seed-scientific-ai-2026"
-        }
-      ],
-      "publishedAt": "2026-12-03T06:36:00Z",
-      "imageURL": "/images/2026-12-03-ai-004.jpg"
-    },
-    {
-      "id": "2026-12-03-ai-005",
-      "category": "ai",
-      "headline": "OpenAI faces a UN human rights complaint over its emissions",
-      "subtitle": "Two groups argue the company publishes no modelling of its greenhouse gas footprint, which they estimate could reach a medium-sized country's annual output by 2030.",
-      "body": "Two organisations have filed a complaint with the United Nations Human Rights Council accusing OpenAI of failing to account for the climate impact of its operations.\n\nThe complaint, submitted on Wednesday to the council's Special Procedures, argues that OpenAI publishes no public documentation of the greenhouse gas emissions it is responsible for, nor of plans to reduce them. It estimates that the company could be responsible for emissions on the scale of a medium-sized country by 2030. \"OpenAI is failing to take adequate action to prevent or mitigate the human rights harms to which its activities and services contribute through climate change,\" it reads.\n\nOpenAI disputes the framing. A spokesperson, Aaron McLear, said the company is working with partners who prioritise clean energy and wants to help local utilities add more clean energy to the grid where its data centres are located. \"As we build the infrastructure that powers AI, we have a responsibility to reduce our impact on the climate,\" he said.\n\nOpenAI has traditionally leased capacity rather than building its own facilities, though it announced its first self-developed data centre in Georgia this year. Some operators of its sites, including Vantage and Microsoft, do report emissions. Companies that build their own have shown the trend: Meta disclosed a 45% rise in emissions last year driven by AI, and Microsoft's rose 25% in 2025.",
-      "sources": [
         {
           "name": "Wired",
-          "url": "https://www.wired.com/story/new-human-rights-complaint-targets-openais-emissions/"
-        },
-        {
-          "name": "Bloomberg",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-03/openai-faces-human-rights-complaint-over-climate-emissions"
-        },
-        {
-          "name": "Business Standard",
-          "url": "https://www.business-standard.com/world-news/openai-faces-un-complaint-over-climate-footprint-human-rights-violations-126120300142_1.html"
+          "url": "https://www.wired.com/story/all-hands-on-deck-how-to-understand-the-nsas-and-big-techs-encryption-warnings/"
         }
       ],
-      "publishedAt": "2026-12-03T06:38:00Z",
-      "imageURL": "/images/2026-12-03-ai-005.jpg"
+      "publishedAt": "2026-12-04T07:25:00Z"
+    },
+    {
+      "id": "2026-12-04-ai-002",
+      "category": "ai",
+      "headline": "Alibaba's Qwen4 puts a 984k context window in a 3B-active model",
+      "subtitle": "The open-weight release runs on three billion active parameters, handles images as well as text, and lands near the top of its size class at a fraction of the usual price.",
+      "body": "Alibaba has released Qwen4-35B-A3B, an open-weight model that carries 57 billion parameters in total but activates only 3 billion of them per token, under an Apache 2.0 licence.\n\nThe specification is unusual for the size. The model takes text and images as input, outputs text, and advertises a 984,000-token context window — enough for roughly 1,475 pages of A4. Artificial Analysis scores it 25 on its Intelligence Index, against a median of 9 for open-weight models in the 40B-150B class, and prices API access at $0.06 per million input tokens and $0.36 per million output.\n\nThe trade-off is verbosity: evaluating the model generated 175 million tokens, well above the 95.9 million median for its class, which pushes the effective cost up for anything that involves long reasoning traces. The benchmarks also show where the small active footprint costs it — Terminal-Bench 4.1 comes in at 21.2% and HLE-Diamond at 11.1%, respectable for the size but a long way from frontier numbers.\n\nFor anyone running models locally, the point is the ratio. A mixture-of-experts design that touches 3 billion parameters per token is what makes a 57-billion-parameter model plausible on modest hardware, and it is the same trick the rest of the open-weight field is now standardising on.",
+      "imageURL": "",
+      "sources": [
+        {
+          "name": "Artificial Analysis",
+          "url": "https://artificialanalysis.ai/models/qwen4-35b-a3b"
+        },
+        {
+          "name": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50755448"
+        },
+        {
+          "name": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50755775"
+        }
+      ],
+      "publishedAt": "2026-12-04T07:30:00Z",
+      "photoCandidate": {
+        "url": "https://artificialanalysis.ai/en/models/qwen4-35b-a3b/opengraph-image?d11f2807267f3140",
+        "description": "og:image from Artificial Analysis",
+        "license": "fair-use"
+      }
+    },
+    {
+      "id": "2026-12-04-ai-003",
+      "category": "ai",
+      "headline": "Europe's first fully open model arrives as MiniMax pushes open weights to 2.74T",
+      "subtitle": "OpenEuroLLM published Prelude 9B with its data, checkpoints and logs attached, while China's MiniMax showed a trillion-scale multimodal model built to run around memory limits.",
+      "body": "Two releases on the same day marked how far the open-weight camp has spread. In Europe, the OpenEuroLLM consortium published Prelude 9B, its first model, with everything attached: base weights, pre-anneal and post-anneal checkpoints, intermediate checkpoints, the training data, configuration, code, logs and evaluation results, all under Apache 2.0.\n\nPrelude follows the Qwen 3 architecture — 36 dense layers — and was trained on the Leonardo supercomputer at CINECA on 1,024 GPUs over roughly 10 trillion tokens, with a tokenizer built for 35 languages. The mix is 80% English, maths and code, with the rest spread across European languages, and the model is a base checkpoint rather than an assistant, so it needs tuning before it is useful in a chat product.\n\nIn China, MiniMax published the technical report for MiniMax-M4: a natively multimodal mixture-of-experts model with 2.74 trillion total parameters, 66 billion active per token, and a one-million-token context window. The engineering is aimed squarely at memory ceilings. MiniMax Sparse Attention 2 and a system called MFlashKV offload the runtime key-value cache to SSDs, and the company claims that on Huawei's Ascend 950DT it outperforms smaller open-weight models running on Nvidia's GB300 in throughput and latency.\n\nWeights for M4 are promised shortly. Prelude's are already downloadable, which is the difference between an announcement and a release.",
+      "imageURL": "/images/2026-12-04-ai-003.jpg",
+      "sources": [
+        {
+          "name": "OpenEuroLLM",
+          "url": "https://openeurollm.eu/blog/prelude-announcement"
+        },
+        {
+          "name": "MiniMax",
+          "url": "https://github.com/MiniMax-AI/MiniMax-M4"
+        },
+        {
+          "name": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50749376"
+        },
+        {
+          "name": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50747624"
+        }
+      ],
+      "publishedAt": "2026-12-04T07:35:00Z"
+    },
+    {
+      "id": "2026-12-04-ai-004",
+      "category": "ai",
+      "headline": "Anthropic joins the Nasdaq-100 three weeks after its debut",
+      "subtitle": "The index will add the AI lab on 21 December under fast-entry rules for newly listed companies. Its shares closed 8% up, above the $111.50 debut price.",
+      "body": "Anthropic will join the Nasdaq-100 on 21 December, using fast-entry rules that let newly listed companies enter the index without waiting for the usual review cycle.\n\nThe move caps an extraordinary first month as a public company. Anthropic's shares rose 8% on Thursday to close above their $111.50 debut price, and its listing last month was the largest IPO on record — bigger than SpaceX's June float, which had held the title until then.\n\nIndex inclusion matters mechanically as well as symbolically. Passive funds tracking the Nasdaq-100 must buy the stock, and inclusion puts an AI lab alongside Apple, Microsoft and Nvidia in the benchmark most retail investors own by default. For a company that was a research outfit three years ago, being treated as core technology infrastructure is the point.\n\nIt also sharpens the comparison with OpenAI, which remains private. Anthropic now has a share price that moves on the same news as the rest of the sector: its stock rose this week partly on demand for cybersecurity and encryption work after its own models found weaknesses in lattice-based cryptography.",
+      "imageURL": "/images/2026-12-04-ai-004.jpg",
+      "sources": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/03/anthropic-will-join-the-nasdaq-100-on-dec-21.html"
+        },
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/03/anthropic-rises-8percent-closing-above-111point50-debut-price-.html"
+        },
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c3x29ggenz12o"
+        }
+      ],
+      "publishedAt": "2026-12-04T07:40:00Z"
     }
   ]
 }

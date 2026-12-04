@@ -1,0 +1,603 @@
+{
+  "generatedAt": "2026-12-04T05:04:53Z",
+  "config": {
+    "sections": {
+      "local": {
+        "min": 1,
+        "max": 3,
+        "sources": [
+          {
+            "name": "El Progreso",
+            "url": "https://www.elprogreso.es"
+          },
+          {
+            "name": "El Correo Gallego",
+            "url": "https://www.elcorreogallego.es"
+          },
+          {
+            "name": "La Voz de Galicia",
+            "url": "https://www.lavozdegalicia.es"
+          },
+          {
+            "name": "Galicia Confidencial",
+            "url": "https://gcdiario.com"
+          }
+        ]
+      },
+      "national": {
+        "min": 3,
+        "max": 5,
+        "sources": [
+          {
+            "name": "El Mundo",
+            "url": "https://www.elmundo.es"
+          },
+          {
+            "name": "Europa Press",
+            "url": "https://www.europapress.es"
+          },
+          {
+            "name": "20minutos",
+            "url": "https://www.20minutos.es"
+          }
+        ]
+      },
+      "northernIreland": {
+        "min": 1,
+        "max": 1,
+        "sources": [
+          {
+            "name": "BBC News NI",
+            "url": "https://www.bbc.co.uk/news/northern_ireland"
+          },
+          {
+            "name": "Belfast Telegraph",
+            "url": "https://www.belfasttelegraph.co.uk"
+          },
+          {
+            "name": "News Letter",
+            "url": "https://www.newsletter.co.uk"
+          }
+        ]
+      },
+      "global": {
+        "min": 4,
+        "max": 8,
+        "sources": [
+          {
+            "name": "BBC",
+            "url": "https://www.bbc.com/news/world"
+          },
+          {
+            "name": "Al Jazeera",
+            "url": "https://www.aljazeera.com"
+          },
+          {
+            "name": "France 24",
+            "url": "https://www.france24.com"
+          },
+          {
+            "name": "Euronews",
+            "url": "https://www.euronews.com"
+          }
+        ]
+      },
+      "tech": {
+        "min": 5,
+        "max": 5,
+        "sources": [
+          {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com"
+          },
+          {
+            "name": "CNBC",
+            "url": "https://www.cnbc.com/technology"
+          },
+          {
+            "name": "BBC News",
+            "url": "https://www.bbc.co.uk/news/technology"
+          },
+          {
+            "name": "The Verge",
+            "url": "https://www.theverge.com"
+          },
+          {
+            "name": "Engadget",
+            "url": "https://www.engadget.com"
+          },
+          {
+            "name": "Ars Technica",
+            "url": "https://arstechnica.com"
+          }
+        ]
+      },
+      "ai": {
+        "min": 4,
+        "max": 7,
+        "sources": [
+          {
+            "name": "BBC News",
+            "url": "https://www.bbc.co.uk/news/technology"
+          },
+          {
+            "name": "CNBC",
+            "url": "https://www.cnbc.com/technology"
+          },
+          {
+            "name": "Artificial Analysis",
+            "url": "https://artificialanalysis.ai"
+          },
+          {
+            "name": "Hacker News",
+            "url": "https://news.ycombinator.com"
+          }
+        ]
+      }
+    }
+  },
+  "articles": [
+    {
+      "id": "2026-12-04-local-001",
+      "category": "local",
+      "headline": "Fly2Galicia se queda sin avión: 946 pasajeros esperan su reembolso",
+      "subtitle": "La aerolínea gallega no llegó a despegar el 1 de diciembre. La operadora rumana Flyyo rompió el contrato por impagos y el Instituto Galego de Consumo acumula ya un centenar de consultas y diez reclamaciones.",
+      "body": "Fly2Galicia no ha operado todavía ningún vuelo. La compañía que iba a estrenar ocho rutas desde el aeropuerto de Santiago de Compostela el 1 de diciembre suspendió sus primeras salidas horas antes del estreno, y la operadora rumana Flyyo confirmó después que no pondría aviones en Lavacolla porque la comercializadora gallega no había pagado lo pactado en el contrato de fletamento.\n\nEl recuento que maneja la Xunta habla de 946 pasajeros y 17 tripulantes de cabina afectados. Las rutas comprometidas unían Santiago con Alicante, Bruselas, Granada, Milán-Malpensa, Múnich, Praga, Venecia y Zaragoza, con 17 frecuencias semanales previstas para el arranque de la temporada de invierno.\n\n## Un centenar de consultas al Consumo gallego\n\nEl Instituto Galego do Consumo e da Competencia recibió en tres días más de cien consultas por teléfono, correo electrónico y en persona, además de diez reclamaciones formales que la Xunta estudia antes de decidir si abre expediente. El organismo desplazó personal a la terminal el martes, cuando los viajeros comprobaron que no había ningún mostrador de la compañía en el aeropuerto.\n\nLa versión de la empresa y la de su operadora no coinciden. Fly2Galicia atribuye la suspensión a la retirada de la portuguesa White Airways y al incumplimiento de la intermediaria Stellavia, que entró en concurso de acreedores; Flyyo sostiene lo contrario, que no cobró los pagos debidos. El promotor del proyecto, Gueorgui Iavorov Popov, admite que no puede asegurar que los vuelos se reanuden el 20 de diciembre y dice ser víctima de una posible estafa.\n\nEl Ayuntamiento de Santiago había suspendido en septiembre toda relación con la marca por los vínculos con Israel de Flyyo que había señalado Associated Press. Sumar Galicia llevó el caso al Ministerio de Consumo.",
+      "imageURL": "/images/2026-12-04-local-001.jpg",
+      "sources": [
+        {
+          "name": "El Correo Gallego",
+          "url": "https://www.elcorreogallego.es/santiago/2026/12/03/instituto-consumo-xunta-centenar-reclamaciones-afectados-fly2galicia-santiago-137161587.html"
+        },
+        {
+          "name": "Galicia Confidencial",
+          "url": "https://gcdiario.com/economia/615852-la-aerolinea-flyyo-no-operara-vuelos-de-fly2galicia-en-santiago-por-impagos-y-pide-a-pasajeros-no-acudir-al-aeropuerto"
+        },
+        {
+          "name": "ABC",
+          "url": "https://www.abc.es/espana/galicia/fly2galicia-cancela-vuelos-dia-comenzar-operar-aeropuerto-20261130225050-nt.html"
+        }
+      ],
+      "publishedAt": "2026-12-04T06:10:00Z"
+    },
+    {
+      "id": "2026-12-04-local-002",
+      "category": "local",
+      "headline": "As Saamasas reanuda las obras: 90 viviendas y un Mercadona para 2027",
+      "subtitle": "La urbanización junto al Miño vuelve a moverse tras 25 años de bloqueos, doce de ellos en los tribunales. Los promotores calculan que la urbanización estará terminada en la primavera de 2027.",
+      "body": "Las obras de urbanización de As Saamasas, en la Avenida dos Deportes y el entorno de A Cheda, la N-6 y el río Miño, se han reactivado este otoño después de años de obstáculos administrativos y judiciales. La promotora Bipahura calcula que la actuación estará concluida en la primavera de 2027 y que el nuevo barrio sumará alrededor de 90 viviendas.\n\nLa pieza comercial del proyecto es un Mercadona sobre una parcela de 3.200 metros cuadrados. El edificio tendrá dos plantas de aparcamiento, una planta comercial de unos 3.000 metros cuadrados y media planta más, hasta rondar los 10.500 metros cuadrados construidos en total.\n\n## Doce años de pleitos\n\nRaúl Ferreirós, responsable de la promotora, resume el historial: una paralización administrativa, un contencioso que la empresa ganó y un recorrido posterior por el Tribunal Superior que se llevó doce años de litigios, más otros tres en los que el Concello no ejecutó la sentencia. La tramitación se retomó en 2018 con un proyecto nuevo, que no obtuvo respuesta de Urbanismo hasta 2022.\n\nEntre medias cambió el escenario: la cesión del tramo de la N-6 desde el puente nuevo convirtió esa vía en urbana y obligó a replantear los accesos. Los promotores esperan ahora que se cierre la expropiación y el proyecto de compensación, paso que también condiciona que Mercadona pueda presentar su propio proyecto.\n\nEn el terreno se está trabajando en los accesos a la gasolinera Galp, que deberían quedar listos este mes. El resto lo ejecutará la empresa Canarga, de A Coruña, en los meses siguientes si el tiempo acompaña.",
+      "imageURL": "/images/2026-12-04-local-002.jpg",
+      "sources": [
+        {
+          "name": "El Progreso",
+          "url": "https://www.elprogreso.es/lugo/obras-urbanizacion-cheda-reanudan-vista-puesta-primavera-2027/202612031357342018397.html"
+        },
+        {
+          "name": "El Progreso",
+          "url": "https://www.elprogreso.es/lugo/urbanizacion-saamasas-coge-ritmo-calles-casi-acabadas-chales-obra/202506031021201883768.html"
+        },
+        {
+          "name": "La Voz de Galicia",
+          "url": "https://www.lavozdegalicia.es/noticia/lugo/lugo/2024/02/12/parte-urbanizacion-proyecta-as-saamasas-lugo-destinarse-pisos-tutelados-residencia/00031707736794263250708.htm"
+        },
+        {
+          "name": "La Voz de Galicia",
+          "url": "https://www.lavozdegalicia.es/noticia/lugo/lugo/2023/09/06/primeros-pasos-nueva-urbanizacion-lugo-80-viviendas-gran-mercadona/00031693993595824122719.htm"
+        }
+      ],
+      "publishedAt": "2026-12-04T06:15:00Z"
+    },
+    {
+      "id": "2026-12-04-national-001",
+      "category": "national",
+      "headline": "PP y Vox negocian un pacto de legislatura con los Presupuestos como eje",
+      "subtitle": "Feijóo y Abascal quieren cerrar el acuerdo antes de Navidad y el PP propone que las cuentas públicas sean su columna vertebral: hasta cinco presupuestos para dar estabilidad a toda la legislatura.",
+      "body": "El PP y Vox han empezado a negociar un acuerdo de legislatura con los Presupuestos Generales del Estado como pieza central. La primera reunión entre Alberto Núñez Feijóo y Santiago Abascal se celebró el miércoles en un hotel de Madrid, tres días después de las elecciones del 29N, en las que ambos partidos sumaron más de 180 diputados y 14 millones de votos.\n\nSegún ha podido saber El Mundo, los populares plantearán que Vox garantice su apoyo a cuatro presupuestos, e incluso a un quinto que quedaría preparado en septiembre de 2030 para el ejercicio siguiente. En la práctica bastarían tres, los de 2027, 2028 y 2029, porque el PP contempla una única prórroga de las cuentas. El modelo imita los pactos de estabilidad que ya funcionan en comunidades gobernadas en coalición.\n\n## Negociadores sin foco\n\nLas dos formaciones han designado un equipo negociador reducido, que trabajará sobre el programa de gobierno y sobre la posibilidad de que Vox entre en el Ejecutivo. Han acordado discreción total y no señalar a los negociadores para rebajar la presión: solo ha trascendido el nombre de Ainhoa García Flórez como portavoz de Vox.\n\nVox no ha aclarado todavía si pedirá carteras o se limitará a sostener al PP desde fuera, y aplaza esa decisión hasta cerrar el programa.\n\n## Investidura en enero\n\nEl calendario lo puso este jueves el presidente del Senado, Pedro Rollán, que sitúa la investidura entre el 15 y el 20 de enero, un plazo que él mismo califica de ambicioso por los festivos de Navidad y Reyes. Las Cortes se constituyen el 23 de diciembre. Rollán sostiene que la mayoría absoluta en Congreso y Senado permitirá legislar \"en tiempo exprés\".",
+      "imageURL": "/images/2026-12-04-national-001.jpg",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/espana/2026/12/03/6b11c2bee9cf4a72198b45a4.html"
+        },
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/nacional/noticia-feijoo-abascal-vieron-miercoles-empezar-negociar-gobierno-esperan-sea-mas-pronto-posible-20261203110837.html"
+        },
+        {
+          "name": "20minutos",
+          "url": "https://www.20minutos.es/nacional/presidente-senado-espera-que-investidura-feijoo-sea-entre-15-20-enero-es-un-timing-ambicioso_7069496_0.html"
+        }
+      ],
+      "publishedAt": "2026-12-04T06:20:00Z"
+    },
+    {
+      "id": "2026-12-04-national-002",
+      "category": "national",
+      "headline": "El PSOE estrena gestora el día 9 dividido por cuándo elegir al sucesor de Sánchez",
+      "subtitle": "La comisión que presidirá Armengol se designa este sábado y se reúne el miércoles, con un mandato abierto de tres a nueve meses. Las federaciones se parten entre esperar a mayo o acelerar el congreso.",
+      "body": "El PSOE designa este sábado en el Comité Federal la gestora que pilotará la sucesión de Pedro Sánchez. La presidirá Francina Armengol, presidenta del Congreso y líder de los socialistas baleares, y su primera reunión será el miércoles 9 de diciembre, según fuentes socialistas citadas por Europa Press.\n\nLa composición se cerró por unanimidad entre todos los líderes territoriales, con representación de cada federación. Lo que sigue abierto es la duración del mandato, que las fuentes consultadas dejan en una horquilla de tres a nueve meses para no comprometerse antes de tiempo.\n\n## Esperar a mayo o ir en marzo\n\nEl debate enfrenta a quienes quieren un congreso extraordinario rápido, en marzo, y a quienes prefieren que la sucesión espere a las elecciones municipales y autonómicas del 23 de mayo de 2027. En el primer grupo están el núcleo duro de Sánchez y parte de la dirección, además de las federaciones de Madrid, Navarra y Euskadi. En el segundo, Castilla-La Mancha, Castilla y León, Asturias y la mayoría de alcaldes, que se juegan el cargo en las urnas.\n\nLas divisiones han aflorado también dentro de los territorios que se consideraban alineados con Ferraz. En la Ejecutiva andaluza, cuatro provincias se posicionaron contra abrir la sucesión antes de los comicios y las otras cuatro no aclararon su preferencia. En Valencia, los dirigentes de las tres provincias reclamaron lo contrario que la ministra Diana Morant.\n\nEl alcalde de Fuenlabrada, Javier Ayala, ha advertido de que un relevo en la Secretaría General antes de pasar \"el examen de la ciudadanía\" sería \"precipitado\". Con la correlación actual, las primarias se aplazan salvo giro de última hora.",
+      "imageURL": "/images/2026-12-04-national-002.jpg",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/nacional/noticia-gestora-psoe-celebrara-primera-reunion-dia-tendra-mandato-amplio-tres-nueve-meses-20261203143935.html"
+        },
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/espana/2026/12/03/6b11bd1a21efa08a2b8b4578.html"
+        },
+        {
+          "name": "20minutos",
+          "url": "https://www.20minutos.es/nacional/psoe-se-divide-por-eleccion-lider-estos-son-los-que-quieren-hacerlo-antes-las-urnas-mayo-los-que-prefieren-despues_7069169_0.html"
+        }
+      ],
+      "publishedAt": "2026-12-04T06:25:00Z"
+    },
+    {
+      "id": "2026-12-04-national-003",
+      "category": "national",
+      "headline": "Anticorrupción pide interrogar a Cerdán, Díez y Dolset antes de decidir sobre Sánchez",
+      "subtitle": "La Fiscalía insta al juez Pedraz a agotar la instrucción en enero antes de elevar al Supremo una exposición razonada sobre el presidente en funciones, que está aforado.",
+      "body": "La Fiscalía Anticorrupción ha pedido al juez Santiago Pedraz, instructor del caso Leire Díez, que tome declaración como investigados a Santos Cerdán, exsecretario de Organización del PSOE, a la exmilitante Leire Díez y al empresario Javier Pérez Dolset antes de resolver si dirige la causa contra Pedro Sánchez.\n\nEn un escrito al que ha tenido acceso Europa Press, las fiscales sostienen que primero deben practicarse esas diligencias para determinar si existen indicios de responsabilidad criminal contra un aforado. El informe de la UCO de la Guardia Civil apunta a una presunta participación del presidente del Gobierno en funciones en la trama que se investiga.\n\n## El filtro del aforamiento\n\nEl aforamiento impide al juez investigar directamente a Sánchez: si aprecia indicios fundados, debe elevar una exposición razonada a la Sala Segunda del Tribunal Supremo. La Fiscalía recuerda que ese escrito exige \"una base indiciaria suficiente, objetiva y debidamente motivada, que exceda de las meras sospechas\".\n\nPor eso pide agotar la instrucción \"en todo aquello que no causase indefensión al aforado\". Según el calendario que maneja el juzgado, las tres comparecencias se producirán en enero.\n\nEl magistrado estudia además si atribuye responsabilidad penal al PSOE como persona jurídica por los delitos que se imputan a Cerdán y a la gerente del partido, Ana María Fuentes. Para ello quiere comprobar los poderes reales del exdirigente, quién autorizó y ejecutó los pagos, si hubo controles internos y si la formación obtuvo algún beneficio.",
+      "imageURL": "/images/2026-12-04-national-003.jpg",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/nacional/noticia-anticorrupcion-pide-juez-tome-declaracion-cerdan-leire-diez-perez-dolset-antes-decidir-sanchez-20261203134742.html"
+        },
+        {
+          "name": "20minutos",
+          "url": "https://www.20minutos.es/nacional/los-equilibrios-las-fiscales-juez-aforamiento-les-impide-investigar-sanchez-ir-supremo-exige-indicios-solidos_7069413_0.html"
+        },
+        {
+          "name": "El Correo Gallego",
+          "url": "https://www.elcorreogallego.es/espana/2026/12/03/cerdan-nego-testigo-juez-implicacion-137163292.html"
+        }
+      ],
+      "publishedAt": "2026-12-04T06:30:00Z"
+    },
+    {
+      "id": "2026-12-04-northernIreland-001",
+      "category": "northernIreland",
+      "headline": "Stormont budget talks hit 'crunch time' with departments close to running dry",
+      "subtitle": "O'Neill and Little-Pengelly met Andy Burnham on Thursday with no budget agreed eight months into the financial year. The DUP says Westminster now accepts it will have to step in.",
+      "body": "Northern Ireland's first and deputy first ministers met the prime minister on Thursday over a budget that still has not been agreed eight months into the financial year. Michelle O'Neill and Emma Little-Pengelly held separate short meetings with Andy Burnham before a joint session that also included Northern Ireland Secretary Sir Chris Bryant and Jayne Brady, head of the civil service.\n\nAfterwards O'Neill described the state of play as \"crunch time\". The Belfast Telegraph reported both ministers as upbeat, but no revised funding offer was announced.\n\n## What is at stake\n\nThe executive has been operating under contingency arrangements since the budget deadline passed in March, which lets departments spend up to 95% of last year's funding. Ministers have said a UK government offer of about £1.5bn spread over three years does not go far enough to let them set a budget.\n\nDUP leader Gavin Robinson said it now looks as though Westminster \"realises that they're going to have to step in\". He warned there is a \"real-world likelihood\" that departments will have no money left next month, while arguing that this would not mean schools and hospitals physically closing.\n\nThe Economist has estimated the province is heading for an overspend of roughly £1bn in 2026/27. Burnham said this week there was \"a risk people won't get paid if this isn't sorted\", but also that it would be wrong of him to promise that more money would follow.",
+      "imageURL": "/images/2026-12-04-northernIreland-001.jpg",
+      "sources": [
+        {
+          "name": "BBC News NI",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gn4j8415eo"
+        },
+        {
+          "name": "News Letter",
+          "url": "https://www.newsletter.co.uk/news/politics/uk-government-now-knows-it-needs-to-step-in-over-budget-impasse-says-gavin-robinson-9436217"
+        },
+        {
+          "name": "Belfast Telegraph",
+          "url": "https://www.belfasttelegraph.co.uk/news/politics/oneill-and-little-pengelly-upbeat-after-crunch-time-ni-budget-talks-with-burnham/a/165526058.html"
+        }
+      ],
+      "publishedAt": "2026-12-04T06:35:00Z"
+    },
+    {
+      "id": "2026-12-04-global-001",
+      "category": "global",
+      "headline": "Edmundo González ends two years of exile and returns to Venezuela",
+      "subtitle": "The man many see as the rightful winner of the 2024 election landed to chants of \"elections now\", greeted by María Corina Machado, who wants a vote next year.",
+      "body": "Edmundo González Urrutia returned to Venezuela on Thursday, ending two years of exile in Spain and landing to a hero's welcome from supporters who regard him as the legitimate winner of the 2024 presidential election.\n\nThe 77-year-old former diplomat was met at the airport outside Caracas by María Corina Machado, the Nobel Peace Prize laureate who herself came back from exile in October, and by crowds chanting \"elections now\". Before leaving Madrid he said he was returning \"with great enthusiasm and joy\" and with hope of restoring the country's democratic institutions.\n\n## A country reshaped\n\nGonzález fled after being threatened with arrest for claiming victory over Nicolás Maduro, who was removed from power by US troops in January. Venezuela is now largely under American influence, and the political transition is being run without the opposition at the table.\n\nThe National Assembly has announced it will repeal the law that barred opposition figures from holding public office, the measure used to keep Machado off the ballot two years ago. The opposition wants elections in July 2027, when Machado is expected to run; the authorities say they are committed to a vote but have not set a date.\n\n\"I am the custodian of a mandate that belongs to the Venezuelan people,\" González said in a video message. He credited the US intervention with producing change but warned that much remains to be done. Machado has called a rally on Saturday, billed as a \"pilgrimage of hope\".",
+      "imageURL": "/images/2026-12-04-global-001.jpg",
+      "sources": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c3702117kdj5o"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/3/venezuelan-opposition-figure-edmundo-gonzalez-returns-from-exile"
+        },
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/en/americas/20261204-venezuela-opposition-figure-gonz%C3%A1lez-returns-home-after-two-years-in-exile"
+        }
+      ],
+      "publishedAt": "2026-12-04T06:40:00Z"
+    },
+    {
+      "id": "2026-12-04-global-002",
+      "category": "global",
+      "headline": "Russian strike hits Kyiv shopping centre as air defences are overwhelmed",
+      "subtitle": "Four people were killed and 12 wounded in Obolon, minutes after the all-clear. A day earlier 25 died across Ukraine and a drone killed a musician inside the opera house.",
+      "body": "At least four people were killed and 12 wounded when a Russian strike hit the roof of a shopping centre in Kyiv's Obolon district on Thursday morning, minutes after an air-raid alert had been lifted.\n\nThe attack came a day after 25 people were killed across Ukraine, with the centre of the capital among the areas targeted. On Wednesday evening a Russian drone struck the National Opera House during a rehearsal, killing an 80-year-old double bass player in its orchestra and damaging the facade. The front of the German embassy was also hit; Germany summoned Russia's ambassador, and ambassador Boris Ruge said at least one person died outside the building.\n\n## Interceptors and patience\n\nPresident Volodymyr Zelensky called the campaign \"absolutely deliberate, brazen and vile Russian terror\". The volume of drones and missiles has stretched Ukrainian air defences, sending residents into metro stations and disrupting daily life in the capital.\n\nZelensky said in a video address that Kyiv is \"still waiting for the Pentagon's sign-off on anti-ballistic interceptors\" for Patriot systems, and appealed for faster deliveries: \"Please accelerate defence deliveries — our lives depend on this.\" US Secretary of State Marco Rubio said Washington is looking to European allies to help supply Ukraine, and repeated that the war must end with a sustainable peace and security guarantees.",
+      "imageURL": "/images/2026-12-04-global-002.jpg",
+      "sources": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo"
+        },
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/en/video/20261203-4-killed-as-kyiv-mall-takes-direct-russian-hit-in-third-straight-day-of-strikes"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/3/zelenskyy-pushes-for-interceptors-as-russian-attacks-intensify"
+        }
+      ],
+      "publishedAt": "2026-12-04T06:45:00Z"
+    },
+    {
+      "id": "2026-12-04-global-003",
+      "category": "global",
+      "headline": "Record El Niño to peak within weeks, with disruption running into 2027",
+      "subtitle": "The UN's weather agency says the 2026-27 event is the strongest since modern records began in 1950. Britain is heading for one of its warmest years, after its warmest spring.",
+      "body": "The strongest El Niño ever measured is expected to peak in December or January and to keep distorting weather well into 2027, the World Meteorological Organization said on Thursday.\n\nThe UN agency says the 2026-27 event is unprecedented in the era of modern records, which began in 1950, and that its forecast carries near-total confidence. \"We are running out of superlatives,\" secretary-general Celeste Saulo told reporters in Geneva. \"This El Niño will hurt. It is already hurting.\"\n\n## A year of extremes in Britain\n\nThe pattern has already shaped a remarkable year in the UK. Spring was the warmest on record across England and Wales, and 2026 is increasingly likely to rank among the country's warmest years, even though November was the first colder-than-average month since January.\n\nThe year opened with Storm Goretti, which brought a rare red warning for the Isles of Scilly and gusts of 99mph, the strongest there in almost 50 years, leaving around 50,000 homes without power. Drought and wildfires followed in the summer.\n\nThe WMO's warning is that the peak is not the end of the story: the consequences for rainfall, harvests and heat are expected to persist after the Pacific pattern begins to weaken, which is why agencies are treating 2027 as part of the same event.",
+      "imageURL": "/images/2026-12-04-global-003.jpg",
+      "sources": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/weather/articles/ck4gn6504462o"
+        },
+        {
+          "name": "Euronews",
+          "url": "https://www.euronews.com/2026/12/03/strongest-el-nino-on-record-set-to-peak-in-coming-weeks-un-warns"
+        },
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/en/video/20261203-super-el-ni%C3%B1o-and-climate-change-fuel-fears-of-extreme-australian-summer"
+        }
+      ],
+      "publishedAt": "2026-12-04T06:50:00Z"
+    },
+    {
+      "id": "2026-12-04-global-004",
+      "category": "global",
+      "headline": "Salvadoran troops help Haiti retake a gang-held district of the capital",
+      "subtitle": "A seaborne operation seized a power plant and the coastguard headquarters in Carrefour, held by gangs for more than two years. Bukele says his forces \"neutralised all threats\".",
+      "body": "Salvadoran troops and Haitian security forces seized control of a power facility and the coastguard headquarters in Carrefour, a densely populated coastal suburb of Port-au-Prince that had been under gang control for more than two years.\n\nThe operation was launched by sea on Wednesday. President Nayib Bukele announced the result on social media on Thursday, saying his forces had \"neutralised all threats\" and that \"we're just getting started\". Carrefour is dominated by the Ti Bois gang, led by a figure known as Krisla.\n\n## A wider push\n\nEl Salvador sent 2,500 troops to Haiti in October after four of its personnel went missing in a gang attack, widening an intervention that Haitian residents have largely welcomed. Other forces have stepped up in parallel: the Haitian army says it retook the National Penitentiary, the country's largest prison, and the UN-backed security mission reported 40 arrests near the main international airport.\n\nPrime Minister Alix Didier Fils-Aime called the offensive a new phase in the fight against the Viv Ansanm coalition and stressed the need to hold recaptured territory.\n\nQuestions remain about cost, duration and coordination, with no official accounting from either government and no public plan for what follows. Analysts and Haitian civil figures say the foreign forces should be creating the conditions for the country to organise its own elections, scheduled for July 2027.",
+      "imageURL": "/images/2026-12-04-global-004.jpg",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/4/salvadoran-troops-in-haiti-seize-critical-infrastructure-from-gangs"
+        },
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/en/americas/20261203-salvadoran-soldiers-in-haiti-a-pr-stunt-for-bukele-or-actual-progress-on-the-ground"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/salvadorans-join-haitian-forces-to-retake-strategic-sites-from-gangs"
+        }
+      ],
+      "publishedAt": "2026-12-04T06:55:00Z"
+    },
+    {
+      "id": "2026-12-04-tech-001",
+      "category": "tech",
+      "headline": "Huang admits Nvidia chips were smuggled to China in a bruising Senate hearing",
+      "subtitle": "The Nvidia chief executive told senators he believes computers built with his company's AI chips are being shipped into China, and even Republican allies spent three hours attacking him.",
+      "body": "Jensen Huang conceded on Thursday that Nvidia's AI chips have been reaching China through smuggling, in a three-hour Senate Banking Committee hearing in which lawmakers from both parties accused him of lying, arrogance and endangering national security.\n\n\"Regretfully, I do believe that computers are being smuggled with our chips in it,\" Huang told the panel. He insisted the problem lay with customers rather than Nvidia, describing a supply chain of computer makers, data centres and cloud providers that he called \"fairly large and complex\" and blaming it for what he called \"leakages\".\n\n## No refuge on the right\n\nThere was no partisan shelter for a witness who counts the president as an ally. Chairman Tim Scott cut him off mid-opening statement and called the idea of selling advanced chips to China a \"colossal\" mistake. Katie Britt concluded his errors came from \"arrogance\", and Elizabeth Warren said he had lied to Congress and should be prosecuted.\n\nDonald Trump intervened from Truth Social during the hearing to praise Huang, who was reinstated as chief executive 11 days after resigning over an affair with Alice Huang, a Megaspeed executive accused of links to Chinese intelligence. Huang denied passing on sensitive information or knowing she was a spy, and said Nvidia's own investigation, including site visits in Malaysia, found no evidence the company diverted chips to China.\n\nSenators made clear the session opened their inquiry rather than closing it.",
+      "imageURL": "/images/2026-12-04-tech-001.jpg",
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/"
+        },
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/03/jensen-huang-senate-testimony-takeaways.html"
+        },
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/tech/1049951/jensen-huang-congress-testimony-biggest-moments"
+        }
+      ],
+      "publishedAt": "2026-12-04T07:00:00Z"
+    },
+    {
+      "id": "2026-12-04-tech-002",
+      "category": "tech",
+      "headline": "Tesla and SpaceX are racing to announce a merger before Christmas",
+      "subtitle": "The two companies are in \"heated negotiations\" over an all-share tie-up that would be the largest deal ever, with Tesla's board chair leading its side of the talks.",
+      "body": "Tesla and SpaceX are trying to agree terms on a merger before Christmas, with the two companies in \"heated negotiations\", according to CNBC's David Faber. Tesla held its annual shareholder meeting in Austin on Thursday with investors hoping for detail on the deal.\n\nRobyn Denholm, Tesla's board chair, told the meeting that no agreement has been reached and that she is leading the company's special committee in the talks. Shareholders re-elected Denholm, Elon Musk and JB Straubel as directors and approved Musk's 2025 pay package on an advisory basis, but the Verge reported that they lavished praise on Musk and his robots while steering clear of the merger question.\n\nThe arithmetic is extraordinary. SpaceX carries a market capitalisation of about $1.9tn against Tesla's $1.7tn; Musk holds roughly 80% of SpaceX's voting power and about 20% of Tesla's shares. A deal needs a majority of Tesla's outstanding shares, and would create the biggest corporate combination on record.\n\nIt also carries national security complications: Tesla manufactures at scale in China, while SpaceX draws much of its revenue from US defence contracts. Investors see the exchange ratio — how many Tesla shares each SpaceX share converts into — as the number that will decide whether this happens. SpaceX went public in June and absorbed Musk's xAI in February in a deal valuing the combined company at $1.25tn.",
+      "imageURL": "/images/2026-12-04-tech-002.jpg",
+      "sources": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/03/tesla-spacex-merger-talk.html"
+        },
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/03/tesla-sa.html"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/03/tesla-and-spacex-arent-merging-yet-we-cannot-guarantee-that-we-will/"
+        },
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/transportation/1049833/tesla-shareholder-meeting-spacex-merger-silence"
+        }
+      ],
+      "publishedAt": "2026-12-04T07:05:00Z"
+    },
+    {
+      "id": "2026-12-04-tech-003",
+      "category": "tech",
+      "headline": "California sues Kalshi as New York wins a restraining order against it",
+      "subtitle": "Two state attorneys general moved against the prediction market in the same week, arguing that event contracts on sports are gambling with a different label.",
+      "body": "California's attorney general has sued Kalshi for running \"an illegal sports gambling platform\", hours after New York won a court order barring the company from offering sports betting to anyone under 21 in the state.\n\nRob Bonta, California's attorney general, argued that the prediction market is circumventing state regulation. \"Rebranding illegal sports gambling as a prediction market does not legitimize Kalshi's operations which have effectively placed a casino inside consumers' pockets,\" he said. Sports betting is illegal in California.\n\nIn New York, the state Supreme Court in Manhattan granted a temporary restraining order sought by Governor Kathy Hochul and Attorney General Letitia James, who sued in July. Hochul said that in New York City alone, users aged 18 to 20 had lost $9m on the platform this year; the state's gambling age is 21, while Kalshi admits users from 18.\n\nKalshi's defence is jurisdictional. It says it is a regulated exchange overseen by the Commodity Futures Trading Commission and does not need state gambling licences, a position the CFTC has backed by suing Arizona, Illinois and Connecticut over their own actions. That argument has weakened in the Ninth Circuit, which covers California and has suggested sports contracts are probably not federally regulated swaps.",
+      "imageURL": "/images/2026-12-04-tech-003.jpg",
+      "sources": [
+        {
+          "name": "Engadget",
+          "url": "https://www.engadget.com/2334382/california-is-suing-kalshi-for-illegal-sports-gambling-platform/"
+        },
+        {
+          "name": "Engadget",
+          "url": "https://www.engadget.com/2334163/new-york-wins-court-order-blocking-kalshi-for-users-under-21/"
+        },
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/tech-policy/2026/12/court-forces-kalshi-to-stop-offering-underage-sports-gambling-in-new-york/"
+        }
+      ],
+      "publishedAt": "2026-12-04T07:10:00Z"
+    },
+    {
+      "id": "2026-12-04-tech-004",
+      "category": "tech",
+      "headline": "YouTube TV passes $90 a month with its sixth price rise since launch",
+      "subtitle": "Google raised the base plan by $7 to $89.99, two years after the last increase. The service has gone from $35 a month in 2017 to nearly three times that.",
+      "body": "YouTube TV's standard plan now costs $89.99 a month, up $7, in the service's first price rise since December 2024 and its sixth since launching at $35 in 2017. Google has begun notifying existing subscribers; new customers pay the higher rate immediately.\n\nThe base plan carries more than 100 channels and up to six household accounts. Google has spent the past year adding cheaper genre-specific packages — a sports plan at $72 and a non-sports bundle at $62 — which look increasingly like the products the company actually wants people to buy.\n\nThe timing is not accidental. The increase lands in the final weeks of the NFL regular season, with the playoffs starting just as the new prices take effect, when subscribers are least likely to cancel. Rivals have moved the same way: Hulu with Live TV now costs $99.99 a month with ads.\n\nFor a service pitched a decade ago as an escape from the cable bundle, the arithmetic has become hard to ignore. At $90, YouTube TV is within a few dollars of the traditional packages it was meant to replace, before the cost of broadband is counted.",
+      "imageURL": "/images/2026-12-04-tech-004.jpg",
+      "sources": [
+        {
+          "name": "Engadget",
+          "url": "https://www.engadget.com/2335101/youtube-tvs-base-plan-now-costs-90-per-month-after-the-latest-price-hike/"
+        },
+        {
+          "name": "9to5Google",
+          "url": "https://9to5google.com/2026/12/03/youtube-tv-standard-plan-90-price-hike"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/03/youtube-tvs-base-plan-price-is-increasing-by-7/"
+        }
+      ],
+      "publishedAt": "2026-12-04T07:15:00Z"
+    },
+    {
+      "id": "2026-12-04-tech-005",
+      "category": "tech",
+      "headline": "Nvidia's own lawyer contradicted Huang, Republican chairman says",
+      "subtitle": "Tim Teter's closed-door testimony on the Megaspeed scandal differed from his chief executive's account, deepening a week that has already cost Nvidia's shares 3.6%.",
+      "body": "Nvidia's general counsel told a House committee things that contradicted what its chief executive had said a day earlier, the chairman of the Foreign Affairs Committee has said, widening a scandal that has already dragged on the company's share price.\n\nAsked whether Tim Teter's closed-door testimony conflicted with Jensen Huang's, Representative Brian Mast replied: \"Yes, absolutely.\" Mast and John Moolenaar, a Michigan Republican, described the lawyer as forthright and said he never appeared evasive or invoked the Fifth Amendment, an assessment they pointedly contrasted with Huang's.\n\nMast said Huang had shown \"wilful blindness\" about how Nvidia's advanced semiconductors reached China. Teter also told lawmakers that the woman at the centre of the affair, Alice Huang, had asked Jensen Huang for a job, according to CNBC.\n\nHuang spent nearly twelve hours behind closed doors on Tuesday before Thursday's public Senate hearing. Nvidia shares fell about 3.6% on Wednesday, unwinding the gains made when reports of his testimony first emerged.\n\nAlice Huang, who is not related to Jensen Huang, is a former executive at Megaspeed, the Singapore-based Nvidia customer that investigators suspect of moving chips into China. She is alleged to have worked with Chinese intelligence; Beijing has dismissed the claims as \"groundless speculation\". Huang resigned last month when the affairs became public and was reinstated 11 days later.",
+      "imageURL": "/images/2026-12-04-tech-005.jpg",
+      "sources": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/02/nvidia-tim-teter-jensen-huang-china-congress.html"
+        },
+        {
+          "name": "Engadget",
+          "url": "https://www.engadget.com/2334570/us-lawmakers-say-nvidia-lawyer-absolutely-contradicted-jensen-huangs-testimony/"
+        },
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno"
+        },
+        {
+          "name": "Wired",
+          "url": "https://www.wired.com/story/jensen-huangs-story-keeps-changing/"
+        }
+      ],
+      "publishedAt": "2026-12-04T07:20:00Z"
+    },
+    {
+      "id": "2026-12-04-ai-001",
+      "category": "ai",
+      "headline": "An AI lab's cryptanalysis result sends bitcoin to a two-year low",
+      "subtitle": "Anthropic's models found a shortcut in maths underpinning a post-quantum encryption scheme. Bitcoin fell 12% in a day as eight technology giants issued an urgent call to upgrade.",
+      "body": "Bitcoin fell about 12% in 24 hours to $52,380, a two-year low, after Anthropic said its models had found a way to solve maths problems that underpin a family of encryption known as lattice-based cryptography — one of the leading candidates for protecting data against quantum computers.\n\nThe reaction spread well beyond crypto. Eight major technology firms, among them OpenAI, Anthropic, Microsoft and Google, urged organisations to move to stronger encryption \"as soon as possible\". Shares in cybersecurity companies and in Anthropic itself rose on the warning, while researchers conceded that a scheme many had counted on may need to be replaced.\n\n## Earthquake, then audit\n\n\"Major earthquake\" is how Amir Shavitt, head of research at Zafran Security, described it to CNBC. Chris Krebs, former director of the US Cybersecurity and Infrastructure Security Agency, put the practical position more bluntly: \"If you, as a system owner, are not already on a roadmap towards post-quantum cryptography you're behind the game.\"\n\nThe same day, the White House said it had agreed a timeline with six leading AI companies for voluntary standards, including commitments to form an internal safety team, hire an external auditor and put technical controls in place by 31 December 2026. Signatories included Google, Meta, Nvidia, OpenAI and Anthropic.\n\nExperts caution that no one has demonstrated a practical break of the encryption protecting ordinary traffic today. The concern is that a mathematical weakness found by a model can be industrialised long before the systems relying on it are replaced.",
+      "imageURL": "/images/2026-12-04-ai-001.jpg",
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cw5y12262y5no"
+        },
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/03/ai-cybersecurity-post-quantum-encryption.html"
+        },
+        {
+          "name": "Wired",
+          "url": "https://www.wired.com/story/all-hands-on-deck-how-to-understand-the-nsas-and-big-techs-encryption-warnings/"
+        }
+      ],
+      "publishedAt": "2026-12-04T07:25:00Z"
+    },
+    {
+      "id": "2026-12-04-ai-002",
+      "category": "ai",
+      "headline": "Alibaba's Qwen4 puts a 984k context window in a 3B-active model",
+      "subtitle": "The open-weight release runs on three billion active parameters, handles images as well as text, and lands near the top of its size class at a fraction of the usual price.",
+      "body": "Alibaba has released Qwen4-35B-A3B, an open-weight model that carries 57 billion parameters in total but activates only 3 billion of them per token, under an Apache 2.0 licence.\n\nThe specification is unusual for the size. The model takes text and images as input, outputs text, and advertises a 984,000-token context window — enough for roughly 1,475 pages of A4. Artificial Analysis scores it 25 on its Intelligence Index, against a median of 9 for open-weight models in the 40B-150B class, and prices API access at $0.06 per million input tokens and $0.36 per million output.\n\nThe trade-off is verbosity: evaluating the model generated 175 million tokens, well above the 95.9 million median for its class, which pushes the effective cost up for anything that involves long reasoning traces. The benchmarks also show where the small active footprint costs it — Terminal-Bench 4.1 comes in at 21.2% and HLE-Diamond at 11.1%, respectable for the size but a long way from frontier numbers.\n\nFor anyone running models locally, the point is the ratio. A mixture-of-experts design that touches 3 billion parameters per token is what makes a 57-billion-parameter model plausible on modest hardware, and it is the same trick the rest of the open-weight field is now standardising on.",
+      "imageURL": "",
+      "sources": [
+        {
+          "name": "Artificial Analysis",
+          "url": "https://artificialanalysis.ai/models/qwen4-35b-a3b"
+        },
+        {
+          "name": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50755448"
+        },
+        {
+          "name": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50755775"
+        }
+      ],
+      "publishedAt": "2026-12-04T07:30:00Z",
+      "photoCandidate": {
+        "url": "https://artificialanalysis.ai/en/models/qwen4-35b-a3b/opengraph-image?d11f2807267f3140",
+        "description": "og:image from Artificial Analysis",
+        "license": "fair-use"
+      }
+    },
+    {
+      "id": "2026-12-04-ai-003",
+      "category": "ai",
+      "headline": "Europe's first fully open model arrives as MiniMax pushes open weights to 2.74T",
+      "subtitle": "OpenEuroLLM published Prelude 9B with its data, checkpoints and logs attached, while China's MiniMax showed a trillion-scale multimodal model built to run around memory limits.",
+      "body": "Two releases on the same day marked how far the open-weight camp has spread. In Europe, the OpenEuroLLM consortium published Prelude 9B, its first model, with everything attached: base weights, pre-anneal and post-anneal checkpoints, intermediate checkpoints, the training data, configuration, code, logs and evaluation results, all under Apache 2.0.\n\nPrelude follows the Qwen 3 architecture — 36 dense layers — and was trained on the Leonardo supercomputer at CINECA on 1,024 GPUs over roughly 10 trillion tokens, with a tokenizer built for 35 languages. The mix is 80% English, maths and code, with the rest spread across European languages, and the model is a base checkpoint rather than an assistant, so it needs tuning before it is useful in a chat product.\n\nIn China, MiniMax published the technical report for MiniMax-M4: a natively multimodal mixture-of-experts model with 2.74 trillion total parameters, 66 billion active per token, and a one-million-token context window. The engineering is aimed squarely at memory ceilings. MiniMax Sparse Attention 2 and a system called MFlashKV offload the runtime key-value cache to SSDs, and the company claims that on Huawei's Ascend 950DT it outperforms smaller open-weight models running on Nvidia's GB300 in throughput and latency.\n\nWeights for M4 are promised shortly. Prelude's are already downloadable, which is the difference between an announcement and a release.",
+      "imageURL": "/images/2026-12-04-ai-003.jpg",
+      "sources": [
+        {
+          "name": "OpenEuroLLM",
+          "url": "https://openeurollm.eu/blog/prelude-announcement"
+        },
+        {
+          "name": "MiniMax",
+          "url": "https://github.com/MiniMax-AI/MiniMax-M4"
+        },
+        {
+          "name": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50749376"
+        },
+        {
+          "name": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50747624"
+        }
+      ],
+      "publishedAt": "2026-12-04T07:35:00Z"
+    },
+    {
+      "id": "2026-12-04-ai-004",
+      "category": "ai",
+      "headline": "Anthropic joins the Nasdaq-100 three weeks after its debut",
+      "subtitle": "The index will add the AI lab on 21 December under fast-entry rules for newly listed companies. Its shares closed 8% up, above the $111.50 debut price.",
+      "body": "Anthropic will join the Nasdaq-100 on 21 December, using fast-entry rules that let newly listed companies enter the index without waiting for the usual review cycle.\n\nThe move caps an extraordinary first month as a public company. Anthropic's shares rose 8% on Thursday to close above their $111.50 debut price, and its listing last month was the largest IPO on record — bigger than SpaceX's June float, which had held the title until then.\n\nIndex inclusion matters mechanically as well as symbolically. Passive funds tracking the Nasdaq-100 must buy the stock, and inclusion puts an AI lab alongside Apple, Microsoft and Nvidia in the benchmark most retail investors own by default. For a company that was a research outfit three years ago, being treated as core technology infrastructure is the point.\n\nIt also sharpens the comparison with OpenAI, which remains private. Anthropic now has a share price that moves on the same news as the rest of the sector: its stock rose this week partly on demand for cybersecurity and encryption work after its own models found weaknesses in lattice-based cryptography.",
+      "imageURL": "/images/2026-12-04-ai-004.jpg",
+      "sources": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/03/anthropic-will-join-the-nasdaq-100-on-dec-21.html"
+        },
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/03/anthropic-rises-8percent-closing-above-111point50-debut-price-.html"
+        },
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c3x29ggenz12o"
+        }
+      ],
+      "publishedAt": "2026-12-04T07:40:00Z"
+    }
+  ]
+}
