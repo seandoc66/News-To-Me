@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-04",
+  "published": true,
+  "publishedAt": "2026-12-04T05:04:53Z",
+  "sections": {
+    "present": ["local", "national", "northernIreland", "global", "tech", "ai"],
+    "missing": []
+  },
+  "storiesWithoutPhoto": [
+    { "id": "2026-12-04-ai-002", "section": "ai" }
+  ],
+  "validatorWarnings": [],
+  "validatorErrors": [],
+  "workarounds": [
+    "Galician RSS feeds (elprogreso.es/rss, elcorreogallego.es/rss) are clipped when fetched in the concurrent batch; refetched each one individually with a browser User-Agent.",
+    "Qwen4-35B-A3B model card on Hugging Face 404s (the Artificial Analysis page links to huggingface.co/Qwen/Qwen4-35B-A3B, which returns 404 — likely gated or renamed), so the model's facts were sourced from Artificial Analysis plus the two Hacker News threads instead.",
+    "France24, News Letter and Belfast Telegraph return 403 to curl (bot-block, pages load fine); verified by reading them through the extractor, treated as inconclusive per the link-check rule."
+  ],
+  "needsHumanAttention": false,
+  "humanAttentionReason": null,
+  "notes": "19 articles across all six sections. ai-002 (Qwen4) shipped without a photo: its sources are Artificial Analysis and Hacker News, and no usable og:image came back, so the app renders the category gradient. The Nvidia Senate hearing generated a second card (tech-005) covering the general counsel's contradicting testimony and the Megaspeed scandal, distinct from tech-001's focus on the smuggling admission and the political reaction. No duplicate source URLs across articles."
+}
