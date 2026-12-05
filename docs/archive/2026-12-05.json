@@ -1,0 +1,228 @@
+{
+  "generatedAt": "2026-12-05T06:43:07Z",
+  "config": {
+    "sections": {
+      "local": {
+        "min": 1,
+        "max": 3,
+        "sources": [
+          {
+            "name": "El Correo Gallego",
+            "url": "https://www.elcorreogallego.es/"
+          },
+          {
+            "name": "El Progreso",
+            "url": "https://www.elprogreso.es/"
+          },
+          {
+            "name": "La Voz de Galicia",
+            "url": "https://www.lavozdegalicia.es/"
+          }
+        ]
+      },
+      "national": {
+        "min": 3,
+        "max": 5,
+        "sources": [
+          {
+            "name": "El País",
+            "url": "https://elpais.com/"
+          },
+          {
+            "name": "Europa Press",
+            "url": "https://www.europapress.es/"
+          },
+          {
+            "name": "El Confidencial",
+            "url": "https://www.elconfidencial.com/"
+          },
+          {
+            "name": "20minutos",
+            "url": "https://www.20minutos.es/"
+          }
+        ]
+      },
+      "northernIreland": {
+        "min": 1,
+        "max": 1,
+        "sources": [
+          {
+            "name": "BBC News NI",
+            "url": "https://www.bbc.co.uk/news/northern_ireland"
+          },
+          {
+            "name": "Derry Journal",
+            "url": "https://www.derryjournal.com/"
+          },
+          {
+            "name": "News Letter",
+            "url": "https://www.newsletter.co.uk/"
+          }
+        ]
+      },
+      "global": {
+        "min": 4,
+        "max": 8,
+        "sources": []
+      },
+      "tech": {
+        "min": 5,
+        "max": 5,
+        "sources": []
+      },
+      "ai": {
+        "min": 4,
+        "max": 7,
+        "sources": []
+      }
+    }
+  },
+  "articles": [
+    {
+      "id": "2026-12-05-local-001",
+      "category": "local",
+      "headline": "Lugo y Santiago pasan a 27 concejales en unos plenos gallegos que pierden diez ediles",
+      "subtitle": "El padrón del INE deja a la capital lucense y a Santiago con 27 ediles y devuelve a Ribadeo los 17 que perdió en 2019, mientras nueve concellos de las cuatro provincias pierden representantes.",
+      "body": "El padrón del INE actualizado la semana pasada cambia el mapa de los plenos municipales gallegos para las elecciones del 23 de mayo de 2027. Galicia perderá diez concejales en conjunto y doce concellos verán alterado el tamaño de su corporación: nueve perderán representantes y tres los ganarán.\n\nLugo capital y Santiago son los dos grandes beneficiados. Al superar los 100.000 habitantes, ambos pasan de 25 a 27 ediles y se suman al grupo de ciudades con mayor representación municipal, en el que ya están Vigo, A Coruña y Ourense. Ribadeo también crece: recupera los 17 concejales que tuvo hasta 2019 y que perdió al bajar a trece, con un margen de apenas 22 habitantes sobre el mínimo exigido.\n\nEl saldo negativo se reparte por las cuatro provincias. Ourense es la más afectada, con cuatro municipios que reducen pleno: A Mezquita baja de nueve a siete ediles; A Pobra de Trives y San Cristovo de Cea, de once a nueve; y Ribadavia, de trece a once. En Lugo, Castro de Rei y Carballedo pierden dos representantes cada uno.\n\nEn Pontevedra los cambios llegan a Dozón, que pasa de nueve a siete, y a Vila de Cruces, de trece a once. En A Coruña el único municipio afectado es Vedra, que se queda en once concejales. El descenso llega, paradójicamente, en un momento de crecimiento demográfico: Galicia encadenó en 2026 su cuarto año seguido ganando población.\n\nEse aumento, impulsado sobre todo por la llegada de vecinos del extranjero, no se reparte por igual. Las ciudades y sus áreas metropolitanas concentran la mayor parte del crecimiento, mientras los concellos del interior y del rural siguen perdiendo habitantes. De ahí que la comunidad gane población y, al mismo tiempo, reduzca la representación de sus corporaciones locales.",
+      "sources": [
+        {
+          "name": "El Correo Gallego",
+          "url": "https://www.elcorreogallego.es/galicia/2026/12/05/santiago-lugo-ampliaran-plenos-27-137199489.html"
+        },
+        {
+          "name": "El Progreso",
+          "url": "https://www.elprogreso.es/comarcas/padron-anosumara-provincia-dos-concejales-municipales-2027/202611271056012016917.html"
+        },
+        {
+          "name": "La Voz de Galicia",
+          "url": "https://www.lavozdegalicia.es/noticia/galicia/2026/11/26/santiago-lugo-ribadeo-ganaran-concejales-nueve-concellos-perderan-segun-nuevo-censo/0003_202611G26P12991.htm"
+        }
+      ],
+      "publishedAt": "2026-12-05T05:22:00Z",
+      "imageURL": "/images/2026-12-05-local-001.jpg"
+    },
+    {
+      "id": "2026-12-05-local-002",
+      "category": "local",
+      "headline": "El puente llena los hoteles de Lugo y Viveiro el sábado y el domingo y flojea el lunes",
+      "subtitle": "Las reservas se concentran en las dos primeras jornadas del puente de la Constitución, con el Méndez Núñez al 90 % el sábado y un 25 % de esas habitaciones ocupadas por asistentes a cenas de empresa.",
+      "body": "Los hoteles de Lugo y de Viveiro quedan prácticamente llenos este sábado y este domingo, las dos primeras jornadas del puente de la Constitución, y la ocupación baja de forma ligera el lunes. La misma tendencia se repite en A Ribeira Sacra, A Chaira y A Fonsagrada, donde la foliada arrastra a mucha gente.\n\nEn la capital lucense, el hotel Méndez Núñez llega al 90 % de ocupación el sábado y cae al 70 % el lunes. Su gerente, Jacobo García-Bobadilla, explica que el grueso del visitante llega de Madrid y del resto de Galicia, y que buena parte ya son clientes que repiten. En el Torre de Núñez las triples y familiares están al 100 % el sábado.\n\nA ese lleno se suma un fenómeno que se consolida: entre el 20 y el 25 % de las reservas de habitación del sábado corresponden a asistentes a cenas de empresa de Navidad que prefieren dormir en el hotel antes que conducir. El domingo ese establecimiento baja al 75 % y el lunes se queda entre el 60 y el 65 %.\n\nEl Eurostars Gran Hotel Lugo repite el patrón, y los apartamentos Ciudad de Lugo pasan del 85 % el sábado al 79 % el domingo y el 75 % el lunes. En A Mariña, el Urban de Viveiro confía en colgar el cartel de completo, mientras el Ego, en Area, mantenía aún plazas con ocupación alta.\n\nEl calendario ayuda a repartir las reservas de forma desigual. El 6 de diciembre cae en domingo y el 8 en martes, de modo que varias comunidades trasladaron el festivo al lunes y alargan el puente a cuatro días. Galicia no está entre ellas, igual que Baleares, Canarias, Cataluña, la Comunitat Valenciana, Navarra y el País Vasco.",
+      "sources": [
+        {
+          "name": "El Progreso",
+          "url": "https://www.elprogreso.es/lugo/mayoria-reservas-hoteleras-puente-lugo-concentran-sabado-domingo/202612042202182018837.html"
+        },
+        {
+          "name": "La Voz de Galicia",
+          "url": "https://www.lavozdegalicia.es/noticia/vigo/vigo/2026/12/05/puente-constitucion-solo-ocupara-70-plazas-hoteles-fin-semana/0003_202612S5C6991.htm"
+        },
+        {
+          "name": "RTVE",
+          "url": "https://www.rtve.es/noticias/20261204/playa-destino-favorito-puente-constitucion-mas-barato-2025-iva-airbnb/17341309.shtml"
+        }
+      ],
+      "publishedAt": "2026-12-05T05:26:00Z",
+      "imageURL": "/images/2026-12-05-local-002.jpg"
+    },
+    {
+      "id": "2026-12-05-national-001",
+      "category": "national",
+      "headline": "Belarra deja la dirección de Podemos y convoca una asamblea para marzo",
+      "subtitle": "La secretaria general no optará a la reelección ni será candidata a la Comunidad de Madrid después de que el partido se quedara en el 0,32 % de los votos el 29N.",
+      "body": "Ione Belarra dejará la secretaría general de Podemos y ha convocado una asamblea ciudadana estatal para el próximo mes de marzo. Lo anunció este viernes en un vídeo difundido por el partido, cuatro días después de que la formación se quedara en el 0,32 % de los votos en las elecciones generales, con 91.891 papeletas en toda España.\n\nBelarra no optará a la reelección y seguirá en el partido como militante \"a pie de calle\". También renunciará a ser candidata a la Comunidad de Madrid en los comicios de 2027, pese a haber ganado las primarias para ese puesto. \"Ser la secretaria general de Podemos ha sido un placer, ha sido uno de los mayores honores de mi vida\", dijo antes de cerrar con un \"sí se puede\".\n\nEl resultado del domingo desencadenó una crisis abierta. Irene Montero, candidata en esos comicios, anunció que dejaba la política institucional, y el portavoz Pablo Fernández reconoció que parte de la ejecutiva había barajado dimitir tras el 29N. El partido no logró escaño por su propia candidatura, pero mantiene dos actas en el Congreso alcanzadas en las listas de ERC y Compromís, dos eurodiputados y presencia en varios parlamentos autonómicos.\n\nEl exlíder Pablo Iglesias sostuvo esta semana que Podemos ha dejado de ser una fuerza electoral y que debe volcar su representación al servicio de los movimientos sociales. En Extremadura, todo el Consejo Ciudadano presentó su dimisión en bloque y anunció la creación de un partido de ámbito autonómico.",
+      "photoCandidate": {
+        "url": "https://images.ecestaticos.com/NkGmR6Ah82ek5GmzlgADG5fHoZk=/0x0:2272x1516/600x315/filters:fill(white):format(jpg):quality(99):watermark(f.elconfidencial.com/file/65c/43d/0ca/65c43d0ca5dbd5ff8f19b44167343db9.png,0,275,1)/f.elconfidencial.com/original/82e/294/792/82e2947927d9e888c150b97a90233bd9.jpg",
+        "description": "og:image from El Confidencial",
+        "license": "fair-use"
+      },
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/espana/elecciones-generales/2026-12-04/belarra-anuncia-la-convocatoria-de-una-asamblea-extraordinaria-de-podemos-en-marzo-y-dejara-la-direccion.html"
+        },
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/espana/2026-12-04/belarra-deja-el-liderazgo-de-podemos-y-convoca-una-asamblea-para-renovar-al-partido-en-marzo_4478980"
+        },
+        {
+          "name": "20minutos",
+          "url": "https://www.20minutos.es/nacional/dimite-ione-belarra-como-lider-podemos-anuncia-una-asamblea-partido-para-marzo_7069837_0.html"
+        }
+      ],
+      "publishedAt": "2026-12-05T05:52:00Z"
+    },
+    {
+      "id": "2026-12-05-national-002",
+      "category": "national",
+      "headline": "La OCDE recorta el crecimiento de España al 1,9 % en 2027 y eleva la inflación al 3,8 % este año",
+      "subtitle": "El organismo confirma el 2,6 % para 2026 pero anticipa una desaceleración por el fin de los fondos europeos y los tipos altos, con el paro bajando al 9,1 % en 2028.",
+      "body": "La economía española crecerá un 2,6 % este año, un 1,9 % en 2027 y un 1,8 % en 2028, según las previsiones publicadas este viernes por la OCDE. El organismo confirma su cálculo para el ejercicio en curso y sube una décima el del año que viene, aunque el ritmo seguirá muy por encima del previsto para la eurozona: el 1 % este año, el 1,1 % en 2027 y el 1,3 % en 2028.\n\nEl consumo privado seguirá siendo el motor, empujado por la creación de empleo, la inmigración y la caída de la tasa de ahorro de los hogares, lo que amortigua el impacto de la inflación sobre el poder adquisitivo. La inversión, en cambio, se moderará a medida que se agote el impulso de los fondos del Plan de Recuperación y los tipos a largo plazo frenen la actividad.\n\n## Precios y empleo\n\nLa OCDE ha revisado al alza los precios: la inflación cerrará 2026 en el 3,8 %, una décima más de lo calculado en septiembre, subirá al 3,6 % en 2027 —dos décimas más— y bajará al 2,6 % en 2028. El desempleo seguirá su senda descendente, del 10,2 % previsto para este año al 9,7 % en 2027 y el 9,1 % un año después.\n\nLa deuda pública bajará del 98,2 % del PIB en 2026 al 95,2 % en 2028. El organismo avisa de que un conflicto prolongado en Oriente Próximo encarecería la energía y debilitaría el crecimiento, y pide que las ayudas por el coste energético sean temporales y se dirijan a los colectivos vulnerables.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/economia/macroeconomia-00338/noticia-ocde-preve-moderacion-crecimiento-espana-26-ano-19-2027-18-2028-20261204111145.html"
+        },
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/economia/2026-12-04/ocde-prevision-fiscal-optimista-espana-deficit_4478630"
+        },
+        {
+          "name": "Diario del Alto Aragón",
+          "url": "https://www.diariodelaltoaragon.es/noticias/actualidad/2026/12/04/ocde-preve-que-crecimiento-espana-se-frene-1-9-2027-1-8-2028-2074750.html"
+        }
+      ],
+      "publishedAt": "2026-12-05T05:56:00Z",
+      "imageURL": "/images/2026-12-05-national-002.jpg"
+    },
+    {
+      "id": "2026-12-05-national-003",
+      "category": "national",
+      "headline": "Amancio Ortega supera a Arnault y es ya la mayor fortuna de Europa",
+      "subtitle": "El fundador de Inditex acumula unos 125.000 millones de euros, según Bloomberg, impulsado por unos resultados récord mientras el lujo de LVMH se hunde en Bolsa.",
+      "body": "Amancio Ortega ha superado a Bernard Arnault y se ha convertido en la persona con mayor patrimonio de Europa. El fundador de Inditex acumula unos 125.000 millones de euros y ocupa el puesto 12 del Índice de Multimillonarios de Bloomberg, justo por delante del dueño de LVMH, que había liderado el ranking europeo durante los últimos ocho años.\n\nEl sorpasso se produjo el pasado 23 de octubre y se ha mantenido durante casi un mes. Detrás está el distinto momento de los dos negocios: la moda asequible de Zara resiste mejor que el lujo en un contexto de subida de precios que empuja al consumidor hacia productos más baratos.\n\nInditex presentó hace dos días resultados récord para los nueve primeros meses de su ejercicio 2026-2027, con un beneficio neto de 4.982 millones de euros, un 7,8 % más, y unos ingresos de 30.525 millones, un 8,4 % superiores. El grupo opera en 215 mercados online y 99 físicos, con 5.463 tiendas entre Zara, Pull&Bear, Massimo Dutti, Bershka, Stradivarius y Oysho.\n\nLa capitalización de la textil roza los 187.000 millones de euros, tras revalorizarse más de un 9 % en el último año. LVMH cae más de un 37 % en Bolsa en doce meses, aunque sigue por delante en valoración, con unos 196.000 millones. Ortega ingresó 3.234 millones en dividendos de Inditex durante 2026.",
+      "photoCandidate": {
+        "url": "https://img.europapress.es/fotoweb/fotonoticia_20261204172220_1200.jpg",
+        "description": "og:image from Europa Press",
+        "license": "fair-use"
+      },
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/economia/noticia-amancio-ortega-convierte-mayor-fortuna-europa-20261204172220.html"
+        },
+        {
+          "name": "Demócrata",
+          "url": "https://www.democrata.es/en/current-events/amancio-ortega-surpasses-bernard-arnault-and-becomes-the-richest-man-in-europe-this-is-his-fortune"
+        },
+        {
+          "name": "Cronista",
+          "url": "https://www.cronista.com/espana/actualidad-es/amancio-ortega-cobra-1617-millones-de-inditex-y-acumula-3234-millones-en-dividendos-que-lugar-ocupa-entre-los-mas-ricos-del-mundo"
+        }
+      ],
+      "publishedAt": "2026-12-05T06:00:00Z"
+    },
+    {
+      "id": "2026-12-05-northernIreland-001",
+      "category": "northernIreland",
+      "headline": "Postal bomb sent to a Derry home was meant for a serving police officer",
+      "subtitle": "A viable device posted to a house in Cashelmore Park was meant for an off-duty officer, the PSNI believes, with dissident republicans the main line of inquiry after 14 homes were evacuated.",
+      "body": "A viable device posted to a house in the Cashelmore Park area of Derry was intended for a serving police officer, the PSNI has said. The package was found on Thursday evening, forcing at least 14 homes to be evacuated on a cold night in the residential estate off the Creggan Road.\n\nCordons were lifted on Friday and families were allowed back. The investigation is being led by detectives from the PSNI's terrorism investigation unit. Assistant Chief Constable Davy Beck called it a \"cowardly attack\" that \"must be condemned by all right thinking people\", and said a strong line of enquiry is that dissident republicans were responsible.\n\nPolice Federation chairman Liam Kelly urged officers to \"ramp up their personal security\" after what he called a \"mind-numbingly depressing\" attack, \"straight out of the playbook of dissident republicans wedded to a grim past\". He said those responsible deserve to be \"condemned, shunned and marginalised\".\n\nUUP leader Jon Burrows, a former police commander for the city, said the bomb \"could have killed anyone who handled it, including a family member, a neighbour or a postal worker\". He noted it came weeks after a viable postal device was delivered to a hotel in Ebrington.\n\nJustice Minister Naomi Long called the incident \"abhorrent\", saying it was \"extremely fortunate that no-one was killed or injured\". SDLP Foyle MP Colum Eastwood said the attack \"does not have the support of the people of this city\". Royal Mail said it was assisting the PSNI, and police appealed for anyone with information to come forward quoting reference 1251 of 03/12/26.",
+      "sources": [
+        {
+          "name": "BBC News NI",
+          "url": "https://www.bbc.co.uk/news/articles/cxlylgmp3n06o"
+        },
+        {
+          "name": "Derry Journal",
+          "url": "https://www.derryjournal.com/news/crime-courts/derry-security-alert-ends-after-viable-postal-device-discovered-9438486"
+        },
+        {
+          "name": "News Letter",
+          "url": "https://www.newsletter.co.uk/news/politics/revulsion-voiced-as-police-officer-in-londonderry-targeted-in-postal-bomb-attack-9449260"
+        }
+      ],
+      "publishedAt": "2026-12-05T05:40:00Z",
+      "imageURL": "/images/2026-12-05-northernIreland-001.jpg"
+    }
+  ]
+}
