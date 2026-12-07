@@ -1,0 +1,353 @@
+{
+  "generatedAt": "2026-12-07T06:32:58Z",
+  "config": {
+    "sections": {
+      "local": {
+        "min": 1,
+        "max": 3,
+        "sources": [
+          {
+            "name": "El Progreso",
+            "url": "https://www.elprogreso.es"
+          },
+          {
+            "name": "Asociación Forestal de Galicia",
+            "url": "https://asociacionforestal.gal"
+          },
+          {
+            "name": "Concello de Lugo",
+            "url": "https://concellodelugo.gal"
+          },
+          {
+            "name": "LugoXa",
+            "url": "https://lugoxa.com"
+          }
+        ]
+      },
+      "national": {
+        "min": 3,
+        "max": 5,
+        "sources": [
+          {
+            "name": "El Mundo",
+            "url": "https://www.elmundo.es"
+          },
+          {
+            "name": "Europa Press",
+            "url": "https://www.europapress.es"
+          },
+          {
+            "name": "Vozpópuli",
+            "url": "https://www.vozpopuli.com"
+          },
+          {
+            "name": "Demócrata",
+            "url": "https://www.democrata.es"
+          }
+        ]
+      },
+      "northernIreland": {
+        "min": 1,
+        "max": 1,
+        "sources": [
+          {
+            "name": "BBC News NI",
+            "url": "https://www.bbc.co.uk/news/northern_ireland"
+          },
+          {
+            "name": "The Irish News",
+            "url": "https://www.irishnews.com"
+          },
+          {
+            "name": "UTV",
+            "url": "https://www.itv.com/news/utv"
+          },
+          {
+            "name": "Belfast Telegraph",
+            "url": "https://www.belfasttelegraph.co.uk"
+          }
+        ]
+      },
+      "global": {
+        "min": 4,
+        "max": 8,
+        "sources": [
+          {
+            "name": "BBC",
+            "url": "https://www.bbc.co.uk/news/world"
+          },
+          {
+            "name": "NPR",
+            "url": "https://www.npr.org"
+          },
+          {
+            "name": "Al Jazeera",
+            "url": "https://www.aljazeera.com"
+          },
+          {
+            "name": "DW",
+            "url": "https://www.dw.com"
+          },
+          {
+            "name": "France 24",
+            "url": "https://www.france24.com"
+          }
+        ]
+      },
+      "tech": {
+        "min": 5,
+        "max": 5,
+        "sources": []
+      },
+      "ai": {
+        "min": 4,
+        "max": 7,
+        "sources": []
+      }
+    }
+  },
+  "articles": [
+    {
+      "id": "2026-12-07-local-001",
+      "category": "local",
+      "headline": "El monte lucense factura 121,4 millones y crece un 10,7 % lastrado por las talas de saneamiento",
+      "subtitle": "La Asociación Forestal de Galicia atribuye parte del alza a la retirada de madera dañada por los incendios de Lemos y por las enfermedades del pino insigne.",
+      "body": "El sector forestal privado de la provincia de Lugo cerró 2025 con una facturación de 121,38 millones de euros, un 10,7 % más que el ejercicio anterior, cuando los ingresos se quedaron en 109,6 millones. El volumen de madera extraída subió un 8,3 %, hasta superar los 3,8 millones de metros cúbicos, según los datos de la Asociación Forestal de Galicia (AFG).\n\nLugo se consolida como el segundo territorio gallego por volumen de cortas, por detrás de A Coruña, y concentra cerca del 35 % del total de la comunidad. Las coníferas aportaron 67,96 millones con 2,07 millones de metros cúbicos, mientras el eucalipto sumó 50,86 millones y 1,62 millones de metros cúbicos. Las frondosas caducifolias apenas representaron 2,56 millones.\n\n## Parte del alza no es crecimiento\n\nLa propia AFG advierte de que una parte del incremento responde a circunstancias que obligaron a intensificar los trabajos de corta: la expansión de las enfermedades de las bandas marrón y roja en las masas de pino insigne y los incendios del verano pasado, especialmente en la zona de Lemos, que forzaron actuaciones de saneamiento y la retirada de madera afectada.\n\nPor distritos forestales, Lugo-Sarria lideró los ingresos por coníferas con 17,05 millones, seguido de Lemos (15,86) y Terra Chá (14,36). En eucalipto mandó A Mariña, con 23,52 millones. A la actividad maderera se suman otros aprovechamientos como castañas, hongos, silvopastoreo y derechos de carbono.",
+      "imageURL": "/images/2026-12-07-local-001.jpg",
+      "sources": [
+        {
+          "name": "El Progreso",
+          "url": "https://www.elprogreso.es/comarcas/sector-forestal-lucense-factura-1214-millones-euros-crece-casi-11-ciento/202612070500002019109.html"
+        },
+        {
+          "name": "Asociación Forestal de Galicia",
+          "url": "https://asociacionforestal.gal/es/os-propietarios-forestais-de-galicia-facturaron-285-millons-de-euros-pola-venda-de-madeira-en-2024"
+        },
+        {
+          "name": "El Progreso",
+          "url": "https://elprogreso.es/articulo/lugo/cortas-madera-crecieron-2024-3-lugo-pino-encabezando-demanda/202503162254021858229.html"
+        }
+      ],
+      "publishedAt": "2026-12-07T05:20:00Z"
+    },
+    {
+      "id": "2026-12-07-local-002",
+      "category": "local",
+      "headline": "La Fábrica de la Luz reabre como centro enogastronómico tras décadas de planes fallidos",
+      "subtitle": "Las primeras catas y talleres se agotaron en horas. El Concello invirtió 554.000 euros en rehabilitar una planta de 1894 que alumbró por primera vez las calles de Lugo.",
+      "body": "La antigua Fábrica de la Luz de Lugo acogió este domingo sus primeras actividades como centro enogastronómico, después de la rehabilitación financiada con fondos europeos. El chef José Luis Pardo dirigió un taller de cocina por la mañana y una cata de vinos por la tarde; las plazas se agotaron en pocas horas.\n\nEl edificio, construido para generar la electricidad que alumbró por primera vez las calles de la ciudad el 1 de diciembre de 1894, llevaba décadas cerrado y castigado por actos vandálicos. La obra de rehabilitación se contrató por 554.000 euros y el Concello acordó después acondicionar también el exterior. En el interior se conservan las antiguas turbinas y los ingenios originales, que dan al espacio su estética industrial.\n\nEl recorrido hasta aquí estuvo lleno de intentos fallidos. A finales de los noventa se completó una primera reforma pensada para un museo de la energía que nunca llegó a abrir. Después, una concesión a la empresa Inca para retomar la producción eléctrica acabó en litigios: el Ayuntamiento tuvo que indemnizarla con 2,4 millones de euros en 2021 tras dejar caducar el permiso de explotación.\n\nEl programa navideño continuará hasta final de mes, con nuevas citas gastronómicas. El gobierno local presenta el centro como un escaparate para la cocina y los vinos de la provincia, situado junto al Miño en una zona muy transitada.",
+      "imageURL": "/images/2026-12-07-local-002.jpg",
+      "sources": [
+        {
+          "name": "El Progreso",
+          "url": "https://www.elprogreso.es/lugo/fabrica-luz-vuelve-vida-como-centro-enogastronomico/202612062240232019170.html"
+        },
+        {
+          "name": "Concello de Lugo",
+          "url": "https://concellodelugo.gal/es/noticias/el-concello-de-lugo-inicia-la-rehabilitacion-de-la-antigua-fabrica-de-la-luz-para"
+        },
+        {
+          "name": "Galicia en Línea",
+          "url": "https://galiciaenlinea.org/transformacion-de-la-antigua-fabrica-da-luz-en-lugo-en-un-centro-enogastronomico"
+        },
+        {
+          "name": "LugoXa",
+          "url": "https://lugoxa.com/es/news/la-rehabilitacion-de-la-antigua-fabrica-da-luz-entra-en-su-fase-final-y-estara-terminada-en-primavera/115628"
+        }
+      ],
+      "publishedAt": "2026-12-07T05:25:00Z"
+    },
+    {
+      "id": "2026-12-07-national-001",
+      "category": "national",
+      "headline": "Feijóo entrega a Sánchez 93 exigencias para un traspaso de poderes sin sobresaltos",
+      "subtitle": "El PP reclama por escrito que el Gobierno en funciones no indulte, no adjudique contratos ni toque la SEPI, y exige una radiografía completa de las cuentas públicas.",
+      "body": "El PP ha entregado al Gobierno en funciones un documento de diez páginas con 93 requerimientos para el traspaso de poderes, según desveló EL MUNDO. El texto, titulado «Requerimientos del PP para el traspaso de poderes», conmina a Pedro Sánchez a no adoptar ninguna decisión que pueda condicionar al Ejecutivo salido de las elecciones del 29 de noviembre.\n\nDiez de los puntos son exigencias de «neutralidad institucional»; el resto, peticiones de información. El PP pide que no se concedan indultos —singularmente el del exfiscal general Álvaro García Ortiz—, que no haya operaciones societarias a través de la SEPI, ni gastos extraordinarios, subvenciones o publicidad institucional, ni nombramientos que excedan el despacho ordinario en Defensa, Policía, Guardia Civil, CNI y embajadas.\n\n## La mitad del documento, sobre las cuentas\n\nCinco de las diez páginas y 34 de las 93 medidas se centran en la situación económica. Feijóo reclama previsiones de déficit desglosadas, el gasto devengado sin contabilizar, la ejecución presupuestaria real, el detalle de la deuda, los avales del Estado y la situación de todas las empresas públicas. También pide que le desclasifique sus últimas comunicaciones económicas con la Comisión Europea.\n\nEl documento lo envió la directora de Gabinete de Feijóo, Marta Varela, a su homólogo en La Moncloa, Diego Rubio. En el Gobierno el tono no ha sentado bien, después de que Sánchez prometiera un traspaso «ejemplar». Los populares exigen además comunicación anticipada de las decisiones relevantes y un mecanismo de coordinación permanente.",
+      "imageURL": "/images/2026-12-07-national-001.jpg",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/espana/2026/12/06/6b159cebe4d4d803488b457c.html"
+        },
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/nacional/noticia-sanchez-feijoo-saludan-congreso-prometen-verse-traspaso-poderes-20261206131111.html"
+        },
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/nacional/noticia-sanchez-dice-sentir-orgullo-etapa-moncloa-promete-traspaso-poderes-ejemplar-20261206123918.html"
+        }
+      ],
+      "publishedAt": "2026-12-07T05:35:00Z"
+    },
+    {
+      "id": "2026-12-07-national-002",
+      "category": "national",
+      "headline": "El PSOE convierte a Armengol en su «lideresa de facto» para evitar una guerra interna",
+      "subtitle": "Los barones territoriales pactan una gestora con peso político que decidirá la fecha del congreso y quién responde a Feijóo en el Congreso.",
+      "body": "El PSOE afronta la salida de Pedro Sánchez con una dirección coral en lugar de un liderazgo único. Los barones territoriales han pactado que Francina Armengol no sea una figura de tránsito, sino una «lideresa de facto» al frente de una gestora con peso político, según las conversaciones que recoge EL MUNDO. «Tenemos una dirección política», resumen varios dirigentes.\n\nSánchez se ha convertido en un presidente y exlíder silente, decidido a no condicionar el traspaso de poderes ni la recomposición del partido. Son los presidentes autonómicos quienes han tomado las riendas, con Rebeca Torró trabajando para reservarse un papel. Frente a 2016, la gestora no se ha impuesto desde Ferraz: incluye representantes de todas las federaciones.\n\n## Dos decisiones pendientes\n\nEl nuevo órgano se reúne este miércoles para decidir quién será el portavoz parlamentario que se enfrente a Feijóo en el Congreso. La otra decisión, la fecha del congreso que elija al sucesor, es el asunto más delicado: la intención es anunciarla antes de fin de año, aunque el comité federal que debe ratificarla no se celebra hasta 2027.\n\nLos barones han acordado no pronunciarse en público sobre el calendario. Una parte importante del partido quiere esperar a las municipales y autonómicas de mayo. «No hay solución buena. Tiene que decidir la gestora», resume un dirigente. El objetivo declarado es evitar «navajazos» y mantener la unidad.",
+      "imageURL": "/images/2026-12-07-national-002.jpg",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/espana/2026/12/07/6b159d40e4d4d846268b4592.html"
+        },
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/espana/2026/12/06/6b14432ffdddff247c8b457d.html"
+        },
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/nacional/noticia-armengol-llama-unidad-defender-valores-democraticos-cerrar-brechas-odio-injusticia-20261206123513.html"
+        }
+      ],
+      "publishedAt": "2026-12-07T05:40:00Z"
+    },
+    {
+      "id": "2026-12-07-national-003",
+      "category": "national",
+      "headline": "Anticorrupción recurre y pide a la Audiencia que obligue a investigar a Zapatero por las joyas",
+      "subtitle": "El juez Calama había rechazado imputar al expresidente por malversación. La Sala de lo Penal deberá decidir si corrige su criterio antes de la declaración del 26 de febrero.",
+      "body": "La Fiscalía Anticorrupción ha pedido a la Sala de lo Penal de la Audiencia Nacional que revoque la negativa del juez José Luis Calama a investigar al expresidente José Luis Rodríguez Zapatero por malversación de caudales públicos en el caso de las joyas. Anticorrupción se ha adherido al recurso que presentó el PP como acusación popular contra la decisión del instructor del caso Plus Ultra.\n\nCalama rechazó la imputación con el argumento de que la Fiscalía había construido una «interpretación elaborada ex post», ya que cuando Zapatero decidió quedarse con las piezas no existía una norma que obligara a incorporarlas al patrimonio del Estado. Zapatero sostiene que los rubíes, zafiros, brillantes y esmeraldas hallados en la caja fuerte de su despacho de la calle Ferraz fueron un regalo del rey saudí Abdalá bin Abdelaziz en 2007.\n\n## El argumento de la Fiscalía\n\nEl ministerio público replica que la Ley 7/2007, del Estatuto Básico del Empleado Público, ya impedía apropiarse de un bien recibido durante una visita oficial. Añade que el instructor debe limitarse a fijar los hechos, porque la calificación jurídica corresponde a las acusaciones y no al juez de instrucción.\n\nLa Sala de lo Penal ha señalado en un auto que resulta «particularmente relevante» que el Gobierno de Zapatero aprobara en 2005 un código de buen gobierno que obligaba a incorporar al patrimonio público los obsequios institucionales de especial significación. Calama ha citado al expresidente para declarar el 26 de febrero.",
+      "imageURL": "/images/2026-12-07-national-003.jpg",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/espana/2026/12/06/6b1586ede9cf4a66198b4570.html"
+        },
+        {
+          "name": "Vozpópuli",
+          "url": "https://www.vozpopuli.com/tribunales/la-audiencia-nacional-rechaza-investigar-a-zapatero-por-malversacion-por-quedarse-con-las-joyas.html"
+        },
+        {
+          "name": "Demócrata",
+          "url": "https://www.democrata.es/tribunales/anticorrupcion-pide-imputar-zapatero-por-malversacion-juez-exige-acta-sus-regalos-institucionales"
+        }
+      ],
+      "publishedAt": "2026-12-07T05:45:00Z"
+    },
+    {
+      "id": "2026-12-07-northernIreland-001",
+      "category": "northernIreland",
+      "headline": "A woman is injured in Lisburn after a pipe bomb is posted through her letterbox",
+      "subtitle": "The device detonated in the hallway shortly before 2am. Neighbours were evacuated and police are treating it as the latest in a run of letter-bomb attacks.",
+      "body": "A woman was injured when a pipe bomb posted through the letterbox of her home in Lisburn exploded in the hallway in the early hours of Sunday morning. The Police Service of Northern Ireland said the device went off shortly after 01:45 GMT at a property in Lady Wallace Brae, causing minor injuries to the resident. She was in the house with several other people at the time.\n\nAmmunition technical officers attended and removed the device for forensic examination. Neighbours were evacuated, with Lagan Valley Island opened as a rest centre from about 03:00, and were allowed back home later in the morning. The cordon was lifted shortly before midday, although police remained at the scene.\n\nThe attack was condemned across the parties. Sinn Féin councillor Declan Lynch said no family should have to experience something like it in their own home, and that those responsible had nothing to offer the community. Alliance councillor Claire Kemp said the outcome could have been much worse.\n\nDetectives appealed for witnesses and for CCTV or doorbell footage, quoting reference 147 of 06/12/26. The device is the latest in a series of letter-bomb incidents: the Belfast Telegraph reported that an Army base in England was evacuated after a device with suspected dissident republican links was found, and a postal bomb was sent to a home in Derry last week.",
+      "imageURL": "/images/2026-12-07-northernIreland-001.jpg",
+      "sources": [
+        {
+          "name": "BBC News NI",
+          "url": "https://www.bbc.co.uk/news/articles/cmglr5r95002o"
+        },
+        {
+          "name": "The Irish News",
+          "url": "https://www.irishnews.com/news/northern-ireland/woman-injured-after-pipe-bomb-posted-through-letterbox-of-lisburn-property-UFQC3Y7EP5F4ZIZA3GDNAHBXXA"
+        },
+        {
+          "name": "UTV",
+          "url": "https://www.itv.com/news/utv/2026-12-06/woman-injured-in-lisburn-pipe-bomb-attack"
+        },
+        {
+          "name": "Belfast Telegraph",
+          "url": "https://www.belfasttelegraph.co.uk/news/english-army-base-evacuated-after-letter-bomb-explosive-device-found-with-suspected-links-to-dissident-republicans/a/165637891.html"
+        }
+      ],
+      "publishedAt": "2026-12-07T05:55:00Z"
+    },
+    {
+      "id": "2026-12-07-global-001",
+      "category": "global",
+      "headline": "Eisenkot tells Israel's president he can form a government, ending Netanyahu's run",
+      "subtitle": "The former military chief will head a minority coalition backed from outside by Arab-led parties, with a confidence vote due in the Knesset within seven days.",
+      "body": "Gadi Eisenkot has told Israel's president he is ready to form a government, putting the former military chief a step closer to replacing Benjamin Netanyahu as prime minister. He said he had \"no choice\" but to form an emergency government before continuing talks to broaden his coalition.\n\nThe declaration came hours before a deadline to gather support was due to expire, after days of negotiations with the ultra-Orthodox United Torah Judaism party failed to produce a deal. A confidence vote must now be held in the Knesset within seven days, where Eisenkot needs a simple majority.\n\n## A minority government, for now\n\nEisenkot's Yashar party won 21 of the 120 seats in October's election, and his bloc of four opposition parties took 48. Likud and its far-right and ultra-Orthodox allies won 53, but President Isaac Herzog gave Eisenkot the first chance to govern after the two Arab-led parties, which won an unprecedented 19 seats, backed him from outside the coalition.\n\nNetanyahu said Eisenkot was deliberately choosing a minority government controlled by \"enemies of the state\". Eisenkot, 66, lost his son and two nephews in the Gaza war and resigned from Netanyahu's war cabinet in 2024, accusing him of letting political considerations shape the conflict. He has said his hand will remain extended to every faction, including Likud.",
+      "imageURL": "/images/2026-12-07-global-001.jpg",
+      "sources": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno"
+        },
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/12/06/nx-s1-6064107/israel-new-prime-minister-eisenkot"
+        },
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/12/06/nx-s1-6065501/israels-gadi-eisenkot-announces-formation-of-government"
+        },
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/en/middle-east/20261206-israel-eisenkot-races-to-form-government-sunday-deadline-looms-netanyahu"
+        }
+      ],
+      "publishedAt": "2026-12-07T06:00:00Z"
+    },
+    {
+      "id": "2026-12-07-global-002",
+      "category": "global",
+      "headline": "Pakistan blames India's spy agency for the Reko Diq mine attack that killed eight",
+      "subtitle": "The interior minister says a 2,000kg car bomb opened the assault in Balochistan. India calls the accusation baseless; a separatist group has claimed responsibility.",
+      "body": "Pakistan's interior minister has accused India's intelligence agency of orchestrating the attack on the Reko Diq copper and gold mine in Balochistan, in which eight people were killed. Mohsin Naqvi told a news conference on Sunday that the assault began on Saturday when a vehicle carrying 2,000kg of explosives blew up near the mining camp, before fighters drove into the compound in a second vehicle.\n\nSeven civilians and a soldier died, Pakistan said. The civilians were four Pakistanis and three foreigners — an Australian and two South Africans. Naqvi said 23 workers were taken hostage, 19 were rescued and four, including the three foreigners, were killed on the first night. The military said it killed all seven attackers.\n\n## Claims and denials\n\nThe Balochistan Liberation Front claimed responsibility. Naqvi alleged that a representative of India's Research and Analysis Wing met the Pakistani commander Hafiz Gul Bahadur and a Balochistan Liberation Army commander, Bashir Zeb, in Kandahar in August. India's foreign ministry called the allegations \"baseless\". Afghanistan also rejected claims that the attackers were trained on its soil.\n\nReko Diq, one of the world's largest undeveloped copper and gold deposits, is operated by Canada's Barrick Mining, which has suspended operations without giving a timeline for resuming. Around 1,300 Pakistani and 350 foreign workers were at the camp when it was attacked.",
+      "imageURL": "/images/2026-12-07-global-002.jpg",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/7/pakistan-says-huge-car-bomb-used-in-mine-attack-blames-india"
+        },
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/12/06/g-s1-157719/pakistan-accuses-indian-spy-agency-of-orchestrating-deadly-mine-attack"
+        },
+        {
+          "name": "DW",
+          "url": "https://www.dw.com/en/pakistan-3-foreign-nationals-among-8-killed-in-mine-attack/a-80147501"
+        }
+      ],
+      "publishedAt": "2026-12-07T06:02:00Z"
+    },
+    {
+      "id": "2026-12-07-global-003",
+      "category": "global",
+      "headline": "US says an F-16 downed near the Strait of Hormuz was hit by another American jet",
+      "subtitle": "Centcom called it \"incorrect targeting\" and said the pilot ejected safely. The Pentagon is dropping the phrase \"friendly fire\" altogether.",
+      "body": "A US F-16 that went down near the Strait of Hormuz on Friday appears to have been hit by another American aircraft, US Central Command has said. The pilot ejected safely and was rescued from the water by a drone boat, and \"remains in good condition\", Centcom added.\n\nThe command said the jet was lost \"due to incorrect targeting by another US aircraft\" in a \"highly dynamic operating environment\", after multiple Iranian drone and missile launches toward commercial shipping and American forces in the area. A full investigation is under way.\n\n## Nothing friendly about it\n\nPentagon spokesman Sean Parnell said the military would stop using the term \"friendly fire\" and say \"incorrect targeting\" instead, a change he said followed consultation with President Donald Trump. \"There is nothing 'friendly' about so-called friendly fire,\" he wrote on X. Iran's military had already said one of its own F-16s brought the jet down.\n\nCentcom also said it had disabled a commercial tanker in the Gulf of Oman that repeatedly ignored directions while trying to breach the naval blockade of Iran, publishing video of an explosion on the Angola-flagged ship. More than 80 US aircraft, mostly drones, have been lost or damaged in nine months of conflict, according to the Congressional Research Service.",
+      "imageURL": "/images/2026-12-07-global-003.jpg",
+      "sources": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/6/us-says-f-16-likely-downed-by-incorrect-targeting-near-iran"
+        },
+        {
+          "name": "DW",
+          "url": "https://www.dw.com/en/us-f-16-fighter-jet-goes-down-near-strait-of-hormuz/a-80147208"
+        }
+      ],
+      "publishedAt": "2026-12-07T06:04:00Z"
+    },
+    {
+      "id": "2026-12-07-global-004",
+      "category": "global",
+      "headline": "Hezbollah supporters block Beirut's airport road for a sixth day as clashes widen",
+      "subtitle": "More than 80 soldiers and security personnel have been injured since authorities sent 13 people accused of smuggling explosives to the Judicial Council.",
+      "body": "Hezbollah supporters blocked the main road to Beirut's only international airport for a sixth consecutive day on Sunday, using trucks, mounds of rubble and burning tyres, despite a call from President Joseph Aoun for the protests to remain peaceful.\n\nThe unrest follows the government's decision to refer 13 people accused of smuggling explosives for Hezbollah to the Judicial Council, the court that handles national security cases. More than 80 soldiers and security personnel have been injured in six days of clashes, according to the government. Hezbollah MP Hussein Hajj Hassan said there would be \"no withdrawal from the protest movement on the airport road\".\n\n## A state losing patience\n\nAoun said the right to demonstrate could not come at the expense of the country's security, and urged those involved to stop escalating. Prime Minister Nawaf Salam accused protesters of throwing explosives, blocking roads and firing weapons, while Interior Minister Ahmad Hajjar said hand grenades had been thrown at security forces and banned the sale of fireworks nationwide.\n\nHezbollah chief Naim Qassem vowed on Saturday that the protests would continue \"indefinitely\". The government has approved a plan to disarm the group, which says the authorities are bowing to US and Israeli pressure. The army deployed along Beirut's main roads as demonstrators blocked further thoroughfares on Sunday evening.",
+      "imageURL": "/images/2026-12-07-global-004.jpg",
+      "sources": [
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/en/middle-east/20261206-hezbollah-supporters-block-beirut-airport-route-amid-government-clashes"
+        },
+        {
+          "name": "DW",
+          "url": "https://www.dw.com/en/protests-clashes-in-lebanon-as-hezbollah-calls-day-of-rage/a-80144708"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/hezbollah-retreats-from-airport-road-on-6th-night-of-beirut-protests"
+        }
+      ],
+      "publishedAt": "2026-12-07T06:06:00Z"
+    }
+  ]
+}

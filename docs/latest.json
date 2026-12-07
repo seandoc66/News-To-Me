@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T06:43:07Z",
+  "generatedAt": "2026-12-07T06:32:58Z",
   "config": {
     "sections": {
       "local": {
@@ -7,16 +7,20 @@
         "max": 3,
         "sources": [
           {
-            "name": "El Correo Gallego",
-            "url": "https://www.elcorreogallego.es/"
-          },
-          {
             "name": "El Progreso",
-            "url": "https://www.elprogreso.es/"
+            "url": "https://www.elprogreso.es"
           },
           {
-            "name": "La Voz de Galicia",
-            "url": "https://www.lavozdegalicia.es/"
+            "name": "Asociación Forestal de Galicia",
+            "url": "https://asociacionforestal.gal"
+          },
+          {
+            "name": "Concello de Lugo",
+            "url": "https://concellodelugo.gal"
+          },
+          {
+            "name": "LugoXa",
+            "url": "https://lugoxa.com"
           }
         ]
       },
@@ -25,20 +29,20 @@
         "max": 5,
         "sources": [
           {
-            "name": "El País",
-            "url": "https://elpais.com/"
+            "name": "El Mundo",
+            "url": "https://www.elmundo.es"
           },
           {
             "name": "Europa Press",
-            "url": "https://www.europapress.es/"
+            "url": "https://www.europapress.es"
           },
           {
-            "name": "El Confidencial",
-            "url": "https://www.elconfidencial.com/"
+            "name": "Vozpópuli",
+            "url": "https://www.vozpopuli.com"
           },
           {
-            "name": "20minutos",
-            "url": "https://www.20minutos.es/"
+            "name": "Demócrata",
+            "url": "https://www.democrata.es"
           }
         ]
       },
@@ -51,19 +55,44 @@
             "url": "https://www.bbc.co.uk/news/northern_ireland"
           },
           {
-            "name": "Derry Journal",
-            "url": "https://www.derryjournal.com/"
+            "name": "The Irish News",
+            "url": "https://www.irishnews.com"
           },
           {
-            "name": "News Letter",
-            "url": "https://www.newsletter.co.uk/"
+            "name": "UTV",
+            "url": "https://www.itv.com/news/utv"
+          },
+          {
+            "name": "Belfast Telegraph",
+            "url": "https://www.belfasttelegraph.co.uk"
           }
         ]
       },
       "global": {
         "min": 4,
         "max": 8,
-        "sources": []
+        "sources": [
+          {
+            "name": "BBC",
+            "url": "https://www.bbc.co.uk/news/world"
+          },
+          {
+            "name": "NPR",
+            "url": "https://www.npr.org"
+          },
+          {
+            "name": "Al Jazeera",
+            "url": "https://www.aljazeera.com"
+          },
+          {
+            "name": "DW",
+            "url": "https://www.dw.com"
+          },
+          {
+            "name": "France 24",
+            "url": "https://www.france24.com"
+          }
+        ]
       },
       "tech": {
         "min": 5,
@@ -79,150 +108,246 @@
   },
   "articles": [
     {
-      "id": "2026-12-05-local-001",
+      "id": "2026-12-07-local-001",
       "category": "local",
-      "headline": "Lugo y Santiago pasan a 27 concejales en unos plenos gallegos que pierden diez ediles",
-      "subtitle": "El padrón del INE deja a la capital lucense y a Santiago con 27 ediles y devuelve a Ribadeo los 17 que perdió en 2019, mientras nueve concellos de las cuatro provincias pierden representantes.",
-      "body": "El padrón del INE actualizado la semana pasada cambia el mapa de los plenos municipales gallegos para las elecciones del 23 de mayo de 2027. Galicia perderá diez concejales en conjunto y doce concellos verán alterado el tamaño de su corporación: nueve perderán representantes y tres los ganarán.\n\nLugo capital y Santiago son los dos grandes beneficiados. Al superar los 100.000 habitantes, ambos pasan de 25 a 27 ediles y se suman al grupo de ciudades con mayor representación municipal, en el que ya están Vigo, A Coruña y Ourense. Ribadeo también crece: recupera los 17 concejales que tuvo hasta 2019 y que perdió al bajar a trece, con un margen de apenas 22 habitantes sobre el mínimo exigido.\n\nEl saldo negativo se reparte por las cuatro provincias. Ourense es la más afectada, con cuatro municipios que reducen pleno: A Mezquita baja de nueve a siete ediles; A Pobra de Trives y San Cristovo de Cea, de once a nueve; y Ribadavia, de trece a once. En Lugo, Castro de Rei y Carballedo pierden dos representantes cada uno.\n\nEn Pontevedra los cambios llegan a Dozón, que pasa de nueve a siete, y a Vila de Cruces, de trece a once. En A Coruña el único municipio afectado es Vedra, que se queda en once concejales. El descenso llega, paradójicamente, en un momento de crecimiento demográfico: Galicia encadenó en 2026 su cuarto año seguido ganando población.\n\nEse aumento, impulsado sobre todo por la llegada de vecinos del extranjero, no se reparte por igual. Las ciudades y sus áreas metropolitanas concentran la mayor parte del crecimiento, mientras los concellos del interior y del rural siguen perdiendo habitantes. De ahí que la comunidad gane población y, al mismo tiempo, reduzca la representación de sus corporaciones locales.",
-      "sources": [
-        {
-          "name": "El Correo Gallego",
-          "url": "https://www.elcorreogallego.es/galicia/2026/12/05/santiago-lugo-ampliaran-plenos-27-137199489.html"
-        },
-        {
-          "name": "El Progreso",
-          "url": "https://www.elprogreso.es/comarcas/padron-anosumara-provincia-dos-concejales-municipales-2027/202611271056012016917.html"
-        },
-        {
-          "name": "La Voz de Galicia",
-          "url": "https://www.lavozdegalicia.es/noticia/galicia/2026/11/26/santiago-lugo-ribadeo-ganaran-concejales-nueve-concellos-perderan-segun-nuevo-censo/0003_202611G26P12991.htm"
-        }
-      ],
-      "publishedAt": "2026-12-05T05:22:00Z",
-      "imageURL": "/images/2026-12-05-local-001.jpg"
-    },
-    {
-      "id": "2026-12-05-local-002",
-      "category": "local",
-      "headline": "El puente llena los hoteles de Lugo y Viveiro el sábado y el domingo y flojea el lunes",
-      "subtitle": "Las reservas se concentran en las dos primeras jornadas del puente de la Constitución, con el Méndez Núñez al 90 % el sábado y un 25 % de esas habitaciones ocupadas por asistentes a cenas de empresa.",
-      "body": "Los hoteles de Lugo y de Viveiro quedan prácticamente llenos este sábado y este domingo, las dos primeras jornadas del puente de la Constitución, y la ocupación baja de forma ligera el lunes. La misma tendencia se repite en A Ribeira Sacra, A Chaira y A Fonsagrada, donde la foliada arrastra a mucha gente.\n\nEn la capital lucense, el hotel Méndez Núñez llega al 90 % de ocupación el sábado y cae al 70 % el lunes. Su gerente, Jacobo García-Bobadilla, explica que el grueso del visitante llega de Madrid y del resto de Galicia, y que buena parte ya son clientes que repiten. En el Torre de Núñez las triples y familiares están al 100 % el sábado.\n\nA ese lleno se suma un fenómeno que se consolida: entre el 20 y el 25 % de las reservas de habitación del sábado corresponden a asistentes a cenas de empresa de Navidad que prefieren dormir en el hotel antes que conducir. El domingo ese establecimiento baja al 75 % y el lunes se queda entre el 60 y el 65 %.\n\nEl Eurostars Gran Hotel Lugo repite el patrón, y los apartamentos Ciudad de Lugo pasan del 85 % el sábado al 79 % el domingo y el 75 % el lunes. En A Mariña, el Urban de Viveiro confía en colgar el cartel de completo, mientras el Ego, en Area, mantenía aún plazas con ocupación alta.\n\nEl calendario ayuda a repartir las reservas de forma desigual. El 6 de diciembre cae en domingo y el 8 en martes, de modo que varias comunidades trasladaron el festivo al lunes y alargan el puente a cuatro días. Galicia no está entre ellas, igual que Baleares, Canarias, Cataluña, la Comunitat Valenciana, Navarra y el País Vasco.",
+      "headline": "El monte lucense factura 121,4 millones y crece un 10,7 % lastrado por las talas de saneamiento",
+      "subtitle": "La Asociación Forestal de Galicia atribuye parte del alza a la retirada de madera dañada por los incendios de Lemos y por las enfermedades del pino insigne.",
+      "body": "El sector forestal privado de la provincia de Lugo cerró 2025 con una facturación de 121,38 millones de euros, un 10,7 % más que el ejercicio anterior, cuando los ingresos se quedaron en 109,6 millones. El volumen de madera extraída subió un 8,3 %, hasta superar los 3,8 millones de metros cúbicos, según los datos de la Asociación Forestal de Galicia (AFG).\n\nLugo se consolida como el segundo territorio gallego por volumen de cortas, por detrás de A Coruña, y concentra cerca del 35 % del total de la comunidad. Las coníferas aportaron 67,96 millones con 2,07 millones de metros cúbicos, mientras el eucalipto sumó 50,86 millones y 1,62 millones de metros cúbicos. Las frondosas caducifolias apenas representaron 2,56 millones.\n\n## Parte del alza no es crecimiento\n\nLa propia AFG advierte de que una parte del incremento responde a circunstancias que obligaron a intensificar los trabajos de corta: la expansión de las enfermedades de las bandas marrón y roja en las masas de pino insigne y los incendios del verano pasado, especialmente en la zona de Lemos, que forzaron actuaciones de saneamiento y la retirada de madera afectada.\n\nPor distritos forestales, Lugo-Sarria lideró los ingresos por coníferas con 17,05 millones, seguido de Lemos (15,86) y Terra Chá (14,36). En eucalipto mandó A Mariña, con 23,52 millones. A la actividad maderera se suman otros aprovechamientos como castañas, hongos, silvopastoreo y derechos de carbono.",
+      "imageURL": "/images/2026-12-07-local-001.jpg",
       "sources": [
         {
           "name": "El Progreso",
-          "url": "https://www.elprogreso.es/lugo/mayoria-reservas-hoteleras-puente-lugo-concentran-sabado-domingo/202612042202182018837.html"
+          "url": "https://www.elprogreso.es/comarcas/sector-forestal-lucense-factura-1214-millones-euros-crece-casi-11-ciento/202612070500002019109.html"
         },
         {
-          "name": "La Voz de Galicia",
-          "url": "https://www.lavozdegalicia.es/noticia/vigo/vigo/2026/12/05/puente-constitucion-solo-ocupara-70-plazas-hoteles-fin-semana/0003_202612S5C6991.htm"
+          "name": "Asociación Forestal de Galicia",
+          "url": "https://asociacionforestal.gal/es/os-propietarios-forestais-de-galicia-facturaron-285-millons-de-euros-pola-venda-de-madeira-en-2024"
         },
         {
-          "name": "RTVE",
-          "url": "https://www.rtve.es/noticias/20261204/playa-destino-favorito-puente-constitucion-mas-barato-2025-iva-airbnb/17341309.shtml"
+          "name": "El Progreso",
+          "url": "https://elprogreso.es/articulo/lugo/cortas-madera-crecieron-2024-3-lugo-pino-encabezando-demanda/202503162254021858229.html"
         }
       ],
-      "publishedAt": "2026-12-05T05:26:00Z",
-      "imageURL": "/images/2026-12-05-local-002.jpg"
+      "publishedAt": "2026-12-07T05:20:00Z"
     },
     {
-      "id": "2026-12-05-national-001",
-      "category": "national",
-      "headline": "Belarra deja la dirección de Podemos y convoca una asamblea para marzo",
-      "subtitle": "La secretaria general no optará a la reelección ni será candidata a la Comunidad de Madrid después de que el partido se quedara en el 0,32 % de los votos el 29N.",
-      "body": "Ione Belarra dejará la secretaría general de Podemos y ha convocado una asamblea ciudadana estatal para el próximo mes de marzo. Lo anunció este viernes en un vídeo difundido por el partido, cuatro días después de que la formación se quedara en el 0,32 % de los votos en las elecciones generales, con 91.891 papeletas en toda España.\n\nBelarra no optará a la reelección y seguirá en el partido como militante \"a pie de calle\". También renunciará a ser candidata a la Comunidad de Madrid en los comicios de 2027, pese a haber ganado las primarias para ese puesto. \"Ser la secretaria general de Podemos ha sido un placer, ha sido uno de los mayores honores de mi vida\", dijo antes de cerrar con un \"sí se puede\".\n\nEl resultado del domingo desencadenó una crisis abierta. Irene Montero, candidata en esos comicios, anunció que dejaba la política institucional, y el portavoz Pablo Fernández reconoció que parte de la ejecutiva había barajado dimitir tras el 29N. El partido no logró escaño por su propia candidatura, pero mantiene dos actas en el Congreso alcanzadas en las listas de ERC y Compromís, dos eurodiputados y presencia en varios parlamentos autonómicos.\n\nEl exlíder Pablo Iglesias sostuvo esta semana que Podemos ha dejado de ser una fuerza electoral y que debe volcar su representación al servicio de los movimientos sociales. En Extremadura, todo el Consejo Ciudadano presentó su dimisión en bloque y anunció la creación de un partido de ámbito autonómico.",
-      "photoCandidate": {
-        "url": "https://images.ecestaticos.com/NkGmR6Ah82ek5GmzlgADG5fHoZk=/0x0:2272x1516/600x315/filters:fill(white):format(jpg):quality(99):watermark(f.elconfidencial.com/file/65c/43d/0ca/65c43d0ca5dbd5ff8f19b44167343db9.png,0,275,1)/f.elconfidencial.com/original/82e/294/792/82e2947927d9e888c150b97a90233bd9.jpg",
-        "description": "og:image from El Confidencial",
-        "license": "fair-use"
-      },
+      "id": "2026-12-07-local-002",
+      "category": "local",
+      "headline": "La Fábrica de la Luz reabre como centro enogastronómico tras décadas de planes fallidos",
+      "subtitle": "Las primeras catas y talleres se agotaron en horas. El Concello invirtió 554.000 euros en rehabilitar una planta de 1894 que alumbró por primera vez las calles de Lugo.",
+      "body": "La antigua Fábrica de la Luz de Lugo acogió este domingo sus primeras actividades como centro enogastronómico, después de la rehabilitación financiada con fondos europeos. El chef José Luis Pardo dirigió un taller de cocina por la mañana y una cata de vinos por la tarde; las plazas se agotaron en pocas horas.\n\nEl edificio, construido para generar la electricidad que alumbró por primera vez las calles de la ciudad el 1 de diciembre de 1894, llevaba décadas cerrado y castigado por actos vandálicos. La obra de rehabilitación se contrató por 554.000 euros y el Concello acordó después acondicionar también el exterior. En el interior se conservan las antiguas turbinas y los ingenios originales, que dan al espacio su estética industrial.\n\nEl recorrido hasta aquí estuvo lleno de intentos fallidos. A finales de los noventa se completó una primera reforma pensada para un museo de la energía que nunca llegó a abrir. Después, una concesión a la empresa Inca para retomar la producción eléctrica acabó en litigios: el Ayuntamiento tuvo que indemnizarla con 2,4 millones de euros en 2021 tras dejar caducar el permiso de explotación.\n\nEl programa navideño continuará hasta final de mes, con nuevas citas gastronómicas. El gobierno local presenta el centro como un escaparate para la cocina y los vinos de la provincia, situado junto al Miño en una zona muy transitada.",
+      "imageURL": "/images/2026-12-07-local-002.jpg",
       "sources": [
         {
-          "name": "El País",
-          "url": "https://elpais.com/espana/elecciones-generales/2026-12-04/belarra-anuncia-la-convocatoria-de-una-asamblea-extraordinaria-de-podemos-en-marzo-y-dejara-la-direccion.html"
+          "name": "El Progreso",
+          "url": "https://www.elprogreso.es/lugo/fabrica-luz-vuelve-vida-como-centro-enogastronomico/202612062240232019170.html"
         },
         {
-          "name": "El Confidencial",
-          "url": "https://www.elconfidencial.com/espana/2026-12-04/belarra-deja-el-liderazgo-de-podemos-y-convoca-una-asamblea-para-renovar-al-partido-en-marzo_4478980"
+          "name": "Concello de Lugo",
+          "url": "https://concellodelugo.gal/es/noticias/el-concello-de-lugo-inicia-la-rehabilitacion-de-la-antigua-fabrica-de-la-luz-para"
         },
         {
-          "name": "20minutos",
-          "url": "https://www.20minutos.es/nacional/dimite-ione-belarra-como-lider-podemos-anuncia-una-asamblea-partido-para-marzo_7069837_0.html"
+          "name": "Galicia en Línea",
+          "url": "https://galiciaenlinea.org/transformacion-de-la-antigua-fabrica-da-luz-en-lugo-en-un-centro-enogastronomico"
+        },
+        {
+          "name": "LugoXa",
+          "url": "https://lugoxa.com/es/news/la-rehabilitacion-de-la-antigua-fabrica-da-luz-entra-en-su-fase-final-y-estara-terminada-en-primavera/115628"
         }
       ],
-      "publishedAt": "2026-12-05T05:52:00Z"
+      "publishedAt": "2026-12-07T05:25:00Z"
     },
     {
-      "id": "2026-12-05-national-002",
+      "id": "2026-12-07-national-001",
       "category": "national",
-      "headline": "La OCDE recorta el crecimiento de España al 1,9 % en 2027 y eleva la inflación al 3,8 % este año",
-      "subtitle": "El organismo confirma el 2,6 % para 2026 pero anticipa una desaceleración por el fin de los fondos europeos y los tipos altos, con el paro bajando al 9,1 % en 2028.",
-      "body": "La economía española crecerá un 2,6 % este año, un 1,9 % en 2027 y un 1,8 % en 2028, según las previsiones publicadas este viernes por la OCDE. El organismo confirma su cálculo para el ejercicio en curso y sube una décima el del año que viene, aunque el ritmo seguirá muy por encima del previsto para la eurozona: el 1 % este año, el 1,1 % en 2027 y el 1,3 % en 2028.\n\nEl consumo privado seguirá siendo el motor, empujado por la creación de empleo, la inmigración y la caída de la tasa de ahorro de los hogares, lo que amortigua el impacto de la inflación sobre el poder adquisitivo. La inversión, en cambio, se moderará a medida que se agote el impulso de los fondos del Plan de Recuperación y los tipos a largo plazo frenen la actividad.\n\n## Precios y empleo\n\nLa OCDE ha revisado al alza los precios: la inflación cerrará 2026 en el 3,8 %, una décima más de lo calculado en septiembre, subirá al 3,6 % en 2027 —dos décimas más— y bajará al 2,6 % en 2028. El desempleo seguirá su senda descendente, del 10,2 % previsto para este año al 9,7 % en 2027 y el 9,1 % un año después.\n\nLa deuda pública bajará del 98,2 % del PIB en 2026 al 95,2 % en 2028. El organismo avisa de que un conflicto prolongado en Oriente Próximo encarecería la energía y debilitaría el crecimiento, y pide que las ayudas por el coste energético sean temporales y se dirijan a los colectivos vulnerables.",
+      "headline": "Feijóo entrega a Sánchez 93 exigencias para un traspaso de poderes sin sobresaltos",
+      "subtitle": "El PP reclama por escrito que el Gobierno en funciones no indulte, no adjudique contratos ni toque la SEPI, y exige una radiografía completa de las cuentas públicas.",
+      "body": "El PP ha entregado al Gobierno en funciones un documento de diez páginas con 93 requerimientos para el traspaso de poderes, según desveló EL MUNDO. El texto, titulado «Requerimientos del PP para el traspaso de poderes», conmina a Pedro Sánchez a no adoptar ninguna decisión que pueda condicionar al Ejecutivo salido de las elecciones del 29 de noviembre.\n\nDiez de los puntos son exigencias de «neutralidad institucional»; el resto, peticiones de información. El PP pide que no se concedan indultos —singularmente el del exfiscal general Álvaro García Ortiz—, que no haya operaciones societarias a través de la SEPI, ni gastos extraordinarios, subvenciones o publicidad institucional, ni nombramientos que excedan el despacho ordinario en Defensa, Policía, Guardia Civil, CNI y embajadas.\n\n## La mitad del documento, sobre las cuentas\n\nCinco de las diez páginas y 34 de las 93 medidas se centran en la situación económica. Feijóo reclama previsiones de déficit desglosadas, el gasto devengado sin contabilizar, la ejecución presupuestaria real, el detalle de la deuda, los avales del Estado y la situación de todas las empresas públicas. También pide que le desclasifique sus últimas comunicaciones económicas con la Comisión Europea.\n\nEl documento lo envió la directora de Gabinete de Feijóo, Marta Varela, a su homólogo en La Moncloa, Diego Rubio. En el Gobierno el tono no ha sentado bien, después de que Sánchez prometiera un traspaso «ejemplar». Los populares exigen además comunicación anticipada de las decisiones relevantes y un mecanismo de coordinación permanente.",
+      "imageURL": "/images/2026-12-07-national-001.jpg",
       "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/espana/2026/12/06/6b159cebe4d4d803488b457c.html"
+        },
         {
           "name": "Europa Press",
-          "url": "https://www.europapress.es/economia/macroeconomia-00338/noticia-ocde-preve-moderacion-crecimiento-espana-26-ano-19-2027-18-2028-20261204111145.html"
+          "url": "https://www.europapress.es/nacional/noticia-sanchez-feijoo-saludan-congreso-prometen-verse-traspaso-poderes-20261206131111.html"
         },
-        {
-          "name": "El Confidencial",
-          "url": "https://www.elconfidencial.com/economia/2026-12-04/ocde-prevision-fiscal-optimista-espana-deficit_4478630"
-        },
-        {
-          "name": "Diario del Alto Aragón",
-          "url": "https://www.diariodelaltoaragon.es/noticias/actualidad/2026/12/04/ocde-preve-que-crecimiento-espana-se-frene-1-9-2027-1-8-2028-2074750.html"
-        }
-      ],
-      "publishedAt": "2026-12-05T05:56:00Z",
-      "imageURL": "/images/2026-12-05-national-002.jpg"
-    },
-    {
-      "id": "2026-12-05-national-003",
-      "category": "national",
-      "headline": "Amancio Ortega supera a Arnault y es ya la mayor fortuna de Europa",
-      "subtitle": "El fundador de Inditex acumula unos 125.000 millones de euros, según Bloomberg, impulsado por unos resultados récord mientras el lujo de LVMH se hunde en Bolsa.",
-      "body": "Amancio Ortega ha superado a Bernard Arnault y se ha convertido en la persona con mayor patrimonio de Europa. El fundador de Inditex acumula unos 125.000 millones de euros y ocupa el puesto 12 del Índice de Multimillonarios de Bloomberg, justo por delante del dueño de LVMH, que había liderado el ranking europeo durante los últimos ocho años.\n\nEl sorpasso se produjo el pasado 23 de octubre y se ha mantenido durante casi un mes. Detrás está el distinto momento de los dos negocios: la moda asequible de Zara resiste mejor que el lujo en un contexto de subida de precios que empuja al consumidor hacia productos más baratos.\n\nInditex presentó hace dos días resultados récord para los nueve primeros meses de su ejercicio 2026-2027, con un beneficio neto de 4.982 millones de euros, un 7,8 % más, y unos ingresos de 30.525 millones, un 8,4 % superiores. El grupo opera en 215 mercados online y 99 físicos, con 5.463 tiendas entre Zara, Pull&Bear, Massimo Dutti, Bershka, Stradivarius y Oysho.\n\nLa capitalización de la textil roza los 187.000 millones de euros, tras revalorizarse más de un 9 % en el último año. LVMH cae más de un 37 % en Bolsa en doce meses, aunque sigue por delante en valoración, con unos 196.000 millones. Ortega ingresó 3.234 millones en dividendos de Inditex durante 2026.",
-      "photoCandidate": {
-        "url": "https://img.europapress.es/fotoweb/fotonoticia_20261204172220_1200.jpg",
-        "description": "og:image from Europa Press",
-        "license": "fair-use"
-      },
-      "sources": [
         {
           "name": "Europa Press",
-          "url": "https://www.europapress.es/economia/noticia-amancio-ortega-convierte-mayor-fortuna-europa-20261204172220.html"
+          "url": "https://www.europapress.es/nacional/noticia-sanchez-dice-sentir-orgullo-etapa-moncloa-promete-traspaso-poderes-ejemplar-20261206123918.html"
+        }
+      ],
+      "publishedAt": "2026-12-07T05:35:00Z"
+    },
+    {
+      "id": "2026-12-07-national-002",
+      "category": "national",
+      "headline": "El PSOE convierte a Armengol en su «lideresa de facto» para evitar una guerra interna",
+      "subtitle": "Los barones territoriales pactan una gestora con peso político que decidirá la fecha del congreso y quién responde a Feijóo en el Congreso.",
+      "body": "El PSOE afronta la salida de Pedro Sánchez con una dirección coral en lugar de un liderazgo único. Los barones territoriales han pactado que Francina Armengol no sea una figura de tránsito, sino una «lideresa de facto» al frente de una gestora con peso político, según las conversaciones que recoge EL MUNDO. «Tenemos una dirección política», resumen varios dirigentes.\n\nSánchez se ha convertido en un presidente y exlíder silente, decidido a no condicionar el traspaso de poderes ni la recomposición del partido. Son los presidentes autonómicos quienes han tomado las riendas, con Rebeca Torró trabajando para reservarse un papel. Frente a 2016, la gestora no se ha impuesto desde Ferraz: incluye representantes de todas las federaciones.\n\n## Dos decisiones pendientes\n\nEl nuevo órgano se reúne este miércoles para decidir quién será el portavoz parlamentario que se enfrente a Feijóo en el Congreso. La otra decisión, la fecha del congreso que elija al sucesor, es el asunto más delicado: la intención es anunciarla antes de fin de año, aunque el comité federal que debe ratificarla no se celebra hasta 2027.\n\nLos barones han acordado no pronunciarse en público sobre el calendario. Una parte importante del partido quiere esperar a las municipales y autonómicas de mayo. «No hay solución buena. Tiene que decidir la gestora», resume un dirigente. El objetivo declarado es evitar «navajazos» y mantener la unidad.",
+      "imageURL": "/images/2026-12-07-national-002.jpg",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/espana/2026/12/07/6b159d40e4d4d846268b4592.html"
+        },
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/espana/2026/12/06/6b14432ffdddff247c8b457d.html"
+        },
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/nacional/noticia-armengol-llama-unidad-defender-valores-democraticos-cerrar-brechas-odio-injusticia-20261206123513.html"
+        }
+      ],
+      "publishedAt": "2026-12-07T05:40:00Z"
+    },
+    {
+      "id": "2026-12-07-national-003",
+      "category": "national",
+      "headline": "Anticorrupción recurre y pide a la Audiencia que obligue a investigar a Zapatero por las joyas",
+      "subtitle": "El juez Calama había rechazado imputar al expresidente por malversación. La Sala de lo Penal deberá decidir si corrige su criterio antes de la declaración del 26 de febrero.",
+      "body": "La Fiscalía Anticorrupción ha pedido a la Sala de lo Penal de la Audiencia Nacional que revoque la negativa del juez José Luis Calama a investigar al expresidente José Luis Rodríguez Zapatero por malversación de caudales públicos en el caso de las joyas. Anticorrupción se ha adherido al recurso que presentó el PP como acusación popular contra la decisión del instructor del caso Plus Ultra.\n\nCalama rechazó la imputación con el argumento de que la Fiscalía había construido una «interpretación elaborada ex post», ya que cuando Zapatero decidió quedarse con las piezas no existía una norma que obligara a incorporarlas al patrimonio del Estado. Zapatero sostiene que los rubíes, zafiros, brillantes y esmeraldas hallados en la caja fuerte de su despacho de la calle Ferraz fueron un regalo del rey saudí Abdalá bin Abdelaziz en 2007.\n\n## El argumento de la Fiscalía\n\nEl ministerio público replica que la Ley 7/2007, del Estatuto Básico del Empleado Público, ya impedía apropiarse de un bien recibido durante una visita oficial. Añade que el instructor debe limitarse a fijar los hechos, porque la calificación jurídica corresponde a las acusaciones y no al juez de instrucción.\n\nLa Sala de lo Penal ha señalado en un auto que resulta «particularmente relevante» que el Gobierno de Zapatero aprobara en 2005 un código de buen gobierno que obligaba a incorporar al patrimonio público los obsequios institucionales de especial significación. Calama ha citado al expresidente para declarar el 26 de febrero.",
+      "imageURL": "/images/2026-12-07-national-003.jpg",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/espana/2026/12/06/6b1586ede9cf4a66198b4570.html"
+        },
+        {
+          "name": "Vozpópuli",
+          "url": "https://www.vozpopuli.com/tribunales/la-audiencia-nacional-rechaza-investigar-a-zapatero-por-malversacion-por-quedarse-con-las-joyas.html"
         },
         {
           "name": "Demócrata",
-          "url": "https://www.democrata.es/en/current-events/amancio-ortega-surpasses-bernard-arnault-and-becomes-the-richest-man-in-europe-this-is-his-fortune"
-        },
-        {
-          "name": "Cronista",
-          "url": "https://www.cronista.com/espana/actualidad-es/amancio-ortega-cobra-1617-millones-de-inditex-y-acumula-3234-millones-en-dividendos-que-lugar-ocupa-entre-los-mas-ricos-del-mundo"
+          "url": "https://www.democrata.es/tribunales/anticorrupcion-pide-imputar-zapatero-por-malversacion-juez-exige-acta-sus-regalos-institucionales"
         }
       ],
-      "publishedAt": "2026-12-05T06:00:00Z"
+      "publishedAt": "2026-12-07T05:45:00Z"
     },
     {
-      "id": "2026-12-05-northernIreland-001",
+      "id": "2026-12-07-northernIreland-001",
       "category": "northernIreland",
-      "headline": "Postal bomb sent to a Derry home was meant for a serving police officer",
-      "subtitle": "A viable device posted to a house in Cashelmore Park was meant for an off-duty officer, the PSNI believes, with dissident republicans the main line of inquiry after 14 homes were evacuated.",
-      "body": "A viable device posted to a house in the Cashelmore Park area of Derry was intended for a serving police officer, the PSNI has said. The package was found on Thursday evening, forcing at least 14 homes to be evacuated on a cold night in the residential estate off the Creggan Road.\n\nCordons were lifted on Friday and families were allowed back. The investigation is being led by detectives from the PSNI's terrorism investigation unit. Assistant Chief Constable Davy Beck called it a \"cowardly attack\" that \"must be condemned by all right thinking people\", and said a strong line of enquiry is that dissident republicans were responsible.\n\nPolice Federation chairman Liam Kelly urged officers to \"ramp up their personal security\" after what he called a \"mind-numbingly depressing\" attack, \"straight out of the playbook of dissident republicans wedded to a grim past\". He said those responsible deserve to be \"condemned, shunned and marginalised\".\n\nUUP leader Jon Burrows, a former police commander for the city, said the bomb \"could have killed anyone who handled it, including a family member, a neighbour or a postal worker\". He noted it came weeks after a viable postal device was delivered to a hotel in Ebrington.\n\nJustice Minister Naomi Long called the incident \"abhorrent\", saying it was \"extremely fortunate that no-one was killed or injured\". SDLP Foyle MP Colum Eastwood said the attack \"does not have the support of the people of this city\". Royal Mail said it was assisting the PSNI, and police appealed for anyone with information to come forward quoting reference 1251 of 03/12/26.",
+      "headline": "A woman is injured in Lisburn after a pipe bomb is posted through her letterbox",
+      "subtitle": "The device detonated in the hallway shortly before 2am. Neighbours were evacuated and police are treating it as the latest in a run of letter-bomb attacks.",
+      "body": "A woman was injured when a pipe bomb posted through the letterbox of her home in Lisburn exploded in the hallway in the early hours of Sunday morning. The Police Service of Northern Ireland said the device went off shortly after 01:45 GMT at a property in Lady Wallace Brae, causing minor injuries to the resident. She was in the house with several other people at the time.\n\nAmmunition technical officers attended and removed the device for forensic examination. Neighbours were evacuated, with Lagan Valley Island opened as a rest centre from about 03:00, and were allowed back home later in the morning. The cordon was lifted shortly before midday, although police remained at the scene.\n\nThe attack was condemned across the parties. Sinn Féin councillor Declan Lynch said no family should have to experience something like it in their own home, and that those responsible had nothing to offer the community. Alliance councillor Claire Kemp said the outcome could have been much worse.\n\nDetectives appealed for witnesses and for CCTV or doorbell footage, quoting reference 147 of 06/12/26. The device is the latest in a series of letter-bomb incidents: the Belfast Telegraph reported that an Army base in England was evacuated after a device with suspected dissident republican links was found, and a postal bomb was sent to a home in Derry last week.",
+      "imageURL": "/images/2026-12-07-northernIreland-001.jpg",
       "sources": [
         {
           "name": "BBC News NI",
-          "url": "https://www.bbc.co.uk/news/articles/cxlylgmp3n06o"
+          "url": "https://www.bbc.co.uk/news/articles/cmglr5r95002o"
         },
         {
-          "name": "Derry Journal",
-          "url": "https://www.derryjournal.com/news/crime-courts/derry-security-alert-ends-after-viable-postal-device-discovered-9438486"
+          "name": "The Irish News",
+          "url": "https://www.irishnews.com/news/northern-ireland/woman-injured-after-pipe-bomb-posted-through-letterbox-of-lisburn-property-UFQC3Y7EP5F4ZIZA3GDNAHBXXA"
         },
         {
-          "name": "News Letter",
-          "url": "https://www.newsletter.co.uk/news/politics/revulsion-voiced-as-police-officer-in-londonderry-targeted-in-postal-bomb-attack-9449260"
+          "name": "UTV",
+          "url": "https://www.itv.com/news/utv/2026-12-06/woman-injured-in-lisburn-pipe-bomb-attack"
+        },
+        {
+          "name": "Belfast Telegraph",
+          "url": "https://www.belfasttelegraph.co.uk/news/english-army-base-evacuated-after-letter-bomb-explosive-device-found-with-suspected-links-to-dissident-republicans/a/165637891.html"
         }
       ],
-      "publishedAt": "2026-12-05T05:40:00Z",
-      "imageURL": "/images/2026-12-05-northernIreland-001.jpg"
+      "publishedAt": "2026-12-07T05:55:00Z"
+    },
+    {
+      "id": "2026-12-07-global-001",
+      "category": "global",
+      "headline": "Eisenkot tells Israel's president he can form a government, ending Netanyahu's run",
+      "subtitle": "The former military chief will head a minority coalition backed from outside by Arab-led parties, with a confidence vote due in the Knesset within seven days.",
+      "body": "Gadi Eisenkot has told Israel's president he is ready to form a government, putting the former military chief a step closer to replacing Benjamin Netanyahu as prime minister. He said he had \"no choice\" but to form an emergency government before continuing talks to broaden his coalition.\n\nThe declaration came hours before a deadline to gather support was due to expire, after days of negotiations with the ultra-Orthodox United Torah Judaism party failed to produce a deal. A confidence vote must now be held in the Knesset within seven days, where Eisenkot needs a simple majority.\n\n## A minority government, for now\n\nEisenkot's Yashar party won 21 of the 120 seats in October's election, and his bloc of four opposition parties took 48. Likud and its far-right and ultra-Orthodox allies won 53, but President Isaac Herzog gave Eisenkot the first chance to govern after the two Arab-led parties, which won an unprecedented 19 seats, backed him from outside the coalition.\n\nNetanyahu said Eisenkot was deliberately choosing a minority government controlled by \"enemies of the state\". Eisenkot, 66, lost his son and two nephews in the Gaza war and resigned from Netanyahu's war cabinet in 2024, accusing him of letting political considerations shape the conflict. He has said his hand will remain extended to every faction, including Likud.",
+      "imageURL": "/images/2026-12-07-global-001.jpg",
+      "sources": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno"
+        },
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/12/06/nx-s1-6064107/israel-new-prime-minister-eisenkot"
+        },
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/12/06/nx-s1-6065501/israels-gadi-eisenkot-announces-formation-of-government"
+        },
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/en/middle-east/20261206-israel-eisenkot-races-to-form-government-sunday-deadline-looms-netanyahu"
+        }
+      ],
+      "publishedAt": "2026-12-07T06:00:00Z"
+    },
+    {
+      "id": "2026-12-07-global-002",
+      "category": "global",
+      "headline": "Pakistan blames India's spy agency for the Reko Diq mine attack that killed eight",
+      "subtitle": "The interior minister says a 2,000kg car bomb opened the assault in Balochistan. India calls the accusation baseless; a separatist group has claimed responsibility.",
+      "body": "Pakistan's interior minister has accused India's intelligence agency of orchestrating the attack on the Reko Diq copper and gold mine in Balochistan, in which eight people were killed. Mohsin Naqvi told a news conference on Sunday that the assault began on Saturday when a vehicle carrying 2,000kg of explosives blew up near the mining camp, before fighters drove into the compound in a second vehicle.\n\nSeven civilians and a soldier died, Pakistan said. The civilians were four Pakistanis and three foreigners — an Australian and two South Africans. Naqvi said 23 workers were taken hostage, 19 were rescued and four, including the three foreigners, were killed on the first night. The military said it killed all seven attackers.\n\n## Claims and denials\n\nThe Balochistan Liberation Front claimed responsibility. Naqvi alleged that a representative of India's Research and Analysis Wing met the Pakistani commander Hafiz Gul Bahadur and a Balochistan Liberation Army commander, Bashir Zeb, in Kandahar in August. India's foreign ministry called the allegations \"baseless\". Afghanistan also rejected claims that the attackers were trained on its soil.\n\nReko Diq, one of the world's largest undeveloped copper and gold deposits, is operated by Canada's Barrick Mining, which has suspended operations without giving a timeline for resuming. Around 1,300 Pakistani and 350 foreign workers were at the camp when it was attacked.",
+      "imageURL": "/images/2026-12-07-global-002.jpg",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/7/pakistan-says-huge-car-bomb-used-in-mine-attack-blames-india"
+        },
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/12/06/g-s1-157719/pakistan-accuses-indian-spy-agency-of-orchestrating-deadly-mine-attack"
+        },
+        {
+          "name": "DW",
+          "url": "https://www.dw.com/en/pakistan-3-foreign-nationals-among-8-killed-in-mine-attack/a-80147501"
+        }
+      ],
+      "publishedAt": "2026-12-07T06:02:00Z"
+    },
+    {
+      "id": "2026-12-07-global-003",
+      "category": "global",
+      "headline": "US says an F-16 downed near the Strait of Hormuz was hit by another American jet",
+      "subtitle": "Centcom called it \"incorrect targeting\" and said the pilot ejected safely. The Pentagon is dropping the phrase \"friendly fire\" altogether.",
+      "body": "A US F-16 that went down near the Strait of Hormuz on Friday appears to have been hit by another American aircraft, US Central Command has said. The pilot ejected safely and was rescued from the water by a drone boat, and \"remains in good condition\", Centcom added.\n\nThe command said the jet was lost \"due to incorrect targeting by another US aircraft\" in a \"highly dynamic operating environment\", after multiple Iranian drone and missile launches toward commercial shipping and American forces in the area. A full investigation is under way.\n\n## Nothing friendly about it\n\nPentagon spokesman Sean Parnell said the military would stop using the term \"friendly fire\" and say \"incorrect targeting\" instead, a change he said followed consultation with President Donald Trump. \"There is nothing 'friendly' about so-called friendly fire,\" he wrote on X. Iran's military had already said one of its own F-16s brought the jet down.\n\nCentcom also said it had disabled a commercial tanker in the Gulf of Oman that repeatedly ignored directions while trying to breach the naval blockade of Iran, publishing video of an explosion on the Angola-flagged ship. More than 80 US aircraft, mostly drones, have been lost or damaged in nine months of conflict, according to the Congressional Research Service.",
+      "imageURL": "/images/2026-12-07-global-003.jpg",
+      "sources": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/6/us-says-f-16-likely-downed-by-incorrect-targeting-near-iran"
+        },
+        {
+          "name": "DW",
+          "url": "https://www.dw.com/en/us-f-16-fighter-jet-goes-down-near-strait-of-hormuz/a-80147208"
+        }
+      ],
+      "publishedAt": "2026-12-07T06:04:00Z"
+    },
+    {
+      "id": "2026-12-07-global-004",
+      "category": "global",
+      "headline": "Hezbollah supporters block Beirut's airport road for a sixth day as clashes widen",
+      "subtitle": "More than 80 soldiers and security personnel have been injured since authorities sent 13 people accused of smuggling explosives to the Judicial Council.",
+      "body": "Hezbollah supporters blocked the main road to Beirut's only international airport for a sixth consecutive day on Sunday, using trucks, mounds of rubble and burning tyres, despite a call from President Joseph Aoun for the protests to remain peaceful.\n\nThe unrest follows the government's decision to refer 13 people accused of smuggling explosives for Hezbollah to the Judicial Council, the court that handles national security cases. More than 80 soldiers and security personnel have been injured in six days of clashes, according to the government. Hezbollah MP Hussein Hajj Hassan said there would be \"no withdrawal from the protest movement on the airport road\".\n\n## A state losing patience\n\nAoun said the right to demonstrate could not come at the expense of the country's security, and urged those involved to stop escalating. Prime Minister Nawaf Salam accused protesters of throwing explosives, blocking roads and firing weapons, while Interior Minister Ahmad Hajjar said hand grenades had been thrown at security forces and banned the sale of fireworks nationwide.\n\nHezbollah chief Naim Qassem vowed on Saturday that the protests would continue \"indefinitely\". The government has approved a plan to disarm the group, which says the authorities are bowing to US and Israeli pressure. The army deployed along Beirut's main roads as demonstrators blocked further thoroughfares on Sunday evening.",
+      "imageURL": "/images/2026-12-07-global-004.jpg",
+      "sources": [
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/en/middle-east/20261206-hezbollah-supporters-block-beirut-airport-route-amid-government-clashes"
+        },
+        {
+          "name": "DW",
+          "url": "https://www.dw.com/en/protests-clashes-in-lebanon-as-hezbollah-calls-day-of-rage/a-80144708"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/hezbollah-retreats-from-airport-road-on-6th-night-of-beirut-protests"
+        }
+      ],
+      "publishedAt": "2026-12-07T06:06:00Z"
     }
   ]
 }
