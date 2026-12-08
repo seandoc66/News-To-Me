@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-08",
+  "published": true,
+  "publishedAt": "2026-12-08T07:12:00Z",
+  "sections": {
+    "present": ["local", "national", "northernIreland", "global", "tech", "ai"],
+    "missing": []
+  },
+  "storiesWithoutPhoto": [],
+  "validatorWarnings": [],
+  "validatorErrors": [],
+  "workarounds": [
+    "Wired's Roman Space Telescope URL, taken from Wired's own RSS, returned 404 to a browser-UA request; swapped it for France 24's coverage of the same release rather than ship a possibly dead link.",
+    "Four source URLs were initially reconstructed from truncated RSS snippets and 404'd on check; replaced with the full slugs taken straight from the feed entries (20minutos Marlaska, Al Jazeera barracks and Iran liveblog, elDiario Trump).",
+    "El Pais and RTVE national RSS feeds are still serving 2020/2022 archive content, so national coverage was built from El Mundo, 20minutos and Europa Press instead.",
+    "Newsletter.co.uk and France24 return 403 to non-browser requests — treated as bot-blocks, not dead links."
+  ],
+  "needsHumanAttention": false,
+  "humanAttentionReason": null,
+  "notes": "All six sections present and every story shipped with a photo. No duplicate-source warnings. Northern Ireland section is a single security story (New IRA letter bomb sent to Vauxhall Barracks, Didcot) because the two other NI leads of the day — Troubles pension exclusion and the Derry Altnagelvin A&E warnings — could only be sourced to one outlet each."
+}
