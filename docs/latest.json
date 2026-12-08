@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T06:32:58Z",
+  "generatedAt": "2026-12-08T06:38:48Z",
   "config": {
     "sections": {
       "local": {
@@ -11,16 +11,12 @@
             "url": "https://www.elprogreso.es"
           },
           {
-            "name": "Asociación Forestal de Galicia",
-            "url": "https://asociacionforestal.gal"
+            "name": "La Voz de Galicia",
+            "url": "https://www.lavozdegalicia.es"
           },
           {
             "name": "Concello de Lugo",
             "url": "https://concellodelugo.gal"
-          },
-          {
-            "name": "LugoXa",
-            "url": "https://lugoxa.com"
           }
         ]
       },
@@ -37,12 +33,12 @@
             "url": "https://www.europapress.es"
           },
           {
-            "name": "Vozpópuli",
-            "url": "https://www.vozpopuli.com"
+            "name": "20minutos",
+            "url": "https://www.20minutos.es"
           },
           {
-            "name": "Demócrata",
-            "url": "https://www.democrata.es"
+            "name": "El Progreso",
+            "url": "https://www.elprogreso.es"
           }
         ]
       },
@@ -55,16 +51,12 @@
             "url": "https://www.bbc.co.uk/news/northern_ireland"
           },
           {
-            "name": "The Irish News",
-            "url": "https://www.irishnews.com"
+            "name": "News Letter",
+            "url": "https://www.newsletter.co.uk"
           },
           {
-            "name": "UTV",
-            "url": "https://www.itv.com/news/utv"
-          },
-          {
-            "name": "Belfast Telegraph",
-            "url": "https://www.belfasttelegraph.co.uk"
+            "name": "Al Jazeera",
+            "url": "https://www.aljazeera.com"
           }
         ]
       },
@@ -77,277 +69,563 @@
             "url": "https://www.bbc.co.uk/news/world"
           },
           {
-            "name": "NPR",
-            "url": "https://www.npr.org"
+            "name": "Europa Press",
+            "url": "https://www.europapress.es"
+          },
+          {
+            "name": "El Mundo",
+            "url": "https://www.elmundo.es"
           },
           {
             "name": "Al Jazeera",
             "url": "https://www.aljazeera.com"
           },
           {
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/world"
+          },
+          {
             "name": "DW",
             "url": "https://www.dw.com"
           },
           {
-            "name": "France 24",
-            "url": "https://www.france24.com"
+            "name": "NPR",
+            "url": "https://www.npr.org"
+          },
+          {
+            "name": "The Verge",
+            "url": "https://www.theverge.com"
+          },
+          {
+            "name": "Ars Technica",
+            "url": "https://arstechnica.com"
           }
         ]
       },
       "tech": {
         "min": 5,
         "max": 5,
-        "sources": []
+        "sources": [
+          {
+            "name": "BBC",
+            "url": "https://www.bbc.co.uk/news/technology"
+          },
+          {
+            "name": "Al Jazeera",
+            "url": "https://www.aljazeera.com"
+          },
+          {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com"
+          },
+          {
+            "name": "The Verge",
+            "url": "https://www.theverge.com"
+          },
+          {
+            "name": "Engadget",
+            "url": "https://www.engadget.com"
+          },
+          {
+            "name": "The Register",
+            "url": "https://www.theregister.com"
+          },
+          {
+            "name": "Ars Technica",
+            "url": "https://arstechnica.com"
+          },
+          {
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com"
+          },
+          {
+            "name": "Wired",
+            "url": "https://www.wired.com"
+          }
+        ]
       },
       "ai": {
         "min": 4,
         "max": 7,
-        "sources": []
+        "sources": [
+          {
+            "name": "BBC",
+            "url": "https://www.bbc.co.uk/news/technology"
+          },
+          {
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/technology"
+          },
+          {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com"
+          },
+          {
+            "name": "Simon Willison's blog",
+            "url": "https://simonwillison.net"
+          },
+          {
+            "name": "Cohere",
+            "url": "https://cohere.com"
+          },
+          {
+            "name": "Ars Technica",
+            "url": "https://arstechnica.com"
+          },
+          {
+            "name": "Wired",
+            "url": "https://www.wired.com"
+          },
+          {
+            "name": "CNBC",
+            "url": "https://www.cnbc.com"
+          },
+          {
+            "name": "Al Jazeera",
+            "url": "https://www.aljazeera.com"
+          }
+        ]
       }
     }
   },
   "articles": [
     {
-      "id": "2026-12-07-local-001",
+      "id": "2026-12-08-local-001",
       "category": "local",
-      "headline": "El monte lucense factura 121,4 millones y crece un 10,7 % lastrado por las talas de saneamiento",
-      "subtitle": "La Asociación Forestal de Galicia atribuye parte del alza a la retirada de madera dañada por los incendios de Lemos y por las enfermedades del pino insigne.",
-      "body": "El sector forestal privado de la provincia de Lugo cerró 2025 con una facturación de 121,38 millones de euros, un 10,7 % más que el ejercicio anterior, cuando los ingresos se quedaron en 109,6 millones. El volumen de madera extraída subió un 8,3 %, hasta superar los 3,8 millones de metros cúbicos, según los datos de la Asociación Forestal de Galicia (AFG).\n\nLugo se consolida como el segundo territorio gallego por volumen de cortas, por detrás de A Coruña, y concentra cerca del 35 % del total de la comunidad. Las coníferas aportaron 67,96 millones con 2,07 millones de metros cúbicos, mientras el eucalipto sumó 50,86 millones y 1,62 millones de metros cúbicos. Las frondosas caducifolias apenas representaron 2,56 millones.\n\n## Parte del alza no es crecimiento\n\nLa propia AFG advierte de que una parte del incremento responde a circunstancias que obligaron a intensificar los trabajos de corta: la expansión de las enfermedades de las bandas marrón y roja en las masas de pino insigne y los incendios del verano pasado, especialmente en la zona de Lemos, que forzaron actuaciones de saneamiento y la retirada de madera afectada.\n\nPor distritos forestales, Lugo-Sarria lideró los ingresos por coníferas con 17,05 millones, seguido de Lemos (15,86) y Terra Chá (14,36). En eucalipto mandó A Mariña, con 23,52 millones. A la actividad maderera se suman otros aprovechamientos como castañas, hongos, silvopastoreo y derechos de carbono.",
-      "imageURL": "/images/2026-12-07-local-001.jpg",
+      "headline": "Las luces de Navidad llenan el centro de Lugo de visitantes y animan al comercio",
+      "subtitle": "Los comerciantes del casco histórico notan un repunte de turismo nacional, sobre todo de Andalucía y Cataluña, en el primer puente de la campaña navideña.",
+      "body": "El encendido de la iluminación navideña, el viernes 4 de diciembre, ha traído a Lugo un visitante que hace años no aparecía en estas fechas: turistas de otras comunidades que llegan atraídos por la decoración de la ciudad y que, de paso, consumen en el comercio del centro. El alumbrado de este año se prolongará hasta después de Reyes.\n\n«Llevamos 25 años abiertos y hay un repunte del turismo muy grande», explica Montse Fernández, de la tienda Miluna. Según su experiencia, la Navidad estaba antes mucho más ligada al consumo local, mientras que ahora llegan visitantes de Andalucía y Cataluña que aprovechan el paseo para llevarse un recuerdo, sobre todo artesanía.\n\nCarolina Iglesias, de Morera Tienda Gourmet, comparte la percepción: el aumento de visitantes se nota en las ventas y en el perfil de quien entra por la puerta. El mercado navideño actúa como segundo reclamo, después de las luces.\n\nEl Concello presentó el encendido como el arranque oficial de la campaña y como un atractivo turístico en sí mismo. Para los comerciantes, el efecto va más allá de la foto: el puente concentró las primeras compras fuertes de diciembre.",
+      "imageURL": "/images/2026-12-08-local-001.jpg",
       "sources": [
         {
           "name": "El Progreso",
-          "url": "https://www.elprogreso.es/comarcas/sector-forestal-lucense-factura-1214-millones-euros-crece-casi-11-ciento/202612070500002019109.html"
+          "url": "https://www.elprogreso.es/lugo/encendido-luces-dispara-turismo-navideno-auge-lugo/202612071831352019319.html"
         },
         {
-          "name": "Asociación Forestal de Galicia",
-          "url": "https://asociacionforestal.gal/es/os-propietarios-forestais-de-galicia-facturaron-285-millons-de-euros-pola-venda-de-madeira-en-2024"
-        },
-        {
-          "name": "El Progreso",
-          "url": "https://elprogreso.es/articulo/lugo/cortas-madera-crecieron-2024-3-lugo-pino-encabezando-demanda/202503162254021858229.html"
-        }
-      ],
-      "publishedAt": "2026-12-07T05:20:00Z"
-    },
-    {
-      "id": "2026-12-07-local-002",
-      "category": "local",
-      "headline": "La Fábrica de la Luz reabre como centro enogastronómico tras décadas de planes fallidos",
-      "subtitle": "Las primeras catas y talleres se agotaron en horas. El Concello invirtió 554.000 euros en rehabilitar una planta de 1894 que alumbró por primera vez las calles de Lugo.",
-      "body": "La antigua Fábrica de la Luz de Lugo acogió este domingo sus primeras actividades como centro enogastronómico, después de la rehabilitación financiada con fondos europeos. El chef José Luis Pardo dirigió un taller de cocina por la mañana y una cata de vinos por la tarde; las plazas se agotaron en pocas horas.\n\nEl edificio, construido para generar la electricidad que alumbró por primera vez las calles de la ciudad el 1 de diciembre de 1894, llevaba décadas cerrado y castigado por actos vandálicos. La obra de rehabilitación se contrató por 554.000 euros y el Concello acordó después acondicionar también el exterior. En el interior se conservan las antiguas turbinas y los ingenios originales, que dan al espacio su estética industrial.\n\nEl recorrido hasta aquí estuvo lleno de intentos fallidos. A finales de los noventa se completó una primera reforma pensada para un museo de la energía que nunca llegó a abrir. Después, una concesión a la empresa Inca para retomar la producción eléctrica acabó en litigios: el Ayuntamiento tuvo que indemnizarla con 2,4 millones de euros en 2021 tras dejar caducar el permiso de explotación.\n\nEl programa navideño continuará hasta final de mes, con nuevas citas gastronómicas. El gobierno local presenta el centro como un escaparate para la cocina y los vinos de la provincia, situado junto al Miño en una zona muy transitada.",
-      "imageURL": "/images/2026-12-07-local-002.jpg",
-      "sources": [
-        {
-          "name": "El Progreso",
-          "url": "https://www.elprogreso.es/lugo/fabrica-luz-vuelve-vida-como-centro-enogastronomico/202612062240232019170.html"
+          "name": "La Voz de Galicia",
+          "url": "https://www.lavozdegalicia.es/noticia/lugo/2026/12/04/lugo-villas-provincia-brillan-bajo-luces-navidad/00031796411516105910560.htm"
         },
         {
           "name": "Concello de Lugo",
-          "url": "https://concellodelugo.gal/es/noticias/el-concello-de-lugo-inicia-la-rehabilitacion-de-la-antigua-fabrica-de-la-luz-para"
-        },
-        {
-          "name": "Galicia en Línea",
-          "url": "https://galiciaenlinea.org/transformacion-de-la-antigua-fabrica-da-luz-en-lugo-en-un-centro-enogastronomico"
-        },
-        {
-          "name": "LugoXa",
-          "url": "https://lugoxa.com/es/news/la-rehabilitacion-de-la-antigua-fabrica-da-luz-entra-en-su-fase-final-y-estara-terminada-en-primavera/115628"
+          "url": "https://concellodelugo.gal/es/noticias/lugo-dara-manana-la-bienvenida-la-navidad-con-el-encendido-de-toda-la-iluminacion-de-la"
         }
       ],
-      "publishedAt": "2026-12-07T05:25:00Z"
+      "publishedAt": "2026-12-08T06:10:00Z"
     },
     {
-      "id": "2026-12-07-national-001",
+      "id": "2026-12-08-national-001",
       "category": "national",
-      "headline": "Feijóo entrega a Sánchez 93 exigencias para un traspaso de poderes sin sobresaltos",
-      "subtitle": "El PP reclama por escrito que el Gobierno en funciones no indulte, no adjudique contratos ni toque la SEPI, y exige una radiografía completa de las cuentas públicas.",
-      "body": "El PP ha entregado al Gobierno en funciones un documento de diez páginas con 93 requerimientos para el traspaso de poderes, según desveló EL MUNDO. El texto, titulado «Requerimientos del PP para el traspaso de poderes», conmina a Pedro Sánchez a no adoptar ninguna decisión que pueda condicionar al Ejecutivo salido de las elecciones del 29 de noviembre.\n\nDiez de los puntos son exigencias de «neutralidad institucional»; el resto, peticiones de información. El PP pide que no se concedan indultos —singularmente el del exfiscal general Álvaro García Ortiz—, que no haya operaciones societarias a través de la SEPI, ni gastos extraordinarios, subvenciones o publicidad institucional, ni nombramientos que excedan el despacho ordinario en Defensa, Policía, Guardia Civil, CNI y embajadas.\n\n## La mitad del documento, sobre las cuentas\n\nCinco de las diez páginas y 34 de las 93 medidas se centran en la situación económica. Feijóo reclama previsiones de déficit desglosadas, el gasto devengado sin contabilizar, la ejecución presupuestaria real, el detalle de la deuda, los avales del Estado y la situación de todas las empresas públicas. También pide que le desclasifique sus últimas comunicaciones económicas con la Comisión Europea.\n\nEl documento lo envió la directora de Gabinete de Feijóo, Marta Varela, a su homólogo en La Moncloa, Diego Rubio. En el Gobierno el tono no ha sentado bien, después de que Sánchez prometiera un traspaso «ejemplar». Los populares exigen además comunicación anticipada de las decisiones relevantes y un mecanismo de coordinación permanente.",
-      "imageURL": "/images/2026-12-07-national-001.jpg",
+      "headline": "Feijóo y el Gobierno chocan por el traspaso de poderes y por el indulto a García Ortiz",
+      "subtitle": "El PP remite a Moncloa un documento con 93 exigencias, entre ellas no conceder indultos; el Ejecutivo en funciones responde que no aceptará peticiones «ilegales o insidiosas».",
+      "body": "Nueve días después de las elecciones generales, el traspaso de poderes se ha convertido en el primer campo de batalla entre el PP y el Gobierno en funciones. Los populares enviaron a Moncloa un documento de diez páginas con 93 requerimientos, entre ellos que no se adquieran compromisos de gasto extraordinarios, que no haya nombramientos ni ceses fuera del despacho ordinario y que no se conceda ningún indulto, con el exfiscal general del Estado Álvaro García Ortiz como caso señalado.\n\nEl Ejecutivo replicó que hará un traspaso «ejemplar» y que respetará «escrupulosamente» las competencias legales de un Gobierno en funciones, sin aceptar que un candidato a la Presidencia las recorte «de forma arbitraria» ni peticiones que califica de «ilegales o insidiosas».\n\nLa discrepancia se extiende al indulto. Preguntada por él, Moncloa no lo descartó: «Lo vamos a mirar», según recoge El Mundo, que añade que el Gobierno ha pedido a los 22 ministerios informes de situación para entregar al PP y que Sánchez se reunirá con Feijóo en los próximos días.",
+      "imageURL": "/images/2026-12-08-national-001.jpg",
       "sources": [
         {
+          "name": "20minutos",
+          "url": "https://www.20minutos.es/nacional/pp-psoe-chocan-por-traspaso-poderes-intentar-feijoo-evitar-indulto-garcia-ortiz_7070582_0.html"
+        },
+        {
           "name": "El Mundo",
-          "url": "https://www.elmundo.es/espana/2026/12/06/6b159cebe4d4d803488b457c.html"
+          "url": "https://www.elmundo.es/espana/2026/12/07/6b16d38d21efa0696a8b4576.html"
         },
         {
           "name": "Europa Press",
-          "url": "https://www.europapress.es/nacional/noticia-sanchez-feijoo-saludan-congreso-prometen-verse-traspaso-poderes-20261206131111.html"
-        },
-        {
-          "name": "Europa Press",
-          "url": "https://www.europapress.es/nacional/noticia-sanchez-dice-sentir-orgullo-etapa-moncloa-promete-traspaso-poderes-ejemplar-20261206123918.html"
+          "url": "https://www.europapress.es/nacional/noticia-gobierno-funciones-replica-pp-no-aceptara-exigencias-ilegales-insidiosas-traspaso-poderes-20261207121343.html"
         }
       ],
-      "publishedAt": "2026-12-07T05:35:00Z"
+      "publishedAt": "2026-12-08T06:14:00Z"
     },
     {
-      "id": "2026-12-07-national-002",
+      "id": "2026-12-08-national-002",
       "category": "national",
-      "headline": "El PSOE convierte a Armengol en su «lideresa de facto» para evitar una guerra interna",
-      "subtitle": "Los barones territoriales pactan una gestora con peso político que decidirá la fecha del congreso y quién responde a Feijóo en el Congreso.",
-      "body": "El PSOE afronta la salida de Pedro Sánchez con una dirección coral en lugar de un liderazgo único. Los barones territoriales han pactado que Francina Armengol no sea una figura de tránsito, sino una «lideresa de facto» al frente de una gestora con peso político, según las conversaciones que recoge EL MUNDO. «Tenemos una dirección política», resumen varios dirigentes.\n\nSánchez se ha convertido en un presidente y exlíder silente, decidido a no condicionar el traspaso de poderes ni la recomposición del partido. Son los presidentes autonómicos quienes han tomado las riendas, con Rebeca Torró trabajando para reservarse un papel. Frente a 2016, la gestora no se ha impuesto desde Ferraz: incluye representantes de todas las federaciones.\n\n## Dos decisiones pendientes\n\nEl nuevo órgano se reúne este miércoles para decidir quién será el portavoz parlamentario que se enfrente a Feijóo en el Congreso. La otra decisión, la fecha del congreso que elija al sucesor, es el asunto más delicado: la intención es anunciarla antes de fin de año, aunque el comité federal que debe ratificarla no se celebra hasta 2027.\n\nLos barones han acordado no pronunciarse en público sobre el calendario. Una parte importante del partido quiere esperar a las municipales y autonómicas de mayo. «No hay solución buena. Tiene que decidir la gestora», resume un dirigente. El objetivo declarado es evitar «navajazos» y mantener la unidad.",
-      "imageURL": "/images/2026-12-07-national-002.jpg",
+      "headline": "Marlaska renuncia a su acta de diputado y regresa a la carrera judicial",
+      "subtitle": "El ministro del Interior en funciones, en el cargo desde 2018, deja el escaño por Madrid que encabezaba Sánchez y quedará dos años adscrito al Tribunal Supremo.",
+      "body": "Fernando Grande-Marlaska no recogerá su acta de diputado por Madrid en la lista del PSOE que encabezaba Pedro Sánchez. Fuentes del Ministerio del Interior confirmaron la renuncia, que supone su salida de la política y su regreso a la judicatura tras ocho años al frente del departamento.\n\nOcupaba el quinto puesto de la candidatura socialista por Madrid, en la que la ministra de Defensa, Margarita Robles, figuraba como número dos, y el de Justicia, Félix Bolaños, como tercero. Una vez deje el Gobierno quedará adscrito al Tribunal Supremo durante dos años y después se reincorporará a su plaza en la Sala Penal de la Audiencia Nacional.\n\nEl Mundo describe a Marlaska como el ministro más longevo y más desgastado de los gobiernos de Sánchez, y sitúa la decisión en la semana en que trascendió un informe de la UCO sobre una presunta implicación del presidente en el caso Leire. El ya exministro había defendido públicamente que esa investigación estuviera dirigida por la Fiscalía o por la autoridad judicial.",
+      "imageURL": "/images/2026-12-08-national-002.jpg",
       "sources": [
         {
-          "name": "El Mundo",
-          "url": "https://www.elmundo.es/espana/2026/12/07/6b159d40e4d4d846268b4592.html"
-        },
-        {
-          "name": "El Mundo",
-          "url": "https://www.elmundo.es/espana/2026/12/06/6b14432ffdddff247c8b457d.html"
-        },
-        {
           "name": "Europa Press",
-          "url": "https://www.europapress.es/nacional/noticia-armengol-llama-unidad-defender-valores-democraticos-cerrar-brechas-odio-injusticia-20261206123513.html"
+          "url": "https://www.europapress.es/nacional/noticia-marlaska-renuncia-recoger-acta-diputado-psoe-madrid-derrota-sanchez-29n-20261207130251.html"
+        },
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/espana/2026/12/08/6b12d67dfc6c83aa778b457e.html"
+        },
+        {
+          "name": "20minutos",
+          "url": "https://www.20minutos.es/nacional/marlaska-no-recogera-su-acta-diputado-se-incorporara-tribunal-supremo_7070514_0.html"
         }
       ],
-      "publishedAt": "2026-12-07T05:40:00Z"
+      "publishedAt": "2026-12-08T06:18:00Z"
     },
     {
-      "id": "2026-12-07-national-003",
+      "id": "2026-12-08-national-003",
       "category": "national",
-      "headline": "Anticorrupción recurre y pide a la Audiencia que obligue a investigar a Zapatero por las joyas",
-      "subtitle": "El juez Calama había rechazado imputar al expresidente por malversación. La Sala de lo Penal deberá decidir si corrige su criterio antes de la declaración del 26 de febrero.",
-      "body": "La Fiscalía Anticorrupción ha pedido a la Sala de lo Penal de la Audiencia Nacional que revoque la negativa del juez José Luis Calama a investigar al expresidente José Luis Rodríguez Zapatero por malversación de caudales públicos en el caso de las joyas. Anticorrupción se ha adherido al recurso que presentó el PP como acusación popular contra la decisión del instructor del caso Plus Ultra.\n\nCalama rechazó la imputación con el argumento de que la Fiscalía había construido una «interpretación elaborada ex post», ya que cuando Zapatero decidió quedarse con las piezas no existía una norma que obligara a incorporarlas al patrimonio del Estado. Zapatero sostiene que los rubíes, zafiros, brillantes y esmeraldas hallados en la caja fuerte de su despacho de la calle Ferraz fueron un regalo del rey saudí Abdalá bin Abdelaziz en 2007.\n\n## El argumento de la Fiscalía\n\nEl ministerio público replica que la Ley 7/2007, del Estatuto Básico del Empleado Público, ya impedía apropiarse de un bien recibido durante una visita oficial. Añade que el instructor debe limitarse a fijar los hechos, porque la calificación jurídica corresponde a las acusaciones y no al juez de instrucción.\n\nLa Sala de lo Penal ha señalado en un auto que resulta «particularmente relevante» que el Gobierno de Zapatero aprobara en 2005 un código de buen gobierno que obligaba a incorporar al patrimonio público los obsequios institucionales de especial significación. Calama ha citado al expresidente para declarar el 26 de febrero.",
-      "imageURL": "/images/2026-12-07-national-003.jpg",
+      "headline": "La Eurocámara respalda a Hernández de Cos para presidir el BCE",
+      "subtitle": "La comisión de Asuntos Económicos aprueba su candidatura por 41 votos a favor, uno en contra y cuatro abstenciones; el pleno y los jefes de Estado deben ratificarla.",
+      "body": "La comisión de Asuntos Económicos y Monetarios del Parlamento Europeo respaldó este lunes la candidatura del exgobernador del Banco de España Pablo Hernández de Cos para suceder a Christine Lagarde al frente del Banco Central Europeo. El resultado fue de 41 votos a favor, uno en contra y cuatro abstenciones.\n\nEl dictamen no es vinculante, pero es imprescindible: el pleno de la Eurocámara debe pronunciarse y los jefes de Estado y de gobierno de la UE tienen que ratificar el nombramiento en su cumbre de diciembre. Lagarde dejará el cargo el próximo 7 de febrero.\n\nEn una audiencia de dos horas, Hernández de Cos —gobernador del Banco de España entre 2018 y 2024 y actual presidente del Banco de Pagos Internacionales— se comprometió a actuar «decididamente» para garantizar la estabilidad de precios en un escenario de creciente incertidumbre económica y geopolítica.\n\nLos eurodiputados del PP y del PSOE respaldaron su trayectoria profesional. 20minutos enmarca el nombramiento en el pulso entre dos modelos de Europa, con la francesa Marine Le Pen como contrapunto político al economista español.",
+      "imageURL": "/images/2026-12-08-national-003.jpg",
       "sources": [
         {
-          "name": "El Mundo",
-          "url": "https://www.elmundo.es/espana/2026/12/06/6b1586ede9cf4a66198b4570.html"
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/economia/noticia-eurocamara-avala-hernandez-cos-presidir-bce-20261207193727.html"
         },
         {
-          "name": "Vozpópuli",
-          "url": "https://www.vozpopuli.com/tribunales/la-audiencia-nacional-rechaza-investigar-a-zapatero-por-malversacion-por-quedarse-con-las-joyas.html"
+          "name": "El Progreso",
+          "url": "https://www.elprogreso.es/economia/hernandez-cos-promete-actuar-decididamente-inflacion-preside-bce/202612071929172019336.html"
         },
         {
-          "name": "Demócrata",
-          "url": "https://www.democrata.es/tribunales/anticorrupcion-pide-imputar-zapatero-por-malversacion-juez-exige-acta-sus-regalos-institucionales"
+          "name": "20minutos",
+          "url": "https://www.20minutos.es/internacional/le-pen-hernandez-cos-como-demostrar-que-hay-dos-europas-estan-disputa_7070571_0.html"
         }
       ],
-      "publishedAt": "2026-12-07T05:45:00Z"
+      "publishedAt": "2026-12-08T06:22:00Z"
     },
     {
-      "id": "2026-12-07-northernIreland-001",
+      "id": "2026-12-08-northernIreland-001",
       "category": "northernIreland",
-      "headline": "A woman is injured in Lisburn after a pipe bomb is posted through her letterbox",
-      "subtitle": "The device detonated in the hallway shortly before 2am. Neighbours were evacuated and police are treating it as the latest in a run of letter-bomb attacks.",
-      "body": "A woman was injured when a pipe bomb posted through the letterbox of her home in Lisburn exploded in the hallway in the early hours of Sunday morning. The Police Service of Northern Ireland said the device went off shortly after 01:45 GMT at a property in Lady Wallace Brae, causing minor injuries to the resident. She was in the house with several other people at the time.\n\nAmmunition technical officers attended and removed the device for forensic examination. Neighbours were evacuated, with Lagan Valley Island opened as a rest centre from about 03:00, and were allowed back home later in the morning. The cordon was lifted shortly before midday, although police remained at the scene.\n\nThe attack was condemned across the parties. Sinn Féin councillor Declan Lynch said no family should have to experience something like it in their own home, and that those responsible had nothing to offer the community. Alliance councillor Claire Kemp said the outcome could have been much worse.\n\nDetectives appealed for witnesses and for CCTV or doorbell footage, quoting reference 147 of 06/12/26. The device is the latest in a series of letter-bomb incidents: the Belfast Telegraph reported that an Army base in England was evacuated after a device with suspected dissident republican links was found, and a postal bomb was sent to a home in Derry last week.",
-      "imageURL": "/images/2026-12-07-northernIreland-001.jpg",
+      "headline": "New IRA suspected of letter bomb sent to an English army barracks",
+      "subtitle": "Police found three suspicious items at Vauxhall Barracks in Didcot; security sources say the devices resemble two posted in Derry and were addressed to named individuals.",
+      "body": "The New IRA is the main line of inquiry after a letter bomb was sent to a military barracks in Didcot, Oxfordshire, according to BBC News NI. Security sources say the device resembles two posted in Londonderry in recent weeks, and that all three were addressed to individuals rather than to a building.\n\nA senior security source described the bombs as crude but capable of causing injury. Counter-terrorism police said two further suspicious items were found at the same site on Monday, and that the barracks — home to the Army's 11 Explosive Ordnance Disposal and Search Regiment — was cordoned off while bomb disposal experts worked. The News Letter reported that dissident republicans were suspected and that the scare had forced the evacuation of the site.\n\nAssistant Chief Constable Davy Beck of the PSNI said the force was liaising closely with the relevant authorities in England and would support the investigation. Al Jazeera, citing Reuters and the Associated Press, reported that the packages resembled devices sent by post in Northern Ireland and that a republican role was suspected.\n\nNo injuries have been reported. Police have not publicly named any suspect or charged anyone.",
+      "imageURL": "/images/2026-12-08-northernIreland-001.jpg",
       "sources": [
         {
           "name": "BBC News NI",
-          "url": "https://www.bbc.co.uk/news/articles/cmglr5r95002o"
+          "url": "https://www.bbc.co.uk/news/articles/c65y1xjnz9xyo"
         },
         {
-          "name": "The Irish News",
-          "url": "https://www.irishnews.com/news/northern-ireland/woman-injured-after-pipe-bomb-posted-through-letterbox-of-lisburn-property-UFQC3Y7EP5F4ZIZA3GDNAHBXXA"
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/ckz6q7ynyv2qo"
         },
         {
-          "name": "UTV",
-          "url": "https://www.itv.com/news/utv/2026-12-06/woman-injured-in-lisburn-pipe-bomb-attack"
+          "name": "News Letter",
+          "url": "https://www.newsletter.co.uk/news/politics/dissident-republicans-suspected-after-bomb-scare-evacuates-vauxhall-army-barracks-in-oxfordshire-9489396"
         },
         {
-          "name": "Belfast Telegraph",
-          "url": "https://www.belfasttelegraph.co.uk/news/english-army-base-evacuated-after-letter-bomb-explosive-device-found-with-suspected-links-to-dissident-republicans/a/165637891.html"
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/7/uk-police-probing-packages-sent-to-barracks-ireland-links-suspected"
         }
       ],
-      "publishedAt": "2026-12-07T05:55:00Z"
+      "publishedAt": "2026-12-08T06:26:00Z"
     },
     {
-      "id": "2026-12-07-global-001",
+      "id": "2026-12-08-global-001",
       "category": "global",
-      "headline": "Eisenkot tells Israel's president he can form a government, ending Netanyahu's run",
-      "subtitle": "The former military chief will head a minority coalition backed from outside by Arab-led parties, with a confidence vote due in the Knesset within seven days.",
-      "body": "Gadi Eisenkot has told Israel's president he is ready to form a government, putting the former military chief a step closer to replacing Benjamin Netanyahu as prime minister. He said he had \"no choice\" but to form an emergency government before continuing talks to broaden his coalition.\n\nThe declaration came hours before a deadline to gather support was due to expire, after days of negotiations with the ultra-Orthodox United Torah Judaism party failed to produce a deal. A confidence vote must now be held in the Knesset within seven days, where Eisenkot needs a simple majority.\n\n## A minority government, for now\n\nEisenkot's Yashar party won 21 of the 120 seats in October's election, and his bloc of four opposition parties took 48. Likud and its far-right and ultra-Orthodox allies won 53, but President Isaac Herzog gave Eisenkot the first chance to govern after the two Arab-led parties, which won an unprecedented 19 seats, backed him from outside the coalition.\n\nNetanyahu said Eisenkot was deliberately choosing a minority government controlled by \"enemies of the state\". Eisenkot, 66, lost his son and two nephews in the Gaza war and resigned from Netanyahu's war cabinet in 2024, accusing him of letting political considerations shape the conflict. He has said his hand will remain extended to every faction, including Likud.",
-      "imageURL": "/images/2026-12-07-global-001.jpg",
+      "headline": "Pentagon plans to halt Ukraine aid and pull troops from Europe if the US shuts down",
+      "subtitle": "Hegseth has drafted a directive that would stop support to Kyiv and withdraw American forces from allied countries unless Congress agrees a funding bill by Friday.",
+      "body": "US Defence Secretary Pete Hegseth has drafted a directive that would halt American support to Ukraine and withdraw troops from European countries if the federal government shuts down, the BBC reported. The measure is intended to pressure Democrats and Republicans into agreeing a funding bill before the 11 December deadline.\n\nThe draft states that the steps would be necessary during a shutdown because of insufficient funding, and that they are needed to meet the highest US defence priorities. Federal funding currently runs until Friday.\n\nPresident Donald Trump had already warned that he would have to pull forces from NATO and the rest of the world and suspend international aid, including to Ukraine, if no deal was reached. Europa Press, citing The Hill, reported that the two parties remain divided over defence spending, restrictions on funding the war with Iran and the length of federal operations.\n\nEl Mundo framed the manoeuvre as open pressure on the Democrats in the budget negotiation. In Kyiv, the prospect of a funding gap lands while Russia continues its campaign against Ukrainian energy infrastructure.",
+      "imageURL": "/images/2026-12-08-global-001.jpg",
       "sources": [
         {
           "name": "BBC",
-          "url": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno"
+          "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo"
         },
         {
-          "name": "NPR",
-          "url": "https://www.npr.org/2026/12/06/nx-s1-6064107/israel-new-prime-minister-eisenkot"
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/internacional/noticia-trump-avisa-tendra-retirar-fuerzas-otan-cortar-ayuda-kiev-si-gobierno-cierra-cinco-dias-20261207195719.html"
         },
         {
-          "name": "NPR",
-          "url": "https://www.npr.org/2026/12/06/nx-s1-6065501/israels-gadi-eisenkot-announces-formation-of-government"
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/internacional/2026/12/07/6b170e4cfdddff15458b4573.html"
         },
         {
-          "name": "France 24",
-          "url": "https://www.france24.com/en/middle-east/20261206-israel-eisenkot-races-to-form-government-sunday-deadline-looms-netanyahu"
+          "name": "elDiario.es",
+          "url": "https://www.eldiario.es/internacional/trump-amenaza-retirar-tropas-europa-ayuda-ucrania-si-democratas-no-aprueban-cuentas-evitan-shutdown_1_13721753.html"
         }
       ],
-      "publishedAt": "2026-12-07T06:00:00Z"
+      "publishedAt": "2026-12-08T06:30:00Z"
     },
     {
-      "id": "2026-12-07-global-002",
+      "id": "2026-12-08-global-002",
       "category": "global",
-      "headline": "Pakistan blames India's spy agency for the Reko Diq mine attack that killed eight",
-      "subtitle": "The interior minister says a 2,000kg car bomb opened the assault in Balochistan. India calls the accusation baseless; a separatist group has claimed responsibility.",
-      "body": "Pakistan's interior minister has accused India's intelligence agency of orchestrating the attack on the Reko Diq copper and gold mine in Balochistan, in which eight people were killed. Mohsin Naqvi told a news conference on Sunday that the assault began on Saturday when a vehicle carrying 2,000kg of explosives blew up near the mining camp, before fighters drove into the compound in a second vehicle.\n\nSeven civilians and a soldier died, Pakistan said. The civilians were four Pakistanis and three foreigners — an Australian and two South Africans. Naqvi said 23 workers were taken hostage, 19 were rescued and four, including the three foreigners, were killed on the first night. The military said it killed all seven attackers.\n\n## Claims and denials\n\nThe Balochistan Liberation Front claimed responsibility. Naqvi alleged that a representative of India's Research and Analysis Wing met the Pakistani commander Hafiz Gul Bahadur and a Balochistan Liberation Army commander, Bashir Zeb, in Kandahar in August. India's foreign ministry called the allegations \"baseless\". Afghanistan also rejected claims that the attackers were trained on its soil.\n\nReko Diq, one of the world's largest undeveloped copper and gold deposits, is operated by Canada's Barrick Mining, which has suspended operations without giving a timeline for resuming. Around 1,300 Pakistani and 350 foreign workers were at the camp when it was attacked.",
-      "imageURL": "/images/2026-12-07-global-002.jpg",
+      "headline": "Two years after Assad's fall, Syria's optimism has given way to hard realism",
+      "subtitle": "Damascus is safer and sanctions have largely lifted, but reconstruction, sectarian mistrust and an economy in ruins keep most Syrians from feeling the change.",
+      "body": "Two years ago this Tuesday, rebel forces entered Damascus in a ten-day offensive that ended half a century of Assad family rule. Bashar al-Assad fled, and a coalition led by Hayat Tahrir al-Sham took over a country exhausted by nearly 14 years of war.\n\nIn Jobar, on the edge of the capital, families now gather for a Friday street market among buildings that are still gutted. The BBC found the guns silent and a generation of children growing up without the sound of war, but also a mood that has moved from the euphoria of December 2024 to something more sober.\n\nThe new authorities, led by Ahmed Sharaa, have restored ties with regional governments and international institutions, and almost all of the sanctions that strangled the economy have been lifted. Sharaa told the UN that Syria had recovered its standing in the international community.\n\nDW and NPR report that the gains are real but uneven: reconstruction is slow, the economy remains fragile and minorities worry about what the new order means for them. El Mundo describes a recovery that still feels very far away.",
+      "imageURL": "/images/2026-12-08-global-002.jpg",
       "sources": [
         {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/7/pakistan-says-huge-car-bomb-used-in-mine-attack-blames-india"
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c6kgremdd4rdo"
         },
         {
-          "name": "NPR",
-          "url": "https://www.npr.org/2026/12/06/g-s1-157719/pakistan-accuses-indian-spy-agency-of-orchestrating-deadly-mine-attack"
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/internacional/2026/12/08/6b12cb32e4d4d850428b4595.html"
         },
         {
           "name": "DW",
-          "url": "https://www.dw.com/en/pakistan-3-foreign-nationals-among-8-killed-in-mine-attack/a-80147501"
+          "url": "https://www.dw.com/en/syria-2-years-after-assad-s-ouster-progress-but-obstacles-remain/a-80143413"
+        },
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/12/06/nx-s1-6054885/two-years-after-the-fall-of-assad-regime-some-syrian-minorities-worry-for-the-future"
         }
       ],
-      "publishedAt": "2026-12-07T06:02:00Z"
+      "publishedAt": "2026-12-08T06:34:00Z"
     },
     {
-      "id": "2026-12-07-global-003",
+      "id": "2026-12-08-global-003",
       "category": "global",
-      "headline": "US says an F-16 downed near the Strait of Hormuz was hit by another American jet",
-      "subtitle": "Centcom called it \"incorrect targeting\" and said the pilot ejected safely. The Pentagon is dropping the phrase \"friendly fire\" altogether.",
-      "body": "A US F-16 that went down near the Strait of Hormuz on Friday appears to have been hit by another American aircraft, US Central Command has said. The pilot ejected safely and was rescued from the water by a drone boat, and \"remains in good condition\", Centcom added.\n\nThe command said the jet was lost \"due to incorrect targeting by another US aircraft\" in a \"highly dynamic operating environment\", after multiple Iranian drone and missile launches toward commercial shipping and American forces in the area. A full investigation is under way.\n\n## Nothing friendly about it\n\nPentagon spokesman Sean Parnell said the military would stop using the term \"friendly fire\" and say \"incorrect targeting\" instead, a change he said followed consultation with President Donald Trump. \"There is nothing 'friendly' about so-called friendly fire,\" he wrote on X. Iran's military had already said one of its own F-16s brought the jet down.\n\nCentcom also said it had disabled a commercial tanker in the Gulf of Oman that repeatedly ignored directions while trying to breach the naval blockade of Iran, publishing video of an explosion on the Angola-flagged ship. More than 80 US aircraft, mostly drones, have been lost or damaged in nine months of conflict, according to the Congressional Research Service.",
-      "imageURL": "/images/2026-12-07-global-003.jpg",
+      "headline": "Roman telescope returns its first images, including a 10-gigapixel view of the Milky Way",
+      "subtitle": "NASA released seven images from the observatory launched in August, built to survey dark energy and exoplanets with a field of view about 100 times Hubble's.",
+      "body": "NASA has published the first images from the Nancy Grace Roman Space Telescope, the observatory it launched on 30 August to survey the cosmos far faster than Hubble can. The set of seven includes a 10-gigapixel image of the centre of the Milky Way, a billion-pixel view of the Carina Nebula Complex and the first high-resolution panoramic image of the Fornax A galaxy.\n\nRoman's resolution is roughly comparable to Hubble's, but its field of view is about 100 times larger, which is what makes the survey work possible. NASA expects the telescope to observe more than a billion galaxies and to detect up to 200,000 new planets.\n\n«This is an immense step forward for science», said Nicky Fox, an associate administrator at NASA, during the press conference announcing the release. «We'll discover just how dynamic our universe really is.»\n\nThe images are the start of a programme aimed at mapping dark matter and dark energy and at finding worlds beyond the solar system, work that will run for years rather than months.",
+      "imageURL": "/images/2026-12-08-global-003.jpg",
       "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/8/nasa-reveals-breathtaking-first-images-from-roman-space-telescope"
+        },
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/science/1051726/nasa-roman-space-telescope-photos"
+        },
+        {
+          "name": "Wired",
+          "url": "https://www.france24.com/en/americas/20261207-nasa-roman-space-telescope-universe-images"
+        },
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/space/2026/12/nasas-roman-telescope-opens-its-eyes-to-an-infinitude-of-galactic-wonders/"
+        }
+      ],
+      "publishedAt": "2026-12-08T06:38:00Z"
+    },
+    {
+      "id": "2026-12-08-global-004",
+      "category": "global",
+      "headline": "Iran says it seized the US drone boat that rescued the downed F-16 pilot",
+      "subtitle": "Tehran published images of a beached Saronic Corsair near the Strait of Hormuz, as Washington confirmed the jet was lost to friendly fire and Trump said he need not deal with Iran.",
+      "body": "Iran has claimed it captured the US drone boat that recovered the pilot of the F-16 that went down near the Strait of Hormuz on Friday, posting photographs and video of a beached Saronic Corsair. The vessel is one of the uncrewed surface craft the US Navy has used for surveillance and recovery work in the Gulf.\n\nThe US military said the F-16 was lost in a friendly fire incident, after the pilot ejected because of incorrect targeting by another American aircraft. The admission removed Tehran's claim to have shot the jet down.\n\nPresident Donald Trump said the United States does not «need to deal with Iran anymore» and that Tehran has «no oil», in comments reported by Al Jazeera. Iran's foreign minister, Abbas Araghchi, responded by calling for a deal that «ensures real peace» while warning that his country is prepared to fight back hard.\n\nThe exchange leaves the two sides further apart than at any point since the latest round of strikes, with no negotiating channel publicly acknowledged by Washington.",
+      "imageURL": "/images/2026-12-08-global-004.jpg",
+      "sources": [
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/gadgets/2026/12/iran-claims-it-captured-us-drone-boat-that-rescued-f-16-pilot-near-strait-of-hormuz/"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh"
+        },
         {
           "name": "BBC",
           "url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo"
-        },
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/6/us-says-f-16-likely-downed-by-incorrect-targeting-near-iran"
-        },
-        {
-          "name": "DW",
-          "url": "https://www.dw.com/en/us-f-16-fighter-jet-goes-down-near-strait-of-hormuz/a-80147208"
         }
       ],
-      "publishedAt": "2026-12-07T06:04:00Z"
+      "publishedAt": "2026-12-08T06:42:00Z"
     },
     {
-      "id": "2026-12-07-global-004",
-      "category": "global",
-      "headline": "Hezbollah supporters block Beirut's airport road for a sixth day as clashes widen",
-      "subtitle": "More than 80 soldiers and security personnel have been injured since authorities sent 13 people accused of smuggling explosives to the Judicial Council.",
-      "body": "Hezbollah supporters blocked the main road to Beirut's only international airport for a sixth consecutive day on Sunday, using trucks, mounds of rubble and burning tyres, despite a call from President Joseph Aoun for the protests to remain peaceful.\n\nThe unrest follows the government's decision to refer 13 people accused of smuggling explosives for Hezbollah to the Judicial Council, the court that handles national security cases. More than 80 soldiers and security personnel have been injured in six days of clashes, according to the government. Hezbollah MP Hussein Hajj Hassan said there would be \"no withdrawal from the protest movement on the airport road\".\n\n## A state losing patience\n\nAoun said the right to demonstrate could not come at the expense of the country's security, and urged those involved to stop escalating. Prime Minister Nawaf Salam accused protesters of throwing explosives, blocking roads and firing weapons, while Interior Minister Ahmad Hajjar said hand grenades had been thrown at security forces and banned the sale of fireworks nationwide.\n\nHezbollah chief Naim Qassem vowed on Saturday that the protests would continue \"indefinitely\". The government has approved a plan to disarm the group, which says the authorities are bowing to US and Israeli pressure. The army deployed along Beirut's main roads as demonstrators blocked further thoroughfares on Sunday evening.",
-      "imageURL": "/images/2026-12-07-global-004.jpg",
+      "id": "2026-12-08-tech-001",
+      "category": "tech",
+      "headline": "Britain confirms its under-16 social media ban will begin in May 2027",
+      "subtitle": "The government set the date for 26 May and said platforms that fail to comply face fines of up to 10 per cent of qualifying global revenue.",
+      "body": "The UK government has confirmed that its ban on social media use by children under 16 will take effect on 26 May 2027. The rules were set out on Monday and apply to the large platforms rather than to every website with a comment box.\n\nEnforcement runs through the existing online safety regulator, with fines reaching 10 per cent of a company's qualifying global revenue for platforms that do not comply, according to Al Jazeera. The BBC's technology desk published a detailed explainer alongside the announcement covering how age checks are expected to work and what parents can do in the meantime.\n\nThe announcement makes Britain one of the first countries to legislate a blanket age floor for social platforms, following Australia's ban, which is now a year old. Ministers have argued that the measure is aimed at the design of the products — feeds, autoplay and recommendation systems — rather than at children's behaviour.\n\nCritics have raised two questions that the date does not settle: whether age assurance systems can be accurate without collecting more data on everyone, and what happens to the teenagers who simply move to unregulated apps.",
+      "imageURL": "/images/2026-12-08-tech-001.jpg",
       "sources": [
         {
-          "name": "France 24",
-          "url": "https://www.france24.com/en/middle-east/20261206-hezbollah-supporters-block-beirut-airport-route-amid-government-clashes"
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c6ly59eq830po"
         },
         {
-          "name": "DW",
-          "url": "https://www.dw.com/en/protests-clashes-in-lebanon-as-hezbollah-calls-day-of-rage/a-80144708"
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/ckn90qz0e4lyo"
         },
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/hezbollah-retreats-from-airport-road-on-6th-night-of-beirut-protests"
+          "url": "https://www.aljazeera.com/news/2026/12/8/uk-to-enforce-under-16-social-media-ban-from-may-2027"
         }
       ],
-      "publishedAt": "2026-12-07T06:06:00Z"
+      "publishedAt": "2026-12-08T06:46:00Z"
+    },
+    {
+      "id": "2026-12-08-tech-002",
+      "category": "tech",
+      "headline": "Tesla and SpaceX call off merger talks after failing to agree what Tesla is worth",
+      "subtitle": "Tesla said it is dissolving the committee set up in October to handle the process; Musk, the largest shareholder in both companies, had pushed the idea.",
+      "body": "Talks over a merger between Tesla and SpaceX have ended without a deal, Tesla said on Monday, after the two companies failed to agree on valuations. Tesla disclosed in a regulatory filing that it is dissolving the committee it created in October to run the process.\n\nThe committee had been Musk's idea. He said at the time that it would keep him out of discussions between the two boards, given that he is the largest shareholder in both and runs both as chief executive. Ars Technica noted that the collapse leaves the two businesses exactly where they were eight years after a Falcon Heavy launched a Tesla Roadster into space.\n\nMusk has argued publicly that combining the carmaker and the rocket company «would be a good idea». The obstacle is not his enthusiasm but price: Tesla's shareholders would have to accept a valuation that reflects a business whose car sales have been under pressure, set against a launch company with a large and growing backlog.\n\nThe BBC reported that the decision was mutual. Neither company has said whether the idea could return.",
+      "imageURL": "/images/2026-12-08-tech-002.jpg",
+      "sources": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/"
+        },
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/space/2026/12/spacex-and-tesla-abandon-merger-cant-agree-on-how-much-tesla-is-worth/"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/technology/2026/dec/07/elon-musk-tesla-spacex-end-merger-talks"
+        }
+      ],
+      "publishedAt": "2026-12-08T06:50:00Z"
+    },
+    {
+      "id": "2026-12-08-tech-003",
+      "category": "tech",
+      "headline": "Nvidia shares slide again as the Huang affair delays its financial filing",
+      "subtitle": "The company's top lawyer told staff the news was «not good», while a shareholder sued the board over its decision to rehire Huang as chief executive.",
+      "body": "Nvidia's share price fell further on Monday after the company disclosed that its financial filing had been delayed by the fallout from Jensen Huang's relationship with a technology executive. The delay is unusual for a company of Nvidia's size and came in the middle of a week in which Huang was already due to appear before US senators.\n\nNvidia's top lawyer, Tim Teter, described the internal response to staff in blunt terms, saying the news was «not good», according to the BBC. Wired reported that Huang and Teter have given accounts of the affair that do not fit together, deepening the uncertainty around who knew what and when.\n\nOn the legal front, a shareholder sued the board, accusing directors of breaching their fiduciary duties by rehiring Huang and alleging that he concealed the relationship with Alice Huang, Al Jazeera reported, citing Reuters.\n\nNvidia is the most valuable company in the world and sits at the centre of the AI build-out, so any governance wobble is read as a market signal rather than a private matter.",
+      "imageURL": "/images/2026-12-08-tech-003.jpg",
+      "sources": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo"
+        },
+        {
+          "name": "Wired",
+          "url": "https://www.wired.com/story/jensen-huang-and-nvidias-top-lawyer-cant-get-their-stories-straight/"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/economy/2026/12/7/nvidia-investor-sues-board-for-damage-caused-by-rehiring-huang"
+        }
+      ],
+      "publishedAt": "2026-12-08T06:54:00Z"
+    },
+    {
+      "id": "2026-12-08-tech-004",
+      "category": "tech",
+      "headline": "Reddit restricts teenagers' accounts and switches on age prediction worldwide",
+      "subtitle": "Teens lose public profiles, followers and unsolicited chat requests as the platform tightens mature content controls and works on parental tools.",
+      "body": "Reddit has begun restricting what teenage accounts can do, disabling their access to public profiles and followers and stopping them from receiving chat requests from other users. Teenagers can still start a conversation themselves, but they cannot be pulled into one.\n\nThe company also tightened its controls on mature content for younger users and is rolling out age prediction globally rather than relying solely on the date of birth a person enters at sign-up. Engadget reported that Reddit is expanding age verification and is working on parental controls that have not yet shipped.\n\nThe changes follow a year in which regulators in several countries have pressured platforms over minors' exposure to strangers and to adult material, and they arrive weeks before the UK's under-16 ban takes effect in May.\n\nReddit has argued that its communities are moderated and topic-based rather than driven by an algorithmic feed aimed at an individual user, a distinction it has used to resist some of the stricter proposals applied to larger social networks.",
+      "imageURL": "/images/2026-12-08-tech-004.jpg",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/07/reddit-tightens-teens-access-to-certain-features-and-mature-content/"
+        },
+        {
+          "name": "Engadget",
+          "url": "https://www.engadget.com/2336820/reddit-is-expanding-age-verification-and-working-on-parental-controls/"
+        },
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/tech/1051315/reddit-age-prediction-teen-restrictions"
+        }
+      ],
+      "publishedAt": "2026-12-08T06:58:00Z"
+    },
+    {
+      "id": "2026-12-08-tech-005",
+      "category": "tech",
+      "headline": "DoorDash breach exposed data on more than 273 million customers",
+      "subtitle": "Names, emails, phone numbers and delivery addresses were in the haul from a November attack that the company has described as AI-assisted.",
+      "body": "A data theft at DoorDash affected more than 273 million customers, according to Have I Been Pwned, which obtained a copy of the stolen data. The breach notification service counted 273.9 million unique email addresses in the haul.\n\nThe leaked records include customer names, email addresses, phone numbers and the drop-off locations where orders were delivered — a combination that makes the data useful for phishing and for locating people, not just for spam. DoorDash confirmed the November incident in a help centre notice and described it as an AI-assisted cyberattack.\n\nThe Register reported that some customers said Have I Been Pwned was the first to warn them, despite the company's assurances that it had notified those affected.\n\nDoorDash has not said publicly how the attackers got in. The scale puts it among the largest breaches of the year by number of records, and it lands on a company whose business depends on holding accurate addresses for every customer.",
+      "imageURL": "/images/2026-12-08-tech-005.jpg",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/"
+        },
+        {
+          "name": "Engadget",
+          "url": "https://www.engadget.com/2338477/last-weeks-doordash-data-breach-reportedly-impacted-more-than-273-million-people/"
+        },
+        {
+          "name": "The Register",
+          "url": "https://www.theregister.com/security/2026/12/07/doordash-data-haul-tops-273m-email-addresses/5314992"
+        }
+      ],
+      "publishedAt": "2026-12-08T07:02:00Z"
+    },
+    {
+      "id": "2026-12-08-ai-001",
+      "category": "ai",
+      "headline": "OpenAI and Anthropic say their own tests prompted a US encryption warning",
+      "subtitle": "The two labs published a joint statement acknowledging that research they ran produced results serious enough for the NSA to warn about the security of encryption.",
+      "body": "OpenAI and Anthropic have said they were responsible for discoveries that led the US National Security Agency to issue a warning about encryption, the BBC reported. In a joint statement, the two companies said they were accelerating safeguards on both commercially available and internal models to stop them being misused.\n\nThe Guardian reported that the move follows testing which revealed weaknesses in the encoding that keeps data secure. Wired's security newsletter described a week of confusion in which an awkwardly handled post-quantum encryption research release from Anthropic fused with rumours about separate findings, some of them overstated and some not.\n\nThe sequence matters more than any single claim. Two of the largest AI labs found something in their own systems, told the US government, and are now tightening controls — but the technical detail has not been published, which leaves everyone else reasoning from press statements.\n\nFor anyone running production systems, the practical read is that the threat model around long-lived encrypted data has become an AI-lab question as well as a cryptography one.",
+      "imageURL": "/images/2026-12-08-ai-001.jpg",
+      "sources": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/ckreg03197ygo"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/dec/05/anthropic-openai-encryption-safeguards"
+        },
+        {
+          "name": "Simon Willison's blog",
+          "url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/"
+        },
+        {
+          "name": "Wired",
+          "url": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/"
+        }
+      ],
+      "publishedAt": "2026-12-08T07:06:00Z"
+    },
+    {
+      "id": "2026-12-08-ai-002",
+      "category": "ai",
+      "headline": "Cohere releases Transcribe 2, an open-weight speech model small enough to run cheaply",
+      "subtitle": "The 2-billion-parameter model ships with open weights and a smaller «nano» variant; Simon Willison built a browser demo that transcribes live audio with it.",
+      "body": "Cohere has released Transcribe 2, a speech recognition model with 2 billion parameters and open weights, alongside a smaller nano version aimed at cheaper deployments. The company is betting that transcription is a commodity where being open and small beats being largest.\n\nTechCrunch reported the update to Cohere's open source transcription line, with the nano model positioned for work that does not justify a frontier-sized system. Open weights matter here for a specific reason: audio often cannot leave the building — patient notes, legal calls, internal meetings — so a model that can run on your own hardware is a different product from one that cannot.\n\nSimon Willison built a web app that runs live transcription through the model and wrote up what it took, including the awkward parts. His conclusion is the useful one for anyone evaluating it: the quality is good enough for notes and searchable archives, and the interesting question is no longer accuracy on clean audio but behaviour in the messy conditions people actually record in.",
+      "imageURL": "/images/2026-12-08-ai-002.jpg",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/"
+        },
+        {
+          "name": "Simon Willison's blog",
+          "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/"
+        },
+        {
+          "name": "Cohere",
+          "url": "https://cohere.com/blog/transcribe-2"
+        }
+      ],
+      "publishedAt": "2026-12-08T07:10:00Z"
+    },
+    {
+      "id": "2026-12-08-ai-003",
+      "category": "ai",
+      "headline": "Suno wants to define what counts as AI music as Tidal deletes 29 million AI tracks",
+      "subtitle": "The generator is pushing a labelling standard while a major streaming service clears out synthetic catalogues that almost nobody was listening to.",
+      "body": "Suno has proposed a labelling standard intended to define what counts as AI-generated music, a move that would let the company shape the taxonomy used to police its own output. TechCrunch reported that the label is designed to distinguish generated tracks from work that merely used AI as a tool.\n\nThe timing is not accidental. Tidal is removing 29 million AI-generated songs from its catalogue, according to Ars Technica, which noted that about 85,000 AI tracks arrive on the service each day and that 96 per cent are never played once. Wired described the same shift as Tidal trying to build a safe haven from AI slop.\n\nThe two moves point in opposite directions: one lab wants a formal category so synthetic music can be identified and, presumably, monetised honestly, while a distributor has concluded that the category is mostly noise and is deleting it.\n\nWhat neither addresses is the listener's problem, which is discovery. A label helps only if platforms surface it, and a purge helps only until the next upload.",
+      "imageURL": "/images/2026-12-08-ai-003.jpg",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/"
+        },
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/gadgets/2026/12/tidal-is-kicking-ai-music-off-its-streaming-service/"
+        },
+        {
+          "name": "Wired",
+          "url": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/"
+        }
+      ],
+      "publishedAt": "2026-12-08T07:14:00Z"
+    },
+    {
+      "id": "2026-12-08-ai-004",
+      "category": "ai",
+      "headline": "Nvidia's counsel tells Congress it screened server buyers as chip-diversion questions grow",
+      "subtitle": "Tim Teter said the company blocked prospective Supermicro deals after checking who would use the servers, in a transcript released by two House committees.",
+      "body": "Nvidia's general counsel has told US lawmakers that the company blocked several prospective deals involving server maker Supermicro after examining who the ultimate buyers would be, according to a transcript of a closed-door interview released by two House committees.\n\nTim Teter made the remarks in a 2 December interview, CNBC reported. His account is the most detailed public description so far of how Nvidia tries to stop its accelerators reaching buyers who are barred from receiving them, and it arrives as legislators press on export controls.\n\nTechCrunch reported separately that Nvidia reached an undisclosed arrangement with regulators in Beijing that helped Chinese AI labs close part of the performance gap — a reminder that the company is regulated from both ends of the supply chain at once.\n\nAl Jazeera noted that lawmakers published the transcript in full. What the document does not settle is how much of the screening is verification and how much is paperwork, which is the question the committees appear to be building towards.",
+      "imageURL": "/images/2026-12-08-ai-004.jpg",
+      "sources": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/08/nvidia-blocked-several-prospective-supermicro-deals-tim-teter-says.html"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/8/us-lawmakers-release-transcript-of-talk-with-nvidias-top-lawyer-tim-teter"
+        }
+      ],
+      "publishedAt": "2026-12-08T07:18:00Z"
     }
   ]
 }
