@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-09",
+  "published": true,
+  "publishedAt": "2026-12-09T05:06:12Z",
+  "sections": {
+    "present": ["local", "national", "northernIreland", "global", "tech", "ai"],
+    "missing": []
+  },
+  "storiesWithoutPhoto": [],
+  "validatorWarnings": [],
+  "validatorErrors": [],
+  "workarounds": [
+    "La Voz de Galicia's RSS index exposes no working feed (0 .xml links at /rss/); local discovery ran on El Progreso's /rss/lugo and /rss/galicia feeds instead, with La Voz read via web_extract on known article URLs.",
+    "A Washington Post link for the Ocasio-Cortez Senate story failed from this host (curl HTTP/2 INTERNAL_ERROR, then timeout on HTTP/1.1). Replaced with the Associated Press syndication of the same story and added AP's reporting on the endorsements.",
+    "global shipped three stories rather than four: the New York subway killing and the Estonia/NATO warning each had only one outlet in today's feeds, and both were dropped rather than padded with single-source copy.",
+    "El Progreso's og:image is not exposed as a meta tag; the image was read from the asset thumbnail paths in the article HTML and verified at 1280x720 before use."
+  ],
+  "needsHumanAttention": false,
+  "humanAttentionReason": null,
+  "notes": "All six sections on disk before merge; 14 web searches used of the 15 cap. Megaspeed/Nvidia chip diversion is a second-day story with a new DOJ indictment and fresh NYT intelligence reporting, distinct from yesterday's congressional-testimony angle."
+}
