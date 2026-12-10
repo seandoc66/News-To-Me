@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-10",
+  "published": true,
+  "publishedAt": "2026-12-10T05:06:25Z",
+  "sections": {
+    "present": [
+      "local",
+      "national",
+      "northernIreland",
+      "global",
+      "tech",
+      "ai"
+    ],
+    "missing": []
+  },
+  "storiesWithoutPhoto": [],
+  "validatorWarnings": [],
+  "validatorErrors": [],
+  "workarounds": [
+    "Homebrew node 26.12.1 was broken (libsimdjson.34.dylib missing after a simdjson upgrade to 5.4.1); ran merge/validate/publish with /Users/shanedoc/.hermes/tools/node-26.12.1-darwin-arm64/bin/node instead. The 07:30 fallback publisher will hit the same breakage if it calls plain `node`.",
+    "Published twice: the first publish produced two validator warnings (subheads in sub-200-word stories in national-004 and global-005), which were removed and re-published to ship a warning-free edition."
+  ],
+  "needsHumanAttention": true,
+  "humanAttentionReason": "Node is broken system-wide: /opt/homebrew/bin/node links against libsimdjson.34.dylib but Homebrew has upgraded simdjson to 5.4.1 (libsimdjson.39). Any script that calls plain `node` — including the no-agent fallback publisher — will fail until node is reinstalled (`brew reinstall node`) or simdjson is relinked.",
+  "notes": "Quiet-to-average news day. Global led with Eisenkot ousting Netanyahu; tech led with Nvidia's delayed 10-Q admitting internal financial controls can no longer be relied on. All 22 stories shipped with a photo. Feed fetches were done from cached RSS with a 42h window; 14 web_search calls used (cap 15)."
+}
