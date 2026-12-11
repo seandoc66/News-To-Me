@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-11",
+  "published": true,
+  "publishedAt": "2026-12-11T05:09:03Z",
+  "sections": {
+    "present": ["local", "national", "northernIreland", "global", "tech", "ai"],
+    "missing": []
+  },
+  "storiesWithoutPhoto": [],
+  "validatorWarnings": [],
+  "validatorErrors": [],
+  "workarounds": [
+    "A 20minutos URL for the euro digital story returned 404 on verification; removed it and sourced national-001 from elDiario.es plus two La Vanguardia pieces instead.",
+    "DuckDuckGo HTML, Bing HTML, Bing RSS and Mojeek all returned no usable article links, and Google News RSS returned HTTP 429. Discovery ran on a widened RSS set (~35 feeds) with a keyword grep script; corroboration for four stories came from web_search (10 of 15 calls used)."
+  ],
+  "needsHumanAttention": false,
+  "humanAttentionReason": null,
+  "notes": "17 articles. global shipped 3 against a 4-8 target: no fourth story had three independent sources today, and padding was not an option. First publish run warned that ai-002 had a 96-word paragraph; split it and republished clean (commit 18b1ef6)."
+}
