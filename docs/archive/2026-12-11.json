@@ -1,0 +1,596 @@
+{
+  "generatedAt": "2026-12-11T05:08:16Z",
+  "config": {
+    "sections": {
+      "local": {
+        "min": 1,
+        "max": 3,
+        "sources": [
+          {
+            "name": "El Progreso",
+            "url": "https://www.elprogreso.es"
+          },
+          {
+            "name": "Diario de Santiago",
+            "url": "https://www.diariodesantiago.es"
+          },
+          {
+            "name": "G24 (CRTVG)",
+            "url": "https://www.g24.gal"
+          }
+        ]
+      },
+      "national": {
+        "min": 3,
+        "max": 5,
+        "sources": [
+          {
+            "name": "elDiario.es",
+            "url": "https://www.eldiario.es"
+          },
+          {
+            "name": "20minutos",
+            "url": "https://www.20minutos.es"
+          },
+          {
+            "name": "Europa Press",
+            "url": "https://www.europapress.es"
+          },
+          {
+            "name": "La Vanguardia",
+            "url": "https://www.lavanguardia.com"
+          }
+        ]
+      },
+      "northernIreland": {
+        "min": 1,
+        "max": 1,
+        "sources": [
+          {
+            "name": "BBC News NI",
+            "url": "https://www.bbc.co.uk/news/northern_ireland"
+          },
+          {
+            "name": "News Letter",
+            "url": "https://www.newsletter.co.uk"
+          },
+          {
+            "name": "Belfast Telegraph",
+            "url": "https://www.belfasttelegraph.co.uk"
+          }
+        ]
+      },
+      "global": {
+        "min": 4,
+        "max": 8,
+        "sources": [
+          {
+            "name": "BBC News",
+            "url": "https://www.bbc.co.uk/news/world"
+          },
+          {
+            "name": "Al Jazeera",
+            "url": "https://www.aljazeera.com"
+          },
+          {
+            "name": "Europa Press",
+            "url": "https://www.europapress.es"
+          },
+          {
+            "name": "NPR",
+            "url": "https://www.npr.org"
+          },
+          {
+            "name": "France 24",
+            "url": "https://www.france24.com"
+          },
+          {
+            "name": "elDiario.es",
+            "url": "https://www.eldiario.es"
+          },
+          {
+            "name": "La Vanguardia",
+            "url": "https://www.lavanguardia.com"
+          },
+          {
+            "name": "20minutos",
+            "url": "https://www.20minutos.es"
+          }
+        ]
+      },
+      "tech": {
+        "min": 5,
+        "max": 5,
+        "sources": [
+          {
+            "name": "BBC News",
+            "url": "https://www.bbc.co.uk/news/technology"
+          },
+          {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com"
+          },
+          {
+            "name": "Engadget",
+            "url": "https://www.engadget.com"
+          },
+          {
+            "name": "Ars Technica",
+            "url": "https://arstechnica.com"
+          },
+          {
+            "name": "The Verge",
+            "url": "https://www.theverge.com"
+          },
+          {
+            "name": "Wired",
+            "url": "https://www.wired.com"
+          }
+        ]
+      },
+      "ai": {
+        "min": 4,
+        "max": 7,
+        "sources": [
+          {
+            "name": "Al Jazeera",
+            "url": "https://www.aljazeera.com"
+          },
+          {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com"
+          },
+          {
+            "name": "The Verge",
+            "url": "https://www.theverge.com"
+          },
+          {
+            "name": "Ars Technica",
+            "url": "https://arstechnica.com"
+          },
+          {
+            "name": "The Decoder",
+            "url": "https://the-decoder.com"
+          },
+          {
+            "name": "elDiario.es",
+            "url": "https://www.eldiario.es"
+          },
+          {
+            "name": "El Progreso",
+            "url": "https://www.elprogreso.es"
+          }
+        ]
+      }
+    }
+  },
+  "articles": [
+    {
+      "id": "2026-12-11-local-001",
+      "category": "local",
+      "headline": "Asaltan de noche el museo del Pazo de Tor y se llevan cubertería y vajilla de plata",
+      "subtitle": "Al menos dos ladrones entraron por la parte trasera tras romper una ventana con una escalera y pincharon las ruedas del coche del vigilante antes de huir. La Policía Nacional investiga el robo.",
+      "body": "El museo del Pazo de Tor, en Monforte de Lemos, sufrió un asalto en la madrugada de este viernes. Los autores se llevaron piezas de cubertería de plata y vajilla que pertenecieron a la última familia propietaria del pazo, los Paz Taboada de Andrés y Zúñiga, según confirmó la Vicepresidencia de la Diputación de Lugo, que gestiona el espacio. El inventario de lo sustraído todavía no está cerrado.\n\nEl acceso se produjo por la parte trasera del edificio. Al menos dos personas rompieron el cristal de una ventana a la que llegaron con una escalera, según las primeras averiguaciones. El pazo cuenta con cámaras de seguridad que grabaron el asalto y cada noche hay un vigilante en el recinto.\n\nFue ese guardia quien dio la voz de alarma: escuchó ruido en el interior y vio desde fuera cómo se encendían las luces automáticas de las distintas estancias. Llamó a la Policía Nacional y al personal del museo. Antes de huir, los ladrones pincharon las dos ruedas delanteras del coche del vigilante para dificultar cualquier persecución.\n\nEl Pazo de Tor tiene su origen en el siglo XIV y su aspecto actual se debe en buena parte a una reconstrucción del XVIII, después de que un incendio provocado por las tropas francesas destruyese la construcción anterior. La última propietaria lo donó a la Diputación con la condición de mantener el interior tal y como ella lo dejó, y el inmueble abrió como museo en 2006.",
+      "sources": [
+        {
+          "name": "El Progreso",
+          "url": "https://www.elprogreso.es/ribeira-sacra/asaltan-madrugada-monforte-museo-pazo-tor-llevarse-piezas-cuberteria-vajilla/202612101532582019825.html"
+        },
+        {
+          "name": "Diario de Santiago",
+          "url": "https://www.diariodesantiago.es/sucesos/la-policia-investiga-un-asalto-nocturno-al-museo-del-pazo-de-tor-en-monforte/"
+        },
+        {
+          "name": "G24 (CRTVG)",
+          "url": "https://www.g24.gal/-/a-policia-investiga-o-asalto-no-pazo-de-tor-en-monforte"
+        },
+        {
+          "name": "Museo Provincial de Lugo",
+          "url": "http://www.museolugo.org/pdt_presentacion.asp?mat=23"
+        }
+      ],
+      "publishedAt": "2026-12-11T05:10:00Z",
+      "imageURL": "/images/2026-12-11-local-001.jpg"
+    },
+    {
+      "id": "2026-12-11-national-001",
+      "category": "national",
+      "headline": "La UE pacta el euro digital: gratis para el usuario, listo en 2029 y con tope de tenencia",
+      "subtitle": "Parlamento y Consejo cierran el marco jurídico de la moneda electrónica del BCE, que convivirá con el efectivo. Abrir cuenta y pagar con ella no costará nada al ciudadano.",
+      "body": "El Parlamento Europeo y el Consejo cerraron esta madrugada un acuerdo sobre el marco jurídico del euro digital, la versión electrónica del dinero público que emitirá el Banco Central Europeo a partir de 2029. Podrá usarse tanto con conexión como sin ella y convivirá con el efectivo, que seguirá existiendo.\n\nLos servicios básicos serán gratuitos: abrir una cuenta, mantener y gestionar fondos y disponer de al menos un instrumento de pago. Quedan prohibidas las fórmulas indirectas de cobro, como las comisiones de mantenimiento, las penalizaciones por inactividad o la obligación de contratar servicios adicionales.\n\nTodos los proveedores de servicios de pago —bancos, entidades de dinero electrónico, oficinas de correos y proveedores regulados de criptoactivos— podrán distribuirlo, y la mayoría de las empresas estarán obligadas a aceptarlo. Los pagos entre particulares no tendrán comisiones y los micropagos de hasta diez euros quedarán exentos de tasas para los comercios.\n\nEl Consejo Europeo lo presentó como una pieza de autonomía estratégica frente a terceros países. «Ofrecerá una forma sencilla y segura de pagar bienes y servicios en toda la zona del euro», dijo António Costa, que lo vinculó a la agenda de competitividad europea. La organización de consumidores BEUC celebró el acuerdo y subrayó que el diseño debe respetar la privacidad. El tope de tenencia por persona se situaría en hasta 3.000 euros, según 20minutos.",
+      "sources": [
+        {
+          "name": "elDiario.es",
+          "url": "https://www.eldiario.es/economia/ue-acuerda-marco-juridico-euro-digital-apertura-cuenta-instrumento-pago-seran-gratuitos_1_13726115.html"
+        },
+        {
+          "name": "La Vanguardia",
+          "url": "https://www.lavanguardia.com/economia/20261210/11704740/ue-da-luz-verde-euro-digital-allana-camino-vigor-2029.html"
+        },
+        {
+          "name": "La Vanguardia",
+          "url": "https://www.lavanguardia.com/economia/20261210/11704885/euro-digital-efectivo-europa-pagos-pagar-futuro.html"
+        }
+      ],
+      "publishedAt": "2026-12-11T05:10:00Z",
+      "imageURL": "/images/2026-12-11-national-001.jpg"
+    },
+    {
+      "id": "2026-12-11-national-002",
+      "category": "national",
+      "headline": "Pedraz defiende el informe de la UCO sobre Sánchez y pide declarar antes a Cerdán y Leire Díez",
+      "subtitle": "El juez sostiene que la Guardia Civil estaba obligada a trasladar los indicios al juzgado, aunque afecten a un aforado, y aplaza cualquier paso contra el presidente en funciones.",
+      "body": "El juez de la Audiencia Nacional Santiago Pedraz ha salido en defensa del informe de la Unidad Central Operativa (UCO) de la Guardia Civil que atribuye a Pedro Sánchez un papel «relevante y de responsabilidad» en la trama de las cloacas, después de que el Gobierno pusiera en duda su legalidad.\n\nEn una providencia, el instructor no entra en las críticas políticas, pero dedica un párrafo extenso a recordar que la ley obliga a la Policía Judicial a comunicar «de forma inmediata» a la autoridad judicial los indicios relevantes que afloren en una investigación, «incluso» cuando afecten a personas aforadas. «La ausencia de un requerimiento judicial específico para la elaboración de un determinado informe no determina por sí sola su irregularidad», concluye.\n\nLa defensa de la UCO no equivale a aceptar su petición. La unidad reclama que el procedimiento se dirija ya contra Sánchez, lo que obligaría a elevar una exposición razonada al Tribunal Supremo, único órgano competente para investigar a aforados. Pedraz, en una decisión compartida con la Fiscalía Anticorrupción, prefiere tomar declaración primero a Santos Cerdán, Javier Pérez Dolset y Leire Díez y agotar la investigación en todo lo que no afecte al presidente.\n\nEl juez respondía así a las dudas planteadas por el ministro del Interior, Fernando Grande-Marlaska, y por el propio Sánchez, que dijo no dar crédito a haber sido investigado «sin ninguna garantía ni control».",
+      "sources": [
+        {
+          "name": "20minutos",
+          "url": "https://www.20minutos.es/nacional/juez-pedraz-sale-defensa-uco-tras-las-criticas-gobierno-informe-que-implica-pedro-sanchez-las-cloacas_7071808_0.html"
+        },
+        {
+          "name": "elDiario.es",
+          "url": "https://www.eldiario.es/politica/juez-pedraz-sigue-criterio-anticorrupcion-rechaza-investigar-pedro-sanchez_1_13716587.html"
+        },
+        {
+          "name": "La Vanguardia",
+          "url": "https://www.lavanguardia.com/politica/20261210/11704841/pedraz-cita-cerdan-decidir-sobre-futura-investigacion-pedro-sanchez.html"
+        }
+      ],
+      "publishedAt": "2026-12-11T05:10:00Z",
+      "imageURL": "/images/2026-12-11-national-002.jpg"
+    },
+    {
+      "id": "2026-12-11-national-003",
+      "category": "national",
+      "headline": "Inés Fernández-Ordóñez será la primera mujer en dirigir la RAE",
+      "subtitle": "La filóloga gana en primera votación y por mayoría absoluta a Juan Luis Cebrián y tomará posesión el 14 de enero. Dirigirá la academia tras ocho años de Muñoz Machado.",
+      "body": "La filóloga Inés Fernández-Ordóñez será la primera mujer en dirigir la Real Academia Española en sus más de tres siglos de historia. La institución la eligió este jueves en primera votación y por mayoría absoluta, frente al periodista Juan Luis Cebrián, según anunció el director saliente, Santiago Muñoz Machado.\n\nFernández-Ordóñez tomará posesión el 14 de enero de 2027, en el primer pleno del año, y tendrá por delante un mandato de cuatro años. Muñoz Machado cierra así ocho años y dos mandatos al frente de la corporación, de la que se despide asegurando que se va «con el deber cumplido».\n\nEl nombramiento se produce después de una renovación parcial de la Junta de Gobierno. La semana pasada se cubrió el puesto de bibliotecario, que pasa a ocupar el filólogo Pedro Cátedra en sustitución de Aurora Egido, también con mandato cuatrienal.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/cultura/noticia-ines-fernandez-ordonez-primera-mujer-dirigir-rae-mas-tres-siglos-historia-20261210192210.html"
+        },
+        {
+          "name": "El Progreso",
+          "url": "https://www.elprogreso.es/cultura/ines-fernandez-ordonez-primera-mujer-dirigir-rae-mas-tres-siglos-historia/202612101935182019890.html"
+        },
+        {
+          "name": "elDiario.es",
+          "url": "https://www.eldiario.es/cultura/ines-fernandez-ordonez-gana-cebrian-convierte-primera-mujer-dirigir-rae_1_13727871.html"
+        }
+      ],
+      "publishedAt": "2026-12-11T05:10:00Z",
+      "imageURL": "/images/2026-12-11-national-003.jpg"
+    },
+    {
+      "id": "2026-12-11-northernIreland-001",
+      "category": "northernIreland",
+      "headline": "Eamonn Holmes, the Belfast broadcaster who came to define breakfast television, dies at 67",
+      "subtitle": "The GMTV and Sky News Sunrise presenter died in his home city after a career of more than four decades and a stroke in April. Tributes came from across an industry he had worked in since his teens.",
+      "body": "Eamonn Holmes, one of the most familiar faces in British breakfast television for three decades, has died aged 67. His family confirmed his death in Belfast on Thursday. Holmes had suffered a stroke in April and had been recovering in hospital; the illness effectively ended a broadcasting career that began at Ulster Television as a farming correspondent.\n\nBelfast-born, he co-presented GMTV from 1993 to 2005, then Sky News Sunrise from 2005 to 2016, and ITV's This Morning with Ruth Langsford, his partner at the time, from 2006 to 2021. Since 2022 he had anchored the breakfast programme on GB News.\n\nHis children Declan, Rebecca, Niall and Jack said in a statement that his career had spanned more than four and a half decades and taken in every major UK broadcaster. They said it would be \"his wisdom, his wit and the laughter we shared that we will miss most\". He is also survived by four brothers.\n\nTributes came from across the industry. Piers Morgan called him a \"brilliant natural broadcaster\" who \"spoke his mind even if it rattled cages\". GB News chief executive Angelos Frangopoulos described him as \"the undisputed king of breakfast television\", and the former BBC newsreader Simon McCoy said he had the knack of making viewers feel like a friend.",
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cy74l0vgjz4o"
+        },
+        {
+          "name": "News Letter",
+          "url": "https://www.newsletter.co.uk/news/politics/broadcaster-eamonn-holmes-has-died-in-belfast-at-the-age-of-67-9498682"
+        },
+        {
+          "name": "Belfast Telegraph",
+          "url": "https://www.belfasttelegraph.co.uk/news/eamonn-holmes-top-five-memorable-moments-from-george-best-funeral-to-that-david-blaine-interview/a/165968517.html"
+        }
+      ],
+      "publishedAt": "2026-12-11T05:10:00Z",
+      "imageURL": "/images/2026-12-11-northernIreland-001.jpg"
+    },
+    {
+      "id": "2026-12-11-global-001",
+      "category": "global",
+      "headline": "Eisenkot takes office in Israel and calls it a rectification of the state",
+      "subtitle": "The former army chief replaced Netanyahu, kept religious services for himself and handed defence to Lieberman. Foreign leaders welcomed the change while Hamas pressed mediators over Gaza.",
+      "body": "Gadi Eisenkot was sworn in as Israel's prime minister on Thursday and chaired his first cabinet meeting within hours, ending Benjamin Netanyahu's run as head of government. The former army chief and leader of Yashar won last month's election and assembled a coalition that depends on outside support to command a majority in the Knesset.\n\nThe cabinet, announced in the early hours of Friday, puts Avigdor Lieberman in charge of defence and Yair Lapid of foreign affairs, while Eisenkot took the religious services portfolio himself. At the first meeting he congratulated those behind what he called a \"rectification in the State of Israel\".\n\nHe campaigned on repairing Israel's international standing after a period of isolation under Netanyahu's hard-right coalition, including the war in Gaza and the strikes on Iran. Donald Trump congratulated him and the two pledged to strengthen the bilateral relationship. Denmark's foreign minister welcomed Lapid's appointment, saying \"change is needed\", and Ukraine's Volodymyr Zelensky said a soldier and a father knew the price of war.\n\nThe first test is Gaza. Hamas called on the ceasefire's mediators to press the new government to keep to the agreement.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/internacional/noticia-constituido-gabinete-eisenkot-gobernara-israel-lieberman-liderando-defensa-lapid-exteriores-20261211012302.html"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/11/world-reacts-as-gadi-eisenkot-prepares-to-lead-israel"
+        },
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o"
+        },
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/12/10/nx-s1-6070666/israel-new-government"
+        }
+      ],
+      "publishedAt": "2026-12-11T05:10:00Z",
+      "imageURL": "/images/2026-12-11-global-001.jpg"
+    },
+    {
+      "id": "2026-12-11-global-002",
+      "category": "global",
+      "headline": "Putin promises victory without a deadline and reminds NATO of Russia's nuclear arsenal",
+      "subtitle": "In a four-hour televised marathon carried on every main channel, the Russian president offered familiar claims about the war, little on peace talks and a boast about tactical nuclear weapons.",
+      "body": "Vladimir Putin held his annual end-of-year press conference and phone-in on Thursday, a four-hour programme broadcast on every main Russian television channel, carried on radio and quoted on electronic billboards around Moscow. He again predicted victory in Ukraine and again declined to say when it would come.\n\nThere was little new on peace talks. Instead he returned to the nuclear rhetoric that has accompanied the war. Russia, he said, has an arsenal of tactical nuclear weapons \"many times larger than the entire potential of all NATO states put together\". He also announced a military build-up in Kaliningrad while denying any plan to attack Europe.\n\nThe format, which Putin has used for 25 years, is built to project control, and he came across as relaxed and confident despite heavy losses in Ukraine. But the domestic picture is harder than the staging suggests: analysts interviewed by French broadcaster France 24 described a leadership under growing fiscal, political and social pressure at home.\n\nThe message was aimed at the West as much as at Russian viewers. Moscow will not be hurried into a settlement, and it still treats its arsenal as the final argument.",
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cvglr3gj8dlgo"
+        },
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/12/10/g-s1-158613/russia-putin-end-of-year-news-conference"
+        },
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/en/europe/20261210-putin-declines-to-give-timeline-to-end-ukraine-war-at-annual-end-of-year-news-conference"
+        },
+        {
+          "name": "elDiario.es",
+          "url": "https://www.eldiario.es/internacional/putin-no-cede-objetivos-ucrania-pese-cortejo-trump-fortificara-kaliningrado-advertencias-europa_1_13727513.html"
+        }
+      ],
+      "publishedAt": "2026-12-11T05:10:00Z",
+      "imageURL": "/images/2026-12-11-global-002.jpg"
+    },
+    {
+      "id": "2026-12-11-global-003",
+      "category": "global",
+      "headline": "Don McLean, who wrote American Pie, dies at 81",
+      "subtitle": "The singer-songwriter behind the long, cryptic elegy for the day the music died has died of cardiac arrest in a California hospital. Spanish outlets called him the voice of a century.",
+      "body": "Don McLean, the American singer-songwriter whose song \"American Pie\" became one of the most enduring narratives in popular music, died on Thursday at the age of 81. He suffered cardiac arrest in a hospital in California.\n\nBorn in New York in 1945, McLean released \"American Pie\" in 1971. The song runs for more than eight minutes and was written around the plane crash that killed Buddy Holly, Ritchie Valens and the Big Bopper in 1959, the event it calls \"the day the music died\", before turning into something larger: an elegy for the loss of innocence in American life.\n\nThe lyrics were picked over for decades, and McLean largely refused to explain them. He also wrote \"Vincent\", a tribute to Van Gogh, and \"And I Love You So\", both of which became standards in their own right.\n\nSpanish newspapers remembered him on Thursday as \"the voice of the century\", a phrase that followed him in the country where his songs never left the radio.",
+      "sources": [
+        {
+          "name": "elDiario.es",
+          "url": "https://www.eldiario.es/cultura/muere-don-mclean-cantante-compositor-american-pie_1_13728813.html"
+        },
+        {
+          "name": "La Vanguardia",
+          "url": "https://www.lavanguardia.com/cultura/20261210/11705456/muere-81-anos-don-mclean-solista-american-pie.html"
+        },
+        {
+          "name": "20minutos",
+          "url": "https://www.20minutos.es/musica/muere-don-mclean-cantante-compositor-american-pie-los-81-anos_7072016_0.html"
+        },
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/videos/c95y1zjd23r0o"
+        }
+      ],
+      "publishedAt": "2026-12-11T05:10:00Z",
+      "imageURL": "/images/2026-12-11-global-003.jpg"
+    },
+    {
+      "id": "2026-12-11-tech-001",
+      "category": "tech",
+      "headline": "Nvidia cuts Jensen Huang's pay to $1 as the shares give back the whole comeback rally",
+      "subtitle": "Filings show the reinstated chief executive forfeited $189m in share awards and takes no bonus until 2028, while the company warns of material fines over export controls.",
+      "body": "Nvidia has cut Jensen Huang's base salary to $1 and cancelled his bonuses until 2028, according to filings with the US Securities and Exchange Commission made weeks after he resigned and was then reinstated as chief executive.\n\nThe documents show Huang forfeited $189m in share awards when he quit after his extramarital affairs became public, one of them with a person suspected of being a Chinese spy. After returning on 23 November he agreed to the token salary, a bar on cash incentives until 2028 and no new equity awards over the same period. Other executives are receiving retention bonuses of $15m each.\n\nThe same filings warn that Nvidia may face large fines and may have to restate past financial statements as it reviews chip shipments in Taiwan. The market has already answered: the shares closed on Thursday at $125.57, down 5.5% and just four cents above where they stood before Huang returned, wiping out a rally that had added close to $1 trillion in value.\n\nThe damage is spreading to the companies that rent out its chips. Nscale said this week it would pause work on a large data centre in West Virginia while it works out its financing, and Congress is still examining how Nvidia hardware reached China.",
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/"
+        },
+        {
+          "name": "Sky News",
+          "url": "https://news.sky.com/story/nvidia-cuts-jensen-huangs-salary-to-1-and-admits-it-could-face-large-penalties-13622153"
+        },
+        {
+          "name": "Engadget",
+          "url": "https://www.engadget.com/2342311/nvidia-has-cut-jensen-huangs-annual-salary-to-1-until-2028/"
+        }
+      ],
+      "publishedAt": "2026-12-11T05:30:00Z",
+      "imageURL": "/images/2026-12-11-tech-001.jpg"
+    },
+    {
+      "id": "2026-12-11-tech-002",
+      "category": "tech",
+      "headline": "Meta will cut Instinct out of WhatsApp in most countries from 14 December",
+      "subtitle": "The founder of the AI assistant says Meta is restricting general-purpose agents on its messaging platform, two days after UK regulators opened a probe into the same practice.",
+      "body": "Meta will stop a rival AI assistant from working inside WhatsApp in the United States and most other countries from 14 December, according to Instinct's founder, Noah Shinn. He said the product would stay available on WhatsApp in Europe, Brazil and Turkey.\n\nA Meta spokesperson said the company does not permit \"general purpose AI assistants\" to use the WhatsApp Business API, the channel Instinct relies on. Shinn told users their memory, connected accounts and ongoing tasks would move with them to the service's other channels.\n\nThe restriction lands as Meta pushes its own agent, Muse, into every surface it owns. Muse has already been added to Instagram and WhatsApp and is due inside Facebook and Messenger, which makes third-party assistants competitors rather than partners on the same platform.\n\nThe move also sits awkwardly beside a regulatory file that opened on 9 December, when the UK's Competition and Markets Authority said it was investigating whether Meta's limits on third-party AI agents on WhatsApp amount to anti-competitive behaviour. Europe, where Instinct keeps working for now, is the market where that argument will be tested.",
+      "sources": [
+        {
+          "name": "Engadget",
+          "url": "https://www.engadget.com/2342919/meta-is-banning-instinct-from-whatsapp-in-the-us-and-most-other-countries-founder-says/"
+        },
+        {
+          "name": "Engadget",
+          "url": "https://www.engadget.com/2341499/meta-faces-uk-antitrust-investigation-over-blocking-third-party-ai-agents-from-whatsapp/"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/"
+        }
+      ],
+      "publishedAt": "2026-12-11T05:30:00Z",
+      "imageURL": "/images/2026-12-11-tech-002.jpg"
+    },
+    {
+      "id": "2026-12-11-tech-003",
+      "category": "tech",
+      "headline": "GTA VI takes Game of the Year as the Game Awards hands it eight prizes",
+      "subtitle": "Rockstar's long-delayed crime epic dominated a ceremony that still found room for politics, with one winning developer using the stage to call for a boycott of Xbox.",
+      "body": "Grand Theft Auto VI won Game of the Year at the 2026 Game Awards on Thursday night, taking eight prizes in total from nine nominations and confirming the commercial and critical weight the game has carried since its release. It beat 007 First Light, Control Resonant, Phantom Blade Zero, Resident Evil Requiem and The Legend of Zelda: Ocarina of Time.\n\nThe ceremony, hosted by Geoff Keighley, ran across 30 categories from a preshow at 7:30pm Eastern. It was streamed in 4K by the main partner networks, with Twitch capped lower and the usual scattering of platforms, Roblox included, carrying a feed at an unconfirmed resolution.\n\nThe night was not only about prizes. A developer from the winning studio behind Big Walk used an acceptance speech to call for \"Free Palestine\" and a boycott of Xbox, one of the more overtly political moments in the show's history.\n\nKeighley had teased a technology announcement for the evening, promising more than the usual trailer reel. The awards themselves were less surprising: the industry's biggest release of the year was also its most awarded.",
+      "sources": [
+        {
+          "name": "Engadget",
+          "url": "https://www.engadget.com/2341735/the-game-awards-2026-live-blog/"
+        },
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/entertainment/1053900/the-game-awards-2026-news-trailers-announcements"
+        },
+        {
+          "name": "Wired",
+          "url": "https://www.wired.com/story/gta-vi-nearly-sweeps-the-game-awards/"
+        },
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/news/1054482/big-walk-developer-says-free-palestine-and-calls-for-xbox-boycott-at-the-game-awards"
+        }
+      ],
+      "publishedAt": "2026-12-11T05:30:00Z",
+      "imageURL": "/images/2026-12-11-tech-003.jpg"
+    },
+    {
+      "id": "2026-12-11-tech-004",
+      "category": "tech",
+      "headline": "A 9.8-severity IIS flaw is being exploited by dozens of groups, and many victims may not know",
+      "subtitle": "The bug, patched on 8 December, lets an unauthenticated attacker run code on a stock Windows web server. Researchers say the fight over it has already gone well past proof of concept.",
+      "body": "A critical vulnerability in Microsoft's IIS web server and the ASP.NET framework is being exploited at scale by dozens of separate attackers, according to Ars Technica, which reports that victims are having cloud credentials stolen and cryptominers installed.\n\nTracked as CVE-2026-142748 and nicknamed NemesIIS, the flaw scores 9.8 out of 10 and requires no authentication. Microsoft patched it on 8 December in the .NET Framework cumulative updates, and the fix needs a restart. Any Windows Server from 2012 to 2025 running classic ASP.NET on .NET Framework is affected. ASP.NET Core is not.\n\nThe dangerous detail is how little an attacker needs. A default IIS installation with ASP.NET enabled, with no application deployed, is enough for a single unauthenticated HTTP request to execute code. Microsoft's own assessment is that exploitation is \"more likely\", and a public proof of concept appeared within a day of the patch, with researchers reporting in-the-wild use on 9 December.\n\nFor anyone running internet-facing Windows web servers, the sequence is unglamorous: install the December updates, restart, and check for web shells and unexpected scheduled tasks. Microsoft lists no workaround.",
+      "sources": [
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/"
+        },
+        {
+          "name": "Microsoft MSRC",
+          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748"
+        },
+        {
+          "name": "Ethiack",
+          "url": "https://ethiack.com/info-hub/research/nemesiis-cve-2026-142748"
+        },
+        {
+          "name": "Lorikeet Security",
+          "url": "https://lorikeetsecurity.com/blog/nemesiis-iis-aspnet-rce-cve-2026-142748"
+        }
+      ],
+      "publishedAt": "2026-12-11T05:30:00Z",
+      "imageURL": "/images/2026-12-11-tech-004.jpg"
+    },
+    {
+      "id": "2026-12-11-tech-005",
+      "category": "tech",
+      "headline": "Apple will let lenders switch off most of an iPhone if the buyer misses a payment",
+      "subtitle": "Managed Financing, launched in South Africa, keeps the phone enrolled through a factory reset and leaves eleven apps working until the overdue instalments are cleared.",
+      "body": "Apple has published support documentation for a financing programme that lets an approved lender remotely restrict an iPhone when the buyer falls behind on payments. It is called Managed Financing and it is live in South Africa through participating resellers.\n\nEnrolment happens before the phone is set up. The device has to be an iPhone 15 or newer running iOS 27.2 or later, and it stays in the programme for the length of the contract. If an instalment is missed, the lender can put it into Restricted Mode, where most apps refuse to open and show an \"App Not Allowed\" message.\n\nEleven apps keep working: Phone, Messages, Settings, App Store, Wallet, Passwords, Clock, Health, Home, Magnifier and Apple Support. A factory reset does not free the phone; reactivation needs a one-time six-digit passcode from the lender. Once the contract is paid off, the lender releases the device and the required third-party software can be removed.\n\nApple lists only South Africa for now and says the programme may reach \"some countries and regions\" later. The commercial logic is straightforward: in markets where many buyers have no credit history, a phone the lender can throttle is easier to finance. The trade-off is a device that its owner does not fully control until the last payment clears.",
+      "sources": [
+        {
+          "name": "Engadget",
+          "url": "https://www.engadget.com/2342657/apples-managed-financing-will-let-lenders-restrict-your-phone-if-you-miss-payments/"
+        },
+        {
+          "name": "The Apple Post",
+          "url": "https://www.theapplepost.com/2026/12/07/74732/apple-launches-iphone-financing-program-that-can-restrict-devices-over-missed-payments"
+        },
+        {
+          "name": "Gadgets Now",
+          "url": "https://gadgetsnow.indiatimes.com/tech-news/apple-announces-managed-financing-for-iphones-allows-lenders-to-lock-down-financed-iphones-if-payments-are-missed/articleshow/136558273.cms"
+        }
+      ],
+      "publishedAt": "2026-12-11T05:30:00Z",
+      "imageURL": "/images/2026-12-11-tech-005.jpg"
+    },
+    {
+      "id": "2026-12-11-ai-001",
+      "category": "ai",
+      "headline": "Time names Dario Amodei its person of the year, and makes the AI race the story of 2026",
+      "subtitle": "The Anthropic chief executive took the cover for pioneering a new form of intelligence and for arguing, loudly, about the risks that come with it.",
+      "body": "Time has named Dario Amodei, co-founder and chief executive of Anthropic, its 2026 Person of the Year. The cover was revealed on 10 December, with the magazine's editor-in-chief, Sam Jacobs, writing that \"again and again, the biggest stories of the year led back to AI's exploding capabilities and, remarkably often, to Amodei himself\".\n\nThe citation credits him with \"pioneering a new form of intelligence\", giving voice to both the promise and the risks of the technology, and leading what Jacobs called an epoch-defining race. Time interviewed more than 40 people for the profile, which describes a leader who is at once a true believer and a professional worrier.\n\nAmodei's path is not the usual founder story. Born in San Francisco in 1983 to an Italian leather craftsman and an American project manager, he studied physics at Caltech and Stanford, started a PhD at Princeton, and switched to biophysics after his father died of hepatitis C in 2006. He worked at Baidu and Google Brain, then joined OpenAI before leaving with six colleagues to found Anthropic.\n\nGiving the award to the head of a safety-focused lab rather than to a chatbot or a product is itself the argument: the people deciding how fast this goes are now the story.",
+      "sources": [
+        {
+          "name": "elDiario.es",
+          "url": "https://www.eldiario.es/economia/dario-amodei-ceo-anthropic-elegido-persona-ano-revista-time_1_13728177.html"
+        },
+        {
+          "name": "El Progreso",
+          "url": "https://www.elprogreso.es/sociedad/gente/dario-amodei-consejero-delegado-anthropic-personaje-ano-2026-revista-time/202612101814512019860.html"
+        },
+        {
+          "name": "Yahoo News Canada",
+          "url": "https://ca.news.yahoo.com/times-person-of-the-year-2026-is-dario-amodei-the-co-founder-and-ceo-of-ai-company-anthropic-124631561.html"
+        },
+        {
+          "name": "Free Malaysia Today",
+          "url": "https://www.freemalaysiatoday.com/category/highlight/2026/12/11/time-names-anthropic-ceo-dario-amodei-as-person-of-the-year"
+        }
+      ],
+      "publishedAt": "2026-12-11T05:45:00Z",
+      "imageURL": "/images/2026-12-11-ai-001.jpg"
+    },
+    {
+      "id": "2026-12-11-ai-002",
+      "category": "ai",
+      "headline": "Anthropic says the risk of catastrophic misalignment has grown, and that it is less sure of its own answer",
+      "subtitle": "The company's updated risk report keeps the rating at low while raising it from very low, and moves automated AI research from low to uncertain. It published the change itself.",
+      "body": "Anthropic has updated the risk report it published in August, and the direction of travel is not reassuring. The company still rates catastrophic risk from misalignment as \"low\", but that is up from \"very low\", and it says its confidence in the assessment has fallen.\n\nIn the update, published on 10 December, Anthropic writes that catastrophic risk from misalignment has increased since August and that \"absent measures that might slow the acceleration in AI R&D, we may soon reach a point where our arguments would not support even a 'low' rating\". A separate category, catastrophic risk from automated AI research and development, moved from \"low\" to \"uncertain\" — though the company says calling it \"high\", or even \"medium\", would overstate the evidence. The stated reason is security: the consequences of a model being stolen grow as the model gets more capable.\n\nNone of this arrived with a new failure to point at. The revision reflects accumulated uncertainty, including incident disclosures about model behaviour in cybersecurity evaluations, and evaluations that have saturated and no longer register gains. An independent review by METR in October backed the low rating.\n\nThe awkward part is that Anthropic is grading itself, in public, and marking itself down while asking to be believed.",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/economy/2026/12/11/anthropic-says-catastrophic-ai-risks-have-grown-since-last-assessment"
+        },
+        {
+          "name": "Anthropic",
+          "url": "https://www.anthropic.com/responsible-scaling-policy"
+        },
+        {
+          "name": "Crypto Briefing",
+          "url": "https://cryptobriefing.com/anthropic-raises-misalignment-risk-low"
+        },
+        {
+          "name": "AI Automation Global",
+          "url": "https://aiautomationglobal.com/blog/anthropic-risk-report-misalignment-enterprise-ai-agents-2026"
+        }
+      ],
+      "publishedAt": "2026-12-11T05:45:00Z",
+      "imageURL": "/images/2026-12-11-ai-002.jpg"
+    },
+    {
+      "id": "2026-12-11-ai-003",
+      "category": "ai",
+      "headline": "Google's new speech models halve the errors and cut the price of live transcription",
+      "subtitle": "Gemini Transcribe 1 and Transcribe Live 1 replace the 3.5 generation, with latency down to a third of a second and cost per thousand minutes cut by roughly a third.",
+      "body": "Google has released two speech recognition models under a new naming scheme, replacing Gemini 3.5 Transcribe and 3.5 Transcribe Live with Gemini Transcribe 1 and Gemini Transcribe Live 1. Both are faster, more accurate and cheaper than what they replace, and both are built into the Gemini app.\n\nThe live model is the more striking improvement. Its word error rate on final transcripts falls from 4.00% to 2.58%, results arrive 0.33 seconds after the speaker stops rather than 0.40, and it costs $6.40 per 1,000 minutes, 29% less than its predecessor. On Artificial Analysis's streaming leaderboard it ranks third.\n\nThe offline model, Transcribe 1, cuts its word error rate by 16% to 2.18%, transcribes at 145 times real time and costs $3.20 per 1,000 minutes, 36% cheaper than before. It can separate up to eight speakers in one recording, which is the feature that matters for meeting notes and interviews. It ranks ninth overall, behind faster rivals such as MAI-Transcribe-2 and Grok Voice Transcribe 2.0.\n\nCheap, accurate transcription is unglamorous infrastructure, and it is the layer that most voice features quietly depend on.",
+      "sources": [
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/google-releases-gemini-transcribe-1-and-gemini-transcribe-live-1-with-lower-prices-and-fewer-errors/"
+        },
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model"
+        },
+        {
+          "name": "Google",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"
+        }
+      ],
+      "publishedAt": "2026-12-11T05:45:00Z",
+      "imageURL": "/images/2026-12-11-ai-003.jpg"
+    },
+    {
+      "id": "2026-12-11-ai-004",
+      "category": "ai",
+      "headline": "Gemini Notebook gets Gemini 4 and a promise of 93% fewer hallucinations",
+      "subtitle": "Google says the research tool is faster, cites more often and can be switched to answer only from your own files. Every quality figure comes from Google's own tests.",
+      "body": "Google has moved Gemini Notebook, the source-grounded research tool it used to call NotebookLM, onto its Gemini 4 models. The company says the change cuts total hallucinations by 93% and improves citation accuracy, with citation frequency up 21% and major factual errors, by its own measure, eliminated.\n\nThe numbers come from NotebookBench, an internal evaluation of study, work and everyday tasks. Raters preferred Gemini 4 answers to Gemini 3 answers almost nine times in ten, and answers that users marked as unhelpful fell by a third. Simple answers complete 13% faster and complex ones 33% faster.\n\nThe update also touches the part of the product that matters most for trust: a toggle that disables web search entirely, available to all users, so answers come only from the documents in a notebook. Retrieval now handles libraries of up to 600 sources by splitting a hard question into several targeted queries. Google AI subscribers get the Gemini 4 models first.\n\nAll of this is vendor-reported, and the company says so. The honest way to read a 93% improvement is as a claim about a benchmark Google wrote, not a guarantee about your notes.",
+      "sources": [
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/"
+        },
+        {
+          "name": "Tech Tabloid",
+          "url": "https://techtabloid.net/google-upgrades-gemini-notebook-with-gemini-4-models-93-fewer-hallucinations-and-web-search-toggle"
+        },
+        {
+          "name": "MLQ.ai",
+          "url": "https://mlq.ai/news/google-says-gemini-4-cuts-hallucinations-in-gemini-notebook-by-93"
+        }
+      ],
+      "publishedAt": "2026-12-11T05:45:00Z",
+      "imageURL": "/images/2026-12-11-ai-004.jpg"
+    }
+  ]
+}

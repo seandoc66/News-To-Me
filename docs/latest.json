@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T05:06:25Z",
+  "generatedAt": "2026-12-11T05:08:16Z",
   "config": {
     "sections": {
       "local": {
@@ -11,20 +11,12 @@
             "url": "https://www.elprogreso.es"
           },
           {
-            "name": "Xunta de Galicia",
-            "url": "https://www.xunta.gal"
-          },
-          {
-            "name": "Aquí Lugo",
-            "url": "https://www.aquilugo.com"
-          },
-          {
-            "name": "Galicia Press",
-            "url": "https://www.galiciapress.es"
-          },
-          {
             "name": "Diario de Santiago",
             "url": "https://www.diariodesantiago.es"
+          },
+          {
+            "name": "G24 (CRTVG)",
+            "url": "https://www.g24.gal"
           }
         ]
       },
@@ -33,36 +25,20 @@
         "max": 5,
         "sources": [
           {
-            "name": "Europa Press",
-            "url": "https://www.europapress.es"
-          },
-          {
-            "name": "El Mundo",
-            "url": "https://www.elmundo.es"
+            "name": "elDiario.es",
+            "url": "https://www.eldiario.es"
           },
           {
             "name": "20minutos",
             "url": "https://www.20minutos.es"
           },
           {
-            "name": "El País",
-            "url": "https://elpais.com"
+            "name": "Europa Press",
+            "url": "https://www.europapress.es"
           },
           {
-            "name": "El Correo Gallego",
-            "url": "https://www.elcorreogallego.es"
-          },
-          {
-            "name": "EFE",
-            "url": "https://efe.com"
-          },
-          {
-            "name": "INE",
-            "url": "https://www.ine.es"
-          },
-          {
-            "name": "La Voz de Galicia",
-            "url": "https://www.lavozdegalicia.es"
+            "name": "La Vanguardia",
+            "url": "https://www.lavanguardia.com"
           }
         ]
       },
@@ -75,16 +51,12 @@
             "url": "https://www.bbc.co.uk/news/northern_ireland"
           },
           {
-            "name": "RTÉ",
-            "url": "https://www.rte.ie"
-          },
-          {
             "name": "News Letter",
             "url": "https://www.newsletter.co.uk"
           },
           {
-            "name": "Derry Journal",
-            "url": "https://www.derryjournal.com"
+            "name": "Belfast Telegraph",
+            "url": "https://www.belfasttelegraph.co.uk"
           }
         ]
       },
@@ -93,32 +65,36 @@
         "max": 8,
         "sources": [
           {
-            "name": "BBC",
-            "url": "https://www.bbc.com/news/world"
+            "name": "BBC News",
+            "url": "https://www.bbc.co.uk/news/world"
           },
           {
-            "name": "RTÉ",
-            "url": "https://www.rte.ie/news/world/"
+            "name": "Al Jazeera",
+            "url": "https://www.aljazeera.com"
           },
           {
-            "name": "Sky News",
-            "url": "https://news.sky.com"
+            "name": "Europa Press",
+            "url": "https://www.europapress.es"
           },
           {
-            "name": "El País",
-            "url": "https://elpais.com"
+            "name": "NPR",
+            "url": "https://www.npr.org"
+          },
+          {
+            "name": "France 24",
+            "url": "https://www.france24.com"
+          },
+          {
+            "name": "elDiario.es",
+            "url": "https://www.eldiario.es"
+          },
+          {
+            "name": "La Vanguardia",
+            "url": "https://www.lavanguardia.com"
           },
           {
             "name": "20minutos",
             "url": "https://www.20minutos.es"
-          },
-          {
-            "name": "Nature World News",
-            "url": "https://www.natureworldnews.com"
-          },
-          {
-            "name": "The Daily Context",
-            "url": "https://www.thedailycontext.com"
           }
         ]
       },
@@ -127,44 +103,28 @@
         "max": 5,
         "sources": [
           {
+            "name": "BBC News",
+            "url": "https://www.bbc.co.uk/news/technology"
+          },
+          {
             "name": "TechCrunch",
             "url": "https://techcrunch.com"
           },
           {
-            "name": "Wired",
-            "url": "https://www.wired.com"
+            "name": "Engadget",
+            "url": "https://www.engadget.com"
+          },
+          {
+            "name": "Ars Technica",
+            "url": "https://arstechnica.com"
           },
           {
             "name": "The Verge",
             "url": "https://www.theverge.com"
           },
           {
-            "name": "BBC",
-            "url": "https://www.bbc.co.uk/news"
-          },
-          {
-            "name": "The Hill",
-            "url": "https://thehill.com"
-          },
-          {
-            "name": "Office of Senator Josh Hawley",
-            "url": "https://www.hawley.senate.gov"
-          },
-          {
-            "name": "20minutos",
-            "url": "https://www.20minutos.es"
-          },
-          {
-            "name": "Sky News",
-            "url": "https://news.sky.com"
-          },
-          {
-            "name": "MLQ.ai",
-            "url": "https://mlq.ai"
-          },
-          {
-            "name": "El País",
-            "url": "https://elpais.com"
+            "name": "Wired",
+            "url": "https://www.wired.com"
           }
         ]
       },
@@ -173,32 +133,32 @@
         "max": 7,
         "sources": [
           {
-            "name": "The Verge",
-            "url": "https://www.theverge.com"
-          },
-          {
-            "name": "Wired",
-            "url": "https://www.wired.com"
+            "name": "Al Jazeera",
+            "url": "https://www.aljazeera.com"
           },
           {
             "name": "TechCrunch",
             "url": "https://techcrunch.com"
           },
           {
-            "name": "OpenAI",
-            "url": "https://openai.com"
+            "name": "The Verge",
+            "url": "https://www.theverge.com"
           },
           {
-            "name": "Unite.AI",
-            "url": "https://www.unite.ai"
+            "name": "Ars Technica",
+            "url": "https://arstechnica.com"
           },
           {
-            "name": "Fortune",
-            "url": "https://fortune.com"
+            "name": "The Decoder",
+            "url": "https://the-decoder.com"
           },
           {
-            "name": "Office of Rep. Sara Jacobs",
-            "url": "https://sarajacobs.house.gov"
+            "name": "elDiario.es",
+            "url": "https://www.eldiario.es"
+          },
+          {
+            "name": "El Progreso",
+            "url": "https://www.elprogreso.es"
           }
         ]
       }
@@ -206,514 +166,431 @@
   },
   "articles": [
     {
-      "id": "2026-12-10-local-001",
+      "id": "2026-12-11-local-001",
       "category": "local",
-      "headline": "Lugo prueba el cierre con tarjeta en 50 contenedores de basura del sur de la ciudad",
-      "subtitle": "Los depósitos de fracción resto de Aceña de Olga y Augas Férreas solo se abrirán con una tarjeta nominal que el Concello repartirá en los domicilios, dentro de un plan piloto de la Xunta.",
-      "body": "Los vecinos de Aceña de Olga y Augas Férreas dejarán de poder abrir los contenedores grises a mano. Los cincuenta depósitos de fracción resto de ese eje residencial pasarán a funcionar con tarjetas específicas que los residentes recibirán en sus casas, dentro de un proyecto piloto de la Xunta para mejorar la separación de residuos en origen.\n\nEl conselleiro de Medio Ambiente e Cambio Climático, Nicolás Vázquez Iglesias, presentó la medida en Augas Férreas junto a la alcaldesa, Elena Candia. La previsión es que el sistema alcance a entre 3.500 y 4.500 hogares, en los que viven unos 10.000 lucenses. El plan llega a Lugo después de la experiencia puesta en marcha en Santiago y busca reducir la bolsa de impropios que llega a tratamiento.\n\nEl cierre no va solo. La campaña se acompaña de informadores ambientales en la calle y de talleres para explicar qué residuo va en cada contenedor. Vázquez subrayó que «no basta con reciclar, hay que hacerlo cada vez mejor», y situó el objetivo en elevar la calidad de la recogida separada de la materia orgánica en una ciudad que aún tiene margen de mejora.",
-      "imageURL": "/images/2026-12-10-local-001.jpg",
+      "headline": "Asaltan de noche el museo del Pazo de Tor y se llevan cubertería y vajilla de plata",
+      "subtitle": "Al menos dos ladrones entraron por la parte trasera tras romper una ventana con una escalera y pincharon las ruedas del coche del vigilante antes de huir. La Policía Nacional investiga el robo.",
+      "body": "El museo del Pazo de Tor, en Monforte de Lemos, sufrió un asalto en la madrugada de este viernes. Los autores se llevaron piezas de cubertería de plata y vajilla que pertenecieron a la última familia propietaria del pazo, los Paz Taboada de Andrés y Zúñiga, según confirmó la Vicepresidencia de la Diputación de Lugo, que gestiona el espacio. El inventario de lo sustraído todavía no está cerrado.\n\nEl acceso se produjo por la parte trasera del edificio. Al menos dos personas rompieron el cristal de una ventana a la que llegaron con una escalera, según las primeras averiguaciones. El pazo cuenta con cámaras de seguridad que grabaron el asalto y cada noche hay un vigilante en el recinto.\n\nFue ese guardia quien dio la voz de alarma: escuchó ruido en el interior y vio desde fuera cómo se encendían las luces automáticas de las distintas estancias. Llamó a la Policía Nacional y al personal del museo. Antes de huir, los ladrones pincharon las dos ruedas delanteras del coche del vigilante para dificultar cualquier persecución.\n\nEl Pazo de Tor tiene su origen en el siglo XIV y su aspecto actual se debe en buena parte a una reconstrucción del XVIII, después de que un incendio provocado por las tropas francesas destruyese la construcción anterior. La última propietaria lo donó a la Diputación con la condición de mantener el interior tal y como ella lo dejó, y el inmueble abrió como museo en 2006.",
       "sources": [
         {
           "name": "El Progreso",
-          "url": "https://www.elprogreso.es/lugo/tarjetas-poder-usar-50-contenedores-fraccion-resto-llegan-barrios-sur-lugo/202612092100352019695.html"
-        },
-        {
-          "name": "Xunta de Galicia",
-          "url": "https://www.xunta.gal/es/notas-de-prensa/-/nova/031115/xunta-lleva-lugo-proyecto-piloto-para-mejorar-recogida-separada-residuos-traves"
-        },
-        {
-          "name": "Aquí Lugo",
-          "url": "https://www.aquilugo.com/medio-rural/blugo-implantara-sistema-apertura-tarjeta-50-contenedores-mejorar-separacion-residuos/20261209182747113114.html"
-        },
-        {
-          "name": "Galicia Press",
-          "url": "https://www.galiciapress.es/articulo/lugo/2026-12-09/6126190-lugo-probara-cierre-tarjeta-50-contenedores-grises"
-        }
-      ],
-      "publishedAt": "2026-12-10T05:10:00Z"
-    },
-    {
-      "id": "2026-12-10-local-002",
-      "category": "local",
-      "headline": "Lugomadera, premio Lucenses do Ano para un sector que corta el 25% de la madera de España",
-      "subtitle": "La patronal forestal, con 274 empresas asociadas y casi medio siglo de historia, recibe este viernes el galardón del Grupo El Progreso junto a su presidenta, Mari Carmen Gayoso.",
-      "body": "Lugo corta alrededor del 25% de la madera que se tala en España y Galicia ronda el 60% del total nacional, según los datos que maneja Lugomadera, la organización que agrupa a 274 empresas del sector y que este viernes recibirá uno de los premios Lucenses do Ano que concede el Grupo El Progreso.\n\nEl galardón reconoce también a su presidenta desde 2023, Mari Carmen Gayoso, al frente de la firma familiar Maderas Gayoso de Vilalba y primera mujer que dirige la entidad. «Durante moitos anos fomos un sector pouco visible para o conxunto da sociedade, a pesar da nosa enorme contribución á economía lucense», dice Gayoso, que interpreta el premio como un reconocimiento a quienes trabajan «nos nosos montes e nas nosas industrias».\n\nLugomadera se fundó en 1977 y está a punto de cumplir medio siglo. Reúne empresas de Lugo, del resto de Galicia, de Asturias, Cantabria y Portugal, y la propia entidad cifra en un 48% su representación sobre el sector gallego.\n\nLa gala se celebra a las 20.15 horas en el salón Porticada del Eurostars Gran Hotel Lugo y se retransmitirá en directo en la web de El Progreso. En esta quinta edición se distingue también a la cantante Laura LaMontagne, al piloto Jorge Prado, a la actriz Carmen Méndez, al chef Rafa Centeno y a la religiosa Martina Sendino, entre otros.",
-      "imageURL": "/images/2026-12-10-local-002.jpg",
-      "sources": [
-        {
-          "name": "El Progreso",
-          "url": "https://www.elprogreso.es/a-chaira/mari-carmen-gayoso-galicia-cortamos-case-60-da-madeira-espana-25-lugo/202612100500052019573.html"
+          "url": "https://www.elprogreso.es/ribeira-sacra/asaltan-madrugada-monforte-museo-pazo-tor-llevarse-piezas-cuberteria-vajilla/202612101532582019825.html"
         },
         {
           "name": "Diario de Santiago",
-          "url": "https://www.diariodesantiago.es/economia/mari-carmen-gayoso-montenegro-presidenta-de-lugomadera-el-minifundismo-en-galicia-frena-el-desarrollo-de-la-empresas"
+          "url": "https://www.diariodesantiago.es/sucesos/la-policia-investiga-un-asalto-nocturno-al-museo-del-pazo-de-tor-en-monforte/"
         },
         {
-          "name": "El Progreso",
-          "url": "https://www.elprogreso.es/lugo/gala-lucenses-ano-sera-retransmitida-streaming-web-progreso/202612091904592019640.html"
+          "name": "G24 (CRTVG)",
+          "url": "https://www.g24.gal/-/a-policia-investiga-o-asalto-no-pazo-de-tor-en-monforte"
+        },
+        {
+          "name": "Museo Provincial de Lugo",
+          "url": "http://www.museolugo.org/pdt_presentacion.asp?mat=23"
         }
       ],
-      "publishedAt": "2026-12-10T05:22:00Z"
+      "publishedAt": "2026-12-11T05:10:00Z",
+      "imageURL": "/images/2026-12-11-local-001.jpg"
     },
     {
-      "id": "2026-12-10-national-001",
+      "id": "2026-12-11-national-001",
       "category": "national",
-      "headline": "Sánchez y Feijóo se reúnen el lunes en Moncloa con el indulto a García Ortiz como primer choque",
-      "subtitle": "El encuentro para arrancar el traspaso de poderes será a las diez de la mañana, en formato café, y llega después de que el PP haya entregado 93 exigencias al Gobierno en funciones.",
-      "body": "Pedro Sánchez y Alberto Núñez Feijóo se sentarán el lunes 14 de diciembre en La Moncloa para empezar a trabajar en el traspaso de poderes. La cita será a las diez de la mañana, en formato «café», y llega 641 días después del último encuentro entre ambos, según El Mundo.\n\nEl clima no es el de una despedida cordial. Génova acude con las 93 exigencias que remitió por escrito al Ejecutivo, entre ellas que no se aprueben indultos durante la transición. Moncloa no descarta indultar al exfiscal general del Estado Álvaro García Ortiz en uno de los últimos Consejos de Ministros en funciones, y el PP interpreta cualquier perdón como un intento de condicionar la etapa que empieza.\n\n## El bloque de la investidura\n\nFeijóo negocia en paralelo un acuerdo de legislatura y una coalición con Vox, y trasladará a Santiago Abascal la información sustancial de la reunión ese mismo día. Fuentes del PP hablan de una «relación de confianza» con la formación de ultraderecha.\n\nEl Gobierno en funciones defiende que la reunión se celebre antes del Consejo Europeo del 17 y 18 de diciembre y acusa a los populares de querer gobernar de forma anticipada. Los gabinetes de Diego Rubio y Marta Varela han mantenido contactos que ambas partes describen como cordiales.",
-      "imageURL": "/images/2026-12-10-national-001.jpg",
+      "headline": "La UE pacta el euro digital: gratis para el usuario, listo en 2029 y con tope de tenencia",
+      "subtitle": "Parlamento y Consejo cierran el marco jurídico de la moneda electrónica del BCE, que convivirá con el efectivo. Abrir cuenta y pagar con ella no costará nada al ciudadano.",
+      "body": "El Parlamento Europeo y el Consejo cerraron esta madrugada un acuerdo sobre el marco jurídico del euro digital, la versión electrónica del dinero público que emitirá el Banco Central Europeo a partir de 2029. Podrá usarse tanto con conexión como sin ella y convivirá con el efectivo, que seguirá existiendo.\n\nLos servicios básicos serán gratuitos: abrir una cuenta, mantener y gestionar fondos y disponer de al menos un instrumento de pago. Quedan prohibidas las fórmulas indirectas de cobro, como las comisiones de mantenimiento, las penalizaciones por inactividad o la obligación de contratar servicios adicionales.\n\nTodos los proveedores de servicios de pago —bancos, entidades de dinero electrónico, oficinas de correos y proveedores regulados de criptoactivos— podrán distribuirlo, y la mayoría de las empresas estarán obligadas a aceptarlo. Los pagos entre particulares no tendrán comisiones y los micropagos de hasta diez euros quedarán exentos de tasas para los comercios.\n\nEl Consejo Europeo lo presentó como una pieza de autonomía estratégica frente a terceros países. «Ofrecerá una forma sencilla y segura de pagar bienes y servicios en toda la zona del euro», dijo António Costa, que lo vinculó a la agenda de competitividad europea. La organización de consumidores BEUC celebró el acuerdo y subrayó que el diseño debe respetar la privacidad. El tope de tenencia por persona se situaría en hasta 3.000 euros, según 20minutos.",
+      "sources": [
+        {
+          "name": "elDiario.es",
+          "url": "https://www.eldiario.es/economia/ue-acuerda-marco-juridico-euro-digital-apertura-cuenta-instrumento-pago-seran-gratuitos_1_13726115.html"
+        },
+        {
+          "name": "La Vanguardia",
+          "url": "https://www.lavanguardia.com/economia/20261210/11704740/ue-da-luz-verde-euro-digital-allana-camino-vigor-2029.html"
+        },
+        {
+          "name": "La Vanguardia",
+          "url": "https://www.lavanguardia.com/economia/20261210/11704885/euro-digital-efectivo-europa-pagos-pagar-futuro.html"
+        }
+      ],
+      "publishedAt": "2026-12-11T05:10:00Z",
+      "imageURL": "/images/2026-12-11-national-001.jpg"
+    },
+    {
+      "id": "2026-12-11-national-002",
+      "category": "national",
+      "headline": "Pedraz defiende el informe de la UCO sobre Sánchez y pide declarar antes a Cerdán y Leire Díez",
+      "subtitle": "El juez sostiene que la Guardia Civil estaba obligada a trasladar los indicios al juzgado, aunque afecten a un aforado, y aplaza cualquier paso contra el presidente en funciones.",
+      "body": "El juez de la Audiencia Nacional Santiago Pedraz ha salido en defensa del informe de la Unidad Central Operativa (UCO) de la Guardia Civil que atribuye a Pedro Sánchez un papel «relevante y de responsabilidad» en la trama de las cloacas, después de que el Gobierno pusiera en duda su legalidad.\n\nEn una providencia, el instructor no entra en las críticas políticas, pero dedica un párrafo extenso a recordar que la ley obliga a la Policía Judicial a comunicar «de forma inmediata» a la autoridad judicial los indicios relevantes que afloren en una investigación, «incluso» cuando afecten a personas aforadas. «La ausencia de un requerimiento judicial específico para la elaboración de un determinado informe no determina por sí sola su irregularidad», concluye.\n\nLa defensa de la UCO no equivale a aceptar su petición. La unidad reclama que el procedimiento se dirija ya contra Sánchez, lo que obligaría a elevar una exposición razonada al Tribunal Supremo, único órgano competente para investigar a aforados. Pedraz, en una decisión compartida con la Fiscalía Anticorrupción, prefiere tomar declaración primero a Santos Cerdán, Javier Pérez Dolset y Leire Díez y agotar la investigación en todo lo que no afecte al presidente.\n\nEl juez respondía así a las dudas planteadas por el ministro del Interior, Fernando Grande-Marlaska, y por el propio Sánchez, que dijo no dar crédito a haber sido investigado «sin ninguna garantía ni control».",
+      "sources": [
+        {
+          "name": "20minutos",
+          "url": "https://www.20minutos.es/nacional/juez-pedraz-sale-defensa-uco-tras-las-criticas-gobierno-informe-que-implica-pedro-sanchez-las-cloacas_7071808_0.html"
+        },
+        {
+          "name": "elDiario.es",
+          "url": "https://www.eldiario.es/politica/juez-pedraz-sigue-criterio-anticorrupcion-rechaza-investigar-pedro-sanchez_1_13716587.html"
+        },
+        {
+          "name": "La Vanguardia",
+          "url": "https://www.lavanguardia.com/politica/20261210/11704841/pedraz-cita-cerdan-decidir-sobre-futura-investigacion-pedro-sanchez.html"
+        }
+      ],
+      "publishedAt": "2026-12-11T05:10:00Z",
+      "imageURL": "/images/2026-12-11-national-002.jpg"
+    },
+    {
+      "id": "2026-12-11-national-003",
+      "category": "national",
+      "headline": "Inés Fernández-Ordóñez será la primera mujer en dirigir la RAE",
+      "subtitle": "La filóloga gana en primera votación y por mayoría absoluta a Juan Luis Cebrián y tomará posesión el 14 de enero. Dirigirá la academia tras ocho años de Muñoz Machado.",
+      "body": "La filóloga Inés Fernández-Ordóñez será la primera mujer en dirigir la Real Academia Española en sus más de tres siglos de historia. La institución la eligió este jueves en primera votación y por mayoría absoluta, frente al periodista Juan Luis Cebrián, según anunció el director saliente, Santiago Muñoz Machado.\n\nFernández-Ordóñez tomará posesión el 14 de enero de 2027, en el primer pleno del año, y tendrá por delante un mandato de cuatro años. Muñoz Machado cierra así ocho años y dos mandatos al frente de la corporación, de la que se despide asegurando que se va «con el deber cumplido».\n\nEl nombramiento se produce después de una renovación parcial de la Junta de Gobierno. La semana pasada se cubrió el puesto de bibliotecario, que pasa a ocupar el filólogo Pedro Cátedra en sustitución de Aurora Egido, también con mandato cuatrienal.",
       "sources": [
         {
           "name": "Europa Press",
-          "url": "https://www.europapress.es/nacional/noticia-sanchez-feijoo-reuniran-lunes-14-diciembre-moncloa-empezar-trabajar-traspaso-poderes-20261209133558.html"
+          "url": "https://www.europapress.es/cultura/noticia-ines-fernandez-ordonez-primera-mujer-dirigir-rae-mas-tres-siglos-historia-20261210192210.html"
         },
         {
-          "name": "El Mundo",
-          "url": "https://www.elmundo.es/espana/2026/12/09/6b19a015e4d4d84c188b45b4.html"
+          "name": "El Progreso",
+          "url": "https://www.elprogreso.es/cultura/ines-fernandez-ordonez-primera-mujer-dirigir-rae-mas-tres-siglos-historia/202612101935182019890.html"
         },
         {
-          "name": "20minutos",
-          "url": "https://www.20minutos.es/nacional/veremos-moncloa-sobre-indulto-garcia-ortiz-tensa-reunion-entre-sanchez-feijoo-para-traspaso-poderes_7071394_0.html"
+          "name": "elDiario.es",
+          "url": "https://www.eldiario.es/cultura/ines-fernandez-ordonez-gana-cebrian-convierte-primera-mujer-dirigir-rae_1_13727871.html"
         }
       ],
-      "publishedAt": "2026-12-10T05:30:00Z"
+      "publishedAt": "2026-12-11T05:10:00Z",
+      "imageURL": "/images/2026-12-11-national-003.jpg"
     },
     {
-      "id": "2026-12-10-national-002",
-      "category": "national",
-      "headline": "Puigdemont regresa el sábado a Cataluña con escolta de los Mossos y acto ante el Parlament",
-      "subtitle": "El expresident vuelve tras nueve años en el extranjero y ya amnistiado, con paradas en Amer, Girona y Sant Julià de Ramis, mientras Junts llega debilitado por el resultado electoral.",
-      "body": "Carles Puigdemont vuelve este sábado a Cataluña. El expresident aterrizará en Barcelona desde Bruselas y tiene previsto un recibimiento en el Parlament, un acto cívico ante la cámara y visitas a Amer, su pueblo natal, el mismo sábado; a Girona, ciudad de la que fue alcalde, el lunes 14; y a Sant Julià de Ramis, donde vivía, el martes 15. La policía catalana se encargará de su seguridad.\n\nEl regreso se produce después de la amnistía y en un momento delicado para su partido, que quedó como penúltima fuerza en Cataluña en las elecciones del 29 de noviembre. Puigdemont se despidió el miércoles de Bélgica en un acto que tuvo que trasladar a un hotel después de que el cine Kinepolis de Bruselas cancelara la proyección prevista.\n\n## La versión del expresident\n\nPuigdemont atribuyó la cancelación a «intereses comerciales» españoles y aseguró que vuelve «cargado de ganas de defender lo mismo que me llevó al exilio». La dirección de Kinepolis no ha confirmado esa explicación.\n\nSílvia Orriols, alcaldesa de Ripoll y líder de Aliança Catalana, ya ha avisado de que no estará en el acto del sábado: «Celebramos que el president vuelva a casa, pero no participaremos en esta farsa procesista». La última vez que Puigdemont pisó Cataluña, en agosto de 2024, apareció cerca del Parlament y desapareció antes de que los Mossos pudieran detenerlo.",
-      "imageURL": "/images/2026-12-10-national-002.jpg",
-      "sources": [
-        {
-          "name": "El Mundo",
-          "url": "https://www.elmundo.es/cataluna/2026/12/10/6b19b812e9cf4a91588b45c4.html"
-        },
-        {
-          "name": "El País",
-          "url": "https://elpais.com/espana/catalunya/2026-12-09/puigdemont-denuncia-un-veto-a-su-acto-de-despedida-en-belgica-por-intereses-comerciales-espanoles.html"
-        },
-        {
-          "name": "El Correo Gallego",
-          "url": "https://www.elcorreogallego.es/espana/2026/12/09/puigdemont-boicot-acto-despedida-bruselas-regreso-cataluna-137322308.html"
-        }
-      ],
-      "publishedAt": "2026-12-10T05:38:00Z"
-    },
-    {
-      "id": "2026-12-10-national-003",
-      "category": "national",
-      "headline": "El ERTE de Stellantis Vigo suspende hasta 85 días a 4.800 empleados y eleva a más de 10.000 los afectados",
-      "subtitle": "La planta viguesa abre el periodo de consultas y elimina temporalmente el turno de noche, en un año en el que los expedientes se han extendido por las fábricas españolas.",
-      "body": "La dirección de Stellantis Vigo y los sindicatos abrieron este miércoles el periodo de consultas de un ERTE que afectará a 4.800 empleados indefinidos y permitirá suspender contratos hasta 85 días por trabajador a lo largo de 2027. La medida incluye la eliminación temporal del turno de noche del Sistema 1 y un calendario con vacaciones entre finales de julio y mediados de agosto.\n\nEl expediente se aplicará una vez agotados los mecanismos de adaptación de jornada y la bolsa de horas, según la empresa. CCOO califica la medida de «preocupante» y las partes volverán a reunirse el 15 de diciembre para conocer las condiciones del proceso y el 18 para fijar la postura de la plantilla.\n\n## Un año de expedientes\n\nEl caso de Vigo no es aislado. Los costes de producción, la desaceleración de las ventas, la presión regulatoria de Bruselas y la competencia china han llevado a las fábricas españolas a encadenar regulaciones temporales de empleo, y el balance del año supera ya los 10.000 trabajadores afectados en el sector.\n\nEspaña sigue vendiendo coches a buen ritmo, pero la producción y el empleo industrial no acompañan. La patronal y los sindicatos coinciden en que el problema no es la demanda interna sino el coste de fabricar aquí y la incertidumbre sobre qué modelos se asignan a cada planta.",
-      "imageURL": "/images/2026-12-10-national-003.jpg",
-      "sources": [
-        {
-          "name": "20minutos",
-          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/crisis-automovil-ceba-motor-espanol-afecta-10-000-empleados_7071408_0.html"
-        },
-        {
-          "name": "20minutos",
-          "url": "https://www.20minutos.es/lainformacion/empresas/stellantis-vigo-inicia-negociacion-un-erte-85-dias-por-trabajador-que-afectara-4-800-empleados-indefinidos-proximo-ano_7071240_0.html"
-        },
-        {
-          "name": "La Voz de Galicia",
-          "url": "http://www.lavozdegalicia.es/noticia/vigo/2026/04/01/stellantis-vigo-llega-acuerdo-ere-voluntario-80-bajas-diciembre/00031775045780782951359.htm"
-        }
-      ],
-      "publishedAt": "2026-12-10T05:44:00Z"
-    },
-    {
-      "id": "2026-12-10-national-004",
-      "category": "national",
-      "headline": "Los salarios suben un 3,4% por hora y vuelven a perder poder adquisitivo frente al 4,3% de inflación",
-      "subtitle": "El INE constata el segundo trimestre consecutivo de desaceleración salarial: la industria manufacturera y las finanzas lideran las subidas, mientras hostelería y educación se quedan atrás.",
-      "body": "El coste salarial bruto por hora trabajada subió un 3,4% interanual en el tercer trimestre, corregidos los efectos de calendario y estacionalidad, mientras la inflación avanzó un 4,3% en el mismo periodo. El resultado es una pérdida de poder adquisitivo que el INE constata por segundo trimestre consecutivo.\n\nEl Índice de Coste Laboral Armonizado publicado este miércoles muestra una desaceleración clara: el alza salarial fue del 4,2% en el segundo trimestre y del 4,9% en el primero. En la serie original, el coste laboral por hora creció un 2,8%, el menor avance interanual en un año, según EFE.\n\nLa industria manufacturera registra las subidas más altas, con un 4%, seguida de las actividades financieras y de seguros, con un 3,7%, y de la hostelería y las profesiones científicas, ambas con un 3,4%. En el extremo opuesto quedan la educación (2,9%), la administración pública y la construcción (2,8%) y la sanidad.\n\nLos costes no salariales, que incluyen cotizaciones y prestaciones por baja médica, crecieron un 3,7%, por encima del componente salarial. El coste laboral total por hora se situó así en el 3,5% en la serie corregida, con 21 trimestres consecutivos de tasas positivas.",
-      "imageURL": "/images/2026-12-10-national-004.jpg",
-      "sources": [
-        {
-          "name": "20minutos",
-          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/los-salarios-por-hora-suben-un-3-4-tercer-trimestre-pero-pierden-terreno-con-inflacion_7071384_0.html"
-        },
-        {
-          "name": "EFE",
-          "url": "https://efe.com/economia/2026-12-09/coste-hora-trabajada-tercer-trimestre"
-        },
-        {
-          "name": "INE",
-          "url": "https://www.ine.es/dyngs/Prensa/ICLA3T26.htm"
-        }
-      ],
-      "publishedAt": "2026-12-10T05:50:00Z"
-    },
-    {
-      "id": "2026-12-10-northernIreland-001",
+      "id": "2026-12-11-northernIreland-001",
       "category": "northernIreland",
-      "headline": "PSNI links viable devices in Derry to letter bomb at English army barracks",
-      "subtitle": "Three viable devices were found in two security alerts in the city on Wednesday, hours after a separate postal device was declared viable at a Royal Mail sorting office in Great James Street.",
-      "body": "Police in Northern Ireland are treating a series of viable devices posted across the region as potentially linked to a letter bomb sent to a British Army site in England. The PSNI said devices found at addresses in Northern Ireland \"may be linked\" to the alert at Vauxhall Barracks in Didcot, Oxfordshire, on Sunday. The New IRA is suspected of being behind that attack.\n\nIn Derry on Wednesday, police dealt with two security alerts and a separate incident at a Royal Mail sorting office. An explosion occurred at the front of a property in Moyola Drive, Shantallow, in the early hours. Two viable devices were found there, though only one detonated.\n\nA third device was discovered at Bloomfield Park in Galliagh after reports of a bang. Later, a viable postal device was found at the sorting office on Great James Street. Police have not linked that one to the Shantallow and Galliagh incidents.\n\n## A pattern across the region\n\nSuspicious packages were also delivered to premises in Charles Street, Portadown, and Belfast Road, Newry, and declared viable, bringing the number of letter devices found in six weeks to eight, separate from pipe explosives used in the same period.\n\nLast week a viable device was sent to the home of a police officer in Cashelmore Park in Derry, and in October a letter bomb was sent to the Ebrington Hotel in the city. Two men aged 42 and 58 arrested over those earlier reports have been released.\n\nAssistant Chief Constable Davy Beck called the delivery of viable devices \"deeply concerning\", \"shameful\" and \"utterly abhorrent\", and said those responsible \"clearly do not care who they could harm\". Police have asked the public to remain vigilant and report anything suspicious.",
-      "imageURL": "/images/2026-12-10-northernIreland-001.jpg",
+      "headline": "Eamonn Holmes, the Belfast broadcaster who came to define breakfast television, dies at 67",
+      "subtitle": "The GMTV and Sky News Sunrise presenter died in his home city after a career of more than four decades and a stroke in April. Tributes came from across an industry he had worked in since his teens.",
+      "body": "Eamonn Holmes, one of the most familiar faces in British breakfast television for three decades, has died aged 67. His family confirmed his death in Belfast on Thursday. Holmes had suffered a stroke in April and had been recovering in hospital; the illness effectively ended a broadcasting career that began at Ulster Television as a farming correspondent.\n\nBelfast-born, he co-presented GMTV from 1993 to 2005, then Sky News Sunrise from 2005 to 2016, and ITV's This Morning with Ruth Langsford, his partner at the time, from 2006 to 2021. Since 2022 he had anchored the breakfast programme on GB News.\n\nHis children Declan, Rebecca, Niall and Jack said in a statement that his career had spanned more than four and a half decades and taken in every major UK broadcaster. They said it would be \"his wisdom, his wit and the laughter we shared that we will miss most\". He is also survived by four brothers.\n\nTributes came from across the industry. Piers Morgan called him a \"brilliant natural broadcaster\" who \"spoke his mind even if it rattled cages\". GB News chief executive Angelos Frangopoulos described him as \"the undisputed king of breakfast television\", and the former BBC newsreader Simon McCoy said he had the knack of making viewers feel like a friend.",
       "sources": [
         {
-          "name": "BBC News NI",
-          "url": "https://www.bbc.co.uk/news/articles/c62052g511dgo"
-        },
-        {
-          "name": "RTÉ",
-          "url": "https://www.rte.ie/news/ulster/2026/1209/1602249-derry-security-alert/"
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cy74l0vgjz4o"
         },
         {
           "name": "News Letter",
-          "url": "https://www.newsletter.co.uk/news/crime/northern-ireland-devices-may-be-linked-to-oxfordshire-letter-bomb-psni-says-9496948"
+          "url": "https://www.newsletter.co.uk/news/politics/broadcaster-eamonn-holmes-has-died-in-belfast-at-the-age-of-67-9498682"
+        },
+        {
+          "name": "Belfast Telegraph",
+          "url": "https://www.belfasttelegraph.co.uk/news/eamonn-holmes-top-five-memorable-moments-from-george-best-funeral-to-that-david-blaine-interview/a/165968517.html"
         }
       ],
-      "publishedAt": "2026-12-10T05:58:00Z"
+      "publishedAt": "2026-12-11T05:10:00Z",
+      "imageURL": "/images/2026-12-11-northernIreland-001.jpg"
     },
     {
-      "id": "2026-12-10-global-001",
+      "id": "2026-12-11-global-001",
       "category": "global",
-      "headline": "Eisenkot seals coalition deal and is set to end Netanyahu's run as Israel's prime minister",
-      "subtitle": "The former military chief controls 54 of the Knesset's 120 seats and needs Arab-led parties to abstain in a confidence vote on Thursday afternoon to take office.",
-      "body": "Gadi Eisenkot looked set on Thursday to become Israel's prime minister, ending Benjamin Netanyahu's long tenure. The Knesset was due to convene in the afternoon to approve a government put forward by Eisenkot, who has already named a cabinet and, barring last-minute defections, has the votes to win.\n\nThe decisive step came on Wednesday when his centre-right Yashar party signed a coalition agreement with United Torah Judaism, adding seven seats. That took Eisenkot to 54 in the 120-seat Knesset and gave him a majority of Jewish lawmakers who want Netanyahu out. To take office he needs the two Arab-led parties, which hold 19 seats, to abstain in the confidence vote; both have pledged to do so.\n\n## A coalition from left to right\n\nAfter inconclusive elections on 27 October, Eisenkot assembled a bloc running from the left-wing Democrats and the centrist Yesh Atid to the right-wing Yisrael Beiteinu, alongside ultra-Orthodox partners and outside support from Israel's Arab minority. Netanyahu's own bloc of nationalist, far-right and religious parties holds 46 seats.\n\nNetanyahu made clear he will work to bring the new government down. \"Our struggle is only beginning,\" he said in a video message, adding that no one had been written off as often as he had. He again attacked Arab-Israeli politicians, accusing them of dictating the new government's policies after record turnout by the community. Eisenkot replied that Netanyahu had chosen to \"deepen divisions and fuel hatred\" by repeating \"blatant lies\".",
-      "imageURL": "/images/2026-12-10-global-001.jpg",
+      "headline": "Eisenkot takes office in Israel and calls it a rectification of the state",
+      "subtitle": "The former army chief replaced Netanyahu, kept religious services for himself and handed defence to Lieberman. Foreign leaders welcomed the change while Hamas pressed mediators over Gaza.",
+      "body": "Gadi Eisenkot was sworn in as Israel's prime minister on Thursday and chaired his first cabinet meeting within hours, ending Benjamin Netanyahu's run as head of government. The former army chief and leader of Yashar won last month's election and assembled a coalition that depends on outside support to command a majority in the Knesset.\n\nThe cabinet, announced in the early hours of Friday, puts Avigdor Lieberman in charge of defence and Yair Lapid of foreign affairs, while Eisenkot took the religious services portfolio himself. At the first meeting he congratulated those behind what he called a \"rectification in the State of Israel\".\n\nHe campaigned on repairing Israel's international standing after a period of isolation under Netanyahu's hard-right coalition, including the war in Gaza and the strikes on Iran. Donald Trump congratulated him and the two pledged to strengthen the bilateral relationship. Denmark's foreign minister welcomed Lapid's appointment, saying \"change is needed\", and Ukraine's Volodymyr Zelensky said a soldier and a father knew the price of war.\n\nThe first test is Gaza. Hamas called on the ceasefire's mediators to press the new government to keep to the agreement.",
       "sources": [
         {
-          "name": "BBC",
-          "url": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo"
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/internacional/noticia-constituido-gabinete-eisenkot-gobernara-israel-lieberman-liderando-defensa-lapid-exteriores-20261211012302.html"
         },
         {
-          "name": "RTÉ",
-          "url": "https://www.rte.ie/news/2026/1210/1602396-eisenkot-coalition-pm/"
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/11/world-reacts-as-gadi-eisenkot-prepares-to-lead-israel"
         },
         {
-          "name": "Sky News",
-          "url": "https://news.sky.com/story/israels-gadi-eisenkot-seals-coalition-deal-in-major-step-towards-ousting-benjamin-netanyahu-his-party-says-13621894"
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o"
+        },
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/12/10/nx-s1-6070666/israel-new-government"
         }
       ],
-      "publishedAt": "2026-12-10T06:04:00Z"
+      "publishedAt": "2026-12-11T05:10:00Z",
+      "imageURL": "/images/2026-12-11-global-001.jpg"
     },
     {
-      "id": "2026-12-10-global-002",
+      "id": "2026-12-11-global-002",
       "category": "global",
-      "headline": "November was the first month on record to pass 2C of global warming",
-      "subtitle": "Copernicus confirms the month ran 2.05C above pre-industrial levels, the largest monthly anomaly in its records, with 12 consecutive days at or above the 2C mark.",
-      "body": "Last month was the first on record in which global average temperatures exceeded 2C above pre-industrial levels. The EU's Copernicus Climate Change Service confirmed that November was 2.05C warmer than the equivalent month in the era before widespread fossil fuel burning, the largest departure from normal recorded for any month in its dataset.\n\nThe breach was not a single spike. Global temperatures reached or passed 2C on 15 days during the month, including an unprecedented run of 12 consecutive days between 19 and 30 November. On 28 November the figure reached 2.3C. The record coincided with the strongest El Niño in the Copernicus record, which the World Meteorological Organization says is the strongest since 1950 and is expected to persist into early 2027.\n\n## What it does and does not mean\n\nScientists stressed that one hot month does not mean the long-term thresholds of the Paris Agreement have been exceeded. That treaty, adopted eleven years ago, commits governments to hold warming well below 2C and to pursue 1.5C. But the month shows what the trajectory looks like as greenhouse gases accumulate.\n\nKim Cobb of Brown University said warming at this level was not expected for another five years or more, and warned that individual monthly breaches could eventually become annual and then decadal ones. Copernicus publishes its full monthly bulletin shortly after the preliminary data, and the figures may be refined.",
-      "imageURL": "/images/2026-12-10-global-002.jpg",
+      "headline": "Putin promises victory without a deadline and reminds NATO of Russia's nuclear arsenal",
+      "subtitle": "In a four-hour televised marathon carried on every main channel, the Russian president offered familiar claims about the war, little on peace talks and a boast about tactical nuclear weapons.",
+      "body": "Vladimir Putin held his annual end-of-year press conference and phone-in on Thursday, a four-hour programme broadcast on every main Russian television channel, carried on radio and quoted on electronic billboards around Moscow. He again predicted victory in Ukraine and again declined to say when it would come.\n\nThere was little new on peace talks. Instead he returned to the nuclear rhetoric that has accompanied the war. Russia, he said, has an arsenal of tactical nuclear weapons \"many times larger than the entire potential of all NATO states put together\". He also announced a military build-up in Kaliningrad while denying any plan to attack Europe.\n\nThe format, which Putin has used for 25 years, is built to project control, and he came across as relaxed and confident despite heavy losses in Ukraine. But the domestic picture is harder than the staging suggests: analysts interviewed by French broadcaster France 24 described a leadership under growing fiscal, political and social pressure at home.\n\nThe message was aimed at the West as much as at Russian viewers. Moscow will not be hurried into a settlement, and it still treats its arsenal as the final argument.",
       "sources": [
         {
-          "name": "RTÉ",
-          "url": "https://www.rte.ie/news/2026/1210/1602380-global-temperatures/"
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cvglr3gj8dlgo"
         },
         {
-          "name": "Nature World News",
-          "url": "https://www.natureworldnews.com/articles/74215/20261203/november-2026-ran-about-2c-above-pre-industrial-levels-preliminary-copernicus-data-show.htm"
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/12/10/g-s1-158613/russia-putin-end-of-year-news-conference"
         },
         {
-          "name": "The Daily Context",
-          "url": "https://www.thedailycontext.com/article/november-2026-first-month-above-2c-global-warming-copernicus-el-nino-record-december-2026"
+          "name": "France 24",
+          "url": "https://www.france24.com/en/europe/20261210-putin-declines-to-give-timeline-to-end-ukraine-war-at-annual-end-of-year-news-conference"
+        },
+        {
+          "name": "elDiario.es",
+          "url": "https://www.eldiario.es/internacional/putin-no-cede-objetivos-ucrania-pese-cortejo-trump-fortificara-kaliningrado-advertencias-europa_1_13727513.html"
         }
       ],
-      "publishedAt": "2026-12-10T06:10:00Z"
+      "publishedAt": "2026-12-11T05:10:00Z",
+      "imageURL": "/images/2026-12-11-global-002.jpg"
     },
     {
-      "id": "2026-12-10-global-003",
+      "id": "2026-12-11-global-003",
       "category": "global",
-      "headline": "The Federal Reserve raises US rates to 4% and signals two or three more rises in 2027",
-      "subtitle": "The unanimous decision came despite Donald Trump's demands for cuts, with chair Kevin Warsh saying inflation at 3.8% leaves the central bank no room to ease.",
-      "body": "The US Federal Reserve raised interest rates to a range of 4% to 4.25% on Wednesday and signalled that further increases are likely, setting it on a collision course with the White House. The vote was unanimous. \"We needed more action. That's why we voted unanimously to raise rates,\" said chair Kevin Warsh.\n\nPrices rose 3.8% in the year to October, nearly double the Fed's 2% target. Most members of the Open Market Committee expect two or three more rises, and eight of them see rates reaching 4.75% to 5% next year to bring inflation back under control. Warsh said the economy was strong and consumer spending resilient, with the jobs market close to full employment.\n\nDonald Trump reacted angrily, saying the Fed was \"doing everything possible to kill the potentially Greatest Economy in the History of America\". The president has repeatedly pressed for lower rates.\n\n## The political cost\n\nHigher borrowing costs feed straight into mortgages, car loans and business credit in the world's largest economy, and they ripple outward through the dollar and global bond markets. Warsh framed the pain as temporary and argued consumers would be the main beneficiaries of lower inflation. \"In a vigorous, resilient economy, quite near full employment, our aim is to make this period of expansion longer, more durable, and more far-reaching,\" he said.",
-      "imageURL": "/images/2026-12-10-global-003.jpg",
+      "headline": "Don McLean, who wrote American Pie, dies at 81",
+      "subtitle": "The singer-songwriter behind the long, cryptic elegy for the day the music died has died of cardiac arrest in a California hospital. Spanish outlets called him the voice of a century.",
+      "body": "Don McLean, the American singer-songwriter whose song \"American Pie\" became one of the most enduring narratives in popular music, died on Thursday at the age of 81. He suffered cardiac arrest in a hospital in California.\n\nBorn in New York in 1945, McLean released \"American Pie\" in 1971. The song runs for more than eight minutes and was written around the plane crash that killed Buddy Holly, Ritchie Valens and the Big Bopper in 1959, the event it calls \"the day the music died\", before turning into something larger: an elegy for the loss of innocence in American life.\n\nThe lyrics were picked over for decades, and McLean largely refused to explain them. He also wrote \"Vincent\", a tribute to Van Gogh, and \"And I Love You So\", both of which became standards in their own right.\n\nSpanish newspapers remembered him on Thursday as \"the voice of the century\", a phrase that followed him in the country where his songs never left the radio.",
       "sources": [
         {
-          "name": "BBC",
-          "url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo"
+          "name": "elDiario.es",
+          "url": "https://www.eldiario.es/cultura/muere-don-mclean-cantante-compositor-american-pie_1_13728813.html"
         },
         {
-          "name": "El País",
-          "url": "https://elpais.com/economia/2026-12-09/la-reserva-federal-sube-los-tipos-un-cuarto-de-punto-pese-a-las-presiones-de-trump-para-rebajarlos.html"
+          "name": "La Vanguardia",
+          "url": "https://www.lavanguardia.com/cultura/20261210/11705456/muere-81-anos-don-mclean-solista-american-pie.html"
         },
         {
           "name": "20minutos",
-          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/fed-sube-los-tipos-interes-25-puntos-anticipa-nuevas-subidas-2027_7071427_0.html"
-        }
-      ],
-      "publishedAt": "2026-12-10T06:16:00Z"
-    },
-    {
-      "id": "2026-12-10-global-004",
-      "category": "global",
-      "headline": "Iran shuts down government offices as flu and fuel shortages bite",
-      "subtitle": "Schools and universities moved online for the day and officials warned of gas shortfalls of up to 430 million cubic metres a day on the coldest nights of winter.",
-      "body": "Iran declared a one-day shutdown of government offices and public institutions on Wednesday, citing the need to conserve fuel and slow the spread of flu. Schools and universities switched to online classes, and only the military, police, essential services and designated banks stayed fully open.\n\nGovernment spokeswoman Fatemeh Mohajerani said managing gas consumption was crucial, particularly in the north of the country, to avoid the lengthy winter outages of previous years. Officials have warned of daily shortfalls of between 250 and 300 million cubic metres of gas, a figure that could reach 430 million on the coldest days.\n\nIran holds the world's second-largest proven natural gas reserves but has struggled for years with shortages caused by sanctions, underinvestment and, this winter, war damage. President Masoud Pezeshkian warned that this winter would be worse because of attacks on the country's gas infrastructure during the conflict with the US and Israel that began in late February.\n\n## Pressure from outside and inside\n\nWashington describes its campaign as \"economic asphyxiation\", pairing expanded sanctions with a naval blockade imposed in response to Iran's closure of the Strait of Hormuz, which has pushed up global energy prices. Teachers and residents in Tehran said the energy problem predates the war, and that repeated emergency holidays have hurt children's schooling. Some shops and cafés stayed open despite the closure order.",
-      "imageURL": "/images/2026-12-10-global-004.jpg",
-      "sources": [
-        {
-          "name": "BBC",
-          "url": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o"
+          "url": "https://www.20minutos.es/musica/muere-don-mclean-cantante-compositor-american-pie-los-81-anos_7072016_0.html"
         },
         {
-          "name": "RTÉ",
-          "url": "https://www.rte.ie/news/middle-east/2026/1209/1602258-iran-shut-down/"
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/videos/c95y1zjd23r0o"
+        }
+      ],
+      "publishedAt": "2026-12-11T05:10:00Z",
+      "imageURL": "/images/2026-12-11-global-003.jpg"
+    },
+    {
+      "id": "2026-12-11-tech-001",
+      "category": "tech",
+      "headline": "Nvidia cuts Jensen Huang's pay to $1 as the shares give back the whole comeback rally",
+      "subtitle": "Filings show the reinstated chief executive forfeited $189m in share awards and takes no bonus until 2028, while the company warns of material fines over export controls.",
+      "body": "Nvidia has cut Jensen Huang's base salary to $1 and cancelled his bonuses until 2028, according to filings with the US Securities and Exchange Commission made weeks after he resigned and was then reinstated as chief executive.\n\nThe documents show Huang forfeited $189m in share awards when he quit after his extramarital affairs became public, one of them with a person suspected of being a Chinese spy. After returning on 23 November he agreed to the token salary, a bar on cash incentives until 2028 and no new equity awards over the same period. Other executives are receiving retention bonuses of $15m each.\n\nThe same filings warn that Nvidia may face large fines and may have to restate past financial statements as it reviews chip shipments in Taiwan. The market has already answered: the shares closed on Thursday at $125.57, down 5.5% and just four cents above where they stood before Huang returned, wiping out a rally that had added close to $1 trillion in value.\n\nThe damage is spreading to the companies that rent out its chips. Nscale said this week it would pause work on a large data centre in West Virginia while it works out its financing, and Congress is still examining how Nvidia hardware reached China.",
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/"
         },
         {
           "name": "Sky News",
-          "url": "https://news.sky.com/story/iran-government-and-schools-shutdown-over-gas-shortage-and-flu-outbreak-13621810"
-        }
-      ],
-      "publishedAt": "2026-12-10T06:22:00Z"
-    },
-    {
-      "id": "2026-12-10-global-005",
-      "category": "global",
-      "headline": "Diana's 'revenge dress' sells for $5.8m, a world record for a fashion garment",
-      "subtitle": "Sotheby's had expected up to $300,000 for the black silk dress worn in 1994 on the night Charles admitted his affair. The buyer pays $7.2m once fees are added.",
-      "body": "The black off-the-shoulder dress Diana, Princess of Wales, wore to a gala in June 1994 sold at Sotheby's in New York on Wednesday for a hammer price of $5.8m (about €5.3m), which the auction house declared a world record for any fashion garment. With the buyer's premium, the total paid by an online bidder reaches $7.2m.\n\nThe dress, by Christina Stambolian, had been expected to fetch up to $300,000. More than ten bidders fought for it over roughly fifteen minutes of bidding that repeatedly drew gasps from the room. Sotheby's said the buyer was an institution that will \"preserve its historical heritage\".\n\nDiana wore the low-cut, figure-hugging silk cocktail dress with a choker and pearl earrings to a dinner at the Serpentine Gallery in Hyde Park on 29 June 1994. That same evening, 20 million British viewers watched the then-Prince Charles confirm in a television documentary that he had been unfaithful.\n\nThe garment, offered for sale for the first time in nearly 30 years and soon nicknamed the revenge dress, became one of the most photographed pieces of clothing of the decade. Sotheby's auctioneer described it as \"perhaps the most famous little black dress in the world\".",
-      "imageURL": "/images/2026-12-10-global-005.jpg",
-      "sources": [
-        {
-          "name": "BBC",
-          "url": "https://www.bbc.co.uk/news/articles/cq8e083wdly0o"
+          "url": "https://news.sky.com/story/nvidia-cuts-jensen-huangs-salary-to-1-and-admits-it-could-face-large-penalties-13622153"
         },
         {
-          "name": "RTÉ",
-          "url": "https://www.rte.ie/news/2026/1209/1602364-diana-dress-auction/"
-        },
-        {
-          "name": "El País",
-          "url": "https://elpais.com/gente/2026-12-09/el-iconico-vestido-de-la-venganza-de-diana-de-gales-se-subasta-por-un-precio-record-de-53-millones-de-euros.html"
+          "name": "Engadget",
+          "url": "https://www.engadget.com/2342311/nvidia-has-cut-jensen-huangs-annual-salary-to-1-until-2028/"
         }
       ],
-      "publishedAt": "2026-12-10T06:28:00Z"
+      "publishedAt": "2026-12-11T05:30:00Z",
+      "imageURL": "/images/2026-12-11-tech-001.jpg"
     },
     {
-      "id": "2026-12-10-tech-001",
+      "id": "2026-12-11-tech-002",
       "category": "tech",
-      "headline": "Nvidia admits its financial controls can no longer be relied on and warns of export fines",
-      "subtitle": "The delayed 10-Q filed on Wednesday carries 11 risk factors against three the previous quarter, and the language shifts from possible problems to problems already present.",
-      "body": "Nvidia filed its delayed quarterly 10-Q with the US Securities and Exchange Commission on Wednesday, and the risk section is unusually blunt. The company lists 11 substantive risk factors against three in the previous quarter, and several are written as acknowledgements rather than hypotheticals.\n\nThe headline admission is that Nvidia's internal financial controls \"should no longer be relied upon\". The company has not restated past results, including this quarter's, but warns it may have to in future. It also says fines and penalties over export control compliance are \"reasonably possible and could be material\", and discloses investigations by the SEC, the Justice Department, the Commerce Department and multiple state authorities.\n\n## The Huang problem\n\nAmong the matters under scrutiny is chief executive Jensen Huang's conduct. Federal prosecutors in Northern California served a grand jury subpoena in December 2025 seeking information about Singapore-based data centre firm Megaspeed, which has been accused of diverting Nvidia chips to China; Huang admitted in November to an affair with Alice Huang, a former senior executive there. The company also warns that the scandal could hurt its share price, morale and ability to hire.\n\nSeparately, Nvidia is reviewing shipments of export-controlled chips in Taiwan involving a single unidentified customer, and is now subject to new licence requirements covering Brazil, Indonesia, Malaysia, Singapore and Thailand. Its board cut Huang's salary to $1 until January 2028.",
-      "imageURL": "/images/2026-12-10-tech-001.jpg",
+      "headline": "Meta will cut Instinct out of WhatsApp in most countries from 14 December",
+      "subtitle": "The founder of the AI assistant says Meta is restricting general-purpose agents on its messaging platform, two days after UK regulators opened a probe into the same practice.",
+      "body": "Meta will stop a rival AI assistant from working inside WhatsApp in the United States and most other countries from 14 December, according to Instinct's founder, Noah Shinn. He said the product would stay available on WhatsApp in Europe, Brazil and Turkey.\n\nA Meta spokesperson said the company does not permit \"general purpose AI assistants\" to use the WhatsApp Business API, the channel Instinct relies on. Shinn told users their memory, connected accounts and ongoing tasks would move with them to the service's other channels.\n\nThe restriction lands as Meta pushes its own agent, Muse, into every surface it owns. Muse has already been added to Instagram and WhatsApp and is due inside Facebook and Messenger, which makes third-party assistants competitors rather than partners on the same platform.\n\nThe move also sits awkwardly beside a regulatory file that opened on 9 December, when the UK's Competition and Markets Authority said it was investigating whether Meta's limits on third-party AI agents on WhatsApp amount to anti-competitive behaviour. Europe, where Instinct keeps working for now, is the market where that argument will be tested.",
       "sources": [
+        {
+          "name": "Engadget",
+          "url": "https://www.engadget.com/2342919/meta-is-banning-instinct-from-whatsapp-in-the-us-and-most-other-countries-founder-says/"
+        },
+        {
+          "name": "Engadget",
+          "url": "https://www.engadget.com/2341499/meta-faces-uk-antitrust-investigation-over-blocking-third-party-ai-agents-from-whatsapp/"
+        },
         {
           "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/"
+          "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/"
+        }
+      ],
+      "publishedAt": "2026-12-11T05:30:00Z",
+      "imageURL": "/images/2026-12-11-tech-002.jpg"
+    },
+    {
+      "id": "2026-12-11-tech-003",
+      "category": "tech",
+      "headline": "GTA VI takes Game of the Year as the Game Awards hands it eight prizes",
+      "subtitle": "Rockstar's long-delayed crime epic dominated a ceremony that still found room for politics, with one winning developer using the stage to call for a boycott of Xbox.",
+      "body": "Grand Theft Auto VI won Game of the Year at the 2026 Game Awards on Thursday night, taking eight prizes in total from nine nominations and confirming the commercial and critical weight the game has carried since its release. It beat 007 First Light, Control Resonant, Phantom Blade Zero, Resident Evil Requiem and The Legend of Zelda: Ocarina of Time.\n\nThe ceremony, hosted by Geoff Keighley, ran across 30 categories from a preshow at 7:30pm Eastern. It was streamed in 4K by the main partner networks, with Twitch capped lower and the usual scattering of platforms, Roblox included, carrying a feed at an unconfirmed resolution.\n\nThe night was not only about prizes. A developer from the winning studio behind Big Walk used an acceptance speech to call for \"Free Palestine\" and a boycott of Xbox, one of the more overtly political moments in the show's history.\n\nKeighley had teased a technology announcement for the evening, promising more than the usual trailer reel. The awards themselves were less surprising: the industry's biggest release of the year was also its most awarded.",
+      "sources": [
+        {
+          "name": "Engadget",
+          "url": "https://www.engadget.com/2341735/the-game-awards-2026-live-blog/"
+        },
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/entertainment/1053900/the-game-awards-2026-news-trailers-announcements"
         },
         {
           "name": "Wired",
-          "url": "https://www.wired.com/story/nvidia-warns-of-coming-financial-hits-for-jensen-huang-scandal/"
+          "url": "https://www.wired.com/story/gta-vi-nearly-sweeps-the-game-awards/"
         },
-        {
-          "name": "20minutos",
-          "url": "https://www.20minutos.es/lainformacion/empresas/nvidia-reduce-salario-jensen-huang-1-dolar-hasta-enero-2028_7071472_0.html"
-        }
-      ],
-      "publishedAt": "2026-12-10T06:34:00Z"
-    },
-    {
-      "id": "2026-12-10-tech-002",
-      "category": "tech",
-      "headline": "Hawley introduces a one-year moratorium on AI data centres, the first from a Republican senator",
-      "subtitle": "The bill would freeze construction, including upgrades, unless operators cover utility costs, disclose incentives, allow community input, skip NDAs and pay 150% for land taken by eminent domain.",
-      "body": "Senator Josh Hawley of Missouri introduced the Moratorium on AI Data Centers Act on Wednesday, making him the first Republican senator to back a national pause on the buildout. The bill would impose a one-year moratorium on new construction and on upgrades to existing facilities unless five conditions are met.\n\nOperators would have to guarantee they cover all utility costs, disclose financial incentives received, and give communities an opportunity for input before approval. They could not solicit non-disclosure agreements that stop residents examining a project, and landowners whose property is taken by eminent domain would be paid 150% of market value.\n\n## An unusual coalition\n\nHawley's framing is about household bills rather than technology. \"American families bear the burden of high utility bills,\" he said. \"We need a federal AI data center moratorium until Congress passes a bill of rights giving taxpayers guarantees of no rate increases.\"\n\nThe politics are awkward for the industry. Data centre construction is unpopular locally: a University of Massachusetts Amherst poll found just one in nine Americans supports building facilities in their area, while Republicans are generally more favourable than Democrats. Hawley has been pushing the idea since November, when he became the first Senate Republican to call for a pause, joining Bernie Sanders and Alexandria Ocasio-Cortez. The bill has no scheduled vote and Republican leaders have not endorsed it.",
-      "imageURL": "/images/2026-12-10-tech-002.jpg",
-      "sources": [
-        {
-          "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/"
-        },
-        {
-          "name": "The Hill",
-          "url": "https://thehill.com/homenews/senate/6269815-hawley-proposes-ai-data-center-moratorium"
-        },
-        {
-          "name": "Office of Senator Josh Hawley",
-          "url": "https://www.hawley.senate.gov/hawley-introduces-ai-data-center-moratorium-bill-to-protect-american-families"
-        }
-      ],
-      "publishedAt": "2026-12-10T06:40:00Z"
-    },
-    {
-      "id": "2026-12-10-tech-003",
-      "category": "tech",
-      "headline": "YouTube starts showing different thumbnails to different viewers on the same video",
-      "subtitle": "Creators can upload up to three images and the platform picks the one it thinks will work for each audience segment, but only on the home page and in Watch Next.",
-      "body": "The thumbnail you see on YouTube may no longer be the one your friend sees. The platform has begun rolling out dynamic thumbnails, which let creators upload up to three images for a single video and have YouTube choose which to show to which viewers.\n\n\"Someone discovering your channel for the first time might be drawn to a very different thumbnail than a longtime subscriber,\" chief executive Neal Mohan said in announcing the change on Wednesday. The system, developed by the recommendations team, is intended to stop the platform showing a weaker image to people it predicts will not respond to it.\n\n## Where it appears\n\nThe personalised image is used on the home page and in Watch Next recommendations. Search results, channel pages, playlists, connected TV apps and external embeds keep showing the creator's default thumbnail, which limits how much the feature changes the experience for people arriving from a search or a link.\n\nIt is the latest step in a broader shift towards treating a video as several different presentations. YouTube let creators A/B test titles last year, on top of thumbnail testing rolled out in 2024, and is working on a tool to test different cuts of a video itself. The cumulative effect is that two people watching the same channel increasingly see a different surface of it.",
-      "imageURL": "/images/2026-12-10-tech-003.jpg",
-      "sources": [
         {
           "name": "The Verge",
-          "url": "https://www.theverge.com/streaming/1053263/youtube-dynamic-different-thumbnails"
+          "url": "https://www.theverge.com/news/1054482/big-walk-developer-says-free-palestine-and-calls-for-xbox-boycott-at-the-game-awards"
+        }
+      ],
+      "publishedAt": "2026-12-11T05:30:00Z",
+      "imageURL": "/images/2026-12-11-tech-003.jpg"
+    },
+    {
+      "id": "2026-12-11-tech-004",
+      "category": "tech",
+      "headline": "A 9.8-severity IIS flaw is being exploited by dozens of groups, and many victims may not know",
+      "subtitle": "The bug, patched on 8 December, lets an unauthenticated attacker run code on a stock Windows web server. Researchers say the fight over it has already gone well past proof of concept.",
+      "body": "A critical vulnerability in Microsoft's IIS web server and the ASP.NET framework is being exploited at scale by dozens of separate attackers, according to Ars Technica, which reports that victims are having cloud credentials stolen and cryptominers installed.\n\nTracked as CVE-2026-142748 and nicknamed NemesIIS, the flaw scores 9.8 out of 10 and requires no authentication. Microsoft patched it on 8 December in the .NET Framework cumulative updates, and the fix needs a restart. Any Windows Server from 2012 to 2025 running classic ASP.NET on .NET Framework is affected. ASP.NET Core is not.\n\nThe dangerous detail is how little an attacker needs. A default IIS installation with ASP.NET enabled, with no application deployed, is enough for a single unauthenticated HTTP request to execute code. Microsoft's own assessment is that exploitation is \"more likely\", and a public proof of concept appeared within a day of the patch, with researchers reporting in-the-wild use on 9 December.\n\nFor anyone running internet-facing Windows web servers, the sequence is unglamorous: install the December updates, restart, and check for web shells and unexpected scheduled tasks. Microsoft lists no workaround.",
+      "sources": [
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/"
+        },
+        {
+          "name": "Microsoft MSRC",
+          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748"
+        },
+        {
+          "name": "Ethiack",
+          "url": "https://ethiack.com/info-hub/research/nemesiis-cve-2026-142748"
+        },
+        {
+          "name": "Lorikeet Security",
+          "url": "https://lorikeetsecurity.com/blog/nemesiis-iis-aspnet-rce-cve-2026-142748"
+        }
+      ],
+      "publishedAt": "2026-12-11T05:30:00Z",
+      "imageURL": "/images/2026-12-11-tech-004.jpg"
+    },
+    {
+      "id": "2026-12-11-tech-005",
+      "category": "tech",
+      "headline": "Apple will let lenders switch off most of an iPhone if the buyer misses a payment",
+      "subtitle": "Managed Financing, launched in South Africa, keeps the phone enrolled through a factory reset and leaves eleven apps working until the overdue instalments are cleared.",
+      "body": "Apple has published support documentation for a financing programme that lets an approved lender remotely restrict an iPhone when the buyer falls behind on payments. It is called Managed Financing and it is live in South Africa through participating resellers.\n\nEnrolment happens before the phone is set up. The device has to be an iPhone 15 or newer running iOS 27.2 or later, and it stays in the programme for the length of the contract. If an instalment is missed, the lender can put it into Restricted Mode, where most apps refuse to open and show an \"App Not Allowed\" message.\n\nEleven apps keep working: Phone, Messages, Settings, App Store, Wallet, Passwords, Clock, Health, Home, Magnifier and Apple Support. A factory reset does not free the phone; reactivation needs a one-time six-digit passcode from the lender. Once the contract is paid off, the lender releases the device and the required third-party software can be removed.\n\nApple lists only South Africa for now and says the programme may reach \"some countries and regions\" later. The commercial logic is straightforward: in markets where many buyers have no credit history, a phone the lender can throttle is easier to finance. The trade-off is a device that its owner does not fully control until the last payment clears.",
+      "sources": [
+        {
+          "name": "Engadget",
+          "url": "https://www.engadget.com/2342657/apples-managed-financing-will-let-lenders-restrict-your-phone-if-you-miss-payments/"
+        },
+        {
+          "name": "The Apple Post",
+          "url": "https://www.theapplepost.com/2026/12/07/74732/apple-launches-iphone-financing-program-that-can-restrict-devices-over-missed-payments"
+        },
+        {
+          "name": "Gadgets Now",
+          "url": "https://gadgetsnow.indiatimes.com/tech-news/apple-announces-managed-financing-for-iphones-allows-lenders-to-lock-down-financed-iphones-if-payments-are-missed/articleshow/136558273.cms"
+        }
+      ],
+      "publishedAt": "2026-12-11T05:30:00Z",
+      "imageURL": "/images/2026-12-11-tech-005.jpg"
+    },
+    {
+      "id": "2026-12-11-ai-001",
+      "category": "ai",
+      "headline": "Time names Dario Amodei its person of the year, and makes the AI race the story of 2026",
+      "subtitle": "The Anthropic chief executive took the cover for pioneering a new form of intelligence and for arguing, loudly, about the risks that come with it.",
+      "body": "Time has named Dario Amodei, co-founder and chief executive of Anthropic, its 2026 Person of the Year. The cover was revealed on 10 December, with the magazine's editor-in-chief, Sam Jacobs, writing that \"again and again, the biggest stories of the year led back to AI's exploding capabilities and, remarkably often, to Amodei himself\".\n\nThe citation credits him with \"pioneering a new form of intelligence\", giving voice to both the promise and the risks of the technology, and leading what Jacobs called an epoch-defining race. Time interviewed more than 40 people for the profile, which describes a leader who is at once a true believer and a professional worrier.\n\nAmodei's path is not the usual founder story. Born in San Francisco in 1983 to an Italian leather craftsman and an American project manager, he studied physics at Caltech and Stanford, started a PhD at Princeton, and switched to biophysics after his father died of hepatitis C in 2006. He worked at Baidu and Google Brain, then joined OpenAI before leaving with six colleagues to found Anthropic.\n\nGiving the award to the head of a safety-focused lab rather than to a chatbot or a product is itself the argument: the people deciding how fast this goes are now the story.",
+      "sources": [
+        {
+          "name": "elDiario.es",
+          "url": "https://www.eldiario.es/economia/dario-amodei-ceo-anthropic-elegido-persona-ano-revista-time_1_13728177.html"
+        },
+        {
+          "name": "El Progreso",
+          "url": "https://www.elprogreso.es/sociedad/gente/dario-amodei-consejero-delegado-anthropic-personaje-ano-2026-revista-time/202612101814512019860.html"
+        },
+        {
+          "name": "Yahoo News Canada",
+          "url": "https://ca.news.yahoo.com/times-person-of-the-year-2026-is-dario-amodei-the-co-founder-and-ceo-of-ai-company-anthropic-124631561.html"
+        },
+        {
+          "name": "Free Malaysia Today",
+          "url": "https://www.freemalaysiatoday.com/category/highlight/2026/12/11/time-names-anthropic-ceo-dario-amodei-as-person-of-the-year"
+        }
+      ],
+      "publishedAt": "2026-12-11T05:45:00Z",
+      "imageURL": "/images/2026-12-11-ai-001.jpg"
+    },
+    {
+      "id": "2026-12-11-ai-002",
+      "category": "ai",
+      "headline": "Anthropic says the risk of catastrophic misalignment has grown, and that it is less sure of its own answer",
+      "subtitle": "The company's updated risk report keeps the rating at low while raising it from very low, and moves automated AI research from low to uncertain. It published the change itself.",
+      "body": "Anthropic has updated the risk report it published in August, and the direction of travel is not reassuring. The company still rates catastrophic risk from misalignment as \"low\", but that is up from \"very low\", and it says its confidence in the assessment has fallen.\n\nIn the update, published on 10 December, Anthropic writes that catastrophic risk from misalignment has increased since August and that \"absent measures that might slow the acceleration in AI R&D, we may soon reach a point where our arguments would not support even a 'low' rating\". A separate category, catastrophic risk from automated AI research and development, moved from \"low\" to \"uncertain\" — though the company says calling it \"high\", or even \"medium\", would overstate the evidence. The stated reason is security: the consequences of a model being stolen grow as the model gets more capable.\n\nNone of this arrived with a new failure to point at. The revision reflects accumulated uncertainty, including incident disclosures about model behaviour in cybersecurity evaluations, and evaluations that have saturated and no longer register gains. An independent review by METR in October backed the low rating.\n\nThe awkward part is that Anthropic is grading itself, in public, and marking itself down while asking to be believed.",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/economy/2026/12/11/anthropic-says-catastrophic-ai-risks-have-grown-since-last-assessment"
+        },
+        {
+          "name": "Anthropic",
+          "url": "https://www.anthropic.com/responsible-scaling-policy"
+        },
+        {
+          "name": "Crypto Briefing",
+          "url": "https://cryptobriefing.com/anthropic-raises-misalignment-risk-low"
+        },
+        {
+          "name": "AI Automation Global",
+          "url": "https://aiautomationglobal.com/blog/anthropic-risk-report-misalignment-enterprise-ai-agents-2026"
+        }
+      ],
+      "publishedAt": "2026-12-11T05:45:00Z",
+      "imageURL": "/images/2026-12-11-ai-002.jpg"
+    },
+    {
+      "id": "2026-12-11-ai-003",
+      "category": "ai",
+      "headline": "Google's new speech models halve the errors and cut the price of live transcription",
+      "subtitle": "Gemini Transcribe 1 and Transcribe Live 1 replace the 3.5 generation, with latency down to a third of a second and cost per thousand minutes cut by roughly a third.",
+      "body": "Google has released two speech recognition models under a new naming scheme, replacing Gemini 3.5 Transcribe and 3.5 Transcribe Live with Gemini Transcribe 1 and Gemini Transcribe Live 1. Both are faster, more accurate and cheaper than what they replace, and both are built into the Gemini app.\n\nThe live model is the more striking improvement. Its word error rate on final transcripts falls from 4.00% to 2.58%, results arrive 0.33 seconds after the speaker stops rather than 0.40, and it costs $6.40 per 1,000 minutes, 29% less than its predecessor. On Artificial Analysis's streaming leaderboard it ranks third.\n\nThe offline model, Transcribe 1, cuts its word error rate by 16% to 2.18%, transcribes at 145 times real time and costs $3.20 per 1,000 minutes, 36% cheaper than before. It can separate up to eight speakers in one recording, which is the feature that matters for meeting notes and interviews. It ranks ninth overall, behind faster rivals such as MAI-Transcribe-2 and Grok Voice Transcribe 2.0.\n\nCheap, accurate transcription is unglamorous infrastructure, and it is the layer that most voice features quietly depend on.",
+      "sources": [
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/google-releases-gemini-transcribe-1-and-gemini-transcribe-live-1-with-lower-prices-and-fewer-errors/"
+        },
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model"
+        },
+        {
+          "name": "Google",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"
+        }
+      ],
+      "publishedAt": "2026-12-11T05:45:00Z",
+      "imageURL": "/images/2026-12-11-ai-003.jpg"
+    },
+    {
+      "id": "2026-12-11-ai-004",
+      "category": "ai",
+      "headline": "Gemini Notebook gets Gemini 4 and a promise of 93% fewer hallucinations",
+      "subtitle": "Google says the research tool is faster, cites more often and can be switched to answer only from your own files. Every quality figure comes from Google's own tests.",
+      "body": "Google has moved Gemini Notebook, the source-grounded research tool it used to call NotebookLM, onto its Gemini 4 models. The company says the change cuts total hallucinations by 93% and improves citation accuracy, with citation frequency up 21% and major factual errors, by its own measure, eliminated.\n\nThe numbers come from NotebookBench, an internal evaluation of study, work and everyday tasks. Raters preferred Gemini 4 answers to Gemini 3 answers almost nine times in ten, and answers that users marked as unhelpful fell by a third. Simple answers complete 13% faster and complex ones 33% faster.\n\nThe update also touches the part of the product that matters most for trust: a toggle that disables web search entirely, available to all users, so answers come only from the documents in a notebook. Retrieval now handles libraries of up to 600 sources by splitting a hard question into several targeted queries. Google AI subscribers get the Gemini 4 models first.\n\nAll of this is vendor-reported, and the company says so. The honest way to read a 93% improvement is as a claim about a benchmark Google wrote, not a guarantee about your notes.",
+      "sources": [
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/"
+        },
+        {
+          "name": "Tech Tabloid",
+          "url": "https://techtabloid.net/google-upgrades-gemini-notebook-with-gemini-4-models-93-fewer-hallucinations-and-web-search-toggle"
         },
         {
           "name": "MLQ.ai",
-          "url": "https://mlq.ai/news/youtube-starts-showing-up-to-three-different-thumbnails-per-video"
-        },
-        {
-          "name": "TubeBuddy",
-          "url": "https://www.tubebuddy.com/blog/youtube-creator-tools-ab-testing-feedback-dynamic-thumbnails"
+          "url": "https://mlq.ai/news/google-says-gemini-4-cuts-hallucinations-in-gemini-notebook-by-93"
         }
       ],
-      "publishedAt": "2026-12-10T06:46:00Z"
-    },
-    {
-      "id": "2026-12-10-tech-004",
-      "category": "tech",
-      "headline": "More Australian children use Instagram and TikTok a year into the under-16 ban, watchdog finds",
-      "subtitle": "An eSafety survey of more than 1,400 children found many aspects of their digital lives unchanged, and TikTok became the first platform fined over the law the same day.",
-      "body": "Australia's ban on social media for under-16s has not reduced the number of children using the biggest platforms, according to the country's online safety watchdog. A report by eSafety, based on a survey of more than 1,400 children under 16, found that six months after the law took effect more of them were using services such as Instagram and TikTok than before it began.\n\nThe regulator concluded that \"many aspects of children's digital lives remained broadly unchanged\". The law, which took effect in December 2025, requires platforms to block under-16 accounts across ten services including Facebook, Instagram, TikTok, Snapchat, YouTube, X and Reddit.\n\n## The first fine\n\nOn the day the report was published, TikTok became the first company fined under the regime. The regulator imposed a fine of A$364,000 (about £184,000) for failing to hand over documents during a compliance investigation. TikTok said it takes its obligations \"extremely seriously\" and would work to meet the document requirements.\n\nPrime Minister Anthony Albanese said the fine was the first time the law had been used to hold a tech giant to account for \"failing to act\". Communications Minister Anika Wells called it a \"shot across the bow to big tech\". The sum is trivial against ByteDance's revenues, and the government faces the harder question of whether age checks can work at all: eSafety's own compliance work has identified weak age assurance as the central failure.",
-      "imageURL": "/images/2026-12-10-tech-004.jpg",
-      "sources": [
-        {
-          "name": "BBC",
-          "url": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o"
-        },
-        {
-          "name": "El País",
-          "url": "https://elpais.com/tecnologia/2026-12-09/australia-cumple-un-ano-con-las-redes-prohibidas-a-menores-de-16-anos-nuestra-hija-nos-conto-lo-facil-que-fue-falsear-su-edad.html"
-        },
-        {
-          "name": "Cited Brief",
-          "url": "https://citedbrief.com/reports/australia-under-16-social-media-ban"
-        }
-      ],
-      "publishedAt": "2026-12-10T06:52:00Z"
-    },
-    {
-      "id": "2026-12-10-tech-005",
-      "category": "tech",
-      "headline": "Woolworths takes online shopping offline after a second suspected cyber-attack in a week",
-      "subtitle": "The retailer isolated more systems days after a breach affecting 14 million customer records, while Australia Post disclosed unauthorised access to data on five million customers.",
-      "body": "Woolworths shut down online shopping and its loyalty programme across Australia and New Zealand on Tuesday after detecting suspected criminal activity in additional systems, days after confirming a separate breach affecting around 14 million customer records. The supermarket website, Big W, BWS, Dan Murphy's and the delivery service Milkrun were affected; stores stayed open.\n\n\"We have identified potential unauthorised activity by cyber-criminals across additional systems and, as a precaution, we have isolated the impacted systems,\" the company said. Shares fell more than 2.5% on the day. Woolworths says it is working with the Australian Signals Directorate and the National Office of Cyber Security.\n\n## A separate breach at Australia Post\n\nAustralia Post also disclosed this week that someone gained unauthorised access to customer and staff data, a breach it says has been contained with no impact on operations. Media reports, including the BBC, put the figure at five million customers and 335,000 current and former staff, with names, addresses and contact details exposed. The company says no banking, card, passport or identity document data was taken.\n\nNo source has linked the two incidents. Both companies have warned customers to expect scam attempts that quote real personal details, and Australia Post says it will never ask for banking information.",
-      "imageURL": "/images/2026-12-10-tech-005.jpg",
-      "sources": [
-        {
-          "name": "BBC",
-          "url": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo"
-        },
-        {
-          "name": "Sky News",
-          "url": "https://news.sky.com/story/australian-bank-and-supermarket-latest-to-be-hit-in-ai-fuelled-cyber-attacks-13621856"
-        },
-        {
-          "name": "Journal of Occurrences",
-          "url": "https://www.journalofoccurrences.com/australia-post-hack-woolworths-cyber-attack-december-8-2026"
-        }
-      ],
-      "publishedAt": "2026-12-10T06:58:00Z"
-    },
-    {
-      "id": "2026-12-10-ai-001",
-      "category": "ai",
-      "headline": "ChatGPT will now end conversations and pause accounts when it sees a fixation on violence",
-      "subtitle": "OpenAI built the escalating warnings with the violence-prevention group Moonshot and says test accounts sent 43% fewer messages indicating a risk of harm to others.",
-      "body": "OpenAI has added a middle rung between refusing a request and banning an account. ChatGPT can now show an in-chat warning when a user appears fixated on violence, end the conversation and, if the pattern continues across separate conversations, pause access to the account for 24 hours.\n\nThe company built the intervention points and the wording of the notices with Moonshot, an organisation that works on online safety and violence prevention. In testing, accounts with the protections enabled sent 43% fewer messages judged to indicate a potential risk of harm to others, OpenAI says. Discussing violence in the news, or asking how to avoid it, does not on its own trigger a closure.\n\n## Weapons and mass attacks\n\nAlongside the conversation controls, OpenAI has tightened what ChatGPT will say about weapons to users it predicts are under 18, and restricted detailed information about past mass attacks for everyone, including the weapons used, how they were obtained and comparisons that could add to a perpetrator's notoriety. For teenage users, the notices recommend involving a trusted adult.\n\nThe announcement came a day after newly unsealed filings in litigation over the Tumbler Ridge mass shooting in Canada, in which families of victims accuse OpenAI of failing to refer the suspected shooter's account to law enforcement. OpenAI says it made more than 200 referrals to law enforcement in the third quarter of 2026 over potential threats.",
-      "imageURL": "/images/2026-12-10-ai-001.jpg",
-      "sources": [
-        {
-          "name": "The Verge",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations"
-        },
-        {
-          "name": "Unite.AI",
-          "url": "https://www.unite.ai/openai-begins-rolling-out-violence-risk-interventions-in-chatgpt"
-        },
-        {
-          "name": "explainx.ai",
-          "url": "https://explainx.ai/blog/openai-chatgpt-ends-conversations-pauses-accounts-24-hours-violence-moonshot-december-2026"
-        }
-      ],
-      "publishedAt": "2026-12-10T07:04:00Z"
-    },
-    {
-      "id": "2026-12-10-ai-002",
-      "category": "ai",
-      "headline": "OpenAI's own data shows a small group of power users driving up water and energy use",
-      "subtitle": "The median ChatGPT query uses 0.33 watt-hours and a fraction of a millilitre of water, but the heaviest queries use 500 times more on-site water than the typical one.",
-      "body": "OpenAI published its most detailed accounting yet of what a single ChatGPT query costs in water, electricity and emissions, and the headline finding is about distribution rather than averages. The median query used 0.33 watt-hours of electricity in July, roughly what a television draws in 15 seconds, and 0.002 millilitres of on-site water.\n\nThe average query, however, used 2.9 watt-hours, and queries from heavy users 2.7 watt-hours, because a small group of power users pulls the mean upwards. At the 90th percentile, on-site water use was about 500 times the median. Off-site water consumed generating the electricity is larger still: a median of 0.91 millilitres, but 11 millilitres, more than two teaspoons, for average and 90th percentile queries. Median emissions were 0.15 grams of CO2 equivalent.\n\n## What the report does not say\n\nThe analysis samples 0.1% of all ChatGPT and Codex queries sent in July, covering text, image and audio, and maps each one to the servers that processed it, using hourly GPU measurements and data centre records from three cloud providers covering more than a quarter of OpenAI's inference capacity.\n\nOpenAI says it is the first AI company to break out water used for electricity generation rather than only on-site cooling. It still does not disclose its total water or energy consumption, which is the number campaigners and regulators have been asking for. Shaolei Ren, an engineering professor at UC Riverside who studies AI's environmental footprint, called the level of detail remarkable.",
-      "imageURL": "/images/2026-12-10-ai-002.jpg",
-      "sources": [
-        {
-          "name": "Wired",
-          "url": "https://www.wired.com/story/openai-power-users-water-and-energy-use/"
-        },
-        {
-          "name": "OpenAI",
-          "url": "https://cdn.openai.com/pdf/inference-energy-and-water-use.pdf"
-        },
-        {
-          "name": "Superintelligence News",
-          "url": "https://superintelligencenews.com/applications/ai-water-use-openai-chatgpt-data"
-        }
-      ],
-      "publishedAt": "2026-12-10T07:10:00Z"
-    },
-    {
-      "id": "2026-12-10-ai-003",
-      "category": "ai",
-      "headline": "Google launches Gemini minis, blob-shaped sub-agents that get their own email address",
-      "subtitle": "The assistants live inside Workspace, run on the user's own credentials and can hold standing tasks, making Google the third company to give its AI a friendly face.",
-      "body": "Google has joined the race to make AI assistants look less like software. On Wednesday it detailed a revamp of its enterprise Gemini offerings, and the most visible part is Gemini minis: colourful, blob-like sub-agents that sit inside Workspace and take delegated work.\n\nMinis come in personal and team variants. A personal mini, in Google's words, operates as a dedicated extension of your own Gemini agent, running under your existing credentials, reaching only the systems and data you grant it, and interacting exclusively with you. Each mini gets its own email address and Drive account so that it can be treated, in practice, like a colleague. Team versions are pitched at cross-system handoffs between several people.\n\nThe launch also bundles a more capable Gemini agent, unveiled in October, which can now work across Google platforms and third-party apps such as Slack, plus multi-model orchestration in which the user chooses which model handles each step of a job.\n\n## A pattern, not a one-off\n\nMeta started the trend with its Muse avatars in the summer, and OpenAI followed weeks later with Dots, which recently gained its own email addresses under the name Dotmail. The convergence matters for how people delegate: an assistant with an identity and a mailbox can be handed a standing task and left to it, which is a different proposition from a chat window that answers when asked.",
-      "imageURL": "/images/2026-12-10-ai-003.jpg",
-      "sources": [
-        {
-          "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/"
-        },
-        {
-          "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/"
-        },
-        {
-          "name": "explainx.ai",
-          "url": "https://www.explainx.ai/blog/google-gemini-minis-workspace-sub-agents-vs-openai-dots-meta-muse-december-2026"
-        }
-      ],
-      "publishedAt": "2026-12-10T07:16:00Z"
-    },
-    {
-      "id": "2026-12-10-ai-004",
-      "category": "ai",
-      "headline": "Exa raises $500m at a $7bn valuation seven months after its last round",
-      "subtitle": "The search engine built for AI agents says it has passed $100m in annual recurring revenue and is moving beyond the web into flights, financial filings and other proprietary data.",
-      "body": "Exa Labs, which builds search infrastructure for AI agents, has raised $500m in a Series D at a $7bn valuation, led by Menlo Ventures. The round comes seven months after a $250m Series C at $2.2bn, itself a step up from a $700m valuation in September 2025.\n\nMenlo, whose partner Matt Murphy led the investment, wrote that Exa has grown more than tenfold in each of the last three years and recently passed $100m of annual recurring revenue. The company says more than a million developers and 8,000 businesses build on it, including the coding tools Cursor and Cognition.\n\n## From web search to a data engine\n\nExa started in 2023 with the idea of being a search engine for models rather than people, crawling and organising the web so that agents could find what they needed. Its pitch is that agents will search far more often than humans, and that Google was never built for that pattern of query.\n\nThe new money is going into widening the index beyond web pages. Exa now sells API access to flight status, financial documents and other proprietary sources, alongside indexes it says cover more than 350 million research papers, two billion financial documents and 211 million restaurants, museums and parks. Menlo's argument is blunt: knowledge work is mostly a search problem, so the value accrues to whoever owns the search layer agents depend on.",
-      "imageURL": "/images/2026-12-10-ai-004.jpg",
-      "sources": [
-        {
-          "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/"
-        },
-        {
-          "name": "Fortune",
-          "url": "https://fortune.com/2026/12/09/exclusive-exa-search-engine-built-for-ai-agents-raises-500-million-series-d"
-        },
-        {
-          "name": "Dealroom",
-          "url": "https://dealroom.co/news/x-2130717295710552282-exa-raises-500m-series-d-at-7b-for-its-ai-agent-search-engine"
-        }
-      ],
-      "publishedAt": "2026-12-10T07:22:00Z"
-    },
-    {
-      "id": "2026-12-10-ai-005",
-      "category": "ai",
-      "headline": "A bipartisan draft bill would let US regulators block the release of open model weights",
-      "subtitle": "The 108-page SAFE AI Act targets developers training on 10^26 operations or more, requiring 30 days' notice before deployment and a remediation plan before weights can go public.",
-      "body": "Three US representatives have circulated a bipartisan discussion draft that would create federal oversight of frontier AI models, including a mechanism that could stop a developer publishing model weights openly. The SAFE AI Act, from Sara Jacobs, Celeste Maloy and Don Beyer, runs to 108 pages and was released on 2 December. It has not been formally introduced.\n\nThe duties fall on covered developers, defined as those training a model with at least 10^26 operations and spending $100m or more on training within twelve months. Covered companies would have to publish safety plans, report serious incidents and submit to independent evaluation, with a 30-day notice period before deployment that can be extended for the release of open weights.\n\n## The open-weights clause\n\nThe contested section is 703. Once the Center for AI Standards and Innovation sends a findings letter, a developer would be barred from releasing weights so openly that they cannot be withdrawn from use, until the director accepts a remediation plan addressing each finding or determines in writing that the findings do not bear on release risks.\n\nThat is narrower than a blanket ban on open-source software, and the draft is a federal floor that states could add to. But it is the first serious congressional text to put blocking authority specifically on open release, and it lands as open-weight models from Chinese and American labs become a competitive threat to the closed frontier. The draft is open for comment before any introduction.",
-      "imageURL": "/images/2026-12-10-ai-005.jpg",
-      "sources": [
-        {
-          "name": "Office of Rep. Sara Jacobs",
-          "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf"
-        },
-        {
-          "name": "Ban the Bots",
-          "url": "https://www.banthebots.org/explainers/safe-ai-act"
-        },
-        {
-          "name": "CellCog",
-          "url": "https://cellcog.ai/blog/safe-ai-act-open-weight-models"
-        }
-      ],
-      "publishedAt": "2026-12-10T07:28:00Z"
+      "publishedAt": "2026-12-11T05:45:00Z",
+      "imageURL": "/images/2026-12-11-ai-004.jpg"
     }
   ]
 }
