@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T05:09:03Z",
+  "generatedAt": "2026-12-12T05:08:19Z",
   "config": {
     "sections": {
       "local": {
@@ -11,12 +11,12 @@
             "url": "https://www.elprogreso.es"
           },
           {
-            "name": "Diario de Santiago",
-            "url": "https://www.diariodesantiago.es"
+            "name": "La Voz de Galicia",
+            "url": "https://www.lavozdegalicia.es"
           },
           {
-            "name": "G24 (CRTVG)",
-            "url": "https://www.g24.gal"
+            "name": "elDiario.es",
+            "url": "https://www.eldiario.es"
           }
         ]
       },
@@ -25,20 +25,20 @@
         "max": 5,
         "sources": [
           {
-            "name": "elDiario.es",
-            "url": "https://www.eldiario.es"
-          },
-          {
-            "name": "20minutos",
-            "url": "https://www.20minutos.es"
+            "name": "El Mundo",
+            "url": "https://www.elmundo.es"
           },
           {
             "name": "Europa Press",
             "url": "https://www.europapress.es"
           },
           {
-            "name": "La Vanguardia",
-            "url": "https://www.lavanguardia.com"
+            "name": "20minutos",
+            "url": "https://www.20minutos.es"
+          },
+          {
+            "name": "El País",
+            "url": "https://elpais.com"
           }
         ]
       },
@@ -51,12 +51,12 @@
             "url": "https://www.bbc.co.uk/news/northern_ireland"
           },
           {
-            "name": "News Letter",
-            "url": "https://www.newsletter.co.uk"
-          },
-          {
             "name": "Belfast Telegraph",
             "url": "https://www.belfasttelegraph.co.uk"
+          },
+          {
+            "name": "The Irish News",
+            "url": "https://www.irishnews.com"
           }
         ]
       },
@@ -65,7 +65,7 @@
         "max": 8,
         "sources": [
           {
-            "name": "BBC News",
+            "name": "BBC",
             "url": "https://www.bbc.co.uk/news/world"
           },
           {
@@ -73,28 +73,12 @@
             "url": "https://www.aljazeera.com"
           },
           {
-            "name": "Europa Press",
-            "url": "https://www.europapress.es"
-          },
-          {
-            "name": "NPR",
-            "url": "https://www.npr.org"
-          },
-          {
             "name": "France 24",
             "url": "https://www.france24.com"
           },
           {
-            "name": "elDiario.es",
-            "url": "https://www.eldiario.es"
-          },
-          {
-            "name": "La Vanguardia",
-            "url": "https://www.lavanguardia.com"
-          },
-          {
-            "name": "20minutos",
-            "url": "https://www.20minutos.es"
+            "name": "Europa Press",
+            "url": "https://www.europapress.es"
           }
         ]
       },
@@ -103,28 +87,24 @@
         "max": 5,
         "sources": [
           {
-            "name": "BBC News",
-            "url": "https://www.bbc.co.uk/news/technology"
+            "name": "Ars Technica",
+            "url": "https://arstechnica.com"
           },
           {
-            "name": "TechCrunch",
-            "url": "https://techcrunch.com"
+            "name": "Wired",
+            "url": "https://www.wired.com"
           },
           {
             "name": "Engadget",
             "url": "https://www.engadget.com"
           },
           {
-            "name": "Ars Technica",
-            "url": "https://arstechnica.com"
+            "name": "The Record",
+            "url": "https://therecord.media"
           },
           {
             "name": "The Verge",
             "url": "https://www.theverge.com"
-          },
-          {
-            "name": "Wired",
-            "url": "https://www.wired.com"
           }
         ]
       },
@@ -133,14 +113,6 @@
         "max": 7,
         "sources": [
           {
-            "name": "Al Jazeera",
-            "url": "https://www.aljazeera.com"
-          },
-          {
-            "name": "TechCrunch",
-            "url": "https://techcrunch.com"
-          },
-          {
             "name": "The Verge",
             "url": "https://www.theverge.com"
           },
@@ -149,16 +121,8 @@
             "url": "https://arstechnica.com"
           },
           {
-            "name": "The Decoder",
-            "url": "https://the-decoder.com"
-          },
-          {
-            "name": "elDiario.es",
-            "url": "https://www.eldiario.es"
-          },
-          {
-            "name": "El Progreso",
-            "url": "https://www.elprogreso.es"
+            "name": "Google",
+            "url": "https://blog.google"
           }
         ]
       }
@@ -166,431 +130,442 @@
   },
   "articles": [
     {
-      "id": "2026-12-11-local-001",
+      "id": "2026-12-12-local-001",
       "category": "local",
-      "headline": "Asaltan de noche el museo del Pazo de Tor y se llevan cubertería y vajilla de plata",
-      "subtitle": "Al menos dos ladrones entraron por la parte trasera tras romper una ventana con una escalera y pincharon las ruedas del coche del vigilante antes de huir. La Policía Nacional investiga el robo.",
-      "body": "El museo del Pazo de Tor, en Monforte de Lemos, sufrió un asalto en la madrugada de este viernes. Los autores se llevaron piezas de cubertería de plata y vajilla que pertenecieron a la última familia propietaria del pazo, los Paz Taboada de Andrés y Zúñiga, según confirmó la Vicepresidencia de la Diputación de Lugo, que gestiona el espacio. El inventario de lo sustraído todavía no está cerrado.\n\nEl acceso se produjo por la parte trasera del edificio. Al menos dos personas rompieron el cristal de una ventana a la que llegaron con una escalera, según las primeras averiguaciones. El pazo cuenta con cámaras de seguridad que grabaron el asalto y cada noche hay un vigilante en el recinto.\n\nFue ese guardia quien dio la voz de alarma: escuchó ruido en el interior y vio desde fuera cómo se encendían las luces automáticas de las distintas estancias. Llamó a la Policía Nacional y al personal del museo. Antes de huir, los ladrones pincharon las dos ruedas delanteras del coche del vigilante para dificultar cualquier persecución.\n\nEl Pazo de Tor tiene su origen en el siglo XIV y su aspecto actual se debe en buena parte a una reconstrucción del XVIII, después de que un incendio provocado por las tropas francesas destruyese la construcción anterior. La última propietaria lo donó a la Diputación con la condición de mantener el interior tal y como ella lo dejó, y el inmueble abrió como museo en 2006.",
+      "headline": "Segismundo García dimite como administrador único de Sargadelos y anuncia una denuncia contra Trabajo",
+      "subtitle": "El máximo accionista de la cerámica de Cervo deja el cargo en plena campaña de Navidad y acusa a la Inspección y a la Seguridad Social de actuar con «abuso de poder» contra la marca.",
+      "body": "Segismundo García, máximo accionista y hasta ahora administrador único de Fábrica de Cerámica de Sargadelos, anunció este viernes su dimisión ante la plantilla de la factoría de Cervo. La salida llega en plena campaña de Navidad, la época de mayor venta de la firma, y después de un nuevo choque con la Inspección de Trabajo y con la Seguridad Social.\n\nGarcía explicó que ha dado instrucciones al departamento jurídico de la empresa para presentar una denuncia contra el Ministerio de Trabajo y la Seguridad Social. Según su versión, los inspectores actúan con «abuso de poder» y con una «clara intención de perjudicar» a la marca, y advirtió de que mientras siga siendo accionista relevante la empresa no aceptará «discriminaciones».\n\nLa decisión se produce después de que se negara a abonar un recargo de prestaciones reclamado por el Instituto Nacional de la Seguridad Social, cifrado en torno a 200.000 euros, según las fuentes consultadas por La Voz de Galicia. En su escrito al organismo, el empresario aseguraba que quedaba a la espera de la respuesta de la Administración para proceder al cierre de la planta de producción.\n\nLa plantilla recibió el anuncio con desánimo. Según el relato de un trabajador, García reconoció en la asamblea que ni se ve capaz de cumplir los requisitos que se le exigen ni quiere hacerlo, y apuntó a un cierre ordenado o a una intervención pública como salidas posibles. CC.OO. ya había pedido a la Xunta esa intervención, al sostener que el problema real es el propio García.\n\nCorresponderá ahora a la junta de accionistas decidir en los próximos días quién asume la administración única de la compañía.",
       "sources": [
         {
           "name": "El Progreso",
-          "url": "https://www.elprogreso.es/ribeira-sacra/asaltan-madrugada-monforte-museo-pazo-tor-llevarse-piezas-cuberteria-vajilla/202612101532582019825.html"
-        },
-        {
-          "name": "Diario de Santiago",
-          "url": "https://www.diariodesantiago.es/sucesos/la-policia-investiga-un-asalto-nocturno-al-museo-del-pazo-de-tor-en-monforte/"
-        },
-        {
-          "name": "G24 (CRTVG)",
-          "url": "https://www.g24.gal/-/a-policia-investiga-o-asalto-no-pazo-de-tor-en-monforte"
-        },
-        {
-          "name": "Museo Provincial de Lugo",
-          "url": "http://www.museolugo.org/pdt_presentacion.asp?mat=23"
-        }
-      ],
-      "publishedAt": "2026-12-11T05:10:00Z",
-      "imageURL": "/images/2026-12-11-local-001.jpg"
-    },
-    {
-      "id": "2026-12-11-national-001",
-      "category": "national",
-      "headline": "La UE pacta el euro digital: gratis para el usuario, listo en 2029 y con tope de tenencia",
-      "subtitle": "Parlamento y Consejo cierran el marco jurídico de la moneda electrónica del BCE, que convivirá con el efectivo. Abrir cuenta y pagar con ella no costará nada al ciudadano.",
-      "body": "El Parlamento Europeo y el Consejo cerraron esta madrugada un acuerdo sobre el marco jurídico del euro digital, la versión electrónica del dinero público que emitirá el Banco Central Europeo a partir de 2029. Podrá usarse tanto con conexión como sin ella y convivirá con el efectivo, que seguirá existiendo.\n\nLos servicios básicos serán gratuitos: abrir una cuenta, mantener y gestionar fondos y disponer de al menos un instrumento de pago. Quedan prohibidas las fórmulas indirectas de cobro, como las comisiones de mantenimiento, las penalizaciones por inactividad o la obligación de contratar servicios adicionales.\n\nTodos los proveedores de servicios de pago —bancos, entidades de dinero electrónico, oficinas de correos y proveedores regulados de criptoactivos— podrán distribuirlo, y la mayoría de las empresas estarán obligadas a aceptarlo. Los pagos entre particulares no tendrán comisiones y los micropagos de hasta diez euros quedarán exentos de tasas para los comercios.\n\nEl Consejo Europeo lo presentó como una pieza de autonomía estratégica frente a terceros países. «Ofrecerá una forma sencilla y segura de pagar bienes y servicios en toda la zona del euro», dijo António Costa, que lo vinculó a la agenda de competitividad europea. La organización de consumidores BEUC celebró el acuerdo y subrayó que el diseño debe respetar la privacidad. El tope de tenencia por persona se situaría en hasta 3.000 euros, según 20minutos.",
-      "sources": [
-        {
-          "name": "elDiario.es",
-          "url": "https://www.eldiario.es/economia/ue-acuerda-marco-juridico-euro-digital-apertura-cuenta-instrumento-pago-seran-gratuitos_1_13726115.html"
-        },
-        {
-          "name": "La Vanguardia",
-          "url": "https://www.lavanguardia.com/economia/20261210/11704740/ue-da-luz-verde-euro-digital-allana-camino-vigor-2029.html"
-        },
-        {
-          "name": "La Vanguardia",
-          "url": "https://www.lavanguardia.com/economia/20261210/11704885/euro-digital-efectivo-europa-pagos-pagar-futuro.html"
-        }
-      ],
-      "publishedAt": "2026-12-11T05:10:00Z",
-      "imageURL": "/images/2026-12-11-national-001.jpg"
-    },
-    {
-      "id": "2026-12-11-national-002",
-      "category": "national",
-      "headline": "Pedraz defiende el informe de la UCO sobre Sánchez y pide declarar antes a Cerdán y Leire Díez",
-      "subtitle": "El juez sostiene que la Guardia Civil estaba obligada a trasladar los indicios al juzgado, aunque afecten a un aforado, y aplaza cualquier paso contra el presidente en funciones.",
-      "body": "El juez de la Audiencia Nacional Santiago Pedraz ha salido en defensa del informe de la Unidad Central Operativa (UCO) de la Guardia Civil que atribuye a Pedro Sánchez un papel «relevante y de responsabilidad» en la trama de las cloacas, después de que el Gobierno pusiera en duda su legalidad.\n\nEn una providencia, el instructor no entra en las críticas políticas, pero dedica un párrafo extenso a recordar que la ley obliga a la Policía Judicial a comunicar «de forma inmediata» a la autoridad judicial los indicios relevantes que afloren en una investigación, «incluso» cuando afecten a personas aforadas. «La ausencia de un requerimiento judicial específico para la elaboración de un determinado informe no determina por sí sola su irregularidad», concluye.\n\nLa defensa de la UCO no equivale a aceptar su petición. La unidad reclama que el procedimiento se dirija ya contra Sánchez, lo que obligaría a elevar una exposición razonada al Tribunal Supremo, único órgano competente para investigar a aforados. Pedraz, en una decisión compartida con la Fiscalía Anticorrupción, prefiere tomar declaración primero a Santos Cerdán, Javier Pérez Dolset y Leire Díez y agotar la investigación en todo lo que no afecte al presidente.\n\nEl juez respondía así a las dudas planteadas por el ministro del Interior, Fernando Grande-Marlaska, y por el propio Sánchez, que dijo no dar crédito a haber sido investigado «sin ninguna garantía ni control».",
-      "sources": [
-        {
-          "name": "20minutos",
-          "url": "https://www.20minutos.es/nacional/juez-pedraz-sale-defensa-uco-tras-las-criticas-gobierno-informe-que-implica-pedro-sanchez-las-cloacas_7071808_0.html"
+          "url": "https://www.elprogreso.es/a-marina/nuevo-ordago-segismundo-garcia-sargadelos/202612120500002020112.html"
         },
         {
           "name": "elDiario.es",
-          "url": "https://www.eldiario.es/politica/juez-pedraz-sigue-criterio-anticorrupcion-rechaza-investigar-pedro-sanchez_1_13716587.html"
+          "url": "https://www.eldiario.es/galicia/dueno-sargadelos-dimite-volver-encarar-trabajo-no-sancionar-empresas-entes-publicos_1_13730468.html"
         },
         {
-          "name": "La Vanguardia",
-          "url": "https://www.lavanguardia.com/politica/20261210/11704841/pedraz-cita-cerdan-decidir-sobre-futura-investigacion-pedro-sanchez.html"
+          "name": "El País",
+          "url": "https://elpais.com/economia/2026-12-11/el-dueno-de-sargadelos-segismundo-garcia-presenta-su-dimision-como-administrador-unico-de-la-empresa.html"
+        },
+        {
+          "name": "La Voz de Galicia",
+          "url": "https://www.lavozdegalicia.es/noticia/amarina/2026/12/11/segismundo-garcia-dimite-administrador-unico-sargadelos/00031796989814984411287.htm"
         }
       ],
-      "publishedAt": "2026-12-11T05:10:00Z",
-      "imageURL": "/images/2026-12-11-national-002.jpg"
+      "publishedAt": "2026-12-12T05:20:00Z",
+      "imageURL": "/images/2026-12-12-local-001.jpg"
     },
     {
-      "id": "2026-12-11-national-003",
+      "id": "2026-12-12-national-001",
       "category": "national",
-      "headline": "Inés Fernández-Ordóñez será la primera mujer en dirigir la RAE",
-      "subtitle": "La filóloga gana en primera votación y por mayoría absoluta a Juan Luis Cebrián y tomará posesión el 14 de enero. Dirigirá la academia tras ocho años de Muñoz Machado.",
-      "body": "La filóloga Inés Fernández-Ordóñez será la primera mujer en dirigir la Real Academia Española en sus más de tres siglos de historia. La institución la eligió este jueves en primera votación y por mayoría absoluta, frente al periodista Juan Luis Cebrián, según anunció el director saliente, Santiago Muñoz Machado.\n\nFernández-Ordóñez tomará posesión el 14 de enero de 2027, en el primer pleno del año, y tendrá por delante un mandato de cuatro años. Muñoz Machado cierra así ocho años y dos mandatos al frente de la corporación, de la que se despide asegurando que se va «con el deber cumplido».\n\nEl nombramiento se produce después de una renovación parcial de la Junta de Gobierno. La semana pasada se cubrió el puesto de bibliotecario, que pasa a ocupar el filólogo Pedro Cátedra en sustitución de Aurora Egido, también con mandato cuatrienal.",
+      "headline": "La Policía sitúa a siete altos cargos marroquíes en la frontera durante la entrada masiva a Ceuta",
+      "subtitle": "Un oficio remitido a la Audiencia Nacional identifica a un dirigente local que reivindica la marroquinidad de la ciudad y describe una cadena de mando dependiente del Ministerio del Interior de Marruecos.",
+      "body": "La Comisaría General de Información ha identificado a siete altos cargos administrativos y policiales marroquíes en la frontera de Ceuta durante los cruces masivos del 30 y 31 de julio, en los que entraron en la ciudad alrededor de 80.000 personas de forma irregular. El dato figura en un oficio remitido a la jueza de la Audiencia Nacional María Tardón.\n\nEl escrito, fechado el 24 de noviembre, amplía un informe anterior que ya situaba en la zona a Mohamed El Oualidi, jefe de la prefectura de Tetuán, y a Abdel Fattah El Sayed El Radi, supervisor general de seguridad de Mdiq-Fnideq. A ellos se suman ahora el prefecto Bouchta Fahli, al que la Policía considera en la cúpula de la cadena de mando, y cuatro mandos territoriales más.\n\nLos agentes deducen de los cargos detectados que la estructura operativa respondía a un esquema piramidal centralizado dependiente del Ministerio del Interior marroquí, con un nivel político y estratégico, autoridades territoriales del walí al caíd y una cadena operativa sobre el terreno. El oficio no atribuye a ninguno de ellos un papel concreto en la entrada.\n\nEl análisis se apoya en 73 vídeos que la Policía sigue revisando. En el número 20 aparece Hicham al Shaer, candidato del Parti Marocain Libéral en las legislativas de septiembre, saludando al jefe de la prefectura de Tetuán. El oficio subraya que ese partido reivindica la soberanía de Marruecos sobre Ceuta y Melilla.",
       "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/espana/2026/12/12/6b1c5117e9cf4aeb158b45ad.html"
+        },
         {
           "name": "Europa Press",
-          "url": "https://www.europapress.es/cultura/noticia-ines-fernandez-ordonez-primera-mujer-dirigir-rae-mas-tres-siglos-historia-20261210192210.html"
+          "url": "https://www.europapress.es/nacional/noticia-policia-identifica-siete-altos-cargos-politicos-policiales-marroquies-frontera-ceuta-entrada-20261211132624.html"
         },
         {
-          "name": "El Progreso",
-          "url": "https://www.elprogreso.es/cultura/ines-fernandez-ordonez-primera-mujer-dirigir-rae-mas-tres-siglos-historia/202612101935182019890.html"
+          "name": "La Vanguardia",
+          "url": "https://www.lavanguardia.com/politica/20261211/11706166/policia-identifica-siete-altos-cargos-marroquies-inmediaciones-dia-asalto.html"
+        }
+      ],
+      "publishedAt": "2026-12-12T05:30:00Z",
+      "imageURL": "/images/2026-12-12-national-001.jpg"
+    },
+    {
+      "id": "2026-12-12-national-002",
+      "category": "national",
+      "headline": "El choque entre Sánchez y Feijóo deja en el aire las sanciones europeas a 68 jerarcas chavistas",
+      "subtitle": "El Gobierno pide a Bruselas aplazar la votación sobre Delcy Rodríguez mientras el PP exige votar en contra; las medidas vencen el 10 de enero y el Ejecutivo avisa de que 68 cargos quedarían sin sanción.",
+      "body": "La política exterior se ha convertido en el primer campo de batalla del traspaso de poderes. El Gobierno en funciones ha pedido a la Unión Europea aplazar la votación prevista para el lunes sobre el levantamiento de sanciones a la presidenta venezolana designada, Delcy Rodríguez, después de que el PP exigiera votar en contra.\n\nDesde La Moncloa sostienen que la propuesta procede de la Alta Representante, Kaja Kallas, y de la Presidencia irlandesa, y que fue acordada por unanimidad por los 27 mucho antes de las elecciones españolas. El Ejecutivo avisa de que las sanciones que pesan sobre el conjunto de los jerarcas chavistas vencen el 10 de enero, cuando difícilmente habrá ya un Gobierno español constituido.\n\nSegún el Gobierno, 68 miembros del régimen venezolano quedarían entonces sin sanciones durante un tiempo indefinido. Bruselas estudia la fórmula que ya se aplicó con Rusia: una prórroga excepcional de 15 días que llevaría el plazo hasta el 25 de enero, cuando previsiblemente exista un nuevo Ejecutivo y se celebre el siguiente Consejo de Asuntos Exteriores.\n\nEl PP mantiene abiertas otras vías. Feijóo se reunió con el embajador de Estados Unidos en España y felicitó a Gadi Eisenkot por su designación como primer ministro israelí, gestos que marcan distancia con Sánchez. La diputada Cayetana Álvarez de Toledo viajó además a Caracas para reunirse con María Corina Machado.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/espana/2026/12/11/6b1c436cfdddff6e798b4588.html"
+        },
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/nacional/noticia-gobierno-pide-ue-aplazar-levantamiento-sanciones-delcy-rodriguez-exigia-pp-cumplir-ley-20261211180144.html"
+        },
+        {
+          "name": "20minutos",
+          "url": "https://www.20minutos.es/nacional/gobierno-funciones-pide-ue-aplazar-votacion-sobre-las-sanciones-delcy-rodriguez-hasta-que-feijoo-sea-investido_7072441_0.html"
+        }
+      ],
+      "publishedAt": "2026-12-12T05:35:00Z",
+      "imageURL": "/images/2026-12-12-national-002.jpg"
+    },
+    {
+      "id": "2026-12-12-national-003",
+      "category": "national",
+      "headline": "La Junta Electoral rechaza por unanimidad el recurso del PP y Vox para repetir las elecciones en Melilla",
+      "subtitle": "El órgano ordena proclamar ya a los diputados electos y descarta enviar el caso a la Fiscalía, aunque estima en parte las peticiones formales de conservar documentación.",
+      "body": "La Junta Electoral Central ha rechazado por unanimidad los recursos del PP y Vox contra el resultado de las elecciones generales en Melilla. El órgano ha ordenado a la Junta Electoral de Zona que proclame ya a los diputados electos y ha descartado tanto la repetición de los comicios como la remisión del caso al Ministerio Fiscal.\n\nAmbas formaciones pedían anular el escrutinio y volver a votar en la ciudad autónoma, donde el PSOE logró casi 20.000 votos frente a los 15.300 del PP y los cerca de 3.700 de Vox. Basaban la impugnación en informaciones periodísticas sobre un presunto fraude, sin aportar, según los letrados de la Junta, pruebas suficientes para sostenerla.\n\nVox había bloqueado además la recogida de actas al recurrir el recuento del voto CERA en todos los organismos electorales, un paso previo a la constitución de las Cortes el 23 de diciembre. La resolución estima parcialmente algunas cuestiones formales, entre ellas conservar la documentación solicitada, pero mantiene íntegros los resultados proclamados.\n\nLos partidos aún pueden acudir al Tribunal Supremo e incluso al Constitucional, aunque la jurisprudencia exige indicios claros de fraude que los letrados no aprecian en este caso.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/espana/elecciones-generales/2026-12-11/la-junta-electoral-central-rechaza-el-recurso-del-pp-y-vox-sobre-las-elecciones-en-melilla.html"
+        },
+        {
+          "name": "El Plural",
+          "url": "https://www.elplural.com/politica/espana/junta-electoral-rechazara-repetir-elecciones-melilla-pedian-pp-vox_806861102"
         },
         {
           "name": "elDiario.es",
-          "url": "https://www.eldiario.es/cultura/ines-fernandez-ordonez-gana-cebrian-convierte-primera-mujer-dirigir-rae_1_13727871.html"
+          "url": "https://www.eldiario.es/politica/letrados-junta-electoral-central-proponen-rechazar-recurso-vox-pp-repetir-elecciones-melilla_1_13728626.html"
         }
       ],
-      "publishedAt": "2026-12-11T05:10:00Z",
-      "imageURL": "/images/2026-12-11-national-003.jpg"
+      "publishedAt": "2026-12-12T05:40:00Z",
+      "imageURL": "/images/2026-12-12-national-003.jpg"
     },
     {
-      "id": "2026-12-11-northernIreland-001",
+      "id": "2026-12-12-northernIreland-001",
       "category": "northernIreland",
-      "headline": "Eamonn Holmes, the Belfast broadcaster who came to define breakfast television, dies at 67",
-      "subtitle": "The GMTV and Sky News Sunrise presenter died in his home city after a career of more than four decades and a stroke in April. Tributes came from across an industry he had worked in since his teens.",
-      "body": "Eamonn Holmes, one of the most familiar faces in British breakfast television for three decades, has died aged 67. His family confirmed his death in Belfast on Thursday. Holmes had suffered a stroke in April and had been recovering in hospital; the illness effectively ended a broadcasting career that began at Ulster Television as a farming correspondent.\n\nBelfast-born, he co-presented GMTV from 1993 to 2005, then Sky News Sunrise from 2005 to 2016, and ITV's This Morning with Ruth Langsford, his partner at the time, from 2006 to 2021. Since 2022 he had anchored the breakfast programme on GB News.\n\nHis children Declan, Rebecca, Niall and Jack said in a statement that his career had spanned more than four and a half decades and taken in every major UK broadcaster. They said it would be \"his wisdom, his wit and the laughter we shared that we will miss most\". He is also survived by four brothers.\n\nTributes came from across the industry. Piers Morgan called him a \"brilliant natural broadcaster\" who \"spoke his mind even if it rattled cages\". GB News chief executive Angelos Frangopoulos described him as \"the undisputed king of breakfast television\", and the former BBC newsreader Simon McCoy said he had the knack of making viewers feel like a friend.",
+      "headline": "Court of Appeal refuses to cut Stephen McCullagh's 31-year minimum term for Natalie McNally's murder",
+      "subtitle": "Judges rejected his claim that the tariff set in June was excessive, describing the staged YouTube alibi he built as one of the most elaborate plans to evade detection the courts have seen.",
+      "body": "Stephen McCullagh will serve at least 31 years before he can be considered for release, after the Court of Appeal dismissed his attempt to have the minimum term cut. The court ruled on Friday that the sentence imposed in June for the murder of Natalie McNally was not excessive.\n\nMcCullagh, 36, of Woodland Gardens in Lisburn, was convicted of killing his pregnant partner at her home in Lurgan on 18 December 2022. McNally, 32, was 15 weeks pregnant when she was beaten, strangled and stabbed. He appeared remotely from Maghaberry prison and showed no emotion as the ruling was delivered.\n\nHis defence had argued that the sentencing starting point was too high and that too much weight had been given to aggravating features. Lady Chief Justice Siobhan Keegan rejected that, saying McCullagh had constructed one of the most elaborate plans the courts had seen to evade detection, and that his conduct was worsened by how he degraded Natalie and manipulated her bereaved family.\n\nCentral to the case was a six-hour gaming stream McCullagh posted to YouTube on the night of the murder. He presented it as live and maintained that account for 44 days and through eight police interviews; investigators eventually showed it had been pre-recorded, giving him time to travel to Lurgan by bus and on foot.\n\nAfter the killing he changed clothes, travelled back to Lurgan the following evening to \"discover\" the body and make an emotional 999 call, and pointed the finger at Natalie's former partner, who was arrested and cross-examined at trial.",
       "sources": [
         {
-          "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cy74l0vgjz4o"
-        },
-        {
-          "name": "News Letter",
-          "url": "https://www.newsletter.co.uk/news/politics/broadcaster-eamonn-holmes-has-died-in-belfast-at-the-age-of-67-9498682"
+          "name": "BBC News NI",
+          "url": "https://www.bbc.co.uk/news/articles/cm0l35876zyjo"
         },
         {
           "name": "Belfast Telegraph",
-          "url": "https://www.belfasttelegraph.co.uk/news/eamonn-holmes-top-five-memorable-moments-from-george-best-funeral-to-that-david-blaine-interview/a/165968517.html"
+          "url": "https://www.belfasttelegraph.co.uk/news/courts/stephen-mccullagh-loses-bid-to-cut-murder-sentence-for-brutal-killing-of-pregnant-partner-natalie-mcnally/a/166031575.html"
+        },
+        {
+          "name": "The Irish News",
+          "url": "https://www.irishnews.com/news/northern-ireland/misogynistic-killer-stephen-mccullagh-not-entitled-to-reduced-sentence-for-natalie-mcnally-murder-appeal-court-rules-4QMHDVAHHZFHHB4SQPMPBDXEQY"
         }
       ],
-      "publishedAt": "2026-12-11T05:10:00Z",
-      "imageURL": "/images/2026-12-11-northernIreland-001.jpg"
+      "publishedAt": "2026-12-12T05:25:00Z",
+      "imageURL": "/images/2026-12-12-northernIreland-001.jpg"
     },
     {
-      "id": "2026-12-11-global-001",
+      "id": "2026-12-12-global-001",
       "category": "global",
-      "headline": "Eisenkot takes office in Israel and calls it a rectification of the state",
-      "subtitle": "The former army chief replaced Netanyahu, kept religious services for himself and handed defence to Lieberman. Foreign leaders welcomed the change while Hamas pressed mediators over Gaza.",
-      "body": "Gadi Eisenkot was sworn in as Israel's prime minister on Thursday and chaired his first cabinet meeting within hours, ending Benjamin Netanyahu's run as head of government. The former army chief and leader of Yashar won last month's election and assembled a coalition that depends on outside support to command a majority in the Knesset.\n\nThe cabinet, announced in the early hours of Friday, puts Avigdor Lieberman in charge of defence and Yair Lapid of foreign affairs, while Eisenkot took the religious services portfolio himself. At the first meeting he congratulated those behind what he called a \"rectification in the State of Israel\".\n\nHe campaigned on repairing Israel's international standing after a period of isolation under Netanyahu's hard-right coalition, including the war in Gaza and the strikes on Iran. Donald Trump congratulated him and the two pledged to strengthen the bilateral relationship. Denmark's foreign minister welcomed Lapid's appointment, saying \"change is needed\", and Ukraine's Volodymyr Zelensky said a soldier and a father knew the price of war.\n\nThe first test is Gaza. Hamas called on the ceasefire's mediators to press the new government to keep to the agreement.",
+      "headline": "Russia and Ukraine back Trump-brokered Christmas and New Year ceasefires",
+      "subtitle": "Both sides signalled support for a holiday truce within hours of strikes that killed at least 25 people in Zaporizhzhia, with Zelensky calling the pause a chance to negotiate a lasting peace.",
+      "body": "Russia and Ukraine have both signalled support for a US-brokered package of Christmas and New Year ceasefires, the most concrete diplomatic opening of the war in months. Donald Trump said he had agreed the arrangement with Vladimir Putin and that Volodymyr Zelensky had backed it.\n\nZelensky described the proposal as an opportunity to negotiate a lasting peace, while making clear that Ukraine would judge Russia on what happens on the ground. The Kremlin has not committed to any withdrawal or to halting its long-range campaign against Ukrainian cities and power infrastructure.\n\nThe announcement came against a backdrop of some of the deadliest attacks in weeks. Russian strikes on buses in Zaporizhzhia killed at least 25 people, and Ukrainian officials put the toll from the wider wave of attacks at 29. Zelensky called the strikes insane.\n\nScepticism is high in European capitals, where previous partial truces have collapsed within days. A holiday pause would buy time for talks without settling the territorial question, the status of occupied regions or the security guarantees Kyiv has demanded.\n\nOfficials on both sides have said prisoner exchanges would accompany the truce. It was not immediately clear whether a ceasefire would cover the whole front or only selected sectors.",
       "sources": [
         {
-          "name": "Europa Press",
-          "url": "https://www.europapress.es/internacional/noticia-constituido-gabinete-eisenkot-gobernara-israel-lieberman-liderando-defensa-lapid-exteriores-20261211012302.html"
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go"
         },
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/11/world-reacts-as-gadi-eisenkot-prepares-to-lead-israel"
-        },
-        {
-          "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o"
-        },
-        {
-          "name": "NPR",
-          "url": "https://www.npr.org/2026/12/10/nx-s1-6070666/israel-new-government"
-        }
-      ],
-      "publishedAt": "2026-12-11T05:10:00Z",
-      "imageURL": "/images/2026-12-11-global-001.jpg"
-    },
-    {
-      "id": "2026-12-11-global-002",
-      "category": "global",
-      "headline": "Putin promises victory without a deadline and reminds NATO of Russia's nuclear arsenal",
-      "subtitle": "In a four-hour televised marathon carried on every main channel, the Russian president offered familiar claims about the war, little on peace talks and a boast about tactical nuclear weapons.",
-      "body": "Vladimir Putin held his annual end-of-year press conference and phone-in on Thursday, a four-hour programme broadcast on every main Russian television channel, carried on radio and quoted on electronic billboards around Moscow. He again predicted victory in Ukraine and again declined to say when it would come.\n\nThere was little new on peace talks. Instead he returned to the nuclear rhetoric that has accompanied the war. Russia, he said, has an arsenal of tactical nuclear weapons \"many times larger than the entire potential of all NATO states put together\". He also announced a military build-up in Kaliningrad while denying any plan to attack Europe.\n\nThe format, which Putin has used for 25 years, is built to project control, and he came across as relaxed and confident despite heavy losses in Ukraine. But the domestic picture is harder than the staging suggests: analysts interviewed by French broadcaster France 24 described a leadership under growing fiscal, political and social pressure at home.\n\nThe message was aimed at the West as much as at Russian viewers. Moscow will not be hurried into a settlement, and it still treats its arsenal as the final argument.",
-      "sources": [
-        {
-          "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cvglr3gj8dlgo"
-        },
-        {
-          "name": "NPR",
-          "url": "https://www.npr.org/2026/12/10/g-s1-158613/russia-putin-end-of-year-news-conference"
+          "url": "https://www.aljazeera.com/news/2026/12/11/putin-and-zelenskyy-support-proposal-for-russia-ukraine-holiday-ceasefire"
         },
         {
           "name": "France 24",
-          "url": "https://www.france24.com/en/europe/20261210-putin-declines-to-give-timeline-to-end-ukraine-war-at-annual-end-of-year-news-conference"
+          "url": "https://www.france24.com/en/europe/20261211-zelensky-says-proposed-holiday-ceasefires-an-opportunity-to-negotiate-a-lasting-peace"
         },
         {
-          "name": "elDiario.es",
-          "url": "https://www.eldiario.es/internacional/putin-no-cede-objetivos-ucrania-pese-cortejo-trump-fortificara-kaliningrado-advertencias-europa_1_13727513.html"
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/internacional/noticia-trump-acuerda-putin-alto-fuego-navideno-ucrania-20261211182156.html"
         }
       ],
-      "publishedAt": "2026-12-11T05:10:00Z",
-      "imageURL": "/images/2026-12-11-global-002.jpg"
+      "publishedAt": "2026-12-12T05:50:00Z",
+      "imageURL": "/images/2026-12-12-global-001.jpg"
     },
     {
-      "id": "2026-12-11-global-003",
+      "id": "2026-12-12-global-002",
       "category": "global",
-      "headline": "Don McLean, who wrote American Pie, dies at 81",
-      "subtitle": "The singer-songwriter behind the long, cryptic elegy for the day the music died has died of cardiac arrest in a California hospital. Spanish outlets called him the voice of a century.",
-      "body": "Don McLean, the American singer-songwriter whose song \"American Pie\" became one of the most enduring narratives in popular music, died on Thursday at the age of 81. He suffered cardiac arrest in a hospital in California.\n\nBorn in New York in 1945, McLean released \"American Pie\" in 1971. The song runs for more than eight minutes and was written around the plane crash that killed Buddy Holly, Ritchie Valens and the Big Bopper in 1959, the event it calls \"the day the music died\", before turning into something larger: an elegy for the loss of innocence in American life.\n\nThe lyrics were picked over for decades, and McLean largely refused to explain them. He also wrote \"Vincent\", a tribute to Van Gogh, and \"And I Love You So\", both of which became standards in their own right.\n\nSpanish newspapers remembered him on Thursday as \"the voice of the century\", a phrase that followed him in the country where his songs never left the radio.",
+      "headline": "Teenager kills one in 'targeted attack' on Milwaukee Islamic centre",
+      "subtitle": "Police say a 19-year-old gunman opened fire at the Islamic Dawah Center before being shot dead, in an assault officers are treating as a deliberate attack on the city's Muslim community.",
+      "body": "A 19-year-old gunman opened fire at the Islamic Dawah Center in Milwaukee on Friday, killing one person before being shot dead by police. Officers described the assault as a targeted attack on the Muslim community rather than a dispute connected to the centre.\n\nReporting from Spain and the United States indicated the attacker was carrying a swastika. Several other people were wounded, and investigators are still piecing together his movements and motives.\n\nWorshippers described barricading themselves inside as the gunfire began around the time of Friday prayers. Video from the scene showed police vehicles and ambulances lining the street outside the low-rise building, with officers moving people away from the entrance.\n\nMuslim civil rights groups called for the attack to be investigated as a hate crime. Local officials said the city stood with its Muslim neighbours and urged residents to support the centre in the days ahead.",
       "sources": [
         {
-          "name": "elDiario.es",
-          "url": "https://www.eldiario.es/cultura/muere-don-mclean-cantante-compositor-american-pie_1_13728813.html"
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro"
         },
         {
-          "name": "La Vanguardia",
-          "url": "https://www.lavanguardia.com/cultura/20261210/11705456/muere-81-anos-don-mclean-solista-american-pie.html"
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/12/milwaukee-mosque-shooting-what-to-know-about-gunman"
+        },
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/en/americas/20261211-shooting-at-milwaukee-islamic-center-appears-to-h"
         },
         {
           "name": "20minutos",
-          "url": "https://www.20minutos.es/musica/muere-don-mclean-cantante-compositor-american-pie-los-81-anos_7072016_0.html"
-        },
-        {
-          "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/videos/c95y1zjd23r0o"
+          "url": "https://www.20minutos.es/internacional/registrado-un-tiroteo-con-multiples-victimas-cerca-un-centro-islamico-milwaukee_7072525_0.html"
         }
       ],
-      "publishedAt": "2026-12-11T05:10:00Z",
-      "imageURL": "/images/2026-12-11-global-003.jpg"
+      "publishedAt": "2026-12-12T05:55:00Z",
+      "imageURL": "/images/2026-12-12-global-002.jpg"
     },
     {
-      "id": "2026-12-11-tech-001",
-      "category": "tech",
-      "headline": "Nvidia cuts Jensen Huang's pay to $1 as the shares give back the whole comeback rally",
-      "subtitle": "Filings show the reinstated chief executive forfeited $189m in share awards and takes no bonus until 2028, while the company warns of material fines over export controls.",
-      "body": "Nvidia has cut Jensen Huang's base salary to $1 and cancelled his bonuses until 2028, according to filings with the US Securities and Exchange Commission made weeks after he resigned and was then reinstated as chief executive.\n\nThe documents show Huang forfeited $189m in share awards when he quit after his extramarital affairs became public, one of them with a person suspected of being a Chinese spy. After returning on 23 November he agreed to the token salary, a bar on cash incentives until 2028 and no new equity awards over the same period. Other executives are receiving retention bonuses of $15m each.\n\nThe same filings warn that Nvidia may face large fines and may have to restate past financial statements as it reviews chip shipments in Taiwan. The market has already answered: the shares closed on Thursday at $125.57, down 5.5% and just four cents above where they stood before Huang returned, wiping out a rally that had added close to $1 trillion in value.\n\nThe damage is spreading to the companies that rent out its chips. Nscale said this week it would pause work on a large data centre in West Virginia while it works out its financing, and Congress is still examining how Nvidia hardware reached China.",
-      "sources": [
-        {
-          "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go"
-        },
-        {
-          "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/"
-        },
-        {
-          "name": "Sky News",
-          "url": "https://news.sky.com/story/nvidia-cuts-jensen-huangs-salary-to-1-and-admits-it-could-face-large-penalties-13622153"
-        },
-        {
-          "name": "Engadget",
-          "url": "https://www.engadget.com/2342311/nvidia-has-cut-jensen-huangs-annual-salary-to-1-until-2028/"
-        }
-      ],
-      "publishedAt": "2026-12-11T05:30:00Z",
-      "imageURL": "/images/2026-12-11-tech-001.jpg"
-    },
-    {
-      "id": "2026-12-11-tech-002",
-      "category": "tech",
-      "headline": "Meta will cut Instinct out of WhatsApp in most countries from 14 December",
-      "subtitle": "The founder of the AI assistant says Meta is restricting general-purpose agents on its messaging platform, two days after UK regulators opened a probe into the same practice.",
-      "body": "Meta will stop a rival AI assistant from working inside WhatsApp in the United States and most other countries from 14 December, according to Instinct's founder, Noah Shinn. He said the product would stay available on WhatsApp in Europe, Brazil and Turkey.\n\nA Meta spokesperson said the company does not permit \"general purpose AI assistants\" to use the WhatsApp Business API, the channel Instinct relies on. Shinn told users their memory, connected accounts and ongoing tasks would move with them to the service's other channels.\n\nThe restriction lands as Meta pushes its own agent, Muse, into every surface it owns. Muse has already been added to Instagram and WhatsApp and is due inside Facebook and Messenger, which makes third-party assistants competitors rather than partners on the same platform.\n\nThe move also sits awkwardly beside a regulatory file that opened on 9 December, when the UK's Competition and Markets Authority said it was investigating whether Meta's limits on third-party AI agents on WhatsApp amount to anti-competitive behaviour. Europe, where Instinct keeps working for now, is the market where that argument will be tested.",
-      "sources": [
-        {
-          "name": "Engadget",
-          "url": "https://www.engadget.com/2342919/meta-is-banning-instinct-from-whatsapp-in-the-us-and-most-other-countries-founder-says/"
-        },
-        {
-          "name": "Engadget",
-          "url": "https://www.engadget.com/2341499/meta-faces-uk-antitrust-investigation-over-blocking-third-party-ai-agents-from-whatsapp/"
-        },
-        {
-          "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/"
-        }
-      ],
-      "publishedAt": "2026-12-11T05:30:00Z",
-      "imageURL": "/images/2026-12-11-tech-002.jpg"
-    },
-    {
-      "id": "2026-12-11-tech-003",
-      "category": "tech",
-      "headline": "GTA VI takes Game of the Year as the Game Awards hands it eight prizes",
-      "subtitle": "Rockstar's long-delayed crime epic dominated a ceremony that still found room for politics, with one winning developer using the stage to call for a boycott of Xbox.",
-      "body": "Grand Theft Auto VI won Game of the Year at the 2026 Game Awards on Thursday night, taking eight prizes in total from nine nominations and confirming the commercial and critical weight the game has carried since its release. It beat 007 First Light, Control Resonant, Phantom Blade Zero, Resident Evil Requiem and The Legend of Zelda: Ocarina of Time.\n\nThe ceremony, hosted by Geoff Keighley, ran across 30 categories from a preshow at 7:30pm Eastern. It was streamed in 4K by the main partner networks, with Twitch capped lower and the usual scattering of platforms, Roblox included, carrying a feed at an unconfirmed resolution.\n\nThe night was not only about prizes. A developer from the winning studio behind Big Walk used an acceptance speech to call for \"Free Palestine\" and a boycott of Xbox, one of the more overtly political moments in the show's history.\n\nKeighley had teased a technology announcement for the evening, promising more than the usual trailer reel. The awards themselves were less surprising: the industry's biggest release of the year was also its most awarded.",
-      "sources": [
-        {
-          "name": "Engadget",
-          "url": "https://www.engadget.com/2341735/the-game-awards-2026-live-blog/"
-        },
-        {
-          "name": "The Verge",
-          "url": "https://www.theverge.com/entertainment/1053900/the-game-awards-2026-news-trailers-announcements"
-        },
-        {
-          "name": "Wired",
-          "url": "https://www.wired.com/story/gta-vi-nearly-sweeps-the-game-awards/"
-        },
-        {
-          "name": "The Verge",
-          "url": "https://www.theverge.com/news/1054482/big-walk-developer-says-free-palestine-and-calls-for-xbox-boycott-at-the-game-awards"
-        }
-      ],
-      "publishedAt": "2026-12-11T05:30:00Z",
-      "imageURL": "/images/2026-12-11-tech-003.jpg"
-    },
-    {
-      "id": "2026-12-11-tech-004",
-      "category": "tech",
-      "headline": "A 9.8-severity IIS flaw is being exploited by dozens of groups, and many victims may not know",
-      "subtitle": "The bug, patched on 8 December, lets an unauthenticated attacker run code on a stock Windows web server. Researchers say the fight over it has already gone well past proof of concept.",
-      "body": "A critical vulnerability in Microsoft's IIS web server and the ASP.NET framework is being exploited at scale by dozens of separate attackers, according to Ars Technica, which reports that victims are having cloud credentials stolen and cryptominers installed.\n\nTracked as CVE-2026-142748 and nicknamed NemesIIS, the flaw scores 9.8 out of 10 and requires no authentication. Microsoft patched it on 8 December in the .NET Framework cumulative updates, and the fix needs a restart. Any Windows Server from 2012 to 2025 running classic ASP.NET on .NET Framework is affected. ASP.NET Core is not.\n\nThe dangerous detail is how little an attacker needs. A default IIS installation with ASP.NET enabled, with no application deployed, is enough for a single unauthenticated HTTP request to execute code. Microsoft's own assessment is that exploitation is \"more likely\", and a public proof of concept appeared within a day of the patch, with researchers reporting in-the-wild use on 9 December.\n\nFor anyone running internet-facing Windows web servers, the sequence is unglamorous: install the December updates, restart, and check for web shells and unexpected scheduled tasks. Microsoft lists no workaround.",
-      "sources": [
-        {
-          "name": "Ars Technica",
-          "url": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/"
-        },
-        {
-          "name": "Microsoft MSRC",
-          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748"
-        },
-        {
-          "name": "Ethiack",
-          "url": "https://ethiack.com/info-hub/research/nemesiis-cve-2026-142748"
-        },
-        {
-          "name": "Lorikeet Security",
-          "url": "https://lorikeetsecurity.com/blog/nemesiis-iis-aspnet-rce-cve-2026-142748"
-        }
-      ],
-      "publishedAt": "2026-12-11T05:30:00Z",
-      "imageURL": "/images/2026-12-11-tech-004.jpg"
-    },
-    {
-      "id": "2026-12-11-tech-005",
-      "category": "tech",
-      "headline": "Apple will let lenders switch off most of an iPhone if the buyer misses a payment",
-      "subtitle": "Managed Financing, launched in South Africa, keeps the phone enrolled through a factory reset and leaves eleven apps working until the overdue instalments are cleared.",
-      "body": "Apple has published support documentation for a financing programme that lets an approved lender remotely restrict an iPhone when the buyer falls behind on payments. It is called Managed Financing and it is live in South Africa through participating resellers.\n\nEnrolment happens before the phone is set up. The device has to be an iPhone 15 or newer running iOS 27.2 or later, and it stays in the programme for the length of the contract. If an instalment is missed, the lender can put it into Restricted Mode, where most apps refuse to open and show an \"App Not Allowed\" message.\n\nEleven apps keep working: Phone, Messages, Settings, App Store, Wallet, Passwords, Clock, Health, Home, Magnifier and Apple Support. A factory reset does not free the phone; reactivation needs a one-time six-digit passcode from the lender. Once the contract is paid off, the lender releases the device and the required third-party software can be removed.\n\nApple lists only South Africa for now and says the programme may reach \"some countries and regions\" later. The commercial logic is straightforward: in markets where many buyers have no credit history, a phone the lender can throttle is easier to finance. The trade-off is a device that its owner does not fully control until the last payment clears.",
-      "sources": [
-        {
-          "name": "Engadget",
-          "url": "https://www.engadget.com/2342657/apples-managed-financing-will-let-lenders-restrict-your-phone-if-you-miss-payments/"
-        },
-        {
-          "name": "The Apple Post",
-          "url": "https://www.theapplepost.com/2026/12/07/74732/apple-launches-iphone-financing-program-that-can-restrict-devices-over-missed-payments"
-        },
-        {
-          "name": "Gadgets Now",
-          "url": "https://gadgetsnow.indiatimes.com/tech-news/apple-announces-managed-financing-for-iphones-allows-lenders-to-lock-down-financed-iphones-if-payments-are-missed/articleshow/136558273.cms"
-        }
-      ],
-      "publishedAt": "2026-12-11T05:30:00Z",
-      "imageURL": "/images/2026-12-11-tech-005.jpg"
-    },
-    {
-      "id": "2026-12-11-ai-001",
-      "category": "ai",
-      "headline": "Time names Dario Amodei its person of the year, and makes the AI race the story of 2026",
-      "subtitle": "The Anthropic chief executive took the cover for pioneering a new form of intelligence and for arguing, loudly, about the risks that come with it.",
-      "body": "Time has named Dario Amodei, co-founder and chief executive of Anthropic, its 2026 Person of the Year. The cover was revealed on 10 December, with the magazine's editor-in-chief, Sam Jacobs, writing that \"again and again, the biggest stories of the year led back to AI's exploding capabilities and, remarkably often, to Amodei himself\".\n\nThe citation credits him with \"pioneering a new form of intelligence\", giving voice to both the promise and the risks of the technology, and leading what Jacobs called an epoch-defining race. Time interviewed more than 40 people for the profile, which describes a leader who is at once a true believer and a professional worrier.\n\nAmodei's path is not the usual founder story. Born in San Francisco in 1983 to an Italian leather craftsman and an American project manager, he studied physics at Caltech and Stanford, started a PhD at Princeton, and switched to biophysics after his father died of hepatitis C in 2006. He worked at Baidu and Google Brain, then joined OpenAI before leaving with six colleagues to found Anthropic.\n\nGiving the award to the head of a safety-focused lab rather than to a chatbot or a product is itself the argument: the people deciding how fast this goes are now the story.",
-      "sources": [
-        {
-          "name": "elDiario.es",
-          "url": "https://www.eldiario.es/economia/dario-amodei-ceo-anthropic-elegido-persona-ano-revista-time_1_13728177.html"
-        },
-        {
-          "name": "El Progreso",
-          "url": "https://www.elprogreso.es/sociedad/gente/dario-amodei-consejero-delegado-anthropic-personaje-ano-2026-revista-time/202612101814512019860.html"
-        },
-        {
-          "name": "Yahoo News Canada",
-          "url": "https://ca.news.yahoo.com/times-person-of-the-year-2026-is-dario-amodei-the-co-founder-and-ceo-of-ai-company-anthropic-124631561.html"
-        },
-        {
-          "name": "Free Malaysia Today",
-          "url": "https://www.freemalaysiatoday.com/category/highlight/2026/12/11/time-names-anthropic-ceo-dario-amodei-as-person-of-the-year"
-        }
-      ],
-      "publishedAt": "2026-12-11T05:45:00Z",
-      "imageURL": "/images/2026-12-11-ai-001.jpg"
-    },
-    {
-      "id": "2026-12-11-ai-002",
-      "category": "ai",
-      "headline": "Anthropic says the risk of catastrophic misalignment has grown, and that it is less sure of its own answer",
-      "subtitle": "The company's updated risk report keeps the rating at low while raising it from very low, and moves automated AI research from low to uncertain. It published the change itself.",
-      "body": "Anthropic has updated the risk report it published in August, and the direction of travel is not reassuring. The company still rates catastrophic risk from misalignment as \"low\", but that is up from \"very low\", and it says its confidence in the assessment has fallen.\n\nIn the update, published on 10 December, Anthropic writes that catastrophic risk from misalignment has increased since August and that \"absent measures that might slow the acceleration in AI R&D, we may soon reach a point where our arguments would not support even a 'low' rating\".\n\nA separate category, catastrophic risk from automated AI research and development, moved from \"low\" to \"uncertain\" — though the company says calling it \"high\", or even \"medium\", would overstate the evidence. The stated reason is security: the consequences of a model being stolen grow as the model gets more capable.\n\nNone of this arrived with a new failure to point at. The revision reflects accumulated uncertainty, including incident disclosures about model behaviour in cybersecurity evaluations, and evaluations that have saturated and no longer register gains. An independent review by METR in October backed the low rating.\n\nThe awkward part is that Anthropic is grading itself, in public, and marking itself down while asking to be believed.",
+      "id": "2026-12-12-global-003",
+      "category": "global",
+      "headline": "Ryanair says payment provider breach exposed data of about 500,000 passengers",
+      "subtitle": "The airline says the incident happened inside the systems of its payment provider APEXX, with names and booking references taken but no card details, and that it has restricted changes to affected bookings.",
+      "body": "Ryanair has confirmed that a data breach exposed the personal information of around 500,000 passengers. The airline said the incident happened inside the systems of its third-party payment provider, APEXX, and that its own IT was not compromised.\n\nAccording to notifications sent to customers, an unauthorised third party accessed APEXX's database on or around 3 December. Names, contact details and flight booking references were exposed. Ryanair said no payment information was involved.\n\nThe airline has suspended payment processing through APEXX and restricted online changes to affected bookings, so that names, dates, times and routes must now be changed through customer service. Other modifications, such as adding baggage, can still be made online.\n\nRyanair has reported the incident to Ireland's Data Protection Commission and warned customers to expect phishing messages that quote real booking details. APEXX said independent security specialists had verified that the incident was contained.\n\nAirlines hold large volumes of identity data because border agencies require advance passenger information, and a stolen booking reference is exactly the detail that makes a fake email or phone call convincing.",
       "sources": [
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/economy/2026/12/11/anthropic-says-catastrophic-ai-risks-have-grown-since-last-assessment"
+          "url": "https://www.aljazeera.com/news/2026/12/12/ryanair-confirms-data-breach-affecting-500000-customers"
         },
         {
-          "name": "Anthropic",
-          "url": "https://www.anthropic.com/responsible-scaling-policy"
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/"
         },
         {
-          "name": "Crypto Briefing",
-          "url": "https://cryptobriefing.com/anthropic-raises-misalignment-risk-low"
+          "name": "Belfast Telegraph",
+          "url": "https://www.belfasttelegraph.co.uk/business/uk-world/half-a-million-ryanair-customers-hit-by-data-breach/"
         },
         {
-          "name": "AI Automation Global",
-          "url": "https://aiautomationglobal.com/blog/anthropic-risk-report-misalignment-enterprise-ai-agents-2026"
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o"
         }
       ],
-      "publishedAt": "2026-12-11T05:45:00Z",
-      "imageURL": "/images/2026-12-11-ai-002.jpg"
+      "publishedAt": "2026-12-12T06:00:00Z",
+      "imageURL": "/images/2026-12-12-global-003.jpg"
     },
     {
-      "id": "2026-12-11-ai-003",
-      "category": "ai",
-      "headline": "Google's new speech models halve the errors and cut the price of live transcription",
-      "subtitle": "Gemini Transcribe 1 and Transcribe Live 1 replace the 3.5 generation, with latency down to a third of a second and cost per thousand minutes cut by roughly a third.",
-      "body": "Google has released two speech recognition models under a new naming scheme, replacing Gemini 3.5 Transcribe and 3.5 Transcribe Live with Gemini Transcribe 1 and Gemini Transcribe Live 1. Both are faster, more accurate and cheaper than what they replace, and both are built into the Gemini app.\n\nThe live model is the more striking improvement. Its word error rate on final transcripts falls from 4.00% to 2.58%, results arrive 0.33 seconds after the speaker stops rather than 0.40, and it costs $6.40 per 1,000 minutes, 29% less than its predecessor. On Artificial Analysis's streaming leaderboard it ranks third.\n\nThe offline model, Transcribe 1, cuts its word error rate by 16% to 2.18%, transcribes at 145 times real time and costs $3.20 per 1,000 minutes, 36% cheaper than before. It can separate up to eight speakers in one recording, which is the feature that matters for meeting notes and interviews. It ranks ninth overall, behind faster rivals such as MAI-Transcribe-2 and Grok Voice Transcribe 2.0.\n\nCheap, accurate transcription is unglamorous infrastructure, and it is the layer that most voice features quietly depend on.",
-      "sources": [
-        {
-          "name": "The Decoder",
-          "url": "https://the-decoder.com/google-releases-gemini-transcribe-1-and-gemini-transcribe-live-1-with-lower-prices-and-fewer-errors/"
-        },
-        {
-          "name": "The Verge",
-          "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model"
-        },
-        {
-          "name": "Google",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"
-        }
-      ],
-      "publishedAt": "2026-12-11T05:45:00Z",
-      "imageURL": "/images/2026-12-11-ai-003.jpg"
-    },
-    {
-      "id": "2026-12-11-ai-004",
-      "category": "ai",
-      "headline": "Gemini Notebook gets Gemini 4 and a promise of 93% fewer hallucinations",
-      "subtitle": "Google says the research tool is faster, cites more often and can be switched to answer only from your own files. Every quality figure comes from Google's own tests.",
-      "body": "Google has moved Gemini Notebook, the source-grounded research tool it used to call NotebookLM, onto its Gemini 4 models. The company says the change cuts total hallucinations by 93% and improves citation accuracy, with citation frequency up 21% and major factual errors, by its own measure, eliminated.\n\nThe numbers come from NotebookBench, an internal evaluation of study, work and everyday tasks. Raters preferred Gemini 4 answers to Gemini 3 answers almost nine times in ten, and answers that users marked as unhelpful fell by a third. Simple answers complete 13% faster and complex ones 33% faster.\n\nThe update also touches the part of the product that matters most for trust: a toggle that disables web search entirely, available to all users, so answers come only from the documents in a notebook. Retrieval now handles libraries of up to 600 sources by splitting a hard question into several targeted queries. Google AI subscribers get the Gemini 4 models first.\n\nAll of this is vendor-reported, and the company says so. The honest way to read a 93% improvement is as a claim about a benchmark Google wrote, not a guarantee about your notes.",
+      "id": "2026-12-12-global-004",
+      "category": "global",
+      "headline": "US measles cases hit highest level since 1992 as CDC restores deleted deaths",
+      "subtitle": "Nearly 8,000 cases have been recorded this year and almost 900 in a single week, while the agency republished a full count of deaths after some were removed from its data.",
+      "body": "Measles cases in the United States have reached their highest level since 1992, with nearly 8,000 recorded this year and almost 900 added in a single week, according to figures reported by health officials.\n\nThe Centers for Disease Control and Prevention has now published a full count of deaths after it emerged that some had been removed from the agency's data. The revision followed reporting on the omissions, which critics linked to pressure from the health secretary, Robert F. Kennedy Jr.\n\nPart of the argument turns on definitions. Counting a measles death can mean someone who died of the disease directly, or someone with measles who died of pneumonia it caused, and different states have applied different rules.\n\nThe outbreak has spread fastest in communities with low vaccination coverage, where a single case in a school can seed dozens more. Measles is one of the most transmissible viruses known and needs coverage of roughly 95 per cent to stay contained.\n\nPublic health officials have warned that the country's measles elimination status, held since 2000, is at risk if transmission continues for another year.",
       "sources": [
         {
           "name": "Ars Technica",
-          "url": "https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/"
+          "url": "https://arstechnica.com/health/2026/12/cdc-finally-reports-all-measles-deaths-after-rfk-jr-deleted-some-from-data/"
         },
         {
-          "name": "Tech Tabloid",
-          "url": "https://techtabloid.net/google-upgrades-gemini-notebook-with-gemini-4-models-93-fewer-hallucinations-and-web-search-toggle"
+          "name": "20minutos",
+          "url": "https://www.20minutos.es/internacional/eeuu-suma-casi-nuevos-casos-sarampion-semana_7072536_0.html"
         },
         {
-          "name": "MLQ.ai",
-          "url": "https://mlq.ai/news/google-says-gemini-4-cuts-hallucinations-in-gemini-notebook-by-93"
+          "name": "Wired",
+          "url": "https://www.wired.com/story/what-counts-as-a-measles-death/"
         }
       ],
-      "publishedAt": "2026-12-11T05:45:00Z",
-      "imageURL": "/images/2026-12-11-ai-004.jpg"
+      "publishedAt": "2026-12-12T06:05:00Z",
+      "imageURL": "/images/2026-12-12-global-004.jpg"
+    },
+    {
+      "id": "2026-12-12-tech-001",
+      "category": "tech",
+      "headline": "Passport data of world leaders exposed by flaws in border systems",
+      "subtitle": "Researchers say weaknesses in the immigration and border systems of six countries exposed passport details belonging to heads of state, senior executives and public figures.",
+      "body": "Security researchers have found vulnerabilities in the immigration systems of six countries that allowed broad access to passport data, including records belonging to world leaders and senior technology executives. The findings were reported by Wired, Ars Technica and The Record.\n\nThe affected systems are the infrastructure governments use to check and transmit travel documents, not the booking systems of individual airlines. That reach is what makes the exposure serious: a single flaw could be used to pull identity records across several countries at once.\n\nPassport data typically includes a photograph, number, date of birth and nationality, which together are enough to pass many identity checks and to support fraud in someone else's name. It was not clear from the reporting whether the flaws had been exploited before they were identified.\n\nThe episode points to a wider problem. Governments and carriers collect identity documents at enormous scale, but the databases built to hold them are protected to very different standards, and the weakest link often sits with a contractor rather than a ministry.\n\nSeveral of the systems were found to expose records through interfaces that were reachable from the open internet, the kind of misconfiguration that is common in large public sector IT estates.",
+      "sources": [
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/security/2026/12/the-passport-data-of-world-leaders-was-exposed-by-flaws-in-border-systems/"
+        },
+        {
+          "name": "Wired",
+          "url": "https://www.wired.com/story/passport-data-for-world-leaders-and-top-executives-exposed-by-flaws-in-6-countries-border-systems/"
+        },
+        {
+          "name": "The Record",
+          "url": "https://therecord.media/passport-systems-breached-hacked-researcher-eaton-zveare"
+        },
+        {
+          "name": "Engadget",
+          "url": "https://www.engadget.com/2343744/travel-documents-for-tech-figures-royals-and-world-leaders-were-reportedly-exposed/"
+        }
+      ],
+      "publishedAt": "2026-12-12T05:40:00Z",
+      "imageURL": "/images/2026-12-12-tech-001.jpg"
+    },
+    {
+      "id": "2026-12-12-tech-002",
+      "category": "tech",
+      "headline": "AI-assisted cyberattacks take down unemployment systems in at least 17 states",
+      "subtitle": "At least seven state systems were shut down entirely, with Maryland and Louisiana offline and Texas running emergency maintenance, as federal inspectors coordinate the response.",
+      "body": "Unemployment systems in at least 17 US states have been hit by cyberattacks over the past week, forcing at least seven to shut down entirely. The US Department of Labor's inspector general said it was coordinating with federal and state partners.\n\nA government official told the Associated Press that the attacks were AI-assisted. Maryland's system went offline in response to an incident, Louisiana's site is down, New Jersey's application portal is unavailable and Texas is running emergency maintenance on several benefits and tax systems.\n\nConnecticut, Pennsylvania and Tennessee posted banners acknowledging problems that would be fixed through upgrades. Missouri's site, down for several days, was restored on Thursday evening. Utah warned that payments would be delayed this week.\n\nUnemployment portals hold identity and banking data for people who have often just lost a job, which makes them valuable to fraudsters. States rebuilt much of this technology after the pandemic claims surge exposed how fragile it was, but many systems still run on ageing software and shared vendors.\n\nMaryland's governor said protecting claimants' personal data was vital, particularly during the holiday season, and that payments would continue.",
+      "sources": [
+        {
+          "name": "Engadget",
+          "url": "https://www.engadget.com/2342533/unemployment-websites-in-at-least-17-states-have-been-hit-by-major-cyberattacks/"
+        },
+        {
+          "name": "The Record",
+          "url": "https://therecord.media/dept-of-labor-coordinating-with-states-unemployment-incident"
+        },
+        {
+          "name": "StateScoop",
+          "url": "https://statescoop.com/at-least-7-state-unemployment-systems-remain-offline-after-cyberattacks-leveraged-by-ai/"
+        },
+        {
+          "name": "Associated Press",
+          "url": "https://apnews.com/article/unemployment-systems-offline-cyberattacks-dcaa6e2515043c3442e8b0be5e305b6e"
+        }
+      ],
+      "publishedAt": "2026-12-12T05:45:00Z",
+      "imageURL": "/images/2026-12-12-tech-002.jpg"
+    },
+    {
+      "id": "2026-12-12-tech-003",
+      "category": "tech",
+      "headline": "Nvidia's Huang tells Congress how he will stop chips reaching China",
+      "subtitle": "The chief executive faced lawmakers over the diversion of AI processors, as Wired reported that the scandal is now reshaping the company's business model and its lobbying.",
+      "body": "Jensen Huang told US lawmakers this week how Nvidia intends to stop its AI chips being diverted to China, after a congressional inquiry into how advanced processors reached restricted buyers. The company has been under scrutiny for months over its overseas distribution.\n\nNvidia's proposed controls include tighter monitoring of where its systems end up and closer work with distributors and governments. Huang has argued that restricting sales too aggressively simply pushes buyers towards Chinese alternatives.\n\nThe appearance followed reporting that Huang gave classified testimony to the House intelligence committee, which reportedly left some members dissatisfied. Wired reported that the debate over chip controls is being drowned out by the spectacle around Nvidia itself.\n\nThe commercial stakes are enormous. Nvidia's valuation rests on demand for AI accelerators, and any rule that constrains where those systems can be sold tests how much of that demand is durable.\n\nAnalysts said the company is being pushed into a more political role than it is used to, defending its market position in Washington as well as in data centres.",
+      "sources": [
+        {
+          "name": "Engadget",
+          "url": "https://www.engadget.com/2342845/jensen-huang-tells-lawmakers-what-nvidia-plans-to-do-about-chips-being-diverted-to-china/"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/"
+        },
+        {
+          "name": "Wired",
+          "url": "https://www.wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china/"
+        }
+      ],
+      "publishedAt": "2026-12-12T05:48:00Z",
+      "imageURL": "/images/2026-12-12-tech-003.jpg"
+    },
+    {
+      "id": "2026-12-12-tech-004",
+      "category": "tech",
+      "headline": "Harley-Davidson's LiveWire files for Chapter 11 bankruptcy",
+      "subtitle": "The electric motorcycle brand has entered court-supervised restructuring in the United States after years of losses, in a setback for the electrification of motorcycling.",
+      "body": "LiveWire, the electric motorcycle brand spun out of Harley-Davidson, has filed for Chapter 11 bankruptcy in the United States, seeking court-supervised protection while it restructures. The company disclosed the filing in a regulatory notice and on its own newsroom.\n\nLiveWire was created to give Harley-Davidson a foothold in electric bikes and listed publicly through a blank-cheque merger in 2021. Demand for high-priced electric motorcycles has grown far more slowly than the industry expected, and the brand has lost money every year since.\n\nChapter 11 allows a company to keep operating while it renegotiates debts and contracts under a judge's supervision. It does not by itself mean the business will close, but it usually precedes a sale of assets or a deep restructuring.\n\nThe failure is a setback for the electrification of motorcycling. Several electric two-wheeler start-ups have struggled with high unit costs, limited charging infrastructure and buyers who are unwilling to pay a premium for a shorter range than a petrol equivalent.\n\nHarley-Davidson has not said what the filing means for its own electric strategy.",
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/transportation/1055143/harley-davidson-livewire-bankruptcy"
+        },
+        {
+          "name": "LiveWire",
+          "url": "https://www.livewire.com/the-pulse/latest-news/livewire-group-commences-voluntary-chapter-11-cases-conduct-court-supervised"
+        },
+        {
+          "name": "SEC filing",
+          "url": "https://www.sec.gov/Archives/edgar/data/1898795/000189879526000141/lvwr-20261209.htm"
+        }
+      ],
+      "publishedAt": "2026-12-12T05:52:00Z",
+      "imageURL": "/images/2026-12-12-tech-004.jpg"
+    },
+    {
+      "id": "2026-12-12-tech-005",
+      "category": "tech",
+      "headline": "Netflix wins US rights to the next two men's World Cups",
+      "subtitle": "The streamer has outbid Fox for the 2030 and 2034 tournaments, according to reports, in its most expensive and most mainstream sports bet to date.",
+      "body": "Netflix has secured US rights to the next two men's World Cups, in 2030 and 2034, outbidding Fox for a property that has long been the most valuable in American soccer television. Bloomberg first reported the deal, and Variety confirmed the terms.\n\nThe tournaments are the biggest events Netflix has taken on. The company has spent years assembling live sport, from wrestling and boxing to NFL games on Christmas Day, but a World Cup brings a month-long global audience that no streaming service has handled before.\n\nFor Fox, losing the rights is a blow. The network built its soccer business around the World Cup, and a rival executive told the New York Post that the deal puts US soccer's momentum in jeopardy.\n\nFIFA has been reshaping how it sells the tournament. The 2030 edition will be staged across three continents, in Spain, Portugal and Morocco with matches in South America, which complicates scheduling for an American audience. Pricing and presentation have not been announced.",
+      "sources": [
+        {
+          "name": "Engadget",
+          "url": "https://www.engadget.com/2343776/netflix-will-stream-the-next-two-fifa-world-cups-in-the-us/"
+        },
+        {
+          "name": "Variety",
+          "url": "https://variety.com/2026/tv/news/netflix-fifa-world-cup-streaming-rights-2030-2034-1236972516/"
+        },
+        {
+          "name": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-11/netflix-wins-rights-to-fifa-men-s-world-cup-outbidding-fox"
+        }
+      ],
+      "publishedAt": "2026-12-12T05:56:00Z",
+      "imageURL": "/images/2026-12-12-tech-005.jpg"
+    },
+    {
+      "id": "2026-12-12-ai-001",
+      "category": "ai",
+      "headline": "OpenAI launches GPT-6.3 Astra with native video and audio understanding",
+      "subtitle": "The new flagship ships in standard and Pro tiers, and independent testing puts it one point behind Anthropic's Claude Fable 5.2 at roughly a quarter of the cost per task.",
+      "body": "OpenAI has released GPT-6.3 Astra, its new flagship model, in standard and Pro versions. The company says Astra understands video and audio natively rather than relying on separate transcription and vision steps.\n\nIndependent evaluation by Artificial Analysis placed Astra one point behind Anthropic's Claude Fable 5.2 on its intelligence index, but at roughly a quarter of the cost per task. That combination is what matters commercially: near-frontier quality at a much lower price changes which workloads are worth automating.\n\nNative audio and video support matters for anything involving meetings, screen recordings or camera footage, where bolting together a transcription model and a vision model has been the usual approach. OpenAI's pitch is fewer moving parts and less latency.\n\nThe release keeps up a punishing cadence. Frontier labs have shipped major models every few weeks through the autumn, and each launch resets the price-performance line that developers build against.\n\nAstra Pro is aimed at the hardest reasoning and agentic tasks, where the cost of a wrong answer outweighs the cost of tokens.",
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+        },
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra"
+        },
+        {
+          "name": "Artificial Analysis",
+          "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence"
+        }
+      ],
+      "publishedAt": "2026-12-12T05:30:00Z",
+      "imageURL": "/images/2026-12-12-ai-001.jpg"
+    },
+    {
+      "id": "2026-12-12-ai-002",
+      "category": "ai",
+      "headline": "Google puts TensorFlow into maintenance mode",
+      "subtitle": "Version 2.22 arrives as Google stops adding features to the framework that defined machine learning for a generation of developers, leaving PyTorch dominant.",
+      "body": "Google has moved TensorFlow into maintenance mode, with version 2.22 described as the framework's latest release rather than the start of another feature cycle. Development effort is shifting towards security fixes and stability.\n\nTensorFlow was released in 2015 and became the default way to build and train neural networks, helped by Google's backing and a large ecosystem of tutorials. Its static graph approach later fell out of favour with researchers.\n\nPyTorch, built by Meta, overtook it first in research and then in production because it was easier to debug and felt more like ordinary Python. Most new model releases now ship with PyTorch code first.\n\nMaintenance mode does not mean the library disappears. TensorFlow still runs in a great deal of production infrastructure, particularly on mobile and in older pipelines, and those systems need patching rather than new features.\n\nThe shift is a reminder that frameworks have lifetimes. Version 2.22 is available through the project's release channels, with the release notes listing the changes.",
+      "sources": [
+        {
+          "name": "Google Developers Blog",
+          "url": "https://developers.googleblog.com/whats-new-in-tensorflow-222/"
+        },
+        {
+          "name": "TensorFlow releases",
+          "url": "https://github.com/tensorflow/tensorflow/releases/tag/v2.22.0"
+        },
+        {
+          "name": "TensorFlow 2.22 release notes",
+          "url": "https://github.com/tensorflow/tensorflow/blob/r2.22/RELEASE.md"
+        }
+      ],
+      "publishedAt": "2026-12-12T05:34:00Z",
+      "imageURL": "/images/2026-12-12-ai-002.jpg"
+    },
+    {
+      "id": "2026-12-12-ai-003",
+      "category": "ai",
+      "headline": "Amazon plans a wave of mobile Alexa devices starting in 2027",
+      "subtitle": "Panos Panay says customers want it, as Amazon prepares a family of portable AI gadgets built around an agentic Alexa rather than the speaker in the corner of a room.",
+      "body": "Amazon will release a range of mobile AI devices beginning in 2027, according to Panos Panay, the executive who oversees its devices business. Bloomberg reported the plan, and Panay said customers want it.\n\nThe devices are expected to be built around an agentic version of Alexa that can act on requests rather than simply answer them, and to be designed to travel with the user instead of sitting in a room.\n\nThat is a significant strategic shift. Amazon's Echo speakers put an assistant in millions of homes, but they are tethered to a power socket and a Wi-Fi network, and the business has never produced the engagement or the advertising revenue the company hoped for.\n\nPortable AI hardware has a poor track record so far. Humane's pin and the Rabbit R1 were both launched with fanfare and reviewed badly, largely because they did the same jobs a phone already did, only worse.\n\nAmazon's advantage is that it already runs the assistant, the cloud and the retail channel. Its problem is the one every hardware maker faces: persuading people to carry a second device.",
+      "sources": [
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/"
+        },
+        {
+          "name": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-10/amazon-plans-slew-of-mobile-devices-for-alexa-agent-starting-in-2027"
+        },
+        {
+          "name": "CNET",
+          "url": "https://www.cnet.com/videos/amazon-unveils-echo-frames/"
+        }
+      ],
+      "publishedAt": "2026-12-12T05:37:00Z",
+      "imageURL": "/images/2026-12-12-ai-003.jpg"
+    },
+    {
+      "id": "2026-12-12-ai-004",
+      "category": "ai",
+      "headline": "Google's SynthID Detector now reads C2PA metadata as well as its own watermarks",
+      "subtitle": "The tool can check whether an image or video carries provenance data from cameras and editing software, widening a check that previously only recognised Google's invisible watermark.",
+      "body": "Google has updated its SynthID Detector so that it reads C2PA content credentials alongside the invisible watermark the company embeds in its own generated images and video. The change means the tool can report provenance for media it did not produce.\n\nC2PA is an open standard that attaches a signed record of how a file was made and edited. Camera makers, Adobe and some news organisations already write it, but adoption has been uneven and the metadata is easily stripped by social platforms.\n\nCombining the two approaches addresses a weakness in each. A watermark survives some editing but only exists on Google's outputs; metadata covers far more sources but is fragile and depends on the publisher preserving it.\n\nDetection tools matter most where a fake is expensive: elections, insurance claims, and newsrooms trying to verify a video before publishing it. None of these checks is a complete answer on its own.\n\nGoogle has folded the detector into its Verify AI tools, which are aimed at journalists and fact-checkers rather than general users.",
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video"
+        },
+        {
+          "name": "Google",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/"
+        },
+        {
+          "name": "Google DeepMind",
+          "url": "https://deepmind.google/models/synthid/"
+        }
+      ],
+      "publishedAt": "2026-12-12T05:58:00Z",
+      "imageURL": "/images/2026-12-12-ai-004.jpg"
     }
   ]
 }

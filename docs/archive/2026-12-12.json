@@ -1,0 +1,571 @@
+{
+  "generatedAt": "2026-12-12T05:08:19Z",
+  "config": {
+    "sections": {
+      "local": {
+        "min": 1,
+        "max": 3,
+        "sources": [
+          {
+            "name": "El Progreso",
+            "url": "https://www.elprogreso.es"
+          },
+          {
+            "name": "La Voz de Galicia",
+            "url": "https://www.lavozdegalicia.es"
+          },
+          {
+            "name": "elDiario.es",
+            "url": "https://www.eldiario.es"
+          }
+        ]
+      },
+      "national": {
+        "min": 3,
+        "max": 5,
+        "sources": [
+          {
+            "name": "El Mundo",
+            "url": "https://www.elmundo.es"
+          },
+          {
+            "name": "Europa Press",
+            "url": "https://www.europapress.es"
+          },
+          {
+            "name": "20minutos",
+            "url": "https://www.20minutos.es"
+          },
+          {
+            "name": "El País",
+            "url": "https://elpais.com"
+          }
+        ]
+      },
+      "northernIreland": {
+        "min": 1,
+        "max": 1,
+        "sources": [
+          {
+            "name": "BBC News NI",
+            "url": "https://www.bbc.co.uk/news/northern_ireland"
+          },
+          {
+            "name": "Belfast Telegraph",
+            "url": "https://www.belfasttelegraph.co.uk"
+          },
+          {
+            "name": "The Irish News",
+            "url": "https://www.irishnews.com"
+          }
+        ]
+      },
+      "global": {
+        "min": 4,
+        "max": 8,
+        "sources": [
+          {
+            "name": "BBC",
+            "url": "https://www.bbc.co.uk/news/world"
+          },
+          {
+            "name": "Al Jazeera",
+            "url": "https://www.aljazeera.com"
+          },
+          {
+            "name": "France 24",
+            "url": "https://www.france24.com"
+          },
+          {
+            "name": "Europa Press",
+            "url": "https://www.europapress.es"
+          }
+        ]
+      },
+      "tech": {
+        "min": 5,
+        "max": 5,
+        "sources": [
+          {
+            "name": "Ars Technica",
+            "url": "https://arstechnica.com"
+          },
+          {
+            "name": "Wired",
+            "url": "https://www.wired.com"
+          },
+          {
+            "name": "Engadget",
+            "url": "https://www.engadget.com"
+          },
+          {
+            "name": "The Record",
+            "url": "https://therecord.media"
+          },
+          {
+            "name": "The Verge",
+            "url": "https://www.theverge.com"
+          }
+        ]
+      },
+      "ai": {
+        "min": 4,
+        "max": 7,
+        "sources": [
+          {
+            "name": "The Verge",
+            "url": "https://www.theverge.com"
+          },
+          {
+            "name": "Ars Technica",
+            "url": "https://arstechnica.com"
+          },
+          {
+            "name": "Google",
+            "url": "https://blog.google"
+          }
+        ]
+      }
+    }
+  },
+  "articles": [
+    {
+      "id": "2026-12-12-local-001",
+      "category": "local",
+      "headline": "Segismundo García dimite como administrador único de Sargadelos y anuncia una denuncia contra Trabajo",
+      "subtitle": "El máximo accionista de la cerámica de Cervo deja el cargo en plena campaña de Navidad y acusa a la Inspección y a la Seguridad Social de actuar con «abuso de poder» contra la marca.",
+      "body": "Segismundo García, máximo accionista y hasta ahora administrador único de Fábrica de Cerámica de Sargadelos, anunció este viernes su dimisión ante la plantilla de la factoría de Cervo. La salida llega en plena campaña de Navidad, la época de mayor venta de la firma, y después de un nuevo choque con la Inspección de Trabajo y con la Seguridad Social.\n\nGarcía explicó que ha dado instrucciones al departamento jurídico de la empresa para presentar una denuncia contra el Ministerio de Trabajo y la Seguridad Social. Según su versión, los inspectores actúan con «abuso de poder» y con una «clara intención de perjudicar» a la marca, y advirtió de que mientras siga siendo accionista relevante la empresa no aceptará «discriminaciones».\n\nLa decisión se produce después de que se negara a abonar un recargo de prestaciones reclamado por el Instituto Nacional de la Seguridad Social, cifrado en torno a 200.000 euros, según las fuentes consultadas por La Voz de Galicia. En su escrito al organismo, el empresario aseguraba que quedaba a la espera de la respuesta de la Administración para proceder al cierre de la planta de producción.\n\nLa plantilla recibió el anuncio con desánimo. Según el relato de un trabajador, García reconoció en la asamblea que ni se ve capaz de cumplir los requisitos que se le exigen ni quiere hacerlo, y apuntó a un cierre ordenado o a una intervención pública como salidas posibles. CC.OO. ya había pedido a la Xunta esa intervención, al sostener que el problema real es el propio García.\n\nCorresponderá ahora a la junta de accionistas decidir en los próximos días quién asume la administración única de la compañía.",
+      "sources": [
+        {
+          "name": "El Progreso",
+          "url": "https://www.elprogreso.es/a-marina/nuevo-ordago-segismundo-garcia-sargadelos/202612120500002020112.html"
+        },
+        {
+          "name": "elDiario.es",
+          "url": "https://www.eldiario.es/galicia/dueno-sargadelos-dimite-volver-encarar-trabajo-no-sancionar-empresas-entes-publicos_1_13730468.html"
+        },
+        {
+          "name": "El País",
+          "url": "https://elpais.com/economia/2026-12-11/el-dueno-de-sargadelos-segismundo-garcia-presenta-su-dimision-como-administrador-unico-de-la-empresa.html"
+        },
+        {
+          "name": "La Voz de Galicia",
+          "url": "https://www.lavozdegalicia.es/noticia/amarina/2026/12/11/segismundo-garcia-dimite-administrador-unico-sargadelos/00031796989814984411287.htm"
+        }
+      ],
+      "publishedAt": "2026-12-12T05:20:00Z",
+      "imageURL": "/images/2026-12-12-local-001.jpg"
+    },
+    {
+      "id": "2026-12-12-national-001",
+      "category": "national",
+      "headline": "La Policía sitúa a siete altos cargos marroquíes en la frontera durante la entrada masiva a Ceuta",
+      "subtitle": "Un oficio remitido a la Audiencia Nacional identifica a un dirigente local que reivindica la marroquinidad de la ciudad y describe una cadena de mando dependiente del Ministerio del Interior de Marruecos.",
+      "body": "La Comisaría General de Información ha identificado a siete altos cargos administrativos y policiales marroquíes en la frontera de Ceuta durante los cruces masivos del 30 y 31 de julio, en los que entraron en la ciudad alrededor de 80.000 personas de forma irregular. El dato figura en un oficio remitido a la jueza de la Audiencia Nacional María Tardón.\n\nEl escrito, fechado el 24 de noviembre, amplía un informe anterior que ya situaba en la zona a Mohamed El Oualidi, jefe de la prefectura de Tetuán, y a Abdel Fattah El Sayed El Radi, supervisor general de seguridad de Mdiq-Fnideq. A ellos se suman ahora el prefecto Bouchta Fahli, al que la Policía considera en la cúpula de la cadena de mando, y cuatro mandos territoriales más.\n\nLos agentes deducen de los cargos detectados que la estructura operativa respondía a un esquema piramidal centralizado dependiente del Ministerio del Interior marroquí, con un nivel político y estratégico, autoridades territoriales del walí al caíd y una cadena operativa sobre el terreno. El oficio no atribuye a ninguno de ellos un papel concreto en la entrada.\n\nEl análisis se apoya en 73 vídeos que la Policía sigue revisando. En el número 20 aparece Hicham al Shaer, candidato del Parti Marocain Libéral en las legislativas de septiembre, saludando al jefe de la prefectura de Tetuán. El oficio subraya que ese partido reivindica la soberanía de Marruecos sobre Ceuta y Melilla.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/espana/2026/12/12/6b1c5117e9cf4aeb158b45ad.html"
+        },
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/nacional/noticia-policia-identifica-siete-altos-cargos-politicos-policiales-marroquies-frontera-ceuta-entrada-20261211132624.html"
+        },
+        {
+          "name": "La Vanguardia",
+          "url": "https://www.lavanguardia.com/politica/20261211/11706166/policia-identifica-siete-altos-cargos-marroquies-inmediaciones-dia-asalto.html"
+        }
+      ],
+      "publishedAt": "2026-12-12T05:30:00Z",
+      "imageURL": "/images/2026-12-12-national-001.jpg"
+    },
+    {
+      "id": "2026-12-12-national-002",
+      "category": "national",
+      "headline": "El choque entre Sánchez y Feijóo deja en el aire las sanciones europeas a 68 jerarcas chavistas",
+      "subtitle": "El Gobierno pide a Bruselas aplazar la votación sobre Delcy Rodríguez mientras el PP exige votar en contra; las medidas vencen el 10 de enero y el Ejecutivo avisa de que 68 cargos quedarían sin sanción.",
+      "body": "La política exterior se ha convertido en el primer campo de batalla del traspaso de poderes. El Gobierno en funciones ha pedido a la Unión Europea aplazar la votación prevista para el lunes sobre el levantamiento de sanciones a la presidenta venezolana designada, Delcy Rodríguez, después de que el PP exigiera votar en contra.\n\nDesde La Moncloa sostienen que la propuesta procede de la Alta Representante, Kaja Kallas, y de la Presidencia irlandesa, y que fue acordada por unanimidad por los 27 mucho antes de las elecciones españolas. El Ejecutivo avisa de que las sanciones que pesan sobre el conjunto de los jerarcas chavistas vencen el 10 de enero, cuando difícilmente habrá ya un Gobierno español constituido.\n\nSegún el Gobierno, 68 miembros del régimen venezolano quedarían entonces sin sanciones durante un tiempo indefinido. Bruselas estudia la fórmula que ya se aplicó con Rusia: una prórroga excepcional de 15 días que llevaría el plazo hasta el 25 de enero, cuando previsiblemente exista un nuevo Ejecutivo y se celebre el siguiente Consejo de Asuntos Exteriores.\n\nEl PP mantiene abiertas otras vías. Feijóo se reunió con el embajador de Estados Unidos en España y felicitó a Gadi Eisenkot por su designación como primer ministro israelí, gestos que marcan distancia con Sánchez. La diputada Cayetana Álvarez de Toledo viajó además a Caracas para reunirse con María Corina Machado.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/espana/2026/12/11/6b1c436cfdddff6e798b4588.html"
+        },
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/nacional/noticia-gobierno-pide-ue-aplazar-levantamiento-sanciones-delcy-rodriguez-exigia-pp-cumplir-ley-20261211180144.html"
+        },
+        {
+          "name": "20minutos",
+          "url": "https://www.20minutos.es/nacional/gobierno-funciones-pide-ue-aplazar-votacion-sobre-las-sanciones-delcy-rodriguez-hasta-que-feijoo-sea-investido_7072441_0.html"
+        }
+      ],
+      "publishedAt": "2026-12-12T05:35:00Z",
+      "imageURL": "/images/2026-12-12-national-002.jpg"
+    },
+    {
+      "id": "2026-12-12-national-003",
+      "category": "national",
+      "headline": "La Junta Electoral rechaza por unanimidad el recurso del PP y Vox para repetir las elecciones en Melilla",
+      "subtitle": "El órgano ordena proclamar ya a los diputados electos y descarta enviar el caso a la Fiscalía, aunque estima en parte las peticiones formales de conservar documentación.",
+      "body": "La Junta Electoral Central ha rechazado por unanimidad los recursos del PP y Vox contra el resultado de las elecciones generales en Melilla. El órgano ha ordenado a la Junta Electoral de Zona que proclame ya a los diputados electos y ha descartado tanto la repetición de los comicios como la remisión del caso al Ministerio Fiscal.\n\nAmbas formaciones pedían anular el escrutinio y volver a votar en la ciudad autónoma, donde el PSOE logró casi 20.000 votos frente a los 15.300 del PP y los cerca de 3.700 de Vox. Basaban la impugnación en informaciones periodísticas sobre un presunto fraude, sin aportar, según los letrados de la Junta, pruebas suficientes para sostenerla.\n\nVox había bloqueado además la recogida de actas al recurrir el recuento del voto CERA en todos los organismos electorales, un paso previo a la constitución de las Cortes el 23 de diciembre. La resolución estima parcialmente algunas cuestiones formales, entre ellas conservar la documentación solicitada, pero mantiene íntegros los resultados proclamados.\n\nLos partidos aún pueden acudir al Tribunal Supremo e incluso al Constitucional, aunque la jurisprudencia exige indicios claros de fraude que los letrados no aprecian en este caso.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/espana/elecciones-generales/2026-12-11/la-junta-electoral-central-rechaza-el-recurso-del-pp-y-vox-sobre-las-elecciones-en-melilla.html"
+        },
+        {
+          "name": "El Plural",
+          "url": "https://www.elplural.com/politica/espana/junta-electoral-rechazara-repetir-elecciones-melilla-pedian-pp-vox_806861102"
+        },
+        {
+          "name": "elDiario.es",
+          "url": "https://www.eldiario.es/politica/letrados-junta-electoral-central-proponen-rechazar-recurso-vox-pp-repetir-elecciones-melilla_1_13728626.html"
+        }
+      ],
+      "publishedAt": "2026-12-12T05:40:00Z",
+      "imageURL": "/images/2026-12-12-national-003.jpg"
+    },
+    {
+      "id": "2026-12-12-northernIreland-001",
+      "category": "northernIreland",
+      "headline": "Court of Appeal refuses to cut Stephen McCullagh's 31-year minimum term for Natalie McNally's murder",
+      "subtitle": "Judges rejected his claim that the tariff set in June was excessive, describing the staged YouTube alibi he built as one of the most elaborate plans to evade detection the courts have seen.",
+      "body": "Stephen McCullagh will serve at least 31 years before he can be considered for release, after the Court of Appeal dismissed his attempt to have the minimum term cut. The court ruled on Friday that the sentence imposed in June for the murder of Natalie McNally was not excessive.\n\nMcCullagh, 36, of Woodland Gardens in Lisburn, was convicted of killing his pregnant partner at her home in Lurgan on 18 December 2022. McNally, 32, was 15 weeks pregnant when she was beaten, strangled and stabbed. He appeared remotely from Maghaberry prison and showed no emotion as the ruling was delivered.\n\nHis defence had argued that the sentencing starting point was too high and that too much weight had been given to aggravating features. Lady Chief Justice Siobhan Keegan rejected that, saying McCullagh had constructed one of the most elaborate plans the courts had seen to evade detection, and that his conduct was worsened by how he degraded Natalie and manipulated her bereaved family.\n\nCentral to the case was a six-hour gaming stream McCullagh posted to YouTube on the night of the murder. He presented it as live and maintained that account for 44 days and through eight police interviews; investigators eventually showed it had been pre-recorded, giving him time to travel to Lurgan by bus and on foot.\n\nAfter the killing he changed clothes, travelled back to Lurgan the following evening to \"discover\" the body and make an emotional 999 call, and pointed the finger at Natalie's former partner, who was arrested and cross-examined at trial.",
+      "sources": [
+        {
+          "name": "BBC News NI",
+          "url": "https://www.bbc.co.uk/news/articles/cm0l35876zyjo"
+        },
+        {
+          "name": "Belfast Telegraph",
+          "url": "https://www.belfasttelegraph.co.uk/news/courts/stephen-mccullagh-loses-bid-to-cut-murder-sentence-for-brutal-killing-of-pregnant-partner-natalie-mcnally/a/166031575.html"
+        },
+        {
+          "name": "The Irish News",
+          "url": "https://www.irishnews.com/news/northern-ireland/misogynistic-killer-stephen-mccullagh-not-entitled-to-reduced-sentence-for-natalie-mcnally-murder-appeal-court-rules-4QMHDVAHHZFHHB4SQPMPBDXEQY"
+        }
+      ],
+      "publishedAt": "2026-12-12T05:25:00Z",
+      "imageURL": "/images/2026-12-12-northernIreland-001.jpg"
+    },
+    {
+      "id": "2026-12-12-global-001",
+      "category": "global",
+      "headline": "Russia and Ukraine back Trump-brokered Christmas and New Year ceasefires",
+      "subtitle": "Both sides signalled support for a holiday truce within hours of strikes that killed at least 25 people in Zaporizhzhia, with Zelensky calling the pause a chance to negotiate a lasting peace.",
+      "body": "Russia and Ukraine have both signalled support for a US-brokered package of Christmas and New Year ceasefires, the most concrete diplomatic opening of the war in months. Donald Trump said he had agreed the arrangement with Vladimir Putin and that Volodymyr Zelensky had backed it.\n\nZelensky described the proposal as an opportunity to negotiate a lasting peace, while making clear that Ukraine would judge Russia on what happens on the ground. The Kremlin has not committed to any withdrawal or to halting its long-range campaign against Ukrainian cities and power infrastructure.\n\nThe announcement came against a backdrop of some of the deadliest attacks in weeks. Russian strikes on buses in Zaporizhzhia killed at least 25 people, and Ukrainian officials put the toll from the wider wave of attacks at 29. Zelensky called the strikes insane.\n\nScepticism is high in European capitals, where previous partial truces have collapsed within days. A holiday pause would buy time for talks without settling the territorial question, the status of occupied regions or the security guarantees Kyiv has demanded.\n\nOfficials on both sides have said prisoner exchanges would accompany the truce. It was not immediately clear whether a ceasefire would cover the whole front or only selected sectors.",
+      "sources": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/11/putin-and-zelenskyy-support-proposal-for-russia-ukraine-holiday-ceasefire"
+        },
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/en/europe/20261211-zelensky-says-proposed-holiday-ceasefires-an-opportunity-to-negotiate-a-lasting-peace"
+        },
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/internacional/noticia-trump-acuerda-putin-alto-fuego-navideno-ucrania-20261211182156.html"
+        }
+      ],
+      "publishedAt": "2026-12-12T05:50:00Z",
+      "imageURL": "/images/2026-12-12-global-001.jpg"
+    },
+    {
+      "id": "2026-12-12-global-002",
+      "category": "global",
+      "headline": "Teenager kills one in 'targeted attack' on Milwaukee Islamic centre",
+      "subtitle": "Police say a 19-year-old gunman opened fire at the Islamic Dawah Center before being shot dead, in an assault officers are treating as a deliberate attack on the city's Muslim community.",
+      "body": "A 19-year-old gunman opened fire at the Islamic Dawah Center in Milwaukee on Friday, killing one person before being shot dead by police. Officers described the assault as a targeted attack on the Muslim community rather than a dispute connected to the centre.\n\nReporting from Spain and the United States indicated the attacker was carrying a swastika. Several other people were wounded, and investigators are still piecing together his movements and motives.\n\nWorshippers described barricading themselves inside as the gunfire began around the time of Friday prayers. Video from the scene showed police vehicles and ambulances lining the street outside the low-rise building, with officers moving people away from the entrance.\n\nMuslim civil rights groups called for the attack to be investigated as a hate crime. Local officials said the city stood with its Muslim neighbours and urged residents to support the centre in the days ahead.",
+      "sources": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/12/milwaukee-mosque-shooting-what-to-know-about-gunman"
+        },
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/en/americas/20261211-shooting-at-milwaukee-islamic-center-appears-to-h"
+        },
+        {
+          "name": "20minutos",
+          "url": "https://www.20minutos.es/internacional/registrado-un-tiroteo-con-multiples-victimas-cerca-un-centro-islamico-milwaukee_7072525_0.html"
+        }
+      ],
+      "publishedAt": "2026-12-12T05:55:00Z",
+      "imageURL": "/images/2026-12-12-global-002.jpg"
+    },
+    {
+      "id": "2026-12-12-global-003",
+      "category": "global",
+      "headline": "Ryanair says payment provider breach exposed data of about 500,000 passengers",
+      "subtitle": "The airline says the incident happened inside the systems of its payment provider APEXX, with names and booking references taken but no card details, and that it has restricted changes to affected bookings.",
+      "body": "Ryanair has confirmed that a data breach exposed the personal information of around 500,000 passengers. The airline said the incident happened inside the systems of its third-party payment provider, APEXX, and that its own IT was not compromised.\n\nAccording to notifications sent to customers, an unauthorised third party accessed APEXX's database on or around 3 December. Names, contact details and flight booking references were exposed. Ryanair said no payment information was involved.\n\nThe airline has suspended payment processing through APEXX and restricted online changes to affected bookings, so that names, dates, times and routes must now be changed through customer service. Other modifications, such as adding baggage, can still be made online.\n\nRyanair has reported the incident to Ireland's Data Protection Commission and warned customers to expect phishing messages that quote real booking details. APEXX said independent security specialists had verified that the incident was contained.\n\nAirlines hold large volumes of identity data because border agencies require advance passenger information, and a stolen booking reference is exactly the detail that makes a fake email or phone call convincing.",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/12/ryanair-confirms-data-breach-affecting-500000-customers"
+        },
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/"
+        },
+        {
+          "name": "Belfast Telegraph",
+          "url": "https://www.belfasttelegraph.co.uk/business/uk-world/half-a-million-ryanair-customers-hit-by-data-breach/"
+        },
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o"
+        }
+      ],
+      "publishedAt": "2026-12-12T06:00:00Z",
+      "imageURL": "/images/2026-12-12-global-003.jpg"
+    },
+    {
+      "id": "2026-12-12-global-004",
+      "category": "global",
+      "headline": "US measles cases hit highest level since 1992 as CDC restores deleted deaths",
+      "subtitle": "Nearly 8,000 cases have been recorded this year and almost 900 in a single week, while the agency republished a full count of deaths after some were removed from its data.",
+      "body": "Measles cases in the United States have reached their highest level since 1992, with nearly 8,000 recorded this year and almost 900 added in a single week, according to figures reported by health officials.\n\nThe Centers for Disease Control and Prevention has now published a full count of deaths after it emerged that some had been removed from the agency's data. The revision followed reporting on the omissions, which critics linked to pressure from the health secretary, Robert F. Kennedy Jr.\n\nPart of the argument turns on definitions. Counting a measles death can mean someone who died of the disease directly, or someone with measles who died of pneumonia it caused, and different states have applied different rules.\n\nThe outbreak has spread fastest in communities with low vaccination coverage, where a single case in a school can seed dozens more. Measles is one of the most transmissible viruses known and needs coverage of roughly 95 per cent to stay contained.\n\nPublic health officials have warned that the country's measles elimination status, held since 2000, is at risk if transmission continues for another year.",
+      "sources": [
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/health/2026/12/cdc-finally-reports-all-measles-deaths-after-rfk-jr-deleted-some-from-data/"
+        },
+        {
+          "name": "20minutos",
+          "url": "https://www.20minutos.es/internacional/eeuu-suma-casi-nuevos-casos-sarampion-semana_7072536_0.html"
+        },
+        {
+          "name": "Wired",
+          "url": "https://www.wired.com/story/what-counts-as-a-measles-death/"
+        }
+      ],
+      "publishedAt": "2026-12-12T06:05:00Z",
+      "imageURL": "/images/2026-12-12-global-004.jpg"
+    },
+    {
+      "id": "2026-12-12-tech-001",
+      "category": "tech",
+      "headline": "Passport data of world leaders exposed by flaws in border systems",
+      "subtitle": "Researchers say weaknesses in the immigration and border systems of six countries exposed passport details belonging to heads of state, senior executives and public figures.",
+      "body": "Security researchers have found vulnerabilities in the immigration systems of six countries that allowed broad access to passport data, including records belonging to world leaders and senior technology executives. The findings were reported by Wired, Ars Technica and The Record.\n\nThe affected systems are the infrastructure governments use to check and transmit travel documents, not the booking systems of individual airlines. That reach is what makes the exposure serious: a single flaw could be used to pull identity records across several countries at once.\n\nPassport data typically includes a photograph, number, date of birth and nationality, which together are enough to pass many identity checks and to support fraud in someone else's name. It was not clear from the reporting whether the flaws had been exploited before they were identified.\n\nThe episode points to a wider problem. Governments and carriers collect identity documents at enormous scale, but the databases built to hold them are protected to very different standards, and the weakest link often sits with a contractor rather than a ministry.\n\nSeveral of the systems were found to expose records through interfaces that were reachable from the open internet, the kind of misconfiguration that is common in large public sector IT estates.",
+      "sources": [
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/security/2026/12/the-passport-data-of-world-leaders-was-exposed-by-flaws-in-border-systems/"
+        },
+        {
+          "name": "Wired",
+          "url": "https://www.wired.com/story/passport-data-for-world-leaders-and-top-executives-exposed-by-flaws-in-6-countries-border-systems/"
+        },
+        {
+          "name": "The Record",
+          "url": "https://therecord.media/passport-systems-breached-hacked-researcher-eaton-zveare"
+        },
+        {
+          "name": "Engadget",
+          "url": "https://www.engadget.com/2343744/travel-documents-for-tech-figures-royals-and-world-leaders-were-reportedly-exposed/"
+        }
+      ],
+      "publishedAt": "2026-12-12T05:40:00Z",
+      "imageURL": "/images/2026-12-12-tech-001.jpg"
+    },
+    {
+      "id": "2026-12-12-tech-002",
+      "category": "tech",
+      "headline": "AI-assisted cyberattacks take down unemployment systems in at least 17 states",
+      "subtitle": "At least seven state systems were shut down entirely, with Maryland and Louisiana offline and Texas running emergency maintenance, as federal inspectors coordinate the response.",
+      "body": "Unemployment systems in at least 17 US states have been hit by cyberattacks over the past week, forcing at least seven to shut down entirely. The US Department of Labor's inspector general said it was coordinating with federal and state partners.\n\nA government official told the Associated Press that the attacks were AI-assisted. Maryland's system went offline in response to an incident, Louisiana's site is down, New Jersey's application portal is unavailable and Texas is running emergency maintenance on several benefits and tax systems.\n\nConnecticut, Pennsylvania and Tennessee posted banners acknowledging problems that would be fixed through upgrades. Missouri's site, down for several days, was restored on Thursday evening. Utah warned that payments would be delayed this week.\n\nUnemployment portals hold identity and banking data for people who have often just lost a job, which makes them valuable to fraudsters. States rebuilt much of this technology after the pandemic claims surge exposed how fragile it was, but many systems still run on ageing software and shared vendors.\n\nMaryland's governor said protecting claimants' personal data was vital, particularly during the holiday season, and that payments would continue.",
+      "sources": [
+        {
+          "name": "Engadget",
+          "url": "https://www.engadget.com/2342533/unemployment-websites-in-at-least-17-states-have-been-hit-by-major-cyberattacks/"
+        },
+        {
+          "name": "The Record",
+          "url": "https://therecord.media/dept-of-labor-coordinating-with-states-unemployment-incident"
+        },
+        {
+          "name": "StateScoop",
+          "url": "https://statescoop.com/at-least-7-state-unemployment-systems-remain-offline-after-cyberattacks-leveraged-by-ai/"
+        },
+        {
+          "name": "Associated Press",
+          "url": "https://apnews.com/article/unemployment-systems-offline-cyberattacks-dcaa6e2515043c3442e8b0be5e305b6e"
+        }
+      ],
+      "publishedAt": "2026-12-12T05:45:00Z",
+      "imageURL": "/images/2026-12-12-tech-002.jpg"
+    },
+    {
+      "id": "2026-12-12-tech-003",
+      "category": "tech",
+      "headline": "Nvidia's Huang tells Congress how he will stop chips reaching China",
+      "subtitle": "The chief executive faced lawmakers over the diversion of AI processors, as Wired reported that the scandal is now reshaping the company's business model and its lobbying.",
+      "body": "Jensen Huang told US lawmakers this week how Nvidia intends to stop its AI chips being diverted to China, after a congressional inquiry into how advanced processors reached restricted buyers. The company has been under scrutiny for months over its overseas distribution.\n\nNvidia's proposed controls include tighter monitoring of where its systems end up and closer work with distributors and governments. Huang has argued that restricting sales too aggressively simply pushes buyers towards Chinese alternatives.\n\nThe appearance followed reporting that Huang gave classified testimony to the House intelligence committee, which reportedly left some members dissatisfied. Wired reported that the debate over chip controls is being drowned out by the spectacle around Nvidia itself.\n\nThe commercial stakes are enormous. Nvidia's valuation rests on demand for AI accelerators, and any rule that constrains where those systems can be sold tests how much of that demand is durable.\n\nAnalysts said the company is being pushed into a more political role than it is used to, defending its market position in Washington as well as in data centres.",
+      "sources": [
+        {
+          "name": "Engadget",
+          "url": "https://www.engadget.com/2342845/jensen-huang-tells-lawmakers-what-nvidia-plans-to-do-about-chips-being-diverted-to-china/"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/"
+        },
+        {
+          "name": "Wired",
+          "url": "https://www.wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china/"
+        }
+      ],
+      "publishedAt": "2026-12-12T05:48:00Z",
+      "imageURL": "/images/2026-12-12-tech-003.jpg"
+    },
+    {
+      "id": "2026-12-12-tech-004",
+      "category": "tech",
+      "headline": "Harley-Davidson's LiveWire files for Chapter 11 bankruptcy",
+      "subtitle": "The electric motorcycle brand has entered court-supervised restructuring in the United States after years of losses, in a setback for the electrification of motorcycling.",
+      "body": "LiveWire, the electric motorcycle brand spun out of Harley-Davidson, has filed for Chapter 11 bankruptcy in the United States, seeking court-supervised protection while it restructures. The company disclosed the filing in a regulatory notice and on its own newsroom.\n\nLiveWire was created to give Harley-Davidson a foothold in electric bikes and listed publicly through a blank-cheque merger in 2021. Demand for high-priced electric motorcycles has grown far more slowly than the industry expected, and the brand has lost money every year since.\n\nChapter 11 allows a company to keep operating while it renegotiates debts and contracts under a judge's supervision. It does not by itself mean the business will close, but it usually precedes a sale of assets or a deep restructuring.\n\nThe failure is a setback for the electrification of motorcycling. Several electric two-wheeler start-ups have struggled with high unit costs, limited charging infrastructure and buyers who are unwilling to pay a premium for a shorter range than a petrol equivalent.\n\nHarley-Davidson has not said what the filing means for its own electric strategy.",
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/transportation/1055143/harley-davidson-livewire-bankruptcy"
+        },
+        {
+          "name": "LiveWire",
+          "url": "https://www.livewire.com/the-pulse/latest-news/livewire-group-commences-voluntary-chapter-11-cases-conduct-court-supervised"
+        },
+        {
+          "name": "SEC filing",
+          "url": "https://www.sec.gov/Archives/edgar/data/1898795/000189879526000141/lvwr-20261209.htm"
+        }
+      ],
+      "publishedAt": "2026-12-12T05:52:00Z",
+      "imageURL": "/images/2026-12-12-tech-004.jpg"
+    },
+    {
+      "id": "2026-12-12-tech-005",
+      "category": "tech",
+      "headline": "Netflix wins US rights to the next two men's World Cups",
+      "subtitle": "The streamer has outbid Fox for the 2030 and 2034 tournaments, according to reports, in its most expensive and most mainstream sports bet to date.",
+      "body": "Netflix has secured US rights to the next two men's World Cups, in 2030 and 2034, outbidding Fox for a property that has long been the most valuable in American soccer television. Bloomberg first reported the deal, and Variety confirmed the terms.\n\nThe tournaments are the biggest events Netflix has taken on. The company has spent years assembling live sport, from wrestling and boxing to NFL games on Christmas Day, but a World Cup brings a month-long global audience that no streaming service has handled before.\n\nFor Fox, losing the rights is a blow. The network built its soccer business around the World Cup, and a rival executive told the New York Post that the deal puts US soccer's momentum in jeopardy.\n\nFIFA has been reshaping how it sells the tournament. The 2030 edition will be staged across three continents, in Spain, Portugal and Morocco with matches in South America, which complicates scheduling for an American audience. Pricing and presentation have not been announced.",
+      "sources": [
+        {
+          "name": "Engadget",
+          "url": "https://www.engadget.com/2343776/netflix-will-stream-the-next-two-fifa-world-cups-in-the-us/"
+        },
+        {
+          "name": "Variety",
+          "url": "https://variety.com/2026/tv/news/netflix-fifa-world-cup-streaming-rights-2030-2034-1236972516/"
+        },
+        {
+          "name": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-11/netflix-wins-rights-to-fifa-men-s-world-cup-outbidding-fox"
+        }
+      ],
+      "publishedAt": "2026-12-12T05:56:00Z",
+      "imageURL": "/images/2026-12-12-tech-005.jpg"
+    },
+    {
+      "id": "2026-12-12-ai-001",
+      "category": "ai",
+      "headline": "OpenAI launches GPT-6.3 Astra with native video and audio understanding",
+      "subtitle": "The new flagship ships in standard and Pro tiers, and independent testing puts it one point behind Anthropic's Claude Fable 5.2 at roughly a quarter of the cost per task.",
+      "body": "OpenAI has released GPT-6.3 Astra, its new flagship model, in standard and Pro versions. The company says Astra understands video and audio natively rather than relying on separate transcription and vision steps.\n\nIndependent evaluation by Artificial Analysis placed Astra one point behind Anthropic's Claude Fable 5.2 on its intelligence index, but at roughly a quarter of the cost per task. That combination is what matters commercially: near-frontier quality at a much lower price changes which workloads are worth automating.\n\nNative audio and video support matters for anything involving meetings, screen recordings or camera footage, where bolting together a transcription model and a vision model has been the usual approach. OpenAI's pitch is fewer moving parts and less latency.\n\nThe release keeps up a punishing cadence. Frontier labs have shipped major models every few weeks through the autumn, and each launch resets the price-performance line that developers build against.\n\nAstra Pro is aimed at the hardest reasoning and agentic tasks, where the cost of a wrong answer outweighs the cost of tokens.",
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+        },
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra"
+        },
+        {
+          "name": "Artificial Analysis",
+          "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence"
+        }
+      ],
+      "publishedAt": "2026-12-12T05:30:00Z",
+      "imageURL": "/images/2026-12-12-ai-001.jpg"
+    },
+    {
+      "id": "2026-12-12-ai-002",
+      "category": "ai",
+      "headline": "Google puts TensorFlow into maintenance mode",
+      "subtitle": "Version 2.22 arrives as Google stops adding features to the framework that defined machine learning for a generation of developers, leaving PyTorch dominant.",
+      "body": "Google has moved TensorFlow into maintenance mode, with version 2.22 described as the framework's latest release rather than the start of another feature cycle. Development effort is shifting towards security fixes and stability.\n\nTensorFlow was released in 2015 and became the default way to build and train neural networks, helped by Google's backing and a large ecosystem of tutorials. Its static graph approach later fell out of favour with researchers.\n\nPyTorch, built by Meta, overtook it first in research and then in production because it was easier to debug and felt more like ordinary Python. Most new model releases now ship with PyTorch code first.\n\nMaintenance mode does not mean the library disappears. TensorFlow still runs in a great deal of production infrastructure, particularly on mobile and in older pipelines, and those systems need patching rather than new features.\n\nThe shift is a reminder that frameworks have lifetimes. Version 2.22 is available through the project's release channels, with the release notes listing the changes.",
+      "sources": [
+        {
+          "name": "Google Developers Blog",
+          "url": "https://developers.googleblog.com/whats-new-in-tensorflow-222/"
+        },
+        {
+          "name": "TensorFlow releases",
+          "url": "https://github.com/tensorflow/tensorflow/releases/tag/v2.22.0"
+        },
+        {
+          "name": "TensorFlow 2.22 release notes",
+          "url": "https://github.com/tensorflow/tensorflow/blob/r2.22/RELEASE.md"
+        }
+      ],
+      "publishedAt": "2026-12-12T05:34:00Z",
+      "imageURL": "/images/2026-12-12-ai-002.jpg"
+    },
+    {
+      "id": "2026-12-12-ai-003",
+      "category": "ai",
+      "headline": "Amazon plans a wave of mobile Alexa devices starting in 2027",
+      "subtitle": "Panos Panay says customers want it, as Amazon prepares a family of portable AI gadgets built around an agentic Alexa rather than the speaker in the corner of a room.",
+      "body": "Amazon will release a range of mobile AI devices beginning in 2027, according to Panos Panay, the executive who oversees its devices business. Bloomberg reported the plan, and Panay said customers want it.\n\nThe devices are expected to be built around an agentic version of Alexa that can act on requests rather than simply answer them, and to be designed to travel with the user instead of sitting in a room.\n\nThat is a significant strategic shift. Amazon's Echo speakers put an assistant in millions of homes, but they are tethered to a power socket and a Wi-Fi network, and the business has never produced the engagement or the advertising revenue the company hoped for.\n\nPortable AI hardware has a poor track record so far. Humane's pin and the Rabbit R1 were both launched with fanfare and reviewed badly, largely because they did the same jobs a phone already did, only worse.\n\nAmazon's advantage is that it already runs the assistant, the cloud and the retail channel. Its problem is the one every hardware maker faces: persuading people to carry a second device.",
+      "sources": [
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/"
+        },
+        {
+          "name": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-10/amazon-plans-slew-of-mobile-devices-for-alexa-agent-starting-in-2027"
+        },
+        {
+          "name": "CNET",
+          "url": "https://www.cnet.com/videos/amazon-unveils-echo-frames/"
+        }
+      ],
+      "publishedAt": "2026-12-12T05:37:00Z",
+      "imageURL": "/images/2026-12-12-ai-003.jpg"
+    },
+    {
+      "id": "2026-12-12-ai-004",
+      "category": "ai",
+      "headline": "Google's SynthID Detector now reads C2PA metadata as well as its own watermarks",
+      "subtitle": "The tool can check whether an image or video carries provenance data from cameras and editing software, widening a check that previously only recognised Google's invisible watermark.",
+      "body": "Google has updated its SynthID Detector so that it reads C2PA content credentials alongside the invisible watermark the company embeds in its own generated images and video. The change means the tool can report provenance for media it did not produce.\n\nC2PA is an open standard that attaches a signed record of how a file was made and edited. Camera makers, Adobe and some news organisations already write it, but adoption has been uneven and the metadata is easily stripped by social platforms.\n\nCombining the two approaches addresses a weakness in each. A watermark survives some editing but only exists on Google's outputs; metadata covers far more sources but is fragile and depends on the publisher preserving it.\n\nDetection tools matter most where a fake is expensive: elections, insurance claims, and newsrooms trying to verify a video before publishing it. None of these checks is a complete answer on its own.\n\nGoogle has folded the detector into its Verify AI tools, which are aimed at journalists and fact-checkers rather than general users.",
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video"
+        },
+        {
+          "name": "Google",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/"
+        },
+        {
+          "name": "Google DeepMind",
+          "url": "https://deepmind.google/models/synthid/"
+        }
+      ],
+      "publishedAt": "2026-12-12T05:58:00Z",
+      "imageURL": "/images/2026-12-12-ai-004.jpg"
+    }
+  ]
+}
