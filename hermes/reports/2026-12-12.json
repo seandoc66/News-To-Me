@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-12",
+  "published": true,
+  "publishedAt": "2026-12-12T05:08:19Z",
+  "sections": {
+    "present": ["local", "national", "northernIreland", "global", "tech", "ai"],
+    "missing": []
+  },
+  "storiesWithoutPhoto": [],
+  "validatorWarnings": [],
+  "validatorErrors": [],
+  "workarounds": [
+    "The US Senate funding-bill story was dropped after link verification: the USA Today URL returned 402 and the US News/Reuters URL did not resolve. Replaced with the US measles outbreak (Ars Technica, Wired, 20minutos), all three verified 200.",
+    "La Voz de Galicia's RSS returned 0 items and the Guardian world feed returned a 9-byte body. Neither was retried; world coverage was built from Al Jazeera, France 24, DW and NPR, and local coverage from El Progreso and elDiario.es.",
+    "The search budget of 15 calls was exhausted during tech/ai research, so remaining corroboration came from free RSS: BleepingComputer, The Record, CyberScoop, Engadget, Ars Technica and 9to5Google.",
+    "The Ryanair story was rewritten mid-run: BleepingComputer showed the breach originated in payment provider APEXX's systems, not Ryanair's, so the copy and the source list were corrected before merge.",
+    "Primary-source URLs for the LiveWire, Netflix and TensorFlow stories were recovered from outbound links inside the reporting articles rather than by additional searching."
+  ],
+  "needsHumanAttention": false,
+  "humanAttentionReason": null,
+  "notes": "All 18 articles carry a verified photo (checked HTTP 200 with real content-length, not a placeholder). All 78 source and photo URLs were bulk-verified in one pass before merge; 403/402 responses were treated as bot-blocks, and nothing returned 404. Tech is at its pinned 5 stories and ai at its minimum 4; every article has 3-4 corroborating sources."
+}
