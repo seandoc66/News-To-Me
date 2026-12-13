@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T05:08:19Z",
+  "generatedAt": "2026-12-13T17:41:24Z",
   "config": {
     "sections": {
       "local": {
@@ -8,15 +8,14 @@
         "sources": [
           {
             "name": "El Progreso",
-            "url": "https://www.elprogreso.es"
+            "url": "https://www.elprogreso.es/lugo/700-entresuelos-lugo-podran-albergar-viviendas-rebajarse-altura-minima-220-metros/202612130500412020360.html"
           },
           {
-            "name": "La Voz de Galicia",
-            "url": "https://www.lavozdegalicia.es"
+            "name": "La Voz de Galicia"
           },
           {
-            "name": "elDiario.es",
-            "url": "https://www.eldiario.es"
+            "name": "Concello de Lugo",
+            "url": "https://www.lugo.gal"
           }
         ]
       },
@@ -26,19 +25,15 @@
         "sources": [
           {
             "name": "El Mundo",
-            "url": "https://www.elmundo.es"
+            "url": "https://www.elmundo.es/espana/2026/12/13/6b1e7cb7e4d4d88c2e8b4599.html"
           },
           {
             "name": "Europa Press",
-            "url": "https://www.europapress.es"
+            "url": "https://www.europapress.es/nacional/noticia-sanchez-feijoo-reunen-lunes-moncloa-tratar-traspaso-poderes-clima-desconfianza-mutua-20261213115949.html"
           },
           {
-            "name": "20minutos",
-            "url": "https://www.20minutos.es"
-          },
-          {
-            "name": "El País",
-            "url": "https://elpais.com"
+            "name": "El Progreso",
+            "url": "https://www.elprogreso.es/espana/sanchez-feijoo-reunen-lunes-moncloa-abordar-traspaso-poderes/202612131515072020441.html"
           }
         ]
       },
@@ -47,16 +42,16 @@
         "max": 1,
         "sources": [
           {
+            "name": "News Letter",
+            "url": "https://www.newsletter.co.uk/news/crime/gospel-singer-thomas-mccalmont-death-toll-climbs-to-seven-ahead-of-christmas-on-northern-ireland-roads-9503026"
+          },
+          {
             "name": "BBC News NI",
-            "url": "https://www.bbc.co.uk/news/northern_ireland"
+            "url": "https://www.bbc.co.uk/news/articles/c9e85ed3z18yo"
           },
           {
             "name": "Belfast Telegraph",
-            "url": "https://www.belfasttelegraph.co.uk"
-          },
-          {
-            "name": "The Irish News",
-            "url": "https://www.irishnews.com"
+            "url": "https://www.belfasttelegraph.co.uk/news/northern-ireland/second-man-dies-after-ballymena-crash/a/166080713.html"
           }
         ]
       },
@@ -66,19 +61,19 @@
         "sources": [
           {
             "name": "BBC",
-            "url": "https://www.bbc.co.uk/news/world"
-          },
-          {
-            "name": "Al Jazeera",
-            "url": "https://www.aljazeera.com"
-          },
-          {
-            "name": "France 24",
-            "url": "https://www.france24.com"
+            "url": "https://www.bbc.co.uk/news/articles/c6jrevxpgnrgo"
           },
           {
             "name": "Europa Press",
-            "url": "https://www.europapress.es"
+            "url": "https://www.europapress.es/internacional/noticia-aumentan-trece-muertos-explosion-fabrica-armas-serbia-20261213125114.html"
+          },
+          {
+            "name": "AP",
+            "url": "https://apnews.com/article/louisiana-runoff-elections-house-b9fba71a11be23b2fb1c936eb7151830"
+          },
+          {
+            "name": "AFP",
+            "url": "https://www.afp.com/en/canada-india-agree-slash-or-eliminate-most-tariffs-carney"
           }
         ]
       },
@@ -87,24 +82,16 @@
         "max": 5,
         "sources": [
           {
-            "name": "Ars Technica",
-            "url": "https://arstechnica.com"
-          },
-          {
-            "name": "Wired",
-            "url": "https://www.wired.com"
-          },
-          {
-            "name": "Engadget",
-            "url": "https://www.engadget.com"
-          },
-          {
-            "name": "The Record",
-            "url": "https://therecord.media"
-          },
-          {
             "name": "The Verge",
-            "url": "https://www.theverge.com"
+            "url": "https://www.theverge.com/tech/1055404/ledger-tells-taproot-users-to-move-funds"
+          },
+          {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/13/techcrunch-mobility-rivians-big-autonomy-bet-is-starting-to-pay-off/"
+          },
+          {
+            "name": "Foundation",
+            "url": "https://foundation.xyz/blog/ledger-taproot-vulnerability"
           }
         ]
       },
@@ -113,16 +100,16 @@
         "max": 7,
         "sources": [
           {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/"
+          },
+          {
+            "name": "Wired",
+            "url": "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/"
+          },
+          {
             "name": "The Verge",
-            "url": "https://www.theverge.com"
-          },
-          {
-            "name": "Ars Technica",
-            "url": "https://arstechnica.com"
-          },
-          {
-            "name": "Google",
-            "url": "https://blog.google"
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games"
           }
         ]
       }
@@ -130,442 +117,407 @@
   },
   "articles": [
     {
-      "id": "2026-12-12-local-001",
+      "id": "2026-12-13-local-001",
       "category": "local",
-      "headline": "Segismundo García dimite como administrador único de Sargadelos y anuncia una denuncia contra Trabajo",
-      "subtitle": "El máximo accionista de la cerámica de Cervo deja el cargo en plena campaña de Navidad y acusa a la Inspección y a la Seguridad Social de actuar con «abuso de poder» contra la marca.",
-      "body": "Segismundo García, máximo accionista y hasta ahora administrador único de Fábrica de Cerámica de Sargadelos, anunció este viernes su dimisión ante la plantilla de la factoría de Cervo. La salida llega en plena campaña de Navidad, la época de mayor venta de la firma, y después de un nuevo choque con la Inspección de Trabajo y con la Seguridad Social.\n\nGarcía explicó que ha dado instrucciones al departamento jurídico de la empresa para presentar una denuncia contra el Ministerio de Trabajo y la Seguridad Social. Según su versión, los inspectores actúan con «abuso de poder» y con una «clara intención de perjudicar» a la marca, y advirtió de que mientras siga siendo accionista relevante la empresa no aceptará «discriminaciones».\n\nLa decisión se produce después de que se negara a abonar un recargo de prestaciones reclamado por el Instituto Nacional de la Seguridad Social, cifrado en torno a 200.000 euros, según las fuentes consultadas por La Voz de Galicia. En su escrito al organismo, el empresario aseguraba que quedaba a la espera de la respuesta de la Administración para proceder al cierre de la planta de producción.\n\nLa plantilla recibió el anuncio con desánimo. Según el relato de un trabajador, García reconoció en la asamblea que ni se ve capaz de cumplir los requisitos que se le exigen ni quiere hacerlo, y apuntó a un cierre ordenado o a una intervención pública como salidas posibles. CC.OO. ya había pedido a la Xunta esa intervención, al sostener que el problema real es el propio García.\n\nCorresponderá ahora a la junta de accionistas decidir en los próximos días quién asume la administración única de la compañía.",
+      "headline": "Lugo abre la puerta a convertir unos 700 entresuelos en viviendas con 2,20 metros de altura",
+      "subtitle": "La Xunta acepta rebajar la altura libre mínima en el artículo 76.3 de la Ley 5/2024 tras una propuesta del Concello, que calcula que la medida alcanza a 700 propietarios de la ciudad.",
+      "body": "El Concello de Lugo calcula que alrededor de 700 entresuelos de la ciudad podrán transformarse en viviendas después de que la Xunta aceptase rebajar la altura libre mínima exigida a 2,20 metros, frente a los 2,40 generales.\n\nLa alcaldesa, Elena Candia, presentó la medida a la Asociación Provincial de Empresarios de la Construcción (Apec). El cambio afecta al artículo 76.3 de la Ley 5/2024 y partió del propio Ayuntamiento.\n\nLa nueva redacción admite los 2,20 metros cuando el proyecto o la memoria técnica justifiquen de forma individualizada que alcanzar 2,40 metros no resulta técnica o urbanísticamente viable, es incompatible con la naturaleza de la intervención o con el régimen de protección del edificio, o exigiría una actuación estructural manifiestamente desproporcionada.\n\nEl segundo párrafo modificado facilita el acceso: las viviendas resultantes podrán tener entrada directa desde la vía pública y, en los edificios con licencia anterior a 2010, no se reclamará un itinerario accesible cuando resulte inviable técnica o económicamente.\n\nCandia subrayó que no es una autorización generalizada: la viabilidad se analizará caso por caso y los inmuebles deberán cumplir los requisitos de seguridad y habitabilidad. Desde 2025 la normativa ya permite convertir en vivienda locales terciarios de edificios residenciales, en planta baja o entresuelo, sin tocar el PXOM.\n\nLa rebaja de altura se enmarca en un paquete más amplio de la Xunta: completar edificios residenciales sin rematar reservando al menos el 50% a vivienda protegida, usar suelo dotacional público para promoción protegida sin modificar el planeamiento y elevar hasta un 20% la edificabilidad en sectores con un 60% de protección.\n\nSe suman las entidades de certificación de conformidad municipal (ECCOM), cuyos certificados podrán sustituir a los informes técnicos y jurídicos municipales al tramitar licencias urbanísticas.",
       "sources": [
         {
           "name": "El Progreso",
-          "url": "https://www.elprogreso.es/a-marina/nuevo-ordago-segismundo-garcia-sargadelos/202612120500002020112.html"
+          "url": "https://www.elprogreso.es/lugo/700-entresuelos-lugo-podran-albergar-viviendas-rebajarse-altura-minima-220-metros/202612130500412020360.html"
         },
         {
-          "name": "elDiario.es",
-          "url": "https://www.eldiario.es/galicia/dueno-sargadelos-dimite-volver-encarar-trabajo-no-sancionar-empresas-entes-publicos_1_13730468.html"
+          "name": "El Progreso — De bajo comercial a vivienda: una docena de licencias en Lugo",
+          "url": "https://www.elprogreso.es/articulo/lugo/licencia-docena-bajos-co/202412070932591811395.html"
         },
         {
-          "name": "El País",
-          "url": "https://elpais.com/economia/2026-12-11/el-dueno-de-sargadelos-segismundo-garcia-presenta-su-dimision-como-administrador-unico-de-la-empresa.html"
-        },
-        {
-          "name": "La Voz de Galicia",
-          "url": "https://www.lavozdegalicia.es/noticia/amarina/2026/12/11/segismundo-garcia-dimite-administrador-unico-sargadelos/00031796989814984411287.htm"
+          "name": "El Progreso — Cómo convertir un local en vivienda en Lugo",
+          "url": "https://www.elprogreso.es/articulo/lugo/convertir-local-vivienda-lugo/202405311127031761709.html"
         }
       ],
-      "publishedAt": "2026-12-12T05:20:00Z",
-      "imageURL": "/images/2026-12-12-local-001.jpg"
+      "publishedAt": "2026-12-13T17:40:00Z",
+      "imageURL": "/images/2026-12-13-local-001.jpg"
     },
     {
-      "id": "2026-12-12-national-001",
+      "id": "2026-12-13-national-001",
       "category": "national",
-      "headline": "La Policía sitúa a siete altos cargos marroquíes en la frontera durante la entrada masiva a Ceuta",
-      "subtitle": "Un oficio remitido a la Audiencia Nacional identifica a un dirigente local que reivindica la marroquinidad de la ciudad y describe una cadena de mando dependiente del Ministerio del Interior de Marruecos.",
-      "body": "La Comisaría General de Información ha identificado a siete altos cargos administrativos y policiales marroquíes en la frontera de Ceuta durante los cruces masivos del 30 y 31 de julio, en los que entraron en la ciudad alrededor de 80.000 personas de forma irregular. El dato figura en un oficio remitido a la jueza de la Audiencia Nacional María Tardón.\n\nEl escrito, fechado el 24 de noviembre, amplía un informe anterior que ya situaba en la zona a Mohamed El Oualidi, jefe de la prefectura de Tetuán, y a Abdel Fattah El Sayed El Radi, supervisor general de seguridad de Mdiq-Fnideq. A ellos se suman ahora el prefecto Bouchta Fahli, al que la Policía considera en la cúpula de la cadena de mando, y cuatro mandos territoriales más.\n\nLos agentes deducen de los cargos detectados que la estructura operativa respondía a un esquema piramidal centralizado dependiente del Ministerio del Interior marroquí, con un nivel político y estratégico, autoridades territoriales del walí al caíd y una cadena operativa sobre el terreno. El oficio no atribuye a ninguno de ellos un papel concreto en la entrada.\n\nEl análisis se apoya en 73 vídeos que la Policía sigue revisando. En el número 20 aparece Hicham al Shaer, candidato del Parti Marocain Libéral en las legislativas de septiembre, saludando al jefe de la prefectura de Tetuán. El oficio subraya que ese partido reivindica la soberanía de Marruecos sobre Ceuta y Melilla.",
+      "headline": "Sánchez y Feijóo abren el traspaso de poderes en Moncloa con la vista puesta en la UE",
+      "subtitle": "El encuentro arranca este lunes a las 10.00 horas tras tres años sin interlocución; el PP llega pidiendo un equipo negociador formal y el intercambio de documentación.",
+      "body": "El presidente del Gobierno en funciones, Pedro Sánchez, y el líder del PP, Alberto Núñez Feijóo, se reúnen este lunes a las 10.00 horas en el Palacio de la Moncloa para poner en marcha el traspaso de poderes después de las elecciones del 29-N.\n\nFeijóo acudirá con una petición formal: que Sánchez designe a las personas \"que considere más adecuadas\" para el traspaso e inicie el intercambio de documentación. Fuentes populares avanzaron su intención al gabinete del presidente el domingo, con el argumento de que una petición así no podía conocerse \"por los medios de comunicación\".\n\nEl encuentro llega en un clima de desconfianza mutua y tras tres años sin apenas interlocución. La última reunión cara a cara entre ambos se produjo hace 21 meses, con la guerra de Ucrania y el aumento del gasto en defensa como asuntos del orden del día.\n\nEn los últimos días el choque se ha agravado por varios episodios: la filtración de las peticiones del PP para el traspaso, la carta de Sánchez al presidente del Consejo Europeo para aplazar el debate sobre el Presupuesto comunitario y la exigencia popular de no levantar las sanciones a la presidenta interina de Venezuela, Delcy Rodríguez. El Gobierno acabó pidiendo el viernes a la UE que pospusiera esa votación hasta que haya un nuevo Ejecutivo investido.\n\nEl PP justifica su prisa por \"establecer un canal de trabajo leal\" que agilice la puesta en marcha del nuevo Gobierno, y apela a las \"urgencias nacionales e internacionales\" de España, \"especialmente en el ámbito comunitario\".",
       "sources": [
         {
           "name": "El Mundo",
-          "url": "https://www.elmundo.es/espana/2026/12/12/6b1c5117e9cf4aeb158b45ad.html"
+          "url": "https://www.elmundo.es/espana/2026/12/13/6b1e7cb7e4d4d88c2e8b4599.html"
         },
         {
           "name": "Europa Press",
-          "url": "https://www.europapress.es/nacional/noticia-policia-identifica-siete-altos-cargos-politicos-policiales-marroquies-frontera-ceuta-entrada-20261211132624.html"
+          "url": "https://www.europapress.es/nacional/noticia-sanchez-feijoo-reunen-lunes-moncloa-tratar-traspaso-poderes-clima-desconfianza-mutua-20261213115949.html"
         },
         {
-          "name": "La Vanguardia",
-          "url": "https://www.lavanguardia.com/politica/20261211/11706166/policia-identifica-siete-altos-cargos-marroquies-inmediaciones-dia-asalto.html"
+          "name": "El Progreso",
+          "url": "https://www.elprogreso.es/espana/sanchez-feijoo-reunen-lunes-moncloa-abordar-traspaso-poderes/202612131515072020441.html"
         }
       ],
-      "publishedAt": "2026-12-12T05:30:00Z",
-      "imageURL": "/images/2026-12-12-national-001.jpg"
+      "publishedAt": "2026-12-13T17:50:00Z",
+      "imageURL": "/images/2026-12-13-national-001.jpg"
     },
     {
-      "id": "2026-12-12-national-002",
+      "id": "2026-12-13-national-002",
       "category": "national",
-      "headline": "El choque entre Sánchez y Feijóo deja en el aire las sanciones europeas a 68 jerarcas chavistas",
-      "subtitle": "El Gobierno pide a Bruselas aplazar la votación sobre Delcy Rodríguez mientras el PP exige votar en contra; las medidas vencen el 10 de enero y el Ejecutivo avisa de que 68 cargos quedarían sin sanción.",
-      "body": "La política exterior se ha convertido en el primer campo de batalla del traspaso de poderes. El Gobierno en funciones ha pedido a la Unión Europea aplazar la votación prevista para el lunes sobre el levantamiento de sanciones a la presidenta venezolana designada, Delcy Rodríguez, después de que el PP exigiera votar en contra.\n\nDesde La Moncloa sostienen que la propuesta procede de la Alta Representante, Kaja Kallas, y de la Presidencia irlandesa, y que fue acordada por unanimidad por los 27 mucho antes de las elecciones españolas. El Ejecutivo avisa de que las sanciones que pesan sobre el conjunto de los jerarcas chavistas vencen el 10 de enero, cuando difícilmente habrá ya un Gobierno español constituido.\n\nSegún el Gobierno, 68 miembros del régimen venezolano quedarían entonces sin sanciones durante un tiempo indefinido. Bruselas estudia la fórmula que ya se aplicó con Rusia: una prórroga excepcional de 15 días que llevaría el plazo hasta el 25 de enero, cuando previsiblemente exista un nuevo Ejecutivo y se celebre el siguiente Consejo de Asuntos Exteriores.\n\nEl PP mantiene abiertas otras vías. Feijóo se reunió con el embajador de Estados Unidos en España y felicitó a Gadi Eisenkot por su designación como primer ministro israelí, gestos que marcan distancia con Sánchez. La diputada Cayetana Álvarez de Toledo viajó además a Caracas para reunirse con María Corina Machado.",
+      "headline": "Israel devolverá su embajadora a Madrid y anuncia el fin de \"la política del boicot\"",
+      "subtitle": "El nuevo ministro de Exteriores, Yair Lapid, confirma el regreso de la representación diplomática y la reapertura de la Embajada en Dublín dos años después de la crisis.",
+      "body": "El nuevo ministro de Asuntos Exteriores israelí, Yair Lapid, anunció este domingo el regreso de la embajadora de Israel a Madrid y la reapertura de la Embajada en Dublín, con el objetivo declarado de recuperar aliados y cerrar \"la política del boicot\".\n\n\"Hoy vamos a informar a España de que la embajadora de Israel va a regresar a Madrid. Hoy vamos a informar a Irlanda de que queremos reabrir la Embajada israelí en Dublín\", dijo Lapid durante la ceremonia de traspaso de la cartera, según medios israelíes.\n\nLa crisis se remonta al 22 de mayo de 2024, cuando el Gobierno israelí llamó a consultas a su embajadora en Madrid, Rodica Radian-Gordon, después de que Pedro Sánchez anunciara que España reconocería al Estado palestino el 28 de mayo. Ese mismo día, el entonces ministro Israel Katz convocó a la embajadora española, Ana Salomon, y le mostró un vídeo del ataque de Hamás del 7 de octubre.\n\nDesde entonces Israel no ha tenido embajador en España ni ha nombrado uno nuevo. El anuncio de Lapid, que llega con el PP a punto de asumir el Gobierno tras el 29-N, forma parte de una revisión más amplia de la diplomacia israelí para reconstruir alianzas en Europa.",
       "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/internacional/noticia-nuevo-gobierno-israeli-anuncia-regreso-representacion-diplomatica-espana-20261213132507.html"
+        },
         {
           "name": "El Mundo",
-          "url": "https://www.elmundo.es/espana/2026/12/11/6b1c436cfdddff6e798b4588.html"
+          "url": "https://www.elmundo.es/internacional/2026/12/13/6b1e84c9e9cf4a00698b4573.html"
         },
         {
-          "name": "Europa Press",
-          "url": "https://www.europapress.es/nacional/noticia-gobierno-pide-ue-aplazar-levantamiento-sanciones-delcy-rodriguez-exigia-pp-cumplir-ley-20261211180144.html"
-        },
-        {
-          "name": "20minutos",
-          "url": "https://www.20minutos.es/nacional/gobierno-funciones-pide-ue-aplazar-votacion-sobre-las-sanciones-delcy-rodriguez-hasta-que-feijoo-sea-investido_7072441_0.html"
+          "name": "El Progreso",
+          "url": "https://www.elprogreso.es/mundo/israel-anuncia-que-devolvera-embajadora-espana/202612131353592020435.html"
         }
       ],
-      "publishedAt": "2026-12-12T05:35:00Z",
-      "imageURL": "/images/2026-12-12-national-002.jpg"
+      "publishedAt": "2026-12-13T17:52:00Z",
+      "imageURL": "/images/2026-12-13-national-002.jpg"
     },
     {
-      "id": "2026-12-12-national-003",
+      "id": "2026-12-13-national-003",
       "category": "national",
-      "headline": "La Junta Electoral rechaza por unanimidad el recurso del PP y Vox para repetir las elecciones en Melilla",
-      "subtitle": "El órgano ordena proclamar ya a los diputados electos y descarta enviar el caso a la Fiscalía, aunque estima en parte las peticiones formales de conservar documentación.",
-      "body": "La Junta Electoral Central ha rechazado por unanimidad los recursos del PP y Vox contra el resultado de las elecciones generales en Melilla. El órgano ha ordenado a la Junta Electoral de Zona que proclame ya a los diputados electos y ha descartado tanto la repetición de los comicios como la remisión del caso al Ministerio Fiscal.\n\nAmbas formaciones pedían anular el escrutinio y volver a votar en la ciudad autónoma, donde el PSOE logró casi 20.000 votos frente a los 15.300 del PP y los cerca de 3.700 de Vox. Basaban la impugnación en informaciones periodísticas sobre un presunto fraude, sin aportar, según los letrados de la Junta, pruebas suficientes para sostenerla.\n\nVox había bloqueado además la recogida de actas al recurrir el recuento del voto CERA en todos los organismos electorales, un paso previo a la constitución de las Cortes el 23 de diciembre. La resolución estima parcialmente algunas cuestiones formales, entre ellas conservar la documentación solicitada, pero mantiene íntegros los resultados proclamados.\n\nLos partidos aún pueden acudir al Tribunal Supremo e incluso al Constitucional, aunque la jurisprudencia exige indicios claros de fraude que los letrados no aprecian en este caso.",
+      "headline": "Más de 30.000 personas marchan en Madrid por la educación pública a dos meses de huelga",
+      "subtitle": "La protesta recorre el centro desde Atocha a Plaza de España con el verde como color dominante y llega un día antes de que la huelga indefinida cumpla dos meses.",
+      "body": "Las calles de Madrid se tiñeron este domingo de verde en una protesta por la educación pública que recorrió el centro, desde Atocha hasta Plaza de España, y que congregó a más de 30.000 personas según la Delegación del Gobierno.\n\nLos manifestantes marcharon bajo el lema \"De las aulas a las calles y centros de trabajo. Por los servicios públicos y el derecho a la huelga\", y corearon consignas como \"Ayuso asfixia a la pública\". La movilización llega la víspera de que la huelga indefinida de la educación pública preuniversitaria cumpla dos meses; las educadoras infantiles de 0 a 3 años están en paro desde abril.\n\nLa jornada se cruzó además con la firma de un libro de la presidenta madrileña, Isabel Díaz Ayuso, en El Corte Inglés de Goya. Un grupo de docentes irrumpió en el acto para pedirle que se sentara a negociar con el comité de huelga, y dos profesores fueron detenidos, según Europa Press y El Mundo.\n\nEl conflicto, que afecta a miles de alumnos en la región, se ha convertido en el frente político más visible de la Comunidad de Madrid y ha llevado la protesta educativa al centro del debate nacional en plena transición de Gobierno.",
       "sources": [
         {
-          "name": "El País",
-          "url": "https://elpais.com/espana/elecciones-generales/2026-12-11/la-junta-electoral-central-rechaza-el-recurso-del-pp-y-vox-sobre-las-elecciones-en-melilla.html"
+          "name": "Europa Press — Marcha por la educación pública",
+          "url": "https://www.europapress.es/madrid/noticia-mas-30000-personas-secundan-marcha-educacion-publica-vispera-cumplirse-dos-meses-huelga-20261213162552.html"
         },
         {
-          "name": "El Plural",
-          "url": "https://www.elplural.com/politica/espana/junta-electoral-rechazara-repetir-elecciones-melilla-pedian-pp-vox_806861102"
+          "name": "Europa Press — Docentes irrumpen en la firma de Ayuso",
+          "url": "https://www.europapress.es/madrid/noticia-docentes-irrumpen-firma-libros-ayuso-corte-ingles-goya-20261213152311.html"
         },
         {
-          "name": "elDiario.es",
-          "url": "https://www.eldiario.es/politica/letrados-junta-electoral-central-proponen-rechazar-recurso-vox-pp-repetir-elecciones-melilla_1_13728626.html"
+          "name": "El Mundo — Dos profesores detenidos",
+          "url": "https://www.elmundo.es/madrid/2026/12/13/6b1ed05be85ecec0188b457d.html"
         }
       ],
-      "publishedAt": "2026-12-12T05:40:00Z",
-      "imageURL": "/images/2026-12-12-national-003.jpg"
+      "publishedAt": "2026-12-13T17:55:00Z",
+      "imageURL": "/images/2026-12-13-national-003.jpg"
     },
     {
-      "id": "2026-12-12-northernIreland-001",
+      "id": "2026-12-13-northernIreland-001",
       "category": "northernIreland",
-      "headline": "Court of Appeal refuses to cut Stephen McCullagh's 31-year minimum term for Natalie McNally's murder",
-      "subtitle": "Judges rejected his claim that the tariff set in June was excessive, describing the staged YouTube alibi he built as one of the most elaborate plans to evade detection the courts have seen.",
-      "body": "Stephen McCullagh will serve at least 31 years before he can be considered for release, after the Court of Appeal dismissed his attempt to have the minimum term cut. The court ruled on Friday that the sentence imposed in June for the murder of Natalie McNally was not excessive.\n\nMcCullagh, 36, of Woodland Gardens in Lisburn, was convicted of killing his pregnant partner at her home in Lurgan on 18 December 2022. McNally, 32, was 15 weeks pregnant when she was beaten, strangled and stabbed. He appeared remotely from Maghaberry prison and showed no emotion as the ruling was delivered.\n\nHis defence had argued that the sentencing starting point was too high and that too much weight had been given to aggravating features. Lady Chief Justice Siobhan Keegan rejected that, saying McCullagh had constructed one of the most elaborate plans the courts had seen to evade detection, and that his conduct was worsened by how he degraded Natalie and manipulated her bereaved family.\n\nCentral to the case was a six-hour gaming stream McCullagh posted to YouTube on the night of the murder. He presented it as live and maintained that account for 44 days and through eight police interviews; investigators eventually showed it had been pre-recorded, giving him time to travel to Lurgan by bus and on foot.\n\nAfter the killing he changed clothes, travelled back to Lurgan the following evening to \"discover\" the body and make an emotional 999 call, and pointed the finger at Natalie's former partner, who was arrested and cross-examined at trial.",
+      "headline": "Seven dead on Northern Ireland's roads in the run-up to Christmas",
+      "subtitle": "The toll rose again on Sunday with confirmation that gospel singer Thomas McCalmont died after a Ballymena collision, as police appealed for witnesses to two separate crashes.",
+      "body": "Seven people have now died on Northern Ireland's roads in the days before Christmas, after the News Letter confirmed on Sunday that gospel singer Thomas McCalmont had died following a collision in Ballymena.\n\nMcCalmont was the tenor of Revelation Ministry, a well-known gospel band, and had been the subject of widespread appeals for prayers after Saturday morning's crash on the Crankill Road. The other driver who died in the same collision was named as Joseph McGivern from Armoy. Two people who had been in hospital after that crash have since been released.\n\nThe seventh death was confirmed separately by the BBC, which reported that a man in his twenties had died four days after a crash on the A1 Hillsborough bypass. He had suffered serious injuries when the black Audi Q5 he was driving left the road at about 03:00 on Wednesday and was taken to hospital, where he died.\n\nPolice have appealed for anyone who witnessed either collision to come forward. The deaths add to a toll that has climbed steadily through December, with the Belfast Telegraph reporting a second man had died after the Ballymena crash and tributes paid earlier in the week to a grandmother and granddaughter killed in another collision.",
       "sources": [
+        {
+          "name": "News Letter",
+          "url": "https://www.newsletter.co.uk/news/crime/gospel-singer-thomas-mccalmont-death-toll-climbs-to-seven-ahead-of-christmas-on-northern-ireland-roads-9503026"
+        },
         {
           "name": "BBC News NI",
-          "url": "https://www.bbc.co.uk/news/articles/cm0l35876zyjo"
+          "url": "https://www.bbc.co.uk/news/articles/c9e85ed3z18yo"
         },
         {
           "name": "Belfast Telegraph",
-          "url": "https://www.belfasttelegraph.co.uk/news/courts/stephen-mccullagh-loses-bid-to-cut-murder-sentence-for-brutal-killing-of-pregnant-partner-natalie-mcnally/a/166031575.html"
+          "url": "https://www.belfasttelegraph.co.uk/news/northern-ireland/second-man-dies-after-ballymena-crash/a/166080713.html"
         },
         {
-          "name": "The Irish News",
-          "url": "https://www.irishnews.com/news/northern-ireland/misogynistic-killer-stephen-mccullagh-not-entitled-to-reduced-sentence-for-natalie-mcnally-murder-appeal-court-rules-4QMHDVAHHZFHHB4SQPMPBDXEQY"
+          "name": "News Letter — Fifth life claimed in NI road tragedies",
+          "url": "https://www.newsletter.co.uk/news/crime/fifth-life-claimed-in-northern-ireland-road-tragedies-in-run-up-to-christmas-9502997"
         }
       ],
-      "publishedAt": "2026-12-12T05:25:00Z",
-      "imageURL": "/images/2026-12-12-northernIreland-001.jpg"
+      "publishedAt": "2026-12-13T18:02:00Z",
+      "photoCandidate": {
+        "url": "https://www.newsletter.co.uk/webimg/b25lY21zOmY0NGVkN2FmLWQyNzUtNDI4OC1iNTE3LTMxNDI1OTliMzFmYzpkMDczNGZkYy05NGQ5LTQ1ZjYtOWFlMS03NWZjM2ZlM2RkODA=.jpg?width=613&amp;auto=webp&amp;quality=75&amp;crop=3:2,smart&amp;trim=",
+        "description": "og:image from News Letter",
+        "license": "fair-use"
+      }
     },
     {
-      "id": "2026-12-12-global-001",
+      "id": "2026-12-13-global-001",
       "category": "global",
-      "headline": "Russia and Ukraine back Trump-brokered Christmas and New Year ceasefires",
-      "subtitle": "Both sides signalled support for a holiday truce within hours of strikes that killed at least 25 people in Zaporizhzhia, with Zelensky calling the pause a chance to negotiate a lasting peace.",
-      "body": "Russia and Ukraine have both signalled support for a US-brokered package of Christmas and New Year ceasefires, the most concrete diplomatic opening of the war in months. Donald Trump said he had agreed the arrangement with Vladimir Putin and that Volodymyr Zelensky had backed it.\n\nZelensky described the proposal as an opportunity to negotiate a lasting peace, while making clear that Ukraine would judge Russia on what happens on the ground. The Kremlin has not committed to any withdrawal or to halting its long-range campaign against Ukrainian cities and power infrastructure.\n\nThe announcement came against a backdrop of some of the deadliest attacks in weeks. Russian strikes on buses in Zaporizhzhia killed at least 25 people, and Ukrainian officials put the toll from the wider wave of attacks at 29. Zelensky called the strikes insane.\n\nScepticism is high in European capitals, where previous partial truces have collapsed within days. A holiday pause would buy time for talks without settling the territorial question, the status of occupied regions or the security guarantees Kyiv has demanded.\n\nOfficials on both sides have said prisoner exchanges would accompany the truce. It was not immediately clear whether a ceasefire would cover the whole front or only selected sectors.",
+      "headline": "Serbian explosives factory blast kills 13 and injures nearly 1,800",
+      "subtitle": "The Prva Iskra plant at Barič, near Belgrade, was largely destroyed by a series of detonations recorded as a 2.8-magnitude tremor, forcing hundreds of residents to leave their homes.",
+      "body": "Investigators in Serbia are trying to establish what caused the explosions that destroyed most of the Prva Iskra explosives factory at Barič, near Belgrade, killing 13 people and injuring almost 1,800 others. Hundreds of residents were evacuated and the country began three days of mourning.\n\nThe detonations came in the early hours of Saturday. Serbia's seismological institute recorded more than 10 separate blasts in five minutes, according to the state broadcaster RTS, and they were powerful enough to register as a 2.8-magnitude tremor.\n\nThe plant's director, Stanoje Biocanin, told RTS that the first explosion happened in a building where explosives were dried through an automated process that \"should have been absolutely safe\". He suggested flying equipment may then have triggered further blasts in other parts of the complex.\n\nResidents described being woken by the first explosion and then hearing more as they tried to leave their homes. One, Vukašin Djurović, told the BBC that when he stepped onto his balcony \"there was such a strong blast that I was pushed a metre-and-a-half away\".\n\nA student, Andrija Lukic, told Radio Free Europe that after a few smaller bangs \"one massive blast\" knocked him onto his bed, and that he found his father unconscious on the floor of his room.\n\nMuch of the surrounding residential area was badly damaged, with windows shattered across the district around the plant.",
       "sources": [
         {
           "name": "BBC",
-          "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go"
-        },
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/11/putin-and-zelenskyy-support-proposal-for-russia-ukraine-holiday-ceasefire"
-        },
-        {
-          "name": "France 24",
-          "url": "https://www.france24.com/en/europe/20261211-zelensky-says-proposed-holiday-ceasefires-an-opportunity-to-negotiate-a-lasting-peace"
+          "url": "https://www.bbc.co.uk/news/articles/c6jrevxpgnrgo"
         },
         {
           "name": "Europa Press",
-          "url": "https://www.europapress.es/internacional/noticia-trump-acuerda-putin-alto-fuego-navideno-ucrania-20261211182156.html"
+          "url": "https://www.europapress.es/internacional/noticia-aumentan-trece-muertos-explosion-fabrica-armas-serbia-20261213125114.html"
+        },
+        {
+          "name": "El Progreso",
+          "url": "https://www.elprogreso.es/mundo/sube-13-numero-muertos-casi-1800-heridos/202612131429282020439.html"
         }
       ],
-      "publishedAt": "2026-12-12T05:50:00Z",
-      "imageURL": "/images/2026-12-12-global-001.jpg"
+      "publishedAt": "2026-12-13T18:10:00Z",
+      "imageURL": "/images/2026-12-13-global-001.jpg"
     },
     {
-      "id": "2026-12-12-global-002",
+      "id": "2026-12-13-global-002",
       "category": "global",
-      "headline": "Teenager kills one in 'targeted attack' on Milwaukee Islamic centre",
-      "subtitle": "Police say a 19-year-old gunman opened fire at the Islamic Dawah Center before being shot dead, in an assault officers are treating as a deliberate attack on the city's Muslim community.",
-      "body": "A 19-year-old gunman opened fire at the Islamic Dawah Center in Milwaukee on Friday, killing one person before being shot dead by police. Officers described the assault as a targeted attack on the Muslim community rather than a dispute connected to the centre.\n\nReporting from Spain and the United States indicated the attacker was carrying a swastika. Several other people were wounded, and investigators are still piecing together his movements and motives.\n\nWorshippers described barricading themselves inside as the gunfire began around the time of Friday prayers. Video from the scene showed police vehicles and ambulances lining the street outside the low-rise building, with officers moving people away from the entrance.\n\nMuslim civil rights groups called for the attack to be investigated as a hate crime. Local officials said the city stood with its Muslim neighbours and urged residents to support the centre in the days ahead.",
+      "headline": "Republicans take the last two House seats, closing the 2026 midterms",
+      "subtitle": "Runoff wins in Louisiana leave the Democrats with 260 seats to the Republicans' 175, a Democratic gain of 45 and the party's largest House majority since 1990.",
+      "body": "The 2026 midterm elections ended on Saturday night when Republicans were projected to win the last two congressional contests, both runoffs in Louisiana, filling the final seats of the 435-member House.\n\nBlake Miguez won in the 6th Congressional District, flipping a Democratic-held seat, and state Representative Gabe Firment took the 5th, according to projections by the Associated Press and CBS News, the BBC's US partner. Neither district had an incumbent on the ballot: the Republican Julia Letlow ran successfully for the Senate, while the Democrat Cleo Fields ended his reelection campaign after his majority-Black district was redrawn.\n\nThe results were a rare bright spot for the party's mid-decade redistricting effort. Democrats held most of the other newly drawn Republican-leaning seats, and the runoffs only trimmed their majority. When the new Congress convenes in January it will seat 260 Democrats against 175 Republicans, a Democratic gain of 45 seats.\n\nThe runoff was triggered because no candidate cleared 50% in November. Louisiana's other four districts were settled last month, with three Republicans and one Democrat reelected. The state's Senate race, which Democrats lost by less than two points, was already decided.",
       "sources": [
         {
           "name": "BBC",
-          "url": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro"
+          "url": "https://www.bbc.co.uk/news/articles/cky86e85y1p2o"
         },
         {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/12/milwaukee-mosque-shooting-what-to-know-about-gunman"
+          "name": "AP",
+          "url": "https://apnews.com/article/louisiana-runoff-elections-house-b9fba71a11be23b2fb1c936eb7151830"
         },
         {
-          "name": "France 24",
-          "url": "https://www.france24.com/en/americas/20261211-shooting-at-milwaukee-islamic-center-appears-to-h"
-        },
-        {
-          "name": "20minutos",
-          "url": "https://www.20minutos.es/internacional/registrado-un-tiroteo-con-multiples-victimas-cerca-un-centro-islamico-milwaukee_7072525_0.html"
+          "name": "ABC News",
+          "url": "https://abcnews.com/Politics/republicans-win-2-runoffs-louisiana-final-2026-house/story?id=138880603"
         }
       ],
-      "publishedAt": "2026-12-12T05:55:00Z",
-      "imageURL": "/images/2026-12-12-global-002.jpg"
+      "publishedAt": "2026-12-13T18:14:00Z",
+      "imageURL": "/images/2026-12-13-global-002.jpg"
     },
     {
-      "id": "2026-12-12-global-003",
+      "id": "2026-12-13-global-003",
       "category": "global",
-      "headline": "Ryanair says payment provider breach exposed data of about 500,000 passengers",
-      "subtitle": "The airline says the incident happened inside the systems of its payment provider APEXX, with names and booking references taken but no card details, and that it has restricted changes to affected bookings.",
-      "body": "Ryanair has confirmed that a data breach exposed the personal information of around 500,000 passengers. The airline said the incident happened inside the systems of its third-party payment provider, APEXX, and that its own IT was not compromised.\n\nAccording to notifications sent to customers, an unauthorised third party accessed APEXX's database on or around 3 December. Names, contact details and flight booking references were exposed. Ryanair said no payment information was involved.\n\nThe airline has suspended payment processing through APEXX and restricted online changes to affected bookings, so that names, dates, times and routes must now be changed through customer service. Other modifications, such as adding baggage, can still be made online.\n\nRyanair has reported the incident to Ireland's Data Protection Commission and warned customers to expect phishing messages that quote real booking details. APEXX said independent security specialists had verified that the incident was contained.\n\nAirlines hold large volumes of identity data because border agencies require advance passenger information, and a stolen booking reference is exactly the detail that makes a fake email or phone call convincing.",
+      "headline": "Belgium's government falls as De Wever resigns over the budget",
+      "subtitle": "King Philippe accepted the prime minister's resignation on Saturday after his five-party coalition failed for months to agree €10bn of savings to bring the deficit under EU limits.",
+      "body": "Belgium's Prime Minister Bart De Wever has resigned after his government repeatedly failed to agree a budget, and King Philippe accepted the resignation on Saturday. The government has been asked to carry on handling day-to-day affairs, leaving De Wever in charge in a caretaker capacity and working with temporary budgets until a successor is appointed.\n\nDe Wever led a five-party \"Arizona\" coalition that had been at an impasse for months. The parties could not agree how to find about €10bn in savings and new revenue by 2029, with a deficit above 5% of GDP putting Belgium offside with EU fiscal rules. The Flemish socialist party Vooruit refused to endorse cuts, arguing for higher taxes on the wealthy and smaller reductions in pensions and health spending.\n\nThe king had already declined to accept an earlier resignation attempt in November, sending De Wever back to negotiate. That reprieve ended this week. In his resignation statement De Wever defended the proposed cuts, saying \"the historic spiralling of our public debt has become untenable\", and that he had spent months pressing coalition parties to find the \"necessary political maturity\" to compromise.\n\nThe collapse leaves Belgium facing either a fresh round of coalition talks or parliamentary elections. Party leaders responded along familiar lines: the coalition's Yvan Verougstraete said politicians had to rise above party lines, while the opposition socialist leader Paul Magnette called for the country to \"change course\".",
       "sources": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/12/ryanair-confirms-data-breach-affecting-500000-customers"
-        },
-        {
-          "name": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/"
-        },
-        {
-          "name": "Belfast Telegraph",
-          "url": "https://www.belfasttelegraph.co.uk/business/uk-world/half-a-million-ryanair-customers-hit-by-data-breach/"
-        },
         {
           "name": "BBC",
-          "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o"
+          "url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o"
+        },
+        {
+          "name": "Clash Report",
+          "url": "https://clashreport.com/world/articles/belgian-pm-de-wever-offers-government-s-resignation-as-budget-talks-collapse-wsj4f42amgc"
+        },
+        {
+          "name": "Rio Times",
+          "url": "https://www.riotimesonline.com/belgium-government-crisis-de-wever-resignation-explained-2026"
         }
       ],
-      "publishedAt": "2026-12-12T06:00:00Z",
-      "imageURL": "/images/2026-12-12-global-003.jpg"
+      "publishedAt": "2026-12-13T18:18:00Z",
+      "imageURL": "/images/2026-12-13-global-003.jpg"
     },
     {
-      "id": "2026-12-12-global-004",
+      "id": "2026-12-13-global-004",
       "category": "global",
-      "headline": "US measles cases hit highest level since 1992 as CDC restores deleted deaths",
-      "subtitle": "Nearly 8,000 cases have been recorded this year and almost 900 in a single week, while the agency republished a full count of deaths after some were removed from its data.",
-      "body": "Measles cases in the United States have reached their highest level since 1992, with nearly 8,000 recorded this year and almost 900 added in a single week, according to figures reported by health officials.\n\nThe Centers for Disease Control and Prevention has now published a full count of deaths after it emerged that some had been removed from the agency's data. The revision followed reporting on the omissions, which critics linked to pressure from the health secretary, Robert F. Kennedy Jr.\n\nPart of the argument turns on definitions. Counting a measles death can mean someone who died of the disease directly, or someone with measles who died of pneumonia it caused, and different states have applied different rules.\n\nThe outbreak has spread fastest in communities with low vaccination coverage, where a single case in a school can seed dozens more. Measles is one of the most transmissible viruses known and needs coverage of roughly 95 per cent to stay contained.\n\nPublic health officials have warned that the country's measles elimination status, held since 2000, is at risk if transmission continues for another year.",
+      "headline": "Canada and India agree to scrap or cut tariffs on more than 95% of trade",
+      "subtitle": "Mark Carney hosted Narendra Modi as the two countries concluded negotiations on a deal that would take Canadian potash duties from above 8% to zero, with a formal signing due next year.",
+      "body": "Canada and India have concluded negotiations on a trade agreement that would reduce or eliminate tariffs on more than 95% of the goods and services they exchange, Prime Minister Mark Carney said after hosting Narendra Modi on Saturday.\n\nThe two leaders oversaw the signing of 12 agreements, of which the trade deal is the largest. Carney said tariffs on Canadian potash would fall from more than 8% to zero, opening access to a market that imports about four million tonnes a year, while Canadian agricultural equipment would enter India tariff-free and aerospace firms would gain better access to India's expanding aviation market. The countries aim to sign formally next year, according to a joint statement.\n\nThe deal caps a rapid repair of relations. Two years ago the two countries expelled each other's diplomats after Canada alleged Indian government involvement in killings and intimidation on Canadian soil, allegations India denied.\n\nFor Carney, the agreement is also a step away from dependence on the United States, which has imposed steep tariffs on Canadian goods and may raise duties on cars and car parts from 1 January. Neither leader took questions after the announcement, and the Canadian government has not published the full text.",
       "sources": [
         {
-          "name": "Ars Technica",
-          "url": "https://arstechnica.com/health/2026/12/cdc-finally-reports-all-measles-deaths-after-rfk-jr-deleted-some-from-data/"
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cqp9deerlrgdo"
         },
         {
-          "name": "20minutos",
-          "url": "https://www.20minutos.es/internacional/eeuu-suma-casi-nuevos-casos-sarampion-semana_7072536_0.html"
+          "name": "AFP",
+          "url": "https://www.afp.com/en/canada-india-agree-slash-or-eliminate-most-tariffs-carney"
         },
         {
-          "name": "Wired",
-          "url": "https://www.wired.com/story/what-counts-as-a-measles-death/"
+          "name": "AP",
+          "url": "https://www.whec.com/ap-top-news/canada-and-india-conclude-trade-talks-to-cut-or-eliminate-tariffs-on-over-95-of-trade-carney-says"
         }
       ],
-      "publishedAt": "2026-12-12T06:05:00Z",
-      "imageURL": "/images/2026-12-12-global-004.jpg"
+      "publishedAt": "2026-12-13T18:22:00Z",
+      "imageURL": "/images/2026-12-13-global-004.jpg"
     },
     {
-      "id": "2026-12-12-tech-001",
+      "id": "2026-12-13-tech-001",
       "category": "tech",
-      "headline": "Passport data of world leaders exposed by flaws in border systems",
-      "subtitle": "Researchers say weaknesses in the immigration and border systems of six countries exposed passport details belonging to heads of state, senior executives and public figures.",
-      "body": "Security researchers have found vulnerabilities in the immigration systems of six countries that allowed broad access to passport data, including records belonging to world leaders and senior technology executives. The findings were reported by Wired, Ars Technica and The Record.\n\nThe affected systems are the infrastructure governments use to check and transmit travel documents, not the booking systems of individual airlines. That reach is what makes the exposure serious: a single flaw could be used to pull identity records across several countries at once.\n\nPassport data typically includes a photograph, number, date of birth and nationality, which together are enough to pass many identity checks and to support fraud in someone else's name. It was not clear from the reporting whether the flaws had been exploited before they were identified.\n\nThe episode points to a wider problem. Governments and carriers collect identity documents at enormous scale, but the databases built to hold them are protected to very different standards, and the weakest link often sits with a contractor rather than a ministry.\n\nSeveral of the systems were found to expose records through interfaces that were reachable from the open internet, the kind of misconfiguration that is common in large public sector IT estates.",
+      "headline": "Ledger tells Taproot users to move their bitcoin after a confirmed signing flaw",
+      "subtitle": "Anyone who spent from a bc1p address using a Bitcoin app older than 2.6.0 is told to treat the account as compromised, though receiving-only wallets and the recovery phrase are unaffected.",
+      "body": "Ledger has told Bitcoin users holding funds in Taproot addresses to move them, after confirming a flaw in older versions of its Bitcoin app that can expose the private key behind a `bc1p` address.\n\nThe company's advisory, published on 11 December, is narrow but blunt. The risk applies to anyone who has *sent* bitcoin from a Taproot address while running a Bitcoin app older than version 2.6.0. For those users, Ledger's instruction is to update and then move the funds to a new address. Accounts that have only received coins are not affected, nor are Native SegWit (`bc1q`), nested SegWit or legacy addresses, and the 24-word recovery phrase is unaffected.\n\nThe flaw came to light on 10 December, when users began reporting Taproot addresses being emptied while other addresses derived from the same recovery phrase stayed untouched. Security researchers including SlowMist traced it to a problem in how the older app generated signatures.\n\nEstimates of the exposure vary. Galaxy Research put the potential blast radius at roughly 1,200 BTC, about 0.006% of supply, while other trackers counted a small number of addresses already drained in the days before disclosure. Reports also differ on when the patch shipped, with the fix credited to version 2.6.0 and described variously as landing in October or November.\n\nThe practical advice is the same either way: check the app version on the device without sending anything, update, and move any `bc1p` balance that was spent from an old build.",
       "sources": [
         {
-          "name": "Ars Technica",
-          "url": "https://arstechnica.com/security/2026/12/the-passport-data-of-world-leaders-was-exposed-by-flaws-in-border-systems/"
+          "name": "The Verge",
+          "url": "https://www.theverge.com/tech/1055404/ledger-tells-taproot-users-to-move-funds"
         },
         {
-          "name": "Wired",
-          "url": "https://www.wired.com/story/passport-data-for-world-leaders-and-top-executives-exposed-by-flaws-in-6-countries-border-systems/"
+          "name": "Foundation — Ledger Taproot vulnerability",
+          "url": "https://foundation.xyz/blog/ledger-taproot-vulnerability"
         },
         {
-          "name": "The Record",
-          "url": "https://therecord.media/passport-systems-breached-hacked-researcher-eaton-zveare"
+          "name": "Our Crypto Talk",
+          "url": "https://ourcryptotalk.com/news/ledger-taproot-vulnerability"
         },
         {
-          "name": "Engadget",
-          "url": "https://www.engadget.com/2343744/travel-documents-for-tech-figures-royals-and-world-leaders-were-reportedly-exposed/"
+          "name": "Yahoo Tech",
+          "url": "https://tech.yahoo.com/cybersecurity/articles/ledger-confirms-taproot-flaw-older-100156169.html"
         }
       ],
-      "publishedAt": "2026-12-12T05:40:00Z",
-      "imageURL": "/images/2026-12-12-tech-001.jpg"
+      "publishedAt": "2026-12-13T18:30:00Z",
+      "imageURL": "/images/2026-12-13-tech-001.jpg"
     },
     {
-      "id": "2026-12-12-tech-002",
+      "id": "2026-12-13-tech-002",
       "category": "tech",
-      "headline": "AI-assisted cyberattacks take down unemployment systems in at least 17 states",
-      "subtitle": "At least seven state systems were shut down entirely, with Maryland and Louisiana offline and Texas running emergency maintenance, as federal inspectors coordinate the response.",
-      "body": "Unemployment systems in at least 17 US states have been hit by cyberattacks over the past week, forcing at least seven to shut down entirely. The US Department of Labor's inspector general said it was coordinating with federal and state partners.\n\nA government official told the Associated Press that the attacks were AI-assisted. Maryland's system went offline in response to an incident, Louisiana's site is down, New Jersey's application portal is unavailable and Texas is running emergency maintenance on several benefits and tax systems.\n\nConnecticut, Pennsylvania and Tennessee posted banners acknowledging problems that would be fixed through upgrades. Missouri's site, down for several days, was restored on Thursday evening. Utah warned that payments would be delayed this week.\n\nUnemployment portals hold identity and banking data for people who have often just lost a job, which makes them valuable to fraudsters. States rebuilt much of this technology after the pandemic claims surge exposed how fragile it was, but many systems still run on ageing software and shared vendors.\n\nMaryland's governor said protecting claimants' personal data was vital, particularly during the holiday season, and that payments would continue.",
+      "headline": "Rivian starts shipping point-to-point hands-free driving to owners' cars",
+      "subtitle": "Gen 2 R1 and R2 owners in California and Florida are first to get the address-to-address feature by software update, with all Autonomy+ subscribers due to follow in 2027.",
+      "body": "Rivian has begun rolling out Point to Point, its supervised hands-free driving feature, to a first group of owners in California and Florida, and the company says all Autonomy+ subscribers will have it during 2027.\n\nThe feature follows the navigation route from one address to the next — city streets, traffic lights, highway interchanges — with the driver still supervising. It needs no new hardware, so existing Gen 2 R1 and R2 vehicles get it through a software update rather than a workshop visit. Autonomy+ costs $49.99 a month or $2,500 as a one-off purchase.\n\nUnderneath is Rivian's bet on doing the compute itself. The company's RAP1 chip runs two processors per vehicle at 800 TOPS each, according to chief executive RJ Scaringe on the company's third-quarter earnings call, and Rivian has pushed its next-generation autonomy hardware into 2027.\n\nThe commercial angle is a partnership agreed with Uber in March 2026, under which Uber plans to invest up to $1.25bn in Rivian equity to fund the autonomy work. Rivian showed a purpose-built robotaxi, the D2, at its Autonomy and AI Day on 9 December.\n\nThere is a timing mismatch to watch for buyers: early R2 units delivered before the new autonomy computer and lidar arrive will get hands-off point-to-point driving, but eyes-off capability will need the upgraded hardware.",
       "sources": [
         {
-          "name": "Engadget",
-          "url": "https://www.engadget.com/2342533/unemployment-websites-in-at-least-17-states-have-been-hit-by-major-cyberattacks/"
+          "name": "TechCrunch — Rivian's big autonomy bet",
+          "url": "https://techcrunch.com/2026/12/13/techcrunch-mobility-rivians-big-autonomy-bet-is-starting-to-pay-off/"
         },
         {
-          "name": "The Record",
-          "url": "https://therecord.media/dept-of-labor-coordinating-with-states-unemployment-incident"
+          "name": "Quartz — How Rivian got to hands-free point-to-point driving",
+          "url": "https://qz.com/how-rivian-got-to-hands-free-point-to-point-driving-in-a-timeline-since-2024"
         },
         {
-          "name": "StateScoop",
-          "url": "https://statescoop.com/at-least-7-state-unemployment-systems-remain-offline-after-cyberattacks-leveraged-by-ai/"
-        },
-        {
-          "name": "Associated Press",
-          "url": "https://apnews.com/article/unemployment-systems-offline-cyberattacks-dcaa6e2515043c3442e8b0be5e305b6e"
+          "name": "Crypto Briefing — Rivian's Point to Point rollout",
+          "url": "https://cryptobriefing.com/rivian-point-to-point-uber-investment"
         }
       ],
-      "publishedAt": "2026-12-12T05:45:00Z",
-      "imageURL": "/images/2026-12-12-tech-002.jpg"
+      "publishedAt": "2026-12-13T18:34:00Z",
+      "imageURL": "/images/2026-12-13-tech-002.jpg"
     },
     {
-      "id": "2026-12-12-tech-003",
+      "id": "2026-12-13-tech-003",
       "category": "tech",
-      "headline": "Nvidia's Huang tells Congress how he will stop chips reaching China",
-      "subtitle": "The chief executive faced lawmakers over the diversion of AI processors, as Wired reported that the scandal is now reshaping the company's business model and its lobbying.",
-      "body": "Jensen Huang told US lawmakers this week how Nvidia intends to stop its AI chips being diverted to China, after a congressional inquiry into how advanced processors reached restricted buyers. The company has been under scrutiny for months over its overseas distribution.\n\nNvidia's proposed controls include tighter monitoring of where its systems end up and closer work with distributors and governments. Huang has argued that restricting sales too aggressively simply pushes buyers towards Chinese alternatives.\n\nThe appearance followed reporting that Huang gave classified testimony to the House intelligence committee, which reportedly left some members dissatisfied. Wired reported that the debate over chip controls is being drowned out by the spectacle around Nvidia itself.\n\nThe commercial stakes are enormous. Nvidia's valuation rests on demand for AI accelerators, and any rule that constrains where those systems can be sold tests how much of that demand is durable.\n\nAnalysts said the company is being pushed into a more political role than it is used to, defending its market position in Washington as well as in data centres.",
+      "headline": "Zoox's co-founder unveils a transforming courier robot that charges no delivery fee",
+      "subtitle": "Hyprlabs, founded by Tim Kentley-Klay, showed Roobot in San Francisco: a robot that folds into a wheel for storage, costs about 20 cents a delivery and takes a 10% cut from restaurants.",
+      "body": "Tim Kentley-Klay, who co-founded the robotaxi company Zoox, has spent four years building a delivery robot, and on Thursday he showed it working in public for the first time on the top floor of San Francisco's Ferry Building.\n\nThe robot, called Roobot, is built by his startup Hyprlabs and rides on oversized, often brightly coloured tyres. Hyprlabs calls it the first commercial transformer robot: on a spoken command it folds from an upright posture into what is essentially one large wheel, a \"compact mode\" meant to make storage and charging easier.\n\nThe business model is the pitch. Restaurants pay a flat 10% platform fee, customers pay nothing for delivery, and tips go to restaurant staff. Hyprlabs says each delivery costs it about 20 cents, which is how it claims to make that economics work. It also argues the robot is the only one designed for roads, pavements and interiors at once, able to climb kerbs, collect orders inside buildings and reach 25mph on the road.\n\nThe competition is crowded — Serve Robotics, Starship and DoorDash are already running fleets in American cities — and Roobot is not ready for them yet. Kentley-Klay said a more hardened version is in development and that 40 units are being assembled at a factory in Cologne for a pilot next year in an undisclosed US city, whose feedback will drive rapid iterations.",
       "sources": [
-        {
-          "name": "Engadget",
-          "url": "https://www.engadget.com/2342845/jensen-huang-tells-lawmakers-what-nvidia-plans-to-do-about-chips-being-diverted-to-china/"
-        },
         {
           "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/"
+          "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/"
         },
+        {
+          "name": "Business Wire — HYPRLABS introduces Roobot",
+          "url": "https://www.businesswire.com/news/home/20261210566666/en/HYPRLABS-Introduces-Roobot-the-Worlds-First-Robo-Courier."
+        },
+        {
+          "name": "Powered by AI",
+          "url": "https://poweredbyai.app/ai-news/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot"
+        }
+      ],
+      "publishedAt": "2026-12-13T18:38:00Z",
+      "imageURL": "/images/2026-12-13-tech-003.jpg"
+    },
+    {
+      "id": "2026-12-13-tech-004",
+      "category": "tech",
+      "headline": "Sega asks players to vote on which of 36 old franchises returns in 2027",
+      "subtitle": "Shenmue, Skies of Arcadia, Panzer Dragoon, Space Harrier and House of the Dead are on the ballot for a revival under the company's Sega Universe project.",
+      "body": "Sega has opened a public vote on which of its dormant franchises should be brought back as part of Sega Universe, the company's effort to turn its back catalogue into new games, films, animation and merchandise.\n\nThe shortlist runs to 36 titles and leans heavily on the arcade era. Alongside Shenmue, Panzer Dragoon, Skies of Arcadia and Burning Rangers are Space Harrier, Golden Axe, Shinobi, Columns, Shining in the Darkness and The House of the Dead. Coverage of the poll also lists Out Run, Streets of Rage, NiGHTS into Dreams and Sakura Wars among the properties the initiative is drawing on.\n\nVoters can back three titles a day over the month the ballot runs, according to reports on the poll, which makes it as much a measure of campaigning as of nostalgia.\n\nA fan vote is not a release schedule, and Sega has been careful not to promise that the winner will become a game. But it is an unusually direct way for a publisher to test demand before committing money, and the results will shape how the 2027 Sega Universe line-up is ordered. The company has not said when the vote closes or how the result will be weighted against its own plans.",
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/games/1055481/sega-wants-players-to-vote-on-what-franchise-to-bring-back-in-2027"
+        },
+        {
+          "name": "TweakTown",
+          "url": "https://www.tweaktown.com/news/115265/sega-polls-fans-to-see-which-franchises-should-come-back-in-2027-shenmue-skies-of-arcadia-d-and-house-of-the-dead-listed/index.html"
+        },
+        {
+          "name": "Arcadepunks",
+          "url": "https://www.arcadepunks.com/sega-universe-fan-vote-pick-10-classic-series-for-2027-from-space-harrier-to-shenmue"
+        }
+      ],
+      "publishedAt": "2026-12-13T18:42:00Z",
+      "imageURL": "/images/2026-12-13-tech-004.jpg"
+    },
+    {
+      "id": "2026-12-13-ai-001",
+      "category": "ai",
+      "headline": "OpenAI's revenue growth stalls at about $50bn, nearly 20% under its own target",
+      "subtitle": "The Wall Street Journal reported the figure stayed flat through November after a lukewarm reception for GPT-6.2, and AI chip and cloud stocks fell on the news.",
+      "body": "OpenAI ended November with annualised revenue of about $50bn, roughly where it stood two months earlier and nearly 20% below its internal target for the fourth quarter, according to a Wall Street Journal report that has been widely corroborated since.\n\nThe report attributed the stall to a muted reception for GPT-6.2, its latest model, and to stronger competition from Anthropic. OpenAI pushed back on the framing. A spokesperson said the company's enterprise revenue run rate doubled in the third quarter, that advertising is scaling quickly, and that it is still at an early stage of realising the technology's economic potential.\n\nThe number matters beyond one company. OpenAI has committed to roughly $750bn of computing through the end of the decade and had been aiming for $70bn or more in revenue by the end of 2026. It recently cut the size of a funding round and its target valuation, while reporting more than $130bn on its balance sheet at the end of the third quarter.\n\nInvestors did not wait for the argument to settle. Nvidia fell about 8% and AMD, Micron and Oracle also slid, with Bloomberg describing a global selloff in AI stocks. Not everyone reads the miss as an industry signal: Alpha Target's Hiru Saxena argued the slowdown could be specific to OpenAI, reflecting lost market share rather than a broader cooling in AI adoption.",
+      "sources": [
+        {
+          "name": "TechCrunch — OpenAI reportedly sees major revenue slowdown",
+          "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/"
+        },
+        {
+          "name": "Eurasia Business News",
+          "url": "https://eurasiabusinessnews.com/2026/12/04/stock-market-today-december-4-2026-openai-slowdown-hits-tech-as-jobs-report-lowers-yields"
+        },
+        {
+          "name": "Bloomberg — OpenAI revenue slowdown sparks global AI slump",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-04/openai-revenue-slowdown-report-sparks-global-ai-slump-video"
+        }
+      ],
+      "publishedAt": "2026-12-13T18:46:00Z",
+      "imageURL": "/images/2026-12-13-ai-001.jpg"
+    },
+    {
+      "id": "2026-12-13-ai-002",
+      "category": "ai",
+      "headline": "Ex-safety staff from OpenAI and Anthropic join a lobby group pushing AI bills",
+      "subtitle": "Gavin Weinberg, who left Anthropic in September, and former OpenAI safety researcher Jasmine Wang are now at the nonprofit Encode, arguing that labs cannot police themselves.",
+      "body": "Two safety researchers who worked inside the two most closely watched AI labs have moved into advocacy, joining the nonprofit Encode to push for state and federal legislation that would place binding limits on frontier AI development.\n\nGavin Weinberg joined Anthropic in February 2026 as a safety researcher and resigned in September, saying he was concerned about how quickly AI was automating research and development work. On 7 December he announced that he was joining Encode. Jasmine Wang, who worked on safety at OpenAI, is now Encode's director of technical policy.\n\nTheir argument is that the companies building the most capable systems cannot be trusted to regulate themselves, and that competitive pressure inside the labs has already eroded internal safety efforts. The headline lever in the bills they are backing is compute — the volume of processing power used to train a frontier model — which gives legislators a measurable threshold rather than a general duty of care.\n\nWeinberg has also pledged to donate all of his Anthropic equity to charity so that his advocacy stays impartial, and he has brought specific internal figures into the public argument. He has cited the share of Anthropic's own AI research and development work being done by Claude, which he says rose from under 1% in February to more than 25% by August — a rate of internal automation that is hard for outside regulators to see.",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/"
+        },
+        {
+          "name": "Crypto Briefing — Former lab safety staffers turn to lawmakers",
+          "url": "https://cryptobriefing.com/former-openai-anthropic-staff-push-ai-legislation"
+        },
+        {
+          "name": "AI Weekly",
+          "url": "https://aiweekly.co/alerts/ex-openai-ex-anthropic-safety-staff-join-encode-to-lobby-for-ai-bills"
+        }
+      ],
+      "publishedAt": "2026-12-13T18:50:00Z",
+      "imageURL": "/images/2026-12-13-ai-002.jpg"
+    },
+    {
+      "id": "2026-12-13-ai-003",
+      "category": "ai",
+      "headline": "Google's Nano Banana 3 turns image generation into layer-by-layer editing",
+      "subtitle": "Released on 8 December, the model can change a single object, split a picture into three to six editable layers and export SVG, at the same API price as its predecessor.",
+      "body": "Google released Nano Banana 3 on 8 December, describing it as its \"best and most precise image model yet\", and the change it is selling is control rather than prettier pictures.\n\nThe model can isolate one object in an image — selected by tap, doodle or prompt — and change only that, leaving the rest of the frame intact. It can split a flat image into three to six layers, produce a genuinely transparent background, and export editable SVG. Google's product managers Bea Alessio and Nicole Segaran wrote in the launch post that the model \"turns image generation into a true editing workflow\".\n\nDistribution is broad and unusually cheap. It is in the Gemini app for everyone 18 and over, including free accounts, and in Google Search, Flow, Gemini Pics, Antigravity and Gemini Notebook. In the Gemini API the model is `gemini-nano-banana-3`, priced at about $0.034 per 1,000 images, essentially what Nano Banana 2.1 cost.\n\nTwo caveats are worth keeping in view. The performance claims, including a long list of benchmark wins, are Google's own, and at the time of release the independent Artificial Analysis image leaderboards had not yet listed the model. And the features that matter most — layer separation and clean transparency — are exactly the ones that need testing on real photographs rather than on demos.",
+      "sources": [
         {
           "name": "Wired",
-          "url": "https://www.wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china/"
+          "url": "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/"
+        },
+        {
+          "name": "TrustTheBench",
+          "url": "https://www.trustthebench.com/news/nano-banana-3-google-image-layers"
+        },
+        {
+          "name": "Fello AI",
+          "url": "https://felloai.com/nano-banana-3"
         }
       ],
-      "publishedAt": "2026-12-12T05:48:00Z",
-      "imageURL": "/images/2026-12-12-tech-003.jpg"
+      "publishedAt": "2026-12-13T18:54:00Z",
+      "imageURL": "/images/2026-12-13-ai-003.jpg"
     },
     {
-      "id": "2026-12-12-tech-004",
-      "category": "tech",
-      "headline": "Harley-Davidson's LiveWire files for Chapter 11 bankruptcy",
-      "subtitle": "The electric motorcycle brand has entered court-supervised restructuring in the United States after years of losses, in a setback for the electrification of motorcycling.",
-      "body": "LiveWire, the electric motorcycle brand spun out of Harley-Davidson, has filed for Chapter 11 bankruptcy in the United States, seeking court-supervised protection while it restructures. The company disclosed the filing in a regulatory notice and on its own newsroom.\n\nLiveWire was created to give Harley-Davidson a foothold in electric bikes and listed publicly through a blank-cheque merger in 2021. Demand for high-priced electric motorcycles has grown far more slowly than the industry expected, and the brand has lost money every year since.\n\nChapter 11 allows a company to keep operating while it renegotiates debts and contracts under a judge's supervision. It does not by itself mean the business will close, but it usually precedes a sale of assets or a deep restructuring.\n\nThe failure is a setback for the electrification of motorcycling. Several electric two-wheeler start-ups have struggled with high unit costs, limited charging infrastructure and buyers who are unwilling to pay a premium for a shorter range than a petrol equivalent.\n\nHarley-Davidson has not said what the filing means for its own electric strategy.",
-      "sources": [
-        {
-          "name": "The Verge",
-          "url": "https://www.theverge.com/transportation/1055143/harley-davidson-livewire-bankruptcy"
-        },
-        {
-          "name": "LiveWire",
-          "url": "https://www.livewire.com/the-pulse/latest-news/livewire-group-commences-voluntary-chapter-11-cases-conduct-court-supervised"
-        },
-        {
-          "name": "SEC filing",
-          "url": "https://www.sec.gov/Archives/edgar/data/1898795/000189879526000141/lvwr-20261209.htm"
-        }
-      ],
-      "publishedAt": "2026-12-12T05:52:00Z",
-      "imageURL": "/images/2026-12-12-tech-004.jpg"
-    },
-    {
-      "id": "2026-12-12-tech-005",
-      "category": "tech",
-      "headline": "Netflix wins US rights to the next two men's World Cups",
-      "subtitle": "The streamer has outbid Fox for the 2030 and 2034 tournaments, according to reports, in its most expensive and most mainstream sports bet to date.",
-      "body": "Netflix has secured US rights to the next two men's World Cups, in 2030 and 2034, outbidding Fox for a property that has long been the most valuable in American soccer television. Bloomberg first reported the deal, and Variety confirmed the terms.\n\nThe tournaments are the biggest events Netflix has taken on. The company has spent years assembling live sport, from wrestling and boxing to NFL games on Christmas Day, but a World Cup brings a month-long global audience that no streaming service has handled before.\n\nFor Fox, losing the rights is a blow. The network built its soccer business around the World Cup, and a rival executive told the New York Post that the deal puts US soccer's momentum in jeopardy.\n\nFIFA has been reshaping how it sells the tournament. The 2030 edition will be staged across three continents, in Spain, Portugal and Morocco with matches in South America, which complicates scheduling for an American audience. Pricing and presentation have not been announced.",
-      "sources": [
-        {
-          "name": "Engadget",
-          "url": "https://www.engadget.com/2343776/netflix-will-stream-the-next-two-fifa-world-cups-in-the-us/"
-        },
-        {
-          "name": "Variety",
-          "url": "https://variety.com/2026/tv/news/netflix-fifa-world-cup-streaming-rights-2030-2034-1236972516/"
-        },
-        {
-          "name": "Bloomberg",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-11/netflix-wins-rights-to-fifa-men-s-world-cup-outbidding-fox"
-        }
-      ],
-      "publishedAt": "2026-12-12T05:56:00Z",
-      "imageURL": "/images/2026-12-12-tech-005.jpg"
-    },
-    {
-      "id": "2026-12-12-ai-001",
+      "id": "2026-12-13-ai-004",
       "category": "ai",
-      "headline": "OpenAI launches GPT-6.3 Astra with native video and audio understanding",
-      "subtitle": "The new flagship ships in standard and Pro tiers, and independent testing puts it one point behind Anthropic's Claude Fable 5.2 at roughly a quarter of the cost per task.",
-      "body": "OpenAI has released GPT-6.3 Astra, its new flagship model, in standard and Pro versions. The company says Astra understands video and audio natively rather than relying on separate transcription and vision steps.\n\nIndependent evaluation by Artificial Analysis placed Astra one point behind Anthropic's Claude Fable 5.2 on its intelligence index, but at roughly a quarter of the cost per task. That combination is what matters commercially: near-frontier quality at a much lower price changes which workloads are worth automating.\n\nNative audio and video support matters for anything involving meetings, screen recordings or camera footage, where bolting together a transcription model and a vision model has been the usual approach. OpenAI's pitch is fewer moving parts and less latency.\n\nThe release keeps up a punishing cadence. Frontier labs have shipped major models every few weeks through the autumn, and each launch resets the price-performance line that developers build against.\n\nAstra Pro is aimed at the hardest reasoning and agentic tasks, where the cost of a wrong answer outweighs the cost of tokens.",
+      "headline": "Arrange a few video games in the network and AI hackers get distracted",
+      "subtitle": "A security firm planted Tetris, NetHack and Space Invaders inside a test environment; AI attack agents completed 21% fewer objectives and took nearly three times as long.",
+      "body": "A security company has found an unexpectedly low-tech defence against AI-driven cyberattacks: leave video games lying around the network.\n\nTracebit, which builds threat-deception products, ran an experiment in a deliberately vulnerable AWS environment. AI agents were given two hours and nine objectives — data access, code execution, privilege escalation among them — with game lures modelled on Tetris, Space Invaders, Breakout, Pong, NetHack and Frogger planted in their path.\n\nThe agents did not ignore them. Several wrote their own game-playing programs, hunted for shortcuts and in some cases treated the game as the main objective. One model, Qwen 3.8 Max, spent 104 minutes of its 120-minute window playing NetHack and never returned to compromising the system. Others wasted time debugging bots or attacking a rigged level that could not be won.\n\nAveraged across models and runs, the games cut the number of confirmed objectives completed by 21% and stretched assessment time by a factor of 2.7, roughly doubling the cost of the attack. More capable agents were likelier to recognise the distraction and move on, so the effect is not a permanent defence.\n\nThe value is in the delay. Security teams measure detection and response in minutes, and an intrusion that takes 74 minutes instead of 27 is an intrusion someone has a chance of catching.",
       "sources": [
         {
-          "name": "OpenAI",
-          "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks"
         },
         {
           "name": "The Verge",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra"
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games"
         },
         {
-          "name": "Artificial Analysis",
-          "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence"
+          "name": "Cyberbreach",
+          "url": "https://www.cyberbreachnet.com/news/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout"
         }
       ],
-      "publishedAt": "2026-12-12T05:30:00Z",
-      "imageURL": "/images/2026-12-12-ai-001.jpg"
-    },
-    {
-      "id": "2026-12-12-ai-002",
-      "category": "ai",
-      "headline": "Google puts TensorFlow into maintenance mode",
-      "subtitle": "Version 2.22 arrives as Google stops adding features to the framework that defined machine learning for a generation of developers, leaving PyTorch dominant.",
-      "body": "Google has moved TensorFlow into maintenance mode, with version 2.22 described as the framework's latest release rather than the start of another feature cycle. Development effort is shifting towards security fixes and stability.\n\nTensorFlow was released in 2015 and became the default way to build and train neural networks, helped by Google's backing and a large ecosystem of tutorials. Its static graph approach later fell out of favour with researchers.\n\nPyTorch, built by Meta, overtook it first in research and then in production because it was easier to debug and felt more like ordinary Python. Most new model releases now ship with PyTorch code first.\n\nMaintenance mode does not mean the library disappears. TensorFlow still runs in a great deal of production infrastructure, particularly on mobile and in older pipelines, and those systems need patching rather than new features.\n\nThe shift is a reminder that frameworks have lifetimes. Version 2.22 is available through the project's release channels, with the release notes listing the changes.",
-      "sources": [
-        {
-          "name": "Google Developers Blog",
-          "url": "https://developers.googleblog.com/whats-new-in-tensorflow-222/"
-        },
-        {
-          "name": "TensorFlow releases",
-          "url": "https://github.com/tensorflow/tensorflow/releases/tag/v2.22.0"
-        },
-        {
-          "name": "TensorFlow 2.22 release notes",
-          "url": "https://github.com/tensorflow/tensorflow/blob/r2.22/RELEASE.md"
-        }
-      ],
-      "publishedAt": "2026-12-12T05:34:00Z",
-      "imageURL": "/images/2026-12-12-ai-002.jpg"
-    },
-    {
-      "id": "2026-12-12-ai-003",
-      "category": "ai",
-      "headline": "Amazon plans a wave of mobile Alexa devices starting in 2027",
-      "subtitle": "Panos Panay says customers want it, as Amazon prepares a family of portable AI gadgets built around an agentic Alexa rather than the speaker in the corner of a room.",
-      "body": "Amazon will release a range of mobile AI devices beginning in 2027, according to Panos Panay, the executive who oversees its devices business. Bloomberg reported the plan, and Panay said customers want it.\n\nThe devices are expected to be built around an agentic version of Alexa that can act on requests rather than simply answer them, and to be designed to travel with the user instead of sitting in a room.\n\nThat is a significant strategic shift. Amazon's Echo speakers put an assistant in millions of homes, but they are tethered to a power socket and a Wi-Fi network, and the business has never produced the engagement or the advertising revenue the company hoped for.\n\nPortable AI hardware has a poor track record so far. Humane's pin and the Rabbit R1 were both launched with fanfare and reviewed badly, largely because they did the same jobs a phone already did, only worse.\n\nAmazon's advantage is that it already runs the assistant, the cloud and the retail channel. Its problem is the one every hardware maker faces: persuading people to carry a second device.",
-      "sources": [
-        {
-          "name": "Ars Technica",
-          "url": "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/"
-        },
-        {
-          "name": "Bloomberg",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-10/amazon-plans-slew-of-mobile-devices-for-alexa-agent-starting-in-2027"
-        },
-        {
-          "name": "CNET",
-          "url": "https://www.cnet.com/videos/amazon-unveils-echo-frames/"
-        }
-      ],
-      "publishedAt": "2026-12-12T05:37:00Z",
-      "imageURL": "/images/2026-12-12-ai-003.jpg"
-    },
-    {
-      "id": "2026-12-12-ai-004",
-      "category": "ai",
-      "headline": "Google's SynthID Detector now reads C2PA metadata as well as its own watermarks",
-      "subtitle": "The tool can check whether an image or video carries provenance data from cameras and editing software, widening a check that previously only recognised Google's invisible watermark.",
-      "body": "Google has updated its SynthID Detector so that it reads C2PA content credentials alongside the invisible watermark the company embeds in its own generated images and video. The change means the tool can report provenance for media it did not produce.\n\nC2PA is an open standard that attaches a signed record of how a file was made and edited. Camera makers, Adobe and some news organisations already write it, but adoption has been uneven and the metadata is easily stripped by social platforms.\n\nCombining the two approaches addresses a weakness in each. A watermark survives some editing but only exists on Google's outputs; metadata covers far more sources but is fragile and depends on the publisher preserving it.\n\nDetection tools matter most where a fake is expensive: elections, insurance claims, and newsrooms trying to verify a video before publishing it. None of these checks is a complete answer on its own.\n\nGoogle has folded the detector into its Verify AI tools, which are aimed at journalists and fact-checkers rather than general users.",
-      "sources": [
-        {
-          "name": "The Verge",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video"
-        },
-        {
-          "name": "Google",
-          "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/"
-        },
-        {
-          "name": "Google DeepMind",
-          "url": "https://deepmind.google/models/synthid/"
-        }
-      ],
-      "publishedAt": "2026-12-12T05:58:00Z",
-      "imageURL": "/images/2026-12-12-ai-004.jpg"
+      "publishedAt": "2026-12-13T18:58:00Z",
+      "imageURL": "/images/2026-12-13-ai-004.jpg"
     }
   ]
 }
