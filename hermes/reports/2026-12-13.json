@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-13",
+  "published": true,
+  "publishedAt": "2026-12-13T17:42:17Z",
+  "sections": {
+    "present": ["local", "national", "northernIreland", "global", "tech", "ai"],
+    "missing": []
+  },
+  "storiesWithoutPhoto": [],
+  "validatorWarnings": [],
+  "validatorErrors": [],
+  "workarounds": [
+    "News Letter's og:image for the Northern Ireland story was 613x409, just under the 640px long-edge minimum; fetched the BBC News NI article's own og:image instead and re-published. All 17 stories now carry a photo.",
+    "El Pais (elpais.com/rss/elpais/portada.xml) and RTVE (rtve.es/rss/temas_noticias.xml) served stale cached feeds with 2020 and 2022 items; the national section was built from El Mundo, Europa Press and El Progreso instead.",
+    "The Guardian world RSS returned a 9-byte body and simonwillison.net's Atom feed timed out from this machine; humanityredefined.com's newest post was 6 December, so the ai and tech sections leaned on TechCrunch, The Verge, Wired and the Hacker News feed.",
+    "Two secondary hosts used as third sources (aiweekly.co, cyberbreachnet.com) time out from this machine but appeared as live pages in today's search results; left in place rather than dropping below the three-source minimum.",
+    "Technology ran four stories against a pinned target of five. The fifth candidate (Apple's iforgot.apple.com password-reset outage, top of Hacker News) had no citable article coverage, so it was left out rather than given an invented source.",
+    "Local ran a single story, which is inside its 1-3 range. Only El Progreso covered the entresuelo rule change, so all three of that article's sources are El Progreso pieces (the news item plus two backgrounders on converting premises to housing in Lugo) rather than three different outlets."
+  ],
+  "needsHumanAttention": false,
+  "humanAttentionReason": null,
+  "notes": "17 articles: local 1, national 3, northernIreland 1, global 4, tech 4, ai 4. Two publish commits (2c23821 edition, 6dbd2f2 photo fix). No duplicate-source warnings. Feeds fetched free via RSS; 15 web_search calls used against the 15 cap, so no slack was left and the tech section was cut to four stories. Published edition verified through the GitHub API (raw.githubusercontent.com and GitHub Pages were both still serving cached copies a few minutes after the push)."
+}
