@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-14",
+  "published": true,
+  "publishedAt": "2026-12-14T05:07:00Z",
+  "sections": {
+    "present": ["local", "national", "northernIreland", "global", "tech", "ai"],
+    "missing": []
+  },
+  "storiesWithoutPhoto": [
+    { "id": "2026-12-14-tech-002", "section": "tech" }
+  ],
+  "validatorWarnings": [
+    "1 article(s) publishing without a photo — these render with the category gradient: 2026-12-14-tech-002"
+  ],
+  "validatorErrors": [],
+  "workarounds": [
+    "El País, Sky News, Belfast Telegraph, Derry Journal, The New York Times and buildmvpfast all return 403 to curl (bot-block). Those URLs were taken from each outlet's own RSS feed and left in place as inconclusive rather than treated as dead links.",
+    "fetch-photos.mjs auto-discovered og:image from each article's first reachable source for the six stories where no photoCandidate was supplied; all resolved.",
+    "Dropped one El País URL from national-003 because the outlet 403s and a bad slug would have been indistinguishable from a bot-block; the story ships with three outlets that resolve."
+  ],
+  "needsHumanAttention": false,
+  "humanAttentionReason": null,
+  "notes": "Research came from about 30 RSS feeds (Galician, Spanish, Northern Irish, UK, US, tech and AI) plus 6 of the 15 allowed web searches, used only to find second and third outlets for stories carried by a single feed. No section was padded: local ships 1 story and ai 4, both inside their configured ranges. tech-002 (Discord Phoenix) has no photo because the only candidate was 624px wide, below the 640x360 card threshold; InfoQ's 1200x630 image is an auto-generated branded header rather than a picture of the story, so it was not substituted."
+}
