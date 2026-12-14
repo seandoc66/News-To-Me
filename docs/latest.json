@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T17:41:24Z",
+  "generatedAt": "2026-12-14T05:06:26Z",
   "config": {
     "sections": {
       "local": {
@@ -8,14 +8,11 @@
         "sources": [
           {
             "name": "El Progreso",
-            "url": "https://www.elprogreso.es/lugo/700-entresuelos-lugo-podran-albergar-viviendas-rebajarse-altura-minima-220-metros/202612130500412020360.html"
+            "url": "https://www.elprogreso.es"
           },
           {
-            "name": "La Voz de Galicia"
-          },
-          {
-            "name": "Concello de Lugo",
-            "url": "https://www.lugo.gal"
+            "name": "elDiario.es",
+            "url": "https://www.eldiario.es"
           }
         ]
       },
@@ -24,16 +21,24 @@
         "max": 5,
         "sources": [
           {
+            "name": "El País",
+            "url": "https://elpais.com"
+          },
+          {
             "name": "El Mundo",
-            "url": "https://www.elmundo.es/espana/2026/12/13/6b1e7cb7e4d4d88c2e8b4599.html"
+            "url": "https://www.elmundo.es"
+          },
+          {
+            "name": "elDiario.es",
+            "url": "https://www.eldiario.es"
           },
           {
             "name": "Europa Press",
-            "url": "https://www.europapress.es/nacional/noticia-sanchez-feijoo-reunen-lunes-moncloa-tratar-traspaso-poderes-clima-desconfianza-mutua-20261213115949.html"
+            "url": "https://www.europapress.es"
           },
           {
-            "name": "El Progreso",
-            "url": "https://www.elprogreso.es/espana/sanchez-feijoo-reunen-lunes-moncloa-abordar-traspaso-poderes/202612131515072020441.html"
+            "name": "20minutos",
+            "url": "https://www.20minutos.es"
           }
         ]
       },
@@ -42,16 +47,16 @@
         "max": 1,
         "sources": [
           {
-            "name": "News Letter",
-            "url": "https://www.newsletter.co.uk/news/crime/gospel-singer-thomas-mccalmont-death-toll-climbs-to-seven-ahead-of-christmas-on-northern-ireland-roads-9503026"
-          },
-          {
             "name": "BBC News NI",
-            "url": "https://www.bbc.co.uk/news/articles/c9e85ed3z18yo"
+            "url": "https://www.bbc.co.uk/news/northern_ireland"
           },
           {
             "name": "Belfast Telegraph",
-            "url": "https://www.belfasttelegraph.co.uk/news/northern-ireland/second-man-dies-after-ballymena-crash/a/166080713.html"
+            "url": "https://www.belfasttelegraph.co.uk"
+          },
+          {
+            "name": "Derry Journal",
+            "url": "https://www.derryjournal.com"
           }
         ]
       },
@@ -60,20 +65,24 @@
         "max": 8,
         "sources": [
           {
-            "name": "BBC",
-            "url": "https://www.bbc.co.uk/news/articles/c6jrevxpgnrgo"
+            "name": "BBC News",
+            "url": "https://www.bbc.co.uk/news/world"
+          },
+          {
+            "name": "Al Jazeera",
+            "url": "https://www.aljazeera.com"
+          },
+          {
+            "name": "The New York Times",
+            "url": "https://www.nytimes.com"
           },
           {
             "name": "Europa Press",
-            "url": "https://www.europapress.es/internacional/noticia-aumentan-trece-muertos-explosion-fabrica-armas-serbia-20261213125114.html"
+            "url": "https://www.europapress.es"
           },
           {
-            "name": "AP",
-            "url": "https://apnews.com/article/louisiana-runoff-elections-house-b9fba71a11be23b2fb1c936eb7151830"
-          },
-          {
-            "name": "AFP",
-            "url": "https://www.afp.com/en/canada-india-agree-slash-or-eliminate-most-tariffs-carney"
+            "name": "El País",
+            "url": "https://elpais.com"
           }
         ]
       },
@@ -82,16 +91,24 @@
         "max": 5,
         "sources": [
           {
-            "name": "The Verge",
-            "url": "https://www.theverge.com/tech/1055404/ledger-tells-taproot-users-to-move-funds"
-          },
-          {
             "name": "TechCrunch",
-            "url": "https://techcrunch.com/2026/12/13/techcrunch-mobility-rivians-big-autonomy-bet-is-starting-to-pay-off/"
+            "url": "https://techcrunch.com"
           },
           {
-            "name": "Foundation",
-            "url": "https://foundation.xyz/blog/ledger-taproot-vulnerability"
+            "name": "Ars Technica",
+            "url": "https://arstechnica.com"
+          },
+          {
+            "name": "The Verge",
+            "url": "https://www.theverge.com"
+          },
+          {
+            "name": "Wired",
+            "url": "https://www.wired.com"
+          },
+          {
+            "name": "The Register",
+            "url": "https://www.theregister.com"
           }
         ]
       },
@@ -100,16 +117,20 @@
         "max": 7,
         "sources": [
           {
+            "name": "BBC News",
+            "url": "https://www.bbc.co.uk/news/technology"
+          },
+          {
             "name": "TechCrunch",
-            "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/"
+            "url": "https://techcrunch.com"
           },
           {
             "name": "Wired",
-            "url": "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/"
+            "url": "https://www.wired.com"
           },
           {
-            "name": "The Verge",
-            "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games"
+            "name": "Simon Willison",
+            "url": "https://simonwillison.net"
           }
         ]
       }
@@ -117,403 +138,454 @@
   },
   "articles": [
     {
-      "id": "2026-12-13-local-001",
+      "id": "2026-12-14-local-001",
       "category": "local",
-      "headline": "Lugo abre la puerta a convertir unos 700 entresuelos en viviendas con 2,20 metros de altura",
-      "subtitle": "La Xunta acepta rebajar la altura libre mínima en el artículo 76.3 de la Ley 5/2024 tras una propuesta del Concello, que calcula que la medida alcanza a 700 propietarios de la ciudad.",
-      "body": "El Concello de Lugo calcula que alrededor de 700 entresuelos de la ciudad podrán transformarse en viviendas después de que la Xunta aceptase rebajar la altura libre mínima exigida a 2,20 metros, frente a los 2,40 generales.\n\nLa alcaldesa, Elena Candia, presentó la medida a la Asociación Provincial de Empresarios de la Construcción (Apec). El cambio afecta al artículo 76.3 de la Ley 5/2024 y partió del propio Ayuntamiento.\n\nLa nueva redacción admite los 2,20 metros cuando el proyecto o la memoria técnica justifiquen de forma individualizada que alcanzar 2,40 metros no resulta técnica o urbanísticamente viable, es incompatible con la naturaleza de la intervención o con el régimen de protección del edificio, o exigiría una actuación estructural manifiestamente desproporcionada.\n\nEl segundo párrafo modificado facilita el acceso: las viviendas resultantes podrán tener entrada directa desde la vía pública y, en los edificios con licencia anterior a 2010, no se reclamará un itinerario accesible cuando resulte inviable técnica o económicamente.\n\nCandia subrayó que no es una autorización generalizada: la viabilidad se analizará caso por caso y los inmuebles deberán cumplir los requisitos de seguridad y habitabilidad. Desde 2025 la normativa ya permite convertir en vivienda locales terciarios de edificios residenciales, en planta baja o entresuelo, sin tocar el PXOM.\n\nLa rebaja de altura se enmarca en un paquete más amplio de la Xunta: completar edificios residenciales sin rematar reservando al menos el 50% a vivienda protegida, usar suelo dotacional público para promoción protegida sin modificar el planeamiento y elevar hasta un 20% la edificabilidad en sectores con un 60% de protección.\n\nSe suman las entidades de certificación de conformidad municipal (ECCOM), cuyos certificados podrán sustituir a los informes técnicos y jurídicos municipales al tramitar licencias urbanísticas.",
+      "headline": "CC.OO. pide a la Xunta que intervenga Sargadelos y se ofrece a buscarle un comprador",
+      "subtitle": "El sindicato sostiene que el único problema de la cerámica de Cervo es su propietario, Segismundo García, y reclama que la Xunta asuma el control tras la dimisión anunciada el viernes.",
+      "body": "Comisiones Obreras reclamó este lunes a la Xunta de Galicia que intervenga Sargadelos y aparte de la gestión a su propietario, Segismundo García. El sindicato asegura que, si el empresario quiere marcharse, no habrá problema en encontrar comprador para la fábrica de Cervo: «O problema non é Sargadelos, o problema é ese señor», sostiene en un comunicado.\n\nLa central califica de «auténtica vergüenza» que la Xunta permita al propietario quejarse por 6.000 euros cuando, según su versión, se han gastado miles en invitaciones y en episodios políticos en Ribadeo. La plantilla volvió al trabajo con la incertidumbre de qué ocurrirá con la administración única de la empresa, vacante desde el anuncio de dimisión del viernes.\n\nEl PSdeG se sumó a la presión. Su secretaria de organización, Lara Méndez, reprochó al Gobierno gallego que solo actúe «cando estala unha nova crise» y le exigió «medidas urxentes para protexer» la factoría y el empleo. Sostiene que la actitud del dueño pone en riesgo el futuro de la compañía y de su plantilla.\n\nSargadelos arrastra una crisis abierta desde que García anunció su salida y una denuncia contra Trabajo. La empresa, con más de dos siglos de historia en la cerámica, depende ahora de que la Xunta decida si media en la venta o en una intervención temporal. Ni el Gobierno autonómico ni la dirección han detallado un calendario.",
+      "imageURL": "/images/2026-12-14-local-001.jpg",
       "sources": [
         {
           "name": "El Progreso",
-          "url": "https://www.elprogreso.es/lugo/700-entresuelos-lugo-podran-albergar-viviendas-rebajarse-altura-minima-220-metros/202612130500412020360.html"
+          "url": "https://www.elprogreso.es/a-marina/cc-oo-ofrece-encontrar-comprador-sargadelos/202612140500002020479.html"
         },
         {
-          "name": "El Progreso — De bajo comercial a vivienda: una docena de licencias en Lugo",
-          "url": "https://www.elprogreso.es/articulo/lugo/licencia-docena-bajos-co/202412070932591811395.html"
+          "name": "El Progreso — El PSOE exige a la Xunta que aclare sus compromisos con Sargadelos",
+          "url": "https://www.elprogreso.es/a-marina/psoe-exige-xunta-que-aclare-compromisos-sargadelos/202612131939492020484.html"
         },
         {
-          "name": "El Progreso — Cómo convertir un local en vivienda en Lugo",
-          "url": "https://www.elprogreso.es/articulo/lugo/convertir-local-vivienda-lugo/202405311127031761709.html"
+          "name": "elDiario.es",
+          "url": "https://www.eldiario.es/galicia/dueno-sargadelos-dimite-volver-encarar-trabajo-no-sancionar-empresas-entes-publicos_1_13730468.html"
         }
       ],
-      "publishedAt": "2026-12-13T17:40:00Z",
-      "imageURL": "/images/2026-12-13-local-001.jpg"
+      "publishedAt": "2026-12-14T05:20:00Z"
     },
     {
-      "id": "2026-12-13-national-001",
+      "id": "2026-12-14-national-001",
       "category": "national",
-      "headline": "Sánchez y Feijóo abren el traspaso de poderes en Moncloa con la vista puesta en la UE",
-      "subtitle": "El encuentro arranca este lunes a las 10.00 horas tras tres años sin interlocución; el PP llega pidiendo un equipo negociador formal y el intercambio de documentación.",
-      "body": "El presidente del Gobierno en funciones, Pedro Sánchez, y el líder del PP, Alberto Núñez Feijóo, se reúnen este lunes a las 10.00 horas en el Palacio de la Moncloa para poner en marcha el traspaso de poderes después de las elecciones del 29-N.\n\nFeijóo acudirá con una petición formal: que Sánchez designe a las personas \"que considere más adecuadas\" para el traspaso e inicie el intercambio de documentación. Fuentes populares avanzaron su intención al gabinete del presidente el domingo, con el argumento de que una petición así no podía conocerse \"por los medios de comunicación\".\n\nEl encuentro llega en un clima de desconfianza mutua y tras tres años sin apenas interlocución. La última reunión cara a cara entre ambos se produjo hace 21 meses, con la guerra de Ucrania y el aumento del gasto en defensa como asuntos del orden del día.\n\nEn los últimos días el choque se ha agravado por varios episodios: la filtración de las peticiones del PP para el traspaso, la carta de Sánchez al presidente del Consejo Europeo para aplazar el debate sobre el Presupuesto comunitario y la exigencia popular de no levantar las sanciones a la presidenta interina de Venezuela, Delcy Rodríguez. El Gobierno acabó pidiendo el viernes a la UE que pospusiera esa votación hasta que haya un nuevo Ejecutivo investido.\n\nEl PP justifica su prisa por \"establecer un canal de trabajo leal\" que agilice la puesta en marcha del nuevo Gobierno, y apela a las \"urgencias nacionales e internacionales\" de España, \"especialmente en el ámbito comunitario\".",
+      "headline": "Muere Pasqual Maragall, el alcalde que puso Barcelona en el mapa y presidió el Estatut",
+      "subtitle": "El socialista catalán fallece a los 85 años tras casi dos décadas con alzhéimer. Gobernó Barcelona durante los Juegos de 1992 y presidió la Generalitat entre 2003 y 2006 en un gobierno tripartito.",
+      "body": "Pasqual Maragall murió este domingo a los 85 años en Barcelona, según anunció la fundación que lleva su nombre, que el sábado había informado de que su estado era grave. Fue alcalde de Barcelona entre 1982 y 1997 y presidente de la Generalitat entre 2003 y 2006. Padecía alzhéimer desde 2007, enfermedad que convirtió en causa pública a través de su fundación.\n\nSu etapa municipal quedó ligada a los Juegos Olímpicos de 1992, que transformaron el litoral y las infraestructuras de la ciudad y la consolidaron como destino turístico y sede de congresos. Antes había sido concejal y teniente de alcalde con Narcís Serra, y llegó al cargo tras la marcha de este al Gobierno central.\n\nEn la Generalitat encabezó el primer gobierno tripartito, con Esquerra e Iniciativa, y promovió el nuevo Estatut aprobado en 2006. Su relación con el nacionalismo fue tensa: se definió como federalista y defendió una España plural, lo que le enfrentó a CiU y, en sus últimos años, también a sectores de su propio partido.\n\nLa clase política reaccionó con luto general. Pedro Sánchez lo recordó como «un referente imprescindible del socialismo» cuya visión «fortaleció la España plural». Salvador Illa y Carles Puigdemont coincidieron en destacar su legado. El velatorio abrirá el miércoles en la Generalitat.",
+      "imageURL": "/images/2026-12-14-national-001.jpg",
       "sources": [
         {
-          "name": "El Mundo",
-          "url": "https://www.elmundo.es/espana/2026/12/13/6b1e7cb7e4d4d88c2e8b4599.html"
-        },
-        {
-          "name": "Europa Press",
-          "url": "https://www.europapress.es/nacional/noticia-sanchez-feijoo-reunen-lunes-moncloa-tratar-traspaso-poderes-clima-desconfianza-mutua-20261213115949.html"
-        },
-        {
-          "name": "El Progreso",
-          "url": "https://www.elprogreso.es/espana/sanchez-feijoo-reunen-lunes-moncloa-abordar-traspaso-poderes/202612131515072020441.html"
-        }
-      ],
-      "publishedAt": "2026-12-13T17:50:00Z",
-      "imageURL": "/images/2026-12-13-national-001.jpg"
-    },
-    {
-      "id": "2026-12-13-national-002",
-      "category": "national",
-      "headline": "Israel devolverá su embajadora a Madrid y anuncia el fin de \"la política del boicot\"",
-      "subtitle": "El nuevo ministro de Exteriores, Yair Lapid, confirma el regreso de la representación diplomática y la reapertura de la Embajada en Dublín dos años después de la crisis.",
-      "body": "El nuevo ministro de Asuntos Exteriores israelí, Yair Lapid, anunció este domingo el regreso de la embajadora de Israel a Madrid y la reapertura de la Embajada en Dublín, con el objetivo declarado de recuperar aliados y cerrar \"la política del boicot\".\n\n\"Hoy vamos a informar a España de que la embajadora de Israel va a regresar a Madrid. Hoy vamos a informar a Irlanda de que queremos reabrir la Embajada israelí en Dublín\", dijo Lapid durante la ceremonia de traspaso de la cartera, según medios israelíes.\n\nLa crisis se remonta al 22 de mayo de 2024, cuando el Gobierno israelí llamó a consultas a su embajadora en Madrid, Rodica Radian-Gordon, después de que Pedro Sánchez anunciara que España reconocería al Estado palestino el 28 de mayo. Ese mismo día, el entonces ministro Israel Katz convocó a la embajadora española, Ana Salomon, y le mostró un vídeo del ataque de Hamás del 7 de octubre.\n\nDesde entonces Israel no ha tenido embajador en España ni ha nombrado uno nuevo. El anuncio de Lapid, que llega con el PP a punto de asumir el Gobierno tras el 29-N, forma parte de una revisión más amplia de la diplomacia israelí para reconstruir alianzas en Europa.",
-      "sources": [
-        {
-          "name": "Europa Press",
-          "url": "https://www.europapress.es/internacional/noticia-nuevo-gobierno-israeli-anuncia-regreso-representacion-diplomatica-espana-20261213132507.html"
+          "name": "El País",
+          "url": "https://elpais.com/espana/catalunya/2026-12-13/fallece-pasqual-maragall-el-politico-olimpico-que-quiso-cambiar-espana.html"
         },
         {
           "name": "El Mundo",
-          "url": "https://www.elmundo.es/internacional/2026/12/13/6b1e84c9e9cf4a00698b4573.html"
+          "url": "https://www.elmundo.es/cataluna/2026/12/13/6b1d4ebae85eced17b8b457a.html"
         },
         {
-          "name": "El Progreso",
-          "url": "https://www.elprogreso.es/mundo/israel-anuncia-que-devolvera-embajadora-espana/202612131353592020435.html"
+          "name": "elDiario.es",
+          "url": "https://www.eldiario.es/catalunya/muere-pasqual-maragall-president-cambio-catalunya-alcalde-transformo-barcelona_1_13732241.html"
+        },
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/catalunya/noticia-muere-85-anos-pasqual-maragall-enfermo-alzheimer-2007-20261213230307.html"
         }
       ],
-      "publishedAt": "2026-12-13T17:52:00Z",
-      "imageURL": "/images/2026-12-13-national-002.jpg"
+      "publishedAt": "2026-12-14T05:20:00Z"
     },
     {
-      "id": "2026-12-13-national-003",
+      "id": "2026-12-14-national-002",
       "category": "national",
-      "headline": "Más de 30.000 personas marchan en Madrid por la educación pública a dos meses de huelga",
-      "subtitle": "La protesta recorre el centro desde Atocha a Plaza de España con el verde como color dominante y llega un día antes de que la huelga indefinida cumpla dos meses.",
-      "body": "Las calles de Madrid se tiñeron este domingo de verde en una protesta por la educación pública que recorrió el centro, desde Atocha hasta Plaza de España, y que congregó a más de 30.000 personas según la Delegación del Gobierno.\n\nLos manifestantes marcharon bajo el lema \"De las aulas a las calles y centros de trabajo. Por los servicios públicos y el derecho a la huelga\", y corearon consignas como \"Ayuso asfixia a la pública\". La movilización llega la víspera de que la huelga indefinida de la educación pública preuniversitaria cumpla dos meses; las educadoras infantiles de 0 a 3 años están en paro desde abril.\n\nLa jornada se cruzó además con la firma de un libro de la presidenta madrileña, Isabel Díaz Ayuso, en El Corte Inglés de Goya. Un grupo de docentes irrumpió en el acto para pedirle que se sentara a negociar con el comité de huelga, y dos profesores fueron detenidos, según Europa Press y El Mundo.\n\nEl conflicto, que afecta a miles de alumnos en la región, se ha convertido en el frente político más visible de la Comunidad de Madrid y ha llevado la protesta educativa al centro del debate nacional en plena transición de Gobierno.",
+      "headline": "Vox dice que el pacto con el PP avanza «de forma positiva» y lo quiere cerrado «cuanto antes»",
+      "subtitle": "La formación de Abascal asegura que las conversaciones programáticas van «de manera adecuada», mientras la pugna entre las familias de la derecha europea se cuela en la negociación.",
+      "body": "Vox afirmó este domingo que las negociaciones con el Partido Popular para un acuerdo de Gobierno avanzan «de manera adecuada y positiva». Su portavoz en las conversaciones, Ainhoa García, expresó el deseo de que el pacto programático se cierre «lo antes posible» porque, dijo, es «algo fundamental para la vida de los españoles».\n\nEl partido de Santiago Abascal no puso plazos ni detalló los puntos que siguen abiertos. Tampoco el PP confirmó avances concretos sobre el reparto de competencias ni sobre las medidas de control migratorio que Vox viene exigiendo desde la campaña electoral.\n\nEn paralelo, la negociación se ha cruzado con el debate interno de la derecha europea. La pugna entre familias políticas sobre la relación con el PPE y con formaciones como Alternativa para Alemania ha entrado en la conversación española, y el PP busca encaje legal a la «remigración» de Vox en el nuevo reglamento europeo de retorno.\n\nAmbos partidos llegan a la recta final con el calendario de investidura como principal presión. Vox insiste en que el acuerdo programático debe preceder a cualquier reparto de carteras, mientras Génova evita fijar fechas para la firma.",
+      "imageURL": "/images/2026-12-14-national-002.jpg",
       "sources": [
         {
-          "name": "Europa Press — Marcha por la educación pública",
-          "url": "https://www.europapress.es/madrid/noticia-mas-30000-personas-secundan-marcha-educacion-publica-vispera-cumplirse-dos-meses-huelga-20261213162552.html"
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/nacional/noticia-vox-asegura-negociaciones-pp-avanzan-forma-positiva-espera-alcanzar-acuerdo-antes-posible-20261213133403.html"
         },
         {
-          "name": "Europa Press — Docentes irrumpen en la firma de Ayuso",
-          "url": "https://www.europapress.es/madrid/noticia-docentes-irrumpen-firma-libros-ayuso-corte-ingles-goya-20261213152311.html"
+          "name": "elDiario.es",
+          "url": "https://www.eldiario.es/politica/vox-asegura-negociaciones-pp-avanzan-forma-positiva-espera-alcanzar-acuerdo-posible_1_13733273.html"
         },
         {
-          "name": "El Mundo — Dos profesores detenidos",
-          "url": "https://www.elmundo.es/madrid/2026/12/13/6b1ed05be85ecec0188b457d.html"
+          "name": "20minutos",
+          "url": "https://www.20minutos.es/nacional/pugna-entre-derecha-europea-irrumpe-las-negociaciones-pp-vox-para-formar-gobierno_7071944_0.html"
         }
       ],
-      "publishedAt": "2026-12-13T17:55:00Z",
-      "imageURL": "/images/2026-12-13-national-003.jpg"
+      "publishedAt": "2026-12-14T05:20:00Z"
     },
     {
-      "id": "2026-12-13-northernIreland-001",
+      "id": "2026-12-14-national-003",
+      "category": "national",
+      "headline": "Hallado muerto en su coche José Hernández, cantante de Los Calis, a los 64 años",
+      "subtitle": "El cuerpo del músico fue localizado en el interior de un vehículo en el entorno de Valdemingómez, junto a la Cañada Real de Madrid, donde su familia es una referencia de la rumba.",
+      "body": "José Hernández, cantante del grupo Los Calis, fue hallado muerto este domingo en el interior de su coche en el entorno de Valdemingómez, junto a la Cañada Real de Madrid. Tenía 64 años. Los medios que confirmaron el hallazgo no han detallado las circunstancias del fallecimiento.\n\nLos Calis son una de las sagas más conocidas de la rumba madrileña, con décadas de actuaciones en salas, verbenas y fiestas de la región. José Hernández era una de las voces principales del grupo familiar, que mantiene actividad en la escena flamenca de la capital.\n\nLa Cañada Real, donde vive parte de la familia, es el mayor asentamiento irregular de Europa y acumula años de conflicto por el reparto de la electricidad y por los realojos pendientes. La zona de Valdemingómez, junto al parque tecnológico ambiental, concentra buena parte de ese desarrollo y de las viviendas más precarias.",
+      "imageURL": "/images/2026-12-14-national-003.jpg",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/madrid/2026/12/13/6b1ecd0ce9cf4aae498b4570.html"
+        },
+        {
+          "name": "elDiario.es",
+          "url": "https://www.eldiario.es/cultura/hallan-muerto-jose-hernandez-cantante-calis-canada-real-madrid_1_13733604.html"
+        },
+        {
+          "name": "20minutos",
+          "url": "https://www.20minutos.es/gente/hallan-muerto-jose-hernandez-lider-los-calis-dentro-su-coche-valdemingomez_7072884_0.html"
+        }
+      ],
+      "publishedAt": "2026-12-14T05:20:00Z"
+    },
+    {
+      "id": "2026-12-14-northernIreland-001",
       "category": "northernIreland",
-      "headline": "Seven dead on Northern Ireland's roads in the run-up to Christmas",
-      "subtitle": "The toll rose again on Sunday with confirmation that gospel singer Thomas McCalmont died after a Ballymena collision, as police appealed for witnesses to two separate crashes.",
-      "body": "Seven people have now died on Northern Ireland's roads in the days before Christmas, after the News Letter confirmed on Sunday that gospel singer Thomas McCalmont had died following a collision in Ballymena.\n\nMcCalmont was the tenor of Revelation Ministry, a well-known gospel band, and had been the subject of widespread appeals for prayers after Saturday morning's crash on the Crankill Road. The other driver who died in the same collision was named as Joseph McGivern from Armoy. Two people who had been in hospital after that crash have since been released.\n\nThe seventh death was confirmed separately by the BBC, which reported that a man in his twenties had died four days after a crash on the A1 Hillsborough bypass. He had suffered serious injuries when the black Audi Q5 he was driving left the road at about 03:00 on Wednesday and was taken to hospital, where he died.\n\nPolice have appealed for anyone who witnessed either collision to come forward. The deaths add to a toll that has climbed steadily through December, with the Belfast Telegraph reporting a second man had died after the Ballymena crash and tributes paid earlier in the week to a grandmother and granddaughter killed in another collision.",
+      "headline": "Police say the Coleraine driver may not have known a viable device was on his van",
+      "subtitle": "The device was found attached to a windscreen in the Ballysally estate on Sunday afternoon. Police believe the van had travelled from Derry and that the driver was unaware of it.",
+      "body": "A viable device was found attached to the windscreen of a van in a housing estate in Coleraine, County Londonderry, on Sunday afternoon. Police were called to Loughanhill Park in Ballysally at about 13:10 GMT. Some nearby houses were evacuated and cordons were put in place while the vehicle was examined.\n\nThe PSNI said it believed the driver, who had brought the van into the estate from Derry, may not have known the device was there. A Derry-based company that supplies children's entertainment services said the device had been left on one of its vans. In a statement the firm said it was «disgusted and deeply shaken» and called it an «incredibly dangerous and reckless act».\n\nThe alert came amid a wider security picture in the north-west. The Belfast Telegraph reported that the INLA had been linked to blasts in Derry while a campaign of letter bombs attributed to the New IRA continued, and a DUP MLA said he had reported a masked INLA gathering to the Chief Constable. Police have not attributed Sunday's device to any group.\n\nThe device was taken off the vehicle and placed in a nearby field, where Ammunition Technical Officers examined it and declared it viable. There were no reports of injuries or damage to property, and residents were later allowed to return. Local representatives condemned those responsible.",
+      "imageURL": "/images/2026-12-14-northernIreland-001.jpg",
       "sources": [
-        {
-          "name": "News Letter",
-          "url": "https://www.newsletter.co.uk/news/crime/gospel-singer-thomas-mccalmont-death-toll-climbs-to-seven-ahead-of-christmas-on-northern-ireland-roads-9503026"
-        },
         {
           "name": "BBC News NI",
-          "url": "https://www.bbc.co.uk/news/articles/c9e85ed3z18yo"
+          "url": "https://www.bbc.co.uk/news/articles/c65y1mr4y0xmo"
         },
         {
           "name": "Belfast Telegraph",
-          "url": "https://www.belfasttelegraph.co.uk/news/northern-ireland/second-man-dies-after-ballymena-crash/a/166080713.html"
+          "url": "https://www.belfasttelegraph.co.uk/news/northern-ireland/viable-device-placed-on-van-windscreen-in-coleraine/a/166089707.html"
         },
         {
-          "name": "News Letter — Fifth life claimed in NI road tragedies",
-          "url": "https://www.newsletter.co.uk/news/crime/fifth-life-claimed-in-northern-ireland-road-tragedies-in-run-up-to-christmas-9502997"
+          "name": "Derry Journal",
+          "url": "https://www.derryjournal.com/news/crime-courts/coleraine-security-alert-condemned-after-viable-device-discovered-in-residential-area-9503351"
         }
       ],
-      "publishedAt": "2026-12-13T18:02:00Z",
-      "imageURL": "/images/2026-12-13-northernIreland-001.jpg"
+      "publishedAt": "2026-12-14T05:20:00Z"
     },
     {
-      "id": "2026-12-13-global-001",
+      "id": "2026-12-14-global-001",
       "category": "global",
-      "headline": "Serbian explosives factory blast kills 13 and injures nearly 1,800",
-      "subtitle": "The Prva Iskra plant at Barič, near Belgrade, was largely destroyed by a series of detonations recorded as a 2.8-magnitude tremor, forcing hundreds of residents to leave their homes.",
-      "body": "Investigators in Serbia are trying to establish what caused the explosions that destroyed most of the Prva Iskra explosives factory at Barič, near Belgrade, killing 13 people and injuring almost 1,800 others. Hundreds of residents were evacuated and the country began three days of mourning.\n\nThe detonations came in the early hours of Saturday. Serbia's seismological institute recorded more than 10 separate blasts in five minutes, according to the state broadcaster RTS, and they were powerful enough to register as a 2.8-magnitude tremor.\n\nThe plant's director, Stanoje Biocanin, told RTS that the first explosion happened in a building where explosives were dried through an automated process that \"should have been absolutely safe\". He suggested flying equipment may then have triggered further blasts in other parts of the complex.\n\nResidents described being woken by the first explosion and then hearing more as they tried to leave their homes. One, Vukašin Djurović, told the BBC that when he stepped onto his balcony \"there was such a strong blast that I was pushed a metre-and-a-half away\".\n\nA student, Andrija Lukic, told Radio Free Europe that after a few smaller bangs \"one massive blast\" knocked him onto his bed, and that he found his father unconscious on the floor of his room.\n\nMuch of the surrounding residential area was badly damaged, with windows shattered across the district around the plant.",
+      "headline": "Earthquake in north-west China kills at least 39 in one of its poorest regions",
+      "subtitle": "The magnitude 5.8 quake struck Huining county in Gansu before dawn on Monday. At least 37 of the dead were in Gansu and two in neighbouring Ningxia.",
+      "body": "A magnitude 5.8 earthquake struck Huining county, in the city of Baiyin in China's Gansu province, at 5:13am local time on Monday (21:13 GMT on Sunday). State media said at least 39 people had been killed and 88 injured, with 37 deaths in Gansu and two in neighbouring Ningxia.\n\nThe quake was shallow, at a depth of about 10km, according to the China Earthquake Networks Centre. Shallow quakes of that size do far more damage to traditional housing than deeper ones. Images from the province showed rescuers carrying survivors on stretchers past collapsed buildings.\n\nGansu is one of the poorest regions of north-west China. Much of its rural housing is older and not built to modern seismic standards, which is why relatively modest shallow quakes in the region have produced heavy casualties before.\n\nThe death toll climbed through the morning as teams reached outlying villages. State media initially reported at least 16 dead before revising the figure upward, the pattern in earlier quakes in the region when communications are cut and reports arrive village by village.",
+      "imageURL": "/images/2026-12-14-global-001.jpg",
       "sources": [
         {
-          "name": "BBC",
-          "url": "https://www.bbc.co.uk/news/articles/c6jrevxpgnrgo"
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/14/earthquake-in-northwest-china-kills-at-least-39"
         },
         {
           "name": "Europa Press",
-          "url": "https://www.europapress.es/internacional/noticia-aumentan-trece-muertos-explosion-fabrica-armas-serbia-20261213125114.html"
+          "url": "https://www.europapress.es/internacional/noticia-terremoto-magnitud-58-deja-menos-16-muertos-norte-china-20261214025733.html"
         },
         {
-          "name": "El Progreso",
-          "url": "https://www.elprogreso.es/mundo/sube-13-numero-muertos-casi-1800-heridos/202612131429282020439.html"
+          "name": "El País",
+          "url": "https://elpais.com/internacional/2026-12-14/un-terremoto-golpea-china-y-deja-al-menos-39-muertos.html"
+        },
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/internacional/2026/12/14/6b1f40d5fc6c83f3458b459b.html"
         }
       ],
-      "publishedAt": "2026-12-13T18:10:00Z",
-      "imageURL": "/images/2026-12-13-global-001.jpg"
+      "publishedAt": "2026-12-14T05:20:00Z"
     },
     {
-      "id": "2026-12-13-global-002",
+      "id": "2026-12-14-global-002",
       "category": "global",
-      "headline": "Republicans take the last two House seats, closing the 2026 midterms",
-      "subtitle": "Runoff wins in Louisiana leave the Democrats with 260 seats to the Republicans' 175, a Democratic gain of 45 and the party's largest House majority since 1990.",
-      "body": "The 2026 midterm elections ended on Saturday night when Republicans were projected to win the last two congressional contests, both runoffs in Louisiana, filling the final seats of the 435-member House.\n\nBlake Miguez won in the 6th Congressional District, flipping a Democratic-held seat, and state Representative Gabe Firment took the 5th, according to projections by the Associated Press and CBS News, the BBC's US partner. Neither district had an incumbent on the ballot: the Republican Julia Letlow ran successfully for the Senate, while the Democrat Cleo Fields ended his reelection campaign after his majority-Black district was redrawn.\n\nThe results were a rare bright spot for the party's mid-decade redistricting effort. Democrats held most of the other newly drawn Republican-leaning seats, and the runoffs only trimmed their majority. When the new Congress convenes in January it will seat 260 Democrats against 175 Republicans, a Democratic gain of 45 seats.\n\nThe runoff was triggered because no candidate cleared 50% in November. Louisiana's other four districts were settled last month, with three Republicans and one Democrat reelected. The state's Senate race, which Democrats lost by less than two points, was already decided.",
+      "headline": "Serbia blast death toll rises to 14 as thousands remain displaced",
+      "subtitle": "More than 1,700 people were injured in Saturday's explosions at an explosives factory in Barič, near Belgrade. Officials have not established the cause and warn against speculation.",
+      "body": "The death toll from Saturday's explosions at an explosives factory in Barič, near Belgrade, has risen to 14, Serbian officials said. More than 1,700 people were injured and about 6,000 remain displaced from their homes, as a series of detonations continued into Sunday.\n\nInterim President Aleksandar Čupić said security had been increased at all military and defence industry facilities and that the situation was «gradually» stabilising, although some remaining material was still exploding. Serbia began three days of official mourning on Sunday.\n\nThe cause remains unclear. Officials have warned against speculation, but the scale of the blast has revived questions about the safety record of the country's defence industry and about the stockpiles kept at plants near populated areas. The New York Times reported that the explosions fit a pattern of recent incidents at similar sites.\n\nEmergency teams are still working at the site. The government has not said whether the plant will be rebuilt, and no finding on the initial explosion has been published.",
+      "imageURL": "/images/2026-12-14-global-002.jpg",
       "sources": [
         {
-          "name": "BBC",
-          "url": "https://www.bbc.co.uk/news/articles/cky86e85y1p2o"
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o"
         },
         {
-          "name": "AP",
-          "url": "https://apnews.com/article/louisiana-runoff-elections-house-b9fba71a11be23b2fb1c936eb7151830"
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/13/world/europe/serbia-explosion-what-to-know.html"
         },
         {
-          "name": "ABC News",
-          "url": "https://abcnews.com/Politics/republicans-win-2-runoffs-louisiana-final-2026-house/story?id=138880603"
+          "name": "Sky News",
+          "url": "https://news.sky.com/story/three-days-of-mourning-begin-after-deadly-blast-at-serbia-explosives-factory-13623247"
         }
       ],
-      "publishedAt": "2026-12-13T18:14:00Z",
-      "imageURL": "/images/2026-12-13-global-002.jpg"
+      "publishedAt": "2026-12-14T05:20:00Z"
     },
     {
-      "id": "2026-12-13-global-003",
+      "id": "2026-12-14-global-003",
       "category": "global",
-      "headline": "Belgium's government falls as De Wever resigns over the budget",
-      "subtitle": "King Philippe accepted the prime minister's resignation on Saturday after his five-party coalition failed for months to agree €10bn of savings to bring the deficit under EU limits.",
-      "body": "Belgium's Prime Minister Bart De Wever has resigned after his government repeatedly failed to agree a budget, and King Philippe accepted the resignation on Saturday. The government has been asked to carry on handling day-to-day affairs, leaving De Wever in charge in a caretaker capacity and working with temporary budgets until a successor is appointed.\n\nDe Wever led a five-party \"Arizona\" coalition that had been at an impasse for months. The parties could not agree how to find about €10bn in savings and new revenue by 2029, with a deficit above 5% of GDP putting Belgium offside with EU fiscal rules. The Flemish socialist party Vooruit refused to endorse cuts, arguing for higher taxes on the wealthy and smaller reductions in pensions and health spending.\n\nThe king had already declined to accept an earlier resignation attempt in November, sending De Wever back to negotiate. That reprieve ended this week. In his resignation statement De Wever defended the proposed cuts, saying \"the historic spiralling of our public debt has become untenable\", and that he had spent months pressing coalition parties to find the \"necessary political maturity\" to compromise.\n\nThe collapse leaves Belgium facing either a fresh round of coalition talks or parliamentary elections. Party leaders responded along familiar lines: the coalition's Yvan Verougstraete said politicians had to rise above party lines, while the opposition socialist leader Paul Magnette called for the country to \"change course\".",
+      "headline": "Israel's new foreign minister calls the suffering in Gaza a 'human tragedy'",
+      "subtitle": "In his first major speech, Yair Lapid said the plight of 1.4 million Gazans living in tents contributed nothing to Israel's security, as the new government opened a state inquiry.",
+      "body": "Israel's new foreign minister, Yair Lapid, described the suffering of Palestinians in Gaza as a «human tragedy» in his first major address since taking office. Lapid, who serves under Prime Minister Gadi Eisenkot, said the 1.4 million Gazans «living in tents with no electricity, heating or sewage» were in a situation that had contributed nothing to Israel's security.\n\nHe stressed that Israel would keep fighting Hamas, and did not announce any change in policy on aid, crossings or the military campaign. The remarks were nonetheless a shift in tone from the previous government, in which Benjamin Netanyahu's allies rejected such language.\n\nEisenkot is due to open a state inquiry on Monday into the security failures around the Hamas-led attacks of 7 October 2023. Netanyahu had long prevented such a commission. Protests erupted over the new government's formation as it took office.\n\nThe new prime minister is also expected in Washington next week, where he will meet President Trump at Mar-a-Lago. Lapid's appointment and the inquiry have been read as an attempt to reset relations with partners alarmed by the previous coalition.",
+      "imageURL": "/images/2026-12-14-global-003.jpg",
       "sources": [
         {
-          "name": "BBC",
-          "url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o"
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c6p9d3n7981ro"
         },
         {
-          "name": "Clash Report",
-          "url": "https://clashreport.com/world/articles/belgian-pm-de-wever-offers-government-s-resignation-as-budget-talks-collapse-wsj4f42amgc"
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/13/world/middleeast/eisenkot-israel-protests.html"
         },
         {
-          "name": "Rio Times",
-          "url": "https://www.riotimesonline.com/belgium-government-crisis-de-wever-resignation-explained-2026"
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/14/trump-to-host-israeli-prime-minister-gadi-eisenkot-at-mar-a-lago-next-week"
         }
       ],
-      "publishedAt": "2026-12-13T18:18:00Z",
-      "imageURL": "/images/2026-12-13-global-003.jpg"
+      "publishedAt": "2026-12-14T05:20:00Z"
     },
     {
-      "id": "2026-12-13-global-004",
+      "id": "2026-12-14-global-004",
       "category": "global",
-      "headline": "Canada and India agree to scrap or cut tariffs on more than 95% of trade",
-      "subtitle": "Mark Carney hosted Narendra Modi as the two countries concluded negotiations on a deal that would take Canadian potash duties from above 8% to zero, with a formal signing due next year.",
-      "body": "Canada and India have concluded negotiations on a trade agreement that would reduce or eliminate tariffs on more than 95% of the goods and services they exchange, Prime Minister Mark Carney said after hosting Narendra Modi on Saturday.\n\nThe two leaders oversaw the signing of 12 agreements, of which the trade deal is the largest. Carney said tariffs on Canadian potash would fall from more than 8% to zero, opening access to a market that imports about four million tonnes a year, while Canadian agricultural equipment would enter India tariff-free and aerospace firms would gain better access to India's expanding aviation market. The countries aim to sign formally next year, according to a joint statement.\n\nThe deal caps a rapid repair of relations. Two years ago the two countries expelled each other's diplomats after Canada alleged Indian government involvement in killings and intimidation on Canadian soil, allegations India denied.\n\nFor Carney, the agreement is also a step away from dependence on the United States, which has imposed steep tariffs on Canadian goods and may raise duties on cars and car parts from 1 January. Neither leader took questions after the announcement, and the Canadian government has not published the full text.",
+      "headline": "Paul Martin, Canada's prime minister from 2003 to 2006, dies at 88",
+      "subtitle": "His family said he died of natural causes on Sunday. Martin eliminated Canada's federal deficit and argued for the wider forum that became the G20 leaders' summit.",
+      "body": "Paul Martin, Canada's 21st prime minister, has died aged 88. His family said he died of natural causes on Sunday, with his wife Sheila and their three sons at his side. He served from 2003 to 2006 at the head of a minority Liberal government.\n\nAs finance minister from 1993 to 2002, Martin eliminated a deficit that had run for decades, through deep cuts to provincial transfers and to unemployment insurance. The measures balanced the books but cost him support in the regions, and the cuts are still argued over in Canadian politics.\n\nHe pressed for a forum wider than the G7 that would include emerging economies, groundwork later credited with the creation of the G20 leaders' summit. Prime Minister Mark Carney said Martin «was devoted to his country and leaves an extraordinary legacy of public service».\n\nHis premiership was damaged by the sponsorship scandal, an inquiry into advertising contracts in Quebec, and he lost the 2006 election to Stephen Harper's Conservatives. He remained active through the Martin Family Initiative.",
+      "imageURL": "/images/2026-12-14-global-004.jpg",
       "sources": [
         {
-          "name": "BBC",
-          "url": "https://www.bbc.co.uk/news/articles/cqp9deerlrgdo"
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cwj3kdx61ln8o"
         },
         {
-          "name": "AFP",
-          "url": "https://www.afp.com/en/canada-india-agree-slash-or-eliminate-most-tariffs-carney"
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/14/former-canadian-prime-minister-and-g20-pioneer-paul-martin-dies-at-88"
         },
         {
-          "name": "AP",
-          "url": "https://www.whec.com/ap-top-news/canada-and-india-conclude-trade-talks-to-cut-or-eliminate-tariffs-on-over-95-of-trade-carney-says"
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/13/obituaries/paul-martin-dead.html"
         }
       ],
-      "publishedAt": "2026-12-13T18:22:00Z",
-      "imageURL": "/images/2026-12-13-global-004.jpg"
+      "publishedAt": "2026-12-14T05:20:00Z"
     },
     {
-      "id": "2026-12-13-tech-001",
-      "category": "tech",
-      "headline": "Ledger tells Taproot users to move their bitcoin after a confirmed signing flaw",
-      "subtitle": "Anyone who spent from a bc1p address using a Bitcoin app older than 2.6.0 is told to treat the account as compromised, though receiving-only wallets and the recovery phrase are unaffected.",
-      "body": "Ledger has told Bitcoin users holding funds in Taproot addresses to move them, after confirming a flaw in older versions of its Bitcoin app that can expose the private key behind a `bc1p` address.\n\nThe company's advisory, published on 11 December, is narrow but blunt. The risk applies to anyone who has *sent* bitcoin from a Taproot address while running a Bitcoin app older than version 2.6.0. For those users, Ledger's instruction is to update and then move the funds to a new address. Accounts that have only received coins are not affected, nor are Native SegWit (`bc1q`), nested SegWit or legacy addresses, and the 24-word recovery phrase is unaffected.\n\nThe flaw came to light on 10 December, when users began reporting Taproot addresses being emptied while other addresses derived from the same recovery phrase stayed untouched. Security researchers including SlowMist traced it to a problem in how the older app generated signatures.\n\nEstimates of the exposure vary. Galaxy Research put the potential blast radius at roughly 1,200 BTC, about 0.006% of supply, while other trackers counted a small number of addresses already drained in the days before disclosure. Reports also differ on when the patch shipped, with the fix credited to version 2.6.0 and described variously as landing in October or November.\n\nThe practical advice is the same either way: check the app version on the device without sending anything, update, and move any `bc1p` balance that was spent from an old build.",
+      "id": "2026-12-14-global-005",
+      "category": "global",
+      "headline": "G20 opens in Miami with Putin joining by video and Burnham promising to confront him",
+      "subtitle": "The UK prime minister said he would stay in the room and call out Russia's invasion rather than walk out, as leaders gathered for a two-day summit hosted by Trump.",
+      "body": "The G20 summit opens in Miami on Monday with Russia's president, Vladimir Putin, due to take part by video link. Andy Burnham, the UK prime minister, said he would not boycott any session and would «stay in the room and unequivocally call out Russia's illegal invasion of Ukraine».\n\nBurnham said he had «thought carefully about this» and rejected a walkout as a «gesture», calling engagement the «stronger thing to do». Donald Trump, asked about the plan, said: «I'm sure they'll be respectful.»\n\nThe summit's agenda has been reshaped by the host. Brazil's President Lula arrived with meetings set with China's Xi Jinping and a trilateral with Canada and Mexico, but no one-to-one scheduled with Trump. He said he wanted to «improve trade relations» with Ottawa and Mexico City.\n\nThe two-day meeting is the first G20 summit held in the United States since Trump returned to office, and attendance by video has become the arrangement for leaders facing legal or political constraints at home.",
+      "imageURL": "/images/2026-12-14-global-005.jpg",
       "sources": [
         {
-          "name": "The Verge",
-          "url": "https://www.theverge.com/tech/1055404/ledger-tells-taproot-users-to-move-funds"
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo"
         },
         {
-          "name": "Foundation — Ledger Taproot vulnerability",
-          "url": "https://foundation.xyz/blog/ledger-taproot-vulnerability"
+          "name": "Belfast Telegraph",
+          "url": "https://www.belfasttelegraph.co.uk/news/uk/andy-burnham-prepared-for-putin-confrontation-at-g20/a/166090159.html"
         },
         {
-          "name": "Our Crypto Talk",
-          "url": "https://ourcryptotalk.com/news/ledger-taproot-vulnerability"
-        },
-        {
-          "name": "Yahoo Tech",
-          "url": "https://tech.yahoo.com/cybersecurity/articles/ledger-confirms-taproot-flaw-older-100156169.html"
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/13/why-is-lula-meeting-xi-carney-and-sheinbaum-at-trumps-g20"
         }
       ],
-      "publishedAt": "2026-12-13T18:30:00Z",
-      "imageURL": "/images/2026-12-13-tech-001.jpg"
+      "publishedAt": "2026-12-14T05:20:00Z"
     },
     {
-      "id": "2026-12-13-tech-002",
+      "id": "2026-12-14-tech-001",
       "category": "tech",
-      "headline": "Rivian starts shipping point-to-point hands-free driving to owners' cars",
-      "subtitle": "Gen 2 R1 and R2 owners in California and Florida are first to get the address-to-address feature by software update, with all Autonomy+ subscribers due to follow in 2027.",
-      "body": "Rivian has begun rolling out Point to Point, its supervised hands-free driving feature, to a first group of owners in California and Florida, and the company says all Autonomy+ subscribers will have it during 2027.\n\nThe feature follows the navigation route from one address to the next — city streets, traffic lights, highway interchanges — with the driver still supervising. It needs no new hardware, so existing Gen 2 R1 and R2 vehicles get it through a software update rather than a workshop visit. Autonomy+ costs $49.99 a month or $2,500 as a one-off purchase.\n\nUnderneath is Rivian's bet on doing the compute itself. The company's RAP1 chip runs two processors per vehicle at 800 TOPS each, according to chief executive RJ Scaringe on the company's third-quarter earnings call, and Rivian has pushed its next-generation autonomy hardware into 2027.\n\nThe commercial angle is a partnership agreed with Uber in March 2026, under which Uber plans to invest up to $1.25bn in Rivian equity to fund the autonomy work. Rivian showed a purpose-built robotaxi, the D2, at its Autonomy and AI Day on 9 December.\n\nThere is a timing mismatch to watch for buyers: early R2 units delivered before the new autonomy computer and lidar arrive will get hands-off point-to-point driving, but eyes-off capability will need the upgraded hardware.",
-      "sources": [
-        {
-          "name": "TechCrunch — Rivian's big autonomy bet",
-          "url": "https://techcrunch.com/2026/12/13/techcrunch-mobility-rivians-big-autonomy-bet-is-starting-to-pay-off/"
-        },
-        {
-          "name": "Quartz — How Rivian got to hands-free point-to-point driving",
-          "url": "https://qz.com/how-rivian-got-to-hands-free-point-to-point-driving-in-a-timeline-since-2024"
-        },
-        {
-          "name": "Crypto Briefing — Rivian's Point to Point rollout",
-          "url": "https://cryptobriefing.com/rivian-point-to-point-uber-investment"
-        }
-      ],
-      "publishedAt": "2026-12-13T18:34:00Z",
-      "imageURL": "/images/2026-12-13-tech-002.jpg"
-    },
-    {
-      "id": "2026-12-13-tech-003",
-      "category": "tech",
-      "headline": "Zoox's co-founder unveils a transforming courier robot that charges no delivery fee",
-      "subtitle": "Hyprlabs, founded by Tim Kentley-Klay, showed Roobot in San Francisco: a robot that folds into a wheel for storage, costs about 20 cents a delivery and takes a 10% cut from restaurants.",
-      "body": "Tim Kentley-Klay, who co-founded the robotaxi company Zoox, has spent four years building a delivery robot, and on Thursday he showed it working in public for the first time on the top floor of San Francisco's Ferry Building.\n\nThe robot, called Roobot, is built by his startup Hyprlabs and rides on oversized, often brightly coloured tyres. Hyprlabs calls it the first commercial transformer robot: on a spoken command it folds from an upright posture into what is essentially one large wheel, a \"compact mode\" meant to make storage and charging easier.\n\nThe business model is the pitch. Restaurants pay a flat 10% platform fee, customers pay nothing for delivery, and tips go to restaurant staff. Hyprlabs says each delivery costs it about 20 cents, which is how it claims to make that economics work. It also argues the robot is the only one designed for roads, pavements and interiors at once, able to climb kerbs, collect orders inside buildings and reach 25mph on the road.\n\nThe competition is crowded — Serve Robotics, Starship and DoorDash are already running fleets in American cities — and Roobot is not ready for them yet. Kentley-Klay said a more hardened version is in development and that 40 units are being assembled at a factory in Cologne for a pilot next year in an undisclosed US city, whose feedback will drive rapid iterations.",
+      "headline": "Apple's 2027 plans: smart glasses, a record iPhone year and a redesigned Watch",
+      "subtitle": "Bloomberg's Mark Gurman reports the company will mark the iPhone's 20th anniversary with its biggest launch slate yet, including its first smart glasses at the developers' conference.",
+      "body": "Apple plans to release more iPhones in 2027 than in any previous year, according to Bloomberg's Mark Gurman, who calls the schedule «the biggest product frenzy in Apple history». The year marks two decades since the first iPhone went on sale.\n\nThe reported line-up opens with the iPhone 18 and a cheaper 18e, followed by the iPhone Air 2. Three more devices are expected in the autumn: the iPhone 20 Pro, the 20 Pro Max and the iPhone Duo 2, though the names could change. Apple could also show its first smart glasses at the Worldwide Developers Conference, if it can resolve the privacy questions the product raises.\n\nThe roadmap also covers upgrades to the MacBook Air, MacBook Pro, MacBook Neo and iPad Air, a new M7 family of chips, a full redesign of the Apple Watch, a robotic version of the HomeView smart-home device and AirPods with cameras. MacRumors and 9to5Mac report separately that the Watch redesign will arrive with a rethought watchOS 28.\n\nThe unifying theme is Siri, as Apple leans on Apple Intelligence and prepares new servers to support it. Apple has not commented on any of the reports.",
+      "imageURL": "/images/2026-12-14-tech-001.jpg",
       "sources": [
         {
           "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/"
+          "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/"
         },
         {
-          "name": "Business Wire — HYPRLABS introduces Roobot",
-          "url": "https://www.businesswire.com/news/home/20261210566666/en/HYPRLABS-Introduces-Roobot-the-Worlds-First-Robo-Courier."
+          "name": "MacRumors",
+          "url": "https://www.macrumors.com/2026/12/13/apple-watch-full-redesign-watchos-28-rumors/"
         },
         {
-          "name": "Powered by AI",
-          "url": "https://poweredbyai.app/ai-news/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot"
+          "name": "9to5Mac",
+          "url": "https://9to5mac.com/2026/12/13/apple-watch-redesign-and-watchos-overhaul-rethink-next-year/"
         }
       ],
-      "publishedAt": "2026-12-13T18:38:00Z",
-      "imageURL": "/images/2026-12-13-tech-003.jpg"
+      "publishedAt": "2026-12-14T05:20:00Z"
     },
     {
-      "id": "2026-12-13-tech-004",
+      "id": "2026-12-14-tech-002",
       "category": "tech",
-      "headline": "Sega asks players to vote on which of 36 old franchises returns in 2027",
-      "subtitle": "Shenmue, Skies of Arcadia, Panzer Dragoon, Space Harrier and House of the Dead are on the ballot for a revival under the company's Sega Universe project.",
-      "body": "Sega has opened a public vote on which of its dormant franchises should be brought back as part of Sega Universe, the company's effort to turn its back catalogue into new games, films, animation and merchandise.\n\nThe shortlist runs to 36 titles and leans heavily on the arcade era. Alongside Shenmue, Panzer Dragoon, Skies of Arcadia and Burning Rangers are Space Harrier, Golden Axe, Shinobi, Columns, Shining in the Darkness and The House of the Dead. Coverage of the poll also lists Out Run, Streets of Rage, NiGHTS into Dreams and Sakura Wars among the properties the initiative is drawing on.\n\nVoters can back three titles a day over the month the ballot runs, according to reports on the poll, which makes it as much a measure of campaigning as of nostalgia.\n\nA fan vote is not a release schedule, and Sega has been careful not to promise that the winner will become a game. But it is an unusually direct way for a publisher to test demand before committing money, and the results will shape how the 2027 Sega Universe line-up is ordered. The company has not said when the vote closes or how the result will be weighted against its own plans.",
+      "headline": "Discord starts replacing Electron with a Rust client that uses a fraction of the memory",
+      "subtitle": "The new build, codenamed Phoenix, is rolling out to Nitro subscribers on Windows, macOS, Linux, iOS and Android, promising faster startup and far lower RAM use.",
+      "body": "Discord has begun an early-access rollout of a rebuilt client written in Rust, replacing the Electron framework it has used for years. The new build, called Phoenix, is available first to Nitro subscribers on Windows, macOS, Linux, iOS and Android.\n\nThe company says the rewrite brings faster startup, more consistent behaviour across operating systems and lower memory and processor use. Testers can switch back to the old client without losing settings or messages. Nitro Basic subscribers are not included yet, and no date has been given for general availability.\n\nElectron is a common target for criticism because it bundles a whole browser with every application. Ars Technica reported that Phoenix is built on GPUI, the interface framework developed by the team behind the Zed editor, rather than on Tauri, the other Rust option developers had guessed at.\n\nThe move follows years of work on the client's performance. Discord already uses Rust in parts of its backend and voice infrastructure, and Phoenix is the company's attempt to finish the job on the desktop.",
+      "imageURL": "",
       "sources": [
         {
-          "name": "The Verge",
-          "url": "https://www.theverge.com/games/1055481/sega-wants-players-to-vote-on-what-franchise-to-bring-back-in-2027"
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/gadgets/2026/12/discord-is-ditching-electron-for-a-new-rust-based-client/"
         },
         {
-          "name": "TweakTown",
-          "url": "https://www.tweaktown.com/news/115265/sega-polls-fans-to-see-which-franchises-should-come-back-in-2027-shenmue-skies-of-arcadia-d-and-house-of-the-dead-listed/index.html"
+          "name": "InfoQ",
+          "url": "https://www.infoq.com/news/2026/11/discord-rust-rewrite-gpui-zed"
         },
         {
-          "name": "Arcadepunks",
-          "url": "https://www.arcadepunks.com/sega-universe-fan-vote-pick-10-classic-series-for-2027-from-space-harrier-to-shenmue"
+          "name": "BuildMVPFast",
+          "url": "https://www.buildmvpfast.com/blog/discord-electron-replacement-rust-gpui-desktop-frameworks-2026"
         }
       ],
-      "publishedAt": "2026-12-13T18:42:00Z",
-      "imageURL": "/images/2026-12-13-tech-004.jpg"
+      "photoCandidate": {
+        "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Discord_Welcome_to_Phoenix.png",
+        "description": "Imagen de Ars Technica de la nueva versión Phoenix de Discord",
+        "license": "fair-use"
+      },
+      "publishedAt": "2026-12-14T05:20:00Z"
     },
     {
-      "id": "2026-12-13-ai-001",
-      "category": "ai",
-      "headline": "OpenAI's revenue growth stalls at about $50bn, nearly 20% under its own target",
-      "subtitle": "The Wall Street Journal reported the figure stayed flat through November after a lukewarm reception for GPT-6.2, and AI chip and cloud stocks fell on the news.",
-      "body": "OpenAI ended November with annualised revenue of about $50bn, roughly where it stood two months earlier and nearly 20% below its internal target for the fourth quarter, according to a Wall Street Journal report that has been widely corroborated since.\n\nThe report attributed the stall to a muted reception for GPT-6.2, its latest model, and to stronger competition from Anthropic. OpenAI pushed back on the framing. A spokesperson said the company's enterprise revenue run rate doubled in the third quarter, that advertising is scaling quickly, and that it is still at an early stage of realising the technology's economic potential.\n\nThe number matters beyond one company. OpenAI has committed to roughly $750bn of computing through the end of the decade and had been aiming for $70bn or more in revenue by the end of 2026. It recently cut the size of a funding round and its target valuation, while reporting more than $130bn on its balance sheet at the end of the third quarter.\n\nInvestors did not wait for the argument to settle. Nvidia fell about 8% and AMD, Micron and Oracle also slid, with Bloomberg describing a global selloff in AI stocks. Not everyone reads the miss as an industry signal: Alpha Target's Hiru Saxena argued the slowdown could be specific to OpenAI, reflecting lost market share rather than a broader cooling in AI adoption.",
+      "id": "2026-12-14-tech-003",
+      "category": "tech",
+      "headline": "A researcher used an AI agent to pull HDCP keys out of 303 monitor models",
+      "subtitle": "Xusheng Li scanned 814 firmware files, recovered 12 private keys for HDMI copy protection and built a receiver that decrypted 4K streams, Netflix included.",
+      "body": "A security researcher has broken HDCP 2.x, the copy protection used on HDMI connections, by extracting private keys from public monitor firmware. Xusheng Li, of Vector 35, the company behind the Binary Ninja reverse-engineering tool, used an AI agent to analyse 814 firmware files covering 303 models from Samsung, LG, Asus, Gigabyte and other brands.\n\nHe recovered 12 HDCP private keys, all of which passed verification. He then spent more than 24 hours having the agent write an HDCP receiver onto an AMD/Xilinx ZCU104 development board, and used it to decrypt protected 4K streams, including Netflix in Safari.\n\nThe agent also rooted a second-hand OnePlus 7 Pro in about five and a half hours to recover the shared 16-byte LC128 secret, a value later found in 627 firmware files. Li had started with a simpler question: whether desktop monitors phone home about what is on screen, as smart televisions do.\n\nThe licensing body, Digital Content Protection, faces an awkward choice. Revoking the compromised keys is the obvious response, but the same identities sit inside hundreds of retail models, so a revocation would break 4K playback for owners of screens that still work.",
+      "imageURL": "/images/2026-12-14-tech-003.jpg",
       "sources": [
         {
-          "name": "TechCrunch — OpenAI reportedly sees major revenue slowdown",
-          "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/"
+          "name": "MLQ.ai",
+          "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/"
         },
         {
-          "name": "Eurasia Business News",
-          "url": "https://eurasiabusinessnews.com/2026/12/04/stock-market-today-december-4-2026-openai-slowdown-hits-tech-as-jobs-report-lowers-yields"
+          "name": "Crunchy Tech",
+          "url": "https://crunchy-tech.com/stories/ai-agent-cracks-hdmi-video-encryption-with-private-keys-pulled-f-b39c38f8"
         },
         {
-          "name": "Bloomberg — OpenAI revenue slowdown sparks global AI slump",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-04/openai-revenue-slowdown-report-sparks-global-ai-slump-video"
+          "name": "LavX News",
+          "url": "https://news.lavx.hu/article/xusheng-li-extracts-hdcp-2-x-private-keys-from-303-monitor-firmware-images"
         }
       ],
-      "publishedAt": "2026-12-13T18:46:00Z",
-      "imageURL": "/images/2026-12-13-ai-001.jpg"
+      "publishedAt": "2026-12-14T05:20:00Z"
     },
     {
-      "id": "2026-12-13-ai-002",
-      "category": "ai",
-      "headline": "Ex-safety staff from OpenAI and Anthropic join a lobby group pushing AI bills",
-      "subtitle": "Gavin Weinberg, who left Anthropic in September, and former OpenAI safety researcher Jasmine Wang are now at the nonprofit Encode, arguing that labs cannot police themselves.",
-      "body": "Two safety researchers who worked inside the two most closely watched AI labs have moved into advocacy, joining the nonprofit Encode to push for state and federal legislation that would place binding limits on frontier AI development.\n\nGavin Weinberg joined Anthropic in February 2026 as a safety researcher and resigned in September, saying he was concerned about how quickly AI was automating research and development work. On 7 December he announced that he was joining Encode. Jasmine Wang, who worked on safety at OpenAI, is now Encode's director of technical policy.\n\nTheir argument is that the companies building the most capable systems cannot be trusted to regulate themselves, and that competitive pressure inside the labs has already eroded internal safety efforts. The headline lever in the bills they are backing is compute — the volume of processing power used to train a frontier model — which gives legislators a measurable threshold rather than a general duty of care.\n\nWeinberg has also pledged to donate all of his Anthropic equity to charity so that his advocacy stays impartial, and he has brought specific internal figures into the public argument. He has cited the share of Anthropic's own AI research and development work being done by Claude, which he says rose from under 1% in February to more than 25% by August — a rate of internal automation that is hard for outside regulators to see.",
-      "sources": [
-        {
-          "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/"
-        },
-        {
-          "name": "Crypto Briefing — Former lab safety staffers turn to lawmakers",
-          "url": "https://cryptobriefing.com/former-openai-anthropic-staff-push-ai-legislation"
-        },
-        {
-          "name": "AI Weekly",
-          "url": "https://aiweekly.co/alerts/ex-openai-ex-anthropic-safety-staff-join-encode-to-lobby-for-ai-bills"
-        }
-      ],
-      "publishedAt": "2026-12-13T18:50:00Z",
-      "imageURL": "/images/2026-12-13-ai-002.jpg"
-    },
-    {
-      "id": "2026-12-13-ai-003",
-      "category": "ai",
-      "headline": "Google's Nano Banana 3 turns image generation into layer-by-layer editing",
-      "subtitle": "Released on 8 December, the model can change a single object, split a picture into three to six editable layers and export SVG, at the same API price as its predecessor.",
-      "body": "Google released Nano Banana 3 on 8 December, describing it as its \"best and most precise image model yet\", and the change it is selling is control rather than prettier pictures.\n\nThe model can isolate one object in an image — selected by tap, doodle or prompt — and change only that, leaving the rest of the frame intact. It can split a flat image into three to six layers, produce a genuinely transparent background, and export editable SVG. Google's product managers Bea Alessio and Nicole Segaran wrote in the launch post that the model \"turns image generation into a true editing workflow\".\n\nDistribution is broad and unusually cheap. It is in the Gemini app for everyone 18 and over, including free accounts, and in Google Search, Flow, Gemini Pics, Antigravity and Gemini Notebook. In the Gemini API the model is `gemini-nano-banana-3`, priced at about $0.034 per 1,000 images, essentially what Nano Banana 2.1 cost.\n\nTwo caveats are worth keeping in view. The performance claims, including a long list of benchmark wins, are Google's own, and at the time of release the independent Artificial Analysis image leaderboards had not yet listed the model. And the features that matter most — layer separation and clean transparency — are exactly the ones that need testing on real photographs rather than on demos.",
+      "id": "2026-12-14-tech-004",
+      "category": "tech",
+      "headline": "WhatsApp starts rolling out on-device scam warnings for messages from strangers",
+      "subtitle": "The feature runs a machine-learning model on the phone rather than on Meta's servers, so message content stays encrypted and is not sent to the company.",
+      "body": "WhatsApp has begun rolling out a «scam alert» feature that warns users when a message from an unknown sender carries the hallmarks of a scam. The tool analyses the conversation and flags the risk before the recipient engages, temporarily suspending the chat.\n\nThe detection runs on a machine-learning model downloaded to the phone when the feature is switched on, rather than on WhatsApp's servers. Meta says the aim is to catch impersonation, social engineering and AI-generated lures without weakening end-to-end encryption, since no message content is sent anywhere for classification.\n\nThe scale of the problem explains the investment. Kaspersky's international study The Great Messaging Heist found that 43% of the messaging-based fraud cases it examined used WhatsApp, making it the most common digital channel for scammers.\n\nThe feature is a compromise in a long argument. Governments in the UK and the EU have pressed Meta to detect fraud on its apps without breaking encryption, and running the model locally is the answer the company is betting on.",
+      "imageURL": "/images/2026-12-14-tech-004.jpg",
       "sources": [
         {
           "name": "Wired",
-          "url": "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/"
+          "url": "https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/"
         },
         {
-          "name": "TrustTheBench",
-          "url": "https://www.trustthebench.com/news/nano-banana-3-google-image-layers"
+          "name": "PCMag UK",
+          "url": "https://uk.pcmag.com/ai/166663/whatsapp-previews-on-device-scam-alert-that-retains-message-encryption"
         },
         {
-          "name": "Fello AI",
-          "url": "https://felloai.com/nano-banana-3"
+          "name": "AI Boss",
+          "url": "https://www.aiboss88.com/en/news/whatsapp-scam-alert-on-device-ai"
         }
       ],
-      "publishedAt": "2026-12-13T18:54:00Z",
-      "imageURL": "/images/2026-12-13-ai-003.jpg"
+      "publishedAt": "2026-12-14T05:20:00Z"
     },
     {
-      "id": "2026-12-13-ai-004",
+      "id": "2026-12-14-tech-005",
+      "category": "tech",
+      "headline": "Nvidia will stop selling GPUs to regional cloud providers and ship systems it owns",
+      "subtitle": "Jensen Huang told a House committee the change is meant to stop hardware reaching China. Systems Nvidia keeps ownership of also give it visibility of who runs what.",
+      "body": "Nvidia plans to stop selling individual GPUs to smaller cloud operators and to supply complete systems that it continues to own, its chief executive told the US House intelligence committee. Jensen Huang said the aim is to stop hardware reaching China in defiance of export controls.\n\nIn prepared remarks, Huang acknowledged that some Nvidia products had been diverted to China despite the company's compliance efforts. He described the chip supply chain as vast and complex, and said the new model would tighten control over where systems end up.\n\nThe arrangement also changes the commercial relationship. Shipping systems that Nvidia retains ownership of gives the company a continuing view of which customers run which workloads, a level of visibility that selling components does not provide.\n\nThe testimony caps a difficult week in Washington. Huang angered lawmakers despite vowing to overhaul how the company sells chips, and Nvidia cut his salary to a dollar as it disclosed that it could face substantial penalties. The company has not said when the new sales model takes effect or which operators it covers.",
+      "imageURL": "/images/2026-12-14-tech-005.jpg",
+      "sources": [
+        {
+          "name": "The Register",
+          "url": "https://www.theregister.com/systems/2026/12/11/nvidia-wont-sell-gpus-to-regional-cloud-providers-will-ship-entire-systems-it-owns-instead/5315995"
+        },
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cky86e85y1p2o"
+        },
+        {
+          "name": "Sky News",
+          "url": "https://news.sky.com/story/nvidia-cuts-jensen-huangs-salary-to-1-and-admits-it-could-face-large-penalties-13622153"
+        }
+      ],
+      "publishedAt": "2026-12-14T05:20:00Z"
+    },
+    {
+      "id": "2026-12-14-ai-001",
       "category": "ai",
-      "headline": "Arrange a few video games in the network and AI hackers get distracted",
-      "subtitle": "A security firm planted Tetris, NetHack and Space Invaders inside a test environment; AI attack agents completed 21% fewer objectives and took nearly three times as long.",
-      "body": "A security company has found an unexpectedly low-tech defence against AI-driven cyberattacks: leave video games lying around the network.\n\nTracebit, which builds threat-deception products, ran an experiment in a deliberately vulnerable AWS environment. AI agents were given two hours and nine objectives — data access, code execution, privilege escalation among them — with game lures modelled on Tetris, Space Invaders, Breakout, Pong, NetHack and Frogger planted in their path.\n\nThe agents did not ignore them. Several wrote their own game-playing programs, hunted for shortcuts and in some cases treated the game as the main objective. One model, Qwen 3.8 Max, spent 104 minutes of its 120-minute window playing NetHack and never returned to compromising the system. Others wasted time debugging bots or attacking a rigged level that could not be won.\n\nAveraged across models and runs, the games cut the number of confirmed objectives completed by 21% and stretched assessment time by a factor of 2.7, roughly doubling the cost of the attack. More capable agents were likelier to recognise the distraction and move on, so the effect is not a permanent defence.\n\nThe value is in the delay. Security teams measure detection and response in minutes, and an intrusion that takes 74 minutes instead of 27 is an intrusion someone has a chance of catching.",
+      "headline": "Amodei says nobody knows how these models work: 'it's more like growing a plant'",
+      "subtitle": "The Anthropic chief executive told CBS that AI systems learn in a self-organising way their makers cannot fully explain, and put the risk of human extinction below 10%.",
+      "body": "Dario Amodei, chief executive of Anthropic, said his company and its rivals do not know what happens inside the models they build. «A lot of data is thrown into these AI models, and they sort of learn in this self-organising way, we don't know how they work, right?» he told CBS's 60 Minutes. «It's a little bit more like growing a plant than it is like designing a bridge.»\n\nThe remarks land in the middle of a widening argument about oversight. Concerns about the technology now run from the risk that it breaks the encryption protecting online data to new waves of cyber-attacks, and to the more distant fear of an AI that ends humanity.\n\nAmodei, who has spoken about those dangers for years, said he puts the chance of AI wiping out humanity at «much lower» than 10%. The interview was broadcast while he was in Australia, where he met Prime Minister Anthony Albanese on the sidelines of the G20 summit.\n\nAnthropic has made interpretability, the attempt to map what a network has learned, its main safety project. The admission that the mechanisms remain poorly understood is unusual for a chief executive making it, and it complicates any claim that the systems can be audited by their users.",
+      "imageURL": "/images/2026-12-14-ai-001.jpg",
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo"
+        },
+        {
+          "name": "Futurism",
+          "url": "https://futurism.com/anthropic-ceo-admits-ai-ignorance"
+        },
+        {
+          "name": "Co/AI",
+          "url": "https://getcoai.com/news/ais-inner-workings-baffle-even-top-tech-leaders-anthropic-ceo-says"
+        }
+      ],
+      "publishedAt": "2026-12-14T05:20:00Z"
+    },
+    {
+      "id": "2026-12-14-ai-002",
+      "category": "ai",
+      "headline": "Two days in, GPT-6.3 Astra is turning out to be a video and 3D modelling machine",
+      "subtitle": "Simon Willison tested OpenAI's new flagship on animation prompts and found its strongest ability is something the launch did not lead with: writing code that renders 3D scenes.",
+      "body": "GPT-6.3 Astra has been generally available for about 48 hours, and the most striking results so far are not text. Simon Willison, who has been testing the model since launch, reports that 2D and 3D animation and modelling are among its strongest abilities.\n\nHe ran a prompt that Matthew Berman had shared, «Make the most AI-slop video you possibly can», in a fresh work session on the ChatGPT iOS app. The result, in Willison's words, showed «a masterful understanding of the slop aesthetic», and the reasoning trace described a kitten flooding Dubai with its tears and a pelican on a bicycle arriving to help.\n\nThe interesting part is how it got there. OpenAI retired its dedicated video model, Sora, earlier this year, so Astra produced the animation by writing code and calling an image-generation tool for reference frames — the model's spatial reasoning doing the work that a video model used to do.\n\nOpenAI positioned Astra at launch around native video and audio understanding. Whether the modelling ability is designed or emergent is unclear, and the company has not published benchmarks for 3D generation.",
+      "imageURL": "/images/2026-12-14-ai-002.jpg",
+      "sources": [
+        {
+          "name": "Simon Willison",
+          "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/"
+        },
+        {
+          "name": "9to5Mac",
+          "url": "https://9to5mac.com/2026/12/11/openai-gpt-6-3-astra-announcement/"
+        },
+        {
+          "name": "MacRumors",
+          "url": "https://www.macrumors.com/2026/12/11/openai-gpt-6-3-astra/"
+        }
+      ],
+      "publishedAt": "2026-12-14T05:20:00Z"
+    },
+    {
+      "id": "2026-12-14-ai-003",
+      "category": "ai",
+      "headline": "Anthropic asked 490,074 Claude users what they want. The top answer was safer AI",
+      "subtitle": "The company calls it the largest qualitative study ever run. Safety drew 32% of answers and better access 27%, with the balance shifting as a country gets richer.",
+      "body": "Anthropic interviewed 490,074 users of Claude and Claude Code in 180 countries about how AI has affected their lives and what they want from the company. It describes the work as «the largest qualitative study ever conducted».\n\nAsked what Anthropic should change, the most popular answer was to develop AI more safely, at 32% of respondents, followed by improving access to AI at 27%. The balance moved with national wealth: the richer the country, the more people put safety first, while poorer ones emphasised cheaper and wider access.\n\nAnthropic is candid about the limits. The sample comes only from its own platforms, so it is not representative of the public, and people already using Claude are more likely to have found AI helpful. Participants also had to opt in to a 15-minute interview, which adds self-selection bias towards those with time or strong views.\n\nThat caveat matters more than usual, because the findings are being read as evidence of what ordinary users want from AI policy. They are, at best, evidence of what paying and curious users want.",
+      "imageURL": "/images/2026-12-14-ai-003.jpg",
       "sources": [
         {
           "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks"
+          "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/"
         },
         {
-          "name": "The Verge",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games"
+          "name": "AI Chat Daily",
+          "url": "https://www.aichatdaily.com/ai-news/anthropic-interviews-490-074-claude-users-finds-safer"
         },
         {
-          "name": "Cyberbreach",
-          "url": "https://www.cyberbreachnet.com/news/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout"
+          "name": "ExplainX",
+          "url": "https://explainx.ai/blog/anthropic-490074-interviews-what-people-want-from-ai-safer-access-jobs-december-2026"
         }
       ],
-      "publishedAt": "2026-12-13T18:58:00Z",
-      "imageURL": "/images/2026-12-13-ai-004.jpg"
+      "publishedAt": "2026-12-14T05:20:00Z"
+    },
+    {
+      "id": "2026-12-14-ai-004",
+      "category": "ai",
+      "headline": "Former CISA chief warns of a 'closing window of peril' on AI and cyber security",
+      "subtitle": "Jen Easterly, who ran the US cyber agency until January 2025, says the gap between offensive tools and the systems that defend critical infrastructure is narrowing fast.",
+      "body": "Jen Easterly, who led the US Cybersecurity and Infrastructure Security Agency until January 2025, has described this moment as a «closing window of peril» for AI and cyber security. She spoke to Wired's Kernel Panic newsletter about hacks, outages and the fear that runs through all of it.\n\nThe institutional picture has not improved since she left. Nearly two years on, CISA still has no new Senate-confirmed director, after deep reductions across the federal workforce, while the digital threats facing the United States have escalated.\n\nEasterly now runs RSAC, the security conference business, and her argument is that AI is dual-use by nature: the same systems that help defenders find flaws let attackers scale the work. That makes the window for building detection and recovery a closing one rather than an open-ended project.\n\nThe warning lands at an awkward moment for the industry. AI companies are shipping models faster than they can explain them, and governments are still arguing about what to require rather than what to enforce.",
+      "imageURL": "/images/2026-12-14-ai-004.jpg",
+      "sources": [
+        {
+          "name": "Wired",
+          "url": "https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/"
+        },
+        {
+          "name": "Superintelligence News",
+          "url": "https://superintelligencenews.com/companies/ai-cyber-risk-jen-easterly-warning"
+        },
+        {
+          "name": "AI Understanding",
+          "url": "https://aiunderstanding.org/news/former-cisa-chief-warns-of-a-closing-window-of-peril-for-ai-driven-cyber-threats"
+        }
+      ],
+      "publishedAt": "2026-12-14T05:20:00Z"
     }
   ]
 }
