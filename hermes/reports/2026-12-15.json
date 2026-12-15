@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-15",
+  "published": true,
+  "publishedAt": "2026-12-15T05:07:01Z",
+  "sections": {
+    "present": ["local", "national", "northernIreland", "global", "tech", "ai"],
+    "missing": []
+  },
+  "storiesWithoutPhoto": [],
+  "validatorWarnings": [],
+  "validatorErrors": [],
+  "workarounds": [
+    "Derry Journal and Belfast Telegraph return 403 to scripted HTTP fetches; the two Derry Journal pieces were read with the page-extraction tool instead and cited from their canonical URLs in the section's RSS feed.",
+    "Sky News (Meta outage) also 403s to curl — bot block, not a dead link; URL taken from its RSS feed.",
+    "The 20minutos URL for the Venezuela pardon story was first assembled from the wrong slug and 404'd; replaced with the canonical feed URL and re-verified 200 before merging.",
+    "Kodiak and DeepSeek each had only two mainstream sources in the feed sweep, so a third (Fox News for Kodiak, DeepSeek's own API release notes) was found and verified before citing."
+  ],
+  "needsHumanAttention": false,
+  "humanAttentionReason": null,
+  "notes": "Six sections, 19 stories, all 19 with photos. tech shipped 4 rather than the pinned 5: only four stories cleared the 3-independent-source rule today, and padding with a single-outlet item was not worth it. local shipped 2 (avalanche death of a UVigo student in Bulgaria; the Oia light aircraft refloated with two of three bodies recovered) — the other Lugo items in El Progreso had single-outlet coverage only."
+}
