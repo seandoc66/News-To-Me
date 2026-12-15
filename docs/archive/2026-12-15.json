@@ -1,0 +1,626 @@
+{
+  "generatedAt": "2026-12-15T05:07:01Z",
+  "config": {
+    "sections": {
+      "local": {
+        "min": 1,
+        "max": 3,
+        "sources": [
+          {
+            "name": "El Progreso",
+            "url": "https://www.elprogreso.es"
+          },
+          {
+            "name": "El País",
+            "url": "https://elpais.com"
+          },
+          {
+            "name": "20minutos",
+            "url": "https://www.20minutos.es"
+          },
+          {
+            "name": "elDiario.es",
+            "url": "https://www.eldiario.es"
+          },
+          {
+            "name": "El Correo Gallego",
+            "url": "https://www.elcorreogallego.es"
+          },
+          {
+            "name": "RTVE",
+            "url": "https://www.rtve.es"
+          }
+        ]
+      },
+      "national": {
+        "min": 3,
+        "max": 5,
+        "sources": [
+          {
+            "name": "El Mundo",
+            "url": "https://www.elmundo.es"
+          },
+          {
+            "name": "El País",
+            "url": "https://elpais.com"
+          },
+          {
+            "name": "Europa Press",
+            "url": "https://www.europapress.es"
+          },
+          {
+            "name": "20minutos",
+            "url": "https://www.20minutos.es"
+          },
+          {
+            "name": "elDiario.es",
+            "url": "https://www.eldiario.es"
+          }
+        ]
+      },
+      "northernIreland": {
+        "min": 1,
+        "max": 1,
+        "sources": [
+          {
+            "name": "BBC News NI",
+            "url": "https://www.bbc.co.uk/news/northern_ireland"
+          },
+          {
+            "name": "Derry Journal",
+            "url": "https://www.derryjournal.com"
+          },
+          {
+            "name": "Belfast Telegraph",
+            "url": "https://www.belfasttelegraph.co.uk"
+          }
+        ]
+      },
+      "global": {
+        "min": 4,
+        "max": 8,
+        "sources": [
+          {
+            "name": "BBC",
+            "url": "https://www.bbc.com/news/world"
+          },
+          {
+            "name": "El País",
+            "url": "https://elpais.com"
+          },
+          {
+            "name": "Al Jazeera",
+            "url": "https://www.aljazeera.com"
+          },
+          {
+            "name": "NPR",
+            "url": "https://www.npr.org"
+          },
+          {
+            "name": "DW",
+            "url": "https://www.dw.com"
+          },
+          {
+            "name": "20minutos",
+            "url": "https://www.20minutos.es"
+          },
+          {
+            "name": "elDiario.es",
+            "url": "https://www.eldiario.es"
+          }
+        ]
+      },
+      "tech": {
+        "min": 5,
+        "max": 5,
+        "sources": [
+          {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com"
+          },
+          {
+            "name": "The Verge",
+            "url": "https://www.theverge.com"
+          },
+          {
+            "name": "BBC News",
+            "url": "https://www.bbc.com/news/technology"
+          },
+          {
+            "name": "The Register",
+            "url": "https://www.theregister.com"
+          },
+          {
+            "name": "Ars Technica",
+            "url": "https://arstechnica.com"
+          },
+          {
+            "name": "Engadget",
+            "url": "https://www.engadget.com"
+          }
+        ]
+      },
+      "ai": {
+        "min": 4,
+        "max": 7,
+        "sources": [
+          {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com"
+          },
+          {
+            "name": "The Verge",
+            "url": "https://www.theverge.com"
+          },
+          {
+            "name": "The Register",
+            "url": "https://www.theregister.com"
+          },
+          {
+            "name": "The Decoder",
+            "url": "https://the-decoder.com"
+          },
+          {
+            "name": "Ars Technica",
+            "url": "https://arstechnica.com"
+          },
+          {
+            "name": "Wired",
+            "url": "https://www.wired.com"
+          }
+        ]
+      }
+    }
+  },
+  "articles": [
+    {
+      "id": "2026-12-15-local-001",
+      "category": "local",
+      "headline": "Muere un estudiante de la Universidade de Vigo en una avalancha en Bulgaria",
+      "subtitle": "El joven, de 20 años, cursaba Ingeniería Aeroespacial y estaba de Erasmus en el país balcánico; el alud se produjo bajo el pico Vihren y el rescate duró toda la noche.",
+      "body": "Un estudiante de 20 años del campus de Ourense de la Universidade de Vigo ha fallecido en una avalancha de nieve en Bulgaria, donde cursaba un cuatrimestre del grado de Ingeniería Aeroespacial con el programa Erasmus+.\n\nEl alud se produjo el domingo por la tarde en la zona de Mali Kazan, bajo el pico Vihren, en el macizo de Pirin, al suroeste del país. El joven iba acompañado de otro estudiante extranjero, que sobrevivió y alertó a los servicios de emergencia hacia las cinco de la tarde, cuando la visibilidad era ya muy reducida.\n\nEl rescate se prolongó toda la noche en un terreno escarpado, con nieve profunda y riesgo de nuevos desprendimientos. Los equipos búlgaros recuperaron el cuerpo hacia las cuatro de la mañana. Las primeras informaciones de medios locales indicaron que la víctima era de nacionalidad francesa; el servicio de rescate de montaña y la universidad confirmaron después que se trataba del estudiante español.\n\n## Alerta por aludes en Pirin\n\nLa Asociación Búlgara de Avalanches mantenía el lunes peligro considerable en Pirin por encima de los 2.400 metros y moderado entre 2.000 y 2.400, con aviso vigente hasta el 16 de diciembre. Horas antes del siniestro, otro alud había sepultado a dos excursionistas cerca del monte Malyovitsa, en el macizo de Rila; ambos fueron rescatados sin heridas graves.\n\nLa rectora, Carmen García Mateo, trasladó el pésame de la institución a la familia y pidió máximo respeto a su intimidad. La universidad está en contacto con las autoridades consulares y con el centro de destino del joven en Bulgaria para las gestiones.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/espana/2026-12-14/fallece-en-una-avalancha-de-nieve-un-estudiante-de-la-universidade-de-vigo-que-estaba-de-erasmus-en-bulgaria.html"
+        },
+        {
+          "name": "El Correo Gallego",
+          "url": "https://www.elcorreogallego.es/galicia/2026/12/14/muere-estudiante-ingenieria-aeroespacial-campus-137490279.html"
+        },
+        {
+          "name": "elDiario.es",
+          "url": "https://www.eldiario.es/galicia/muere-avalancha-estudiante-universidade-vigo-durante-erasmus-bulgaria_1_13736349.html"
+        },
+        {
+          "name": "El Progreso",
+          "url": "https://www.elprogreso.es/galicia/fallece-avalancha-bulgaria-estudiante-campus-ourense-universidade-vigo/202612141942352020742.html"
+        }
+      ],
+      "publishedAt": "2026-12-15T05:10:00Z",
+      "imageURL": "/images/2026-12-15-local-001.jpg"
+    },
+    {
+      "id": "2026-12-15-local-002",
+      "category": "local",
+      "headline": "Reflotan la avioneta hundida en Oia y recuperan dos de los tres cuerpos",
+      "subtitle": "El aparato, de matrícula española y propiedad de una escuela portuguesa, llevaba desde el 6 de diciembre a 70 metros de profundidad; la búsqueda del tercer ocupante continúa.",
+      "body": "El operativo de rescate logró reflotar a las 19.35 horas de este lunes la avioneta que se hundió el 6 de diciembre frente a la costa de Oia, en Pontevedra. En el interior del aparato se recuperaron los cuerpos de dos de sus tres ocupantes, mientras la búsqueda del tercero continúa.\n\nLa aeronave, un Tecnam de matrícula española perteneciente a la escuela portuguesa Nortávia, había despegado del aeródromo de Vilar de Luz, en Maia, y se precipitó al mar frente a la playa de Area das Vesadas con tres personas de nacionalidad portuguesa a bordo.\n\nEl primer intento de izado se había suspendido el domingo por dificultades técnicas. El lunes trabajaron en la zona efectivos del grupo subacuático de la Guardia Civil, el remolcador Don Inda de Salvamento Marítimo y la patrullera Río Luna, con apoyo de un helicóptero y de drones. La premura la marcaba el empeoramiento previsto del tiempo.\n\n## Restos muy deteriorados\n\nLos restos del fuselaje, calcinados y muy deteriorados, viajaban a bordo del Don Inda hacia el puerto de Vigo, donde previsiblemente quedarán custodiados en el aeropuerto de Peinador. Los cuerpos recuperados serán trasladados al Instituto de Medicina Legal de Galicia para las autopsias, de las que se informará al juzgado de Tui.\n\nEl piloto era José Duarte, instructor de vuelo, que viajaba con su hermanastro, João Soares, y la pareja de este, Helena Monteiro. El hallazgo del aparato, casi una semana después del siniestro, fue posible gracias al buque oceanográfico Ramón Margalef del IEO-CSIC, que lo localizó con una ecosonda multihaz.",
+      "sources": [
+        {
+          "name": "20minutos",
+          "url": "https://www.20minutos.es/galicia/pontevedra/operativo-para-reflotar-avioneta-siniestrada-oia-pontevedra-recuperar-los-cuerpos-los-tres-ocupantes-se-reanuda-este-lunes_7073021_0.html"
+        },
+        {
+          "name": "El Progreso",
+          "url": "https://www.elprogreso.es/galicia/recuperan-dos-tres-cuerpos-avioneta-siniestrada-oia/202612142112382020771.html"
+        },
+        {
+          "name": "RTVE",
+          "url": "https://www.rtve.es/noticias/20261212/localizan-70-metros-profundidad-restos-avioneta-oia-pontevedra/17354925.shtml"
+        }
+      ],
+      "publishedAt": "2026-12-15T05:15:00Z",
+      "imageURL": "/images/2026-12-15-local-002.jpg"
+    },
+    {
+      "id": "2026-12-15-national-001",
+      "category": "national",
+      "headline": "Feijóo sienta a Vox en el traspaso de poderes y asume su discurso de la «remigración»",
+      "subtitle": "El líder del PP y Sánchez acuerdan dos equipos para la transición; Abascal designará a su representante, aunque Vox avisa de que su entrada en el Gobierno sigue sin decidirse.",
+      "body": "El líder del PP, Alberto Núñez Feijóo, ha propuesto a Vox que forme parte del traspaso de poderes y Santiago Abascal designará a la persona que reciba la información del Gobierno en funciones. El anuncio llegó tras una reunión de unas dos horas en La Moncloa con Pedro Sánchez, que ambas partes calificaron de cordial.\n\nEl encuentro fija los equipos: por el Gobierno coordinarán el ministro de la Presidencia, Félix Bolaños, y el jefe de gabinete de Sánchez, Diego Rubio; por el PP, la jefa de gabinete de Feijóo, Marta Varela, y la vicesecretaria de Coordinación Sectorial, Alma Ezcurra. Ambos lados podrán sumar responsables económicos según se abran las carpetas.\n\nFeijóo trasladó a Sánchez seis asuntos prioritarios: el próximo Consejo Europeo, el acuerdo sobre Gibraltar, la relación con Marruecos, el Consejo de Asuntos Exteriores de la UE, los Presupuestos y el seguimiento de los consejos de ministros. Quiere el pacto encarrilado antes de la ronda de consultas del Rey, prevista para la semana del 28 de diciembre.\n\n## La palabra «remigración»\n\nEn la misma comparecencia, Feijóo asumió el término que usa Vox: remigración como facilitar el regreso de los españoles que se fueron, expulsión de los extranjeros que delincan y la idea de que la inmigración irregular no puede generar derechos. Fuentes de Vox respondieron que participar en el traspaso «no les compromete en nada» y que su entrada en el Gobierno aún no se ha abordado.\n\nEl partido de Abascal mantiene además otra exigencia, el retorno de quienes viven de subsidios, y una advertencia: si el Partido Popular Europeo decide las políticas del PP, no estarán en ese Gobierno.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/nacional/noticia-feijoo-propone-vox-forme-parte-traspaso-poderes-abascal-designara-persona-partido-20261214144616.html"
+        },
+        {
+          "name": "El País",
+          "url": "https://elpais.com/espana/2026-12-14/vox-formara-parte-del-traspaso-de-poderes-tras-aceptar-la-invitacion-de-feijoo.html"
+        },
+        {
+          "name": "20minutos",
+          "url": "https://www.20minutos.es/nacional/sanchez-encarga-diego-rubio-felix-bolanos-traspaso-con-pp-moncloa-tilda-su-reunion-con-feijoo-cordial_7073164_0.html"
+        },
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/espana/2026/12/14/6b2054ccfc6c83a10b8b45a5.html"
+        }
+      ],
+      "publishedAt": "2026-12-15T05:20:00Z",
+      "imageURL": "/images/2026-12-15-national-001.jpg"
+    },
+    {
+      "id": "2026-12-15-national-002",
+      "category": "national",
+      "headline": "Un ciberataque a Redsys expone los datos de medio millón de tarjetas españolas",
+      "subtitle": "La pasarela de pagos detectó el 30 de noviembre la extracción de números y códigos CVV; fuentes bancarias elevan la cifra a tres millones de tarjetas y a 300 millones en pagos bloqueados.",
+      "body": "Redsys ha reconocido un ciberataque sufrido el 30 de noviembre, en pleno Cyber Monday, del que se derivó la extracción no autorizada de datos de tarjetas bancarias. La compañía cifra en unas 500.000 las tarjetas potencialmente afectadas, el 0,34% de su parque, y asegura que no se ha detectado fraude asociado.\n\nEl ataque se limitó, según su versión, a operaciones de comercio electrónico en las que el comprador teclea manualmente los datos de la tarjeta. No afectó a pagos en comercios físicos, a Bizum ni a compras con tarjetas previamente guardadas. Los ciberdelincuentes habrían obtenido el número completo, la fecha de caducidad y el código CVV.\n\n## Cifras en disputa\n\nEl alcance es la parte discutida. El Confidencial, que adelantó la información, sostiene que fuentes de dos entidades afectadas elevan la cifra a tres millones de tarjetas, entre el 2% y el 3% del total, y que se habrían detectado y frenado pagos fraudulentos por valor de 200 a 300 millones de euros. El País recoge esa estimación; Redsys la rebaja a medio millón y niega cualquier fraude.\n\nLa plataforma dice haber neutralizado la incidencia el mismo día y haber notificado el caso al Banco de España, a la Agencia Española de Protección de Datos, al CNPIC y a la Oficina de Coordinación de Ciberseguridad. Algunas entidades han empezado a avisar a clientes y a emitir tarjetas nuevas. Redsys pide desconfiar de los mensajes que reclamen restablecer la tarjeta.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/economia/dinero-inversion/2026/12/14/6b204802e4d4d84d4b8b45bd.html"
+        },
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/economia/finanzas-00340/noticia-redsys-detecta-ciberataque-black-friday-salda-robo-datos-500000-tarjeta-20261214224053.html"
+        },
+        {
+          "name": "El País",
+          "url": "https://elpais.com/economia/2026-12-14/redsys-reconoce-un-ciberataque-que-habria-comprometido-los-datos-de-hasta-tres-millones-de-tarjetas-bancarias.html"
+        },
+        {
+          "name": "elDiario.es",
+          "url": "https://www.eldiario.es/economia/ciberataque-plataforma-pagos-redsys-roba-datos-tres-millones-tarjetas-credito-espanolas_1_13736423.html"
+        }
+      ],
+      "publishedAt": "2026-12-15T05:25:00Z",
+      "imageURL": "/images/2026-12-15-national-002.jpg"
+    },
+    {
+      "id": "2026-12-15-national-003",
+      "category": "national",
+      "headline": "Las pensiones subirán un 3,5% en 2027 y las mínimas hasta un 14,2%",
+      "subtitle": "El Consejo de Ministros en funciones aprueba este martes la revalorización tras confirmarse el IPC de noviembre; el alza general alcanza a 9,6 millones de personas.",
+      "body": "El Consejo de Ministros aprobará este martes la revalorización de las pensiones para 2027, coincidiendo con la publicación del dato definitivo de inflación de noviembre. El aumento general será del 3,5%, calculado con la media del IPC interanual entre diciembre de 2025 y noviembre de 2026.\n\nEl dato adelantado situó la inflación en el 4,1%, y el Ejecutivo ya había comunicado la subida hace dos semanas para que las nóminas de enero no perdieran poder adquisitivo antes de que haya investidura. Este año la revalorización fue del 2,7%.\n\nLa ley de 2021 obliga a actualizar las pensiones cada año con ese promedio, de modo que un Gobierno en funciones puede aprobar la subida sin esperar al siguiente Ejecutivo.\n\n## Cuánto sube cada pensión\n\nLas pensiones mínimas y no contributivas subirán entre el 8,8% y el 14,2%, y el ingreso mínimo vital un 14,1%. El alza beneficiará a casi 9,6 millones de personas que reciben 10,6 millones de pensiones contributivas, más 722.400 del régimen de clases pasivas.\n\nEn euros, el 3,5% supone unos 774,5 euros más al año para la pensión media de jubilación, situada en 1.580,6 euros al mes, y 676 euros anuales para la pensión media del sistema, de 1.379,1 euros. Feijóo se ha comprometido a seguir revalorizando conforme al IPC.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/economia/laboral-00346/noticia-gobierno-aprobara-manana-subida-pensiones-2027-coincidiendo-dato-definitivo-ipc-20261214110254.html"
+        },
+        {
+          "name": "El País",
+          "url": "https://elpais.com/economia/2026-12-14/el-gobierno-en-funciones-aprobara-este-martes-la-subida-de-las-pensiones-de-2027.html"
+        },
+        {
+          "name": "20minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/gobierno-aprobara-manana-subida-las-pensiones-3-5-para-2027_7073049_0.html"
+        }
+      ],
+      "publishedAt": "2026-12-15T05:30:00Z",
+      "imageURL": "/images/2026-12-15-national-003.jpg"
+    },
+    {
+      "id": "2026-12-15-northernIreland-001",
+      "category": "northernIreland",
+      "headline": "Derry priest Edward Gallagher jailed for five years over 109 sex offences",
+      "subtitle": "The 60-year-old was arrested in a Derry hotel car park after a vigilante group's sting; the judge said there were potentially 53 victims and barred him from contact with boys.",
+      "body": "A Catholic priest has been sentenced to five years in prison at Londonderry Crown Court after pleading guilty to 109 sexual offences, most of them committed online against people he believed were teenage boys.\n\nEdward Gallagher, 60, was arrested in April 2025 after a vigilante group detained him in the grounds of the Waterfoot Hotel in Derry and handed police a pen drive. When officers examined his phone and iPad they found 491 illegal files, including indecent images of children and extreme pornography, along with conversations with people who said they were boys under 16.\n\nJudge Roseanne McCormick KC said his conduct had been highly reprehensible and that there were potentially 53 victims. She imposed a 60-month term, half in custody and half on licence, a 10-year sexual offences prevention order barring contact with boys under 17, and an indefinite place on the sex offenders register. She said there was no evidence he had used his role as a priest in the offending.\n\n## Diocese to face independent review\n\nThe Bishop of Derry, Michael Router, announced an independent review on 9 December into how the diocese handled concerns about Gallagher. It will be led by the former Police Ombudsman Nuala O'Loan. The NSPCC said the case showed how online platforms are used and abused by child sexual offenders, and that technology companies must do more to protect children.\n\nAccounts of the timeframe differ between outlets: the BBC reported charges spanning June 2023 to April 2025, while the Derry Journal said the conduct dated from 2024. The PSNI has said it is working with Gardaí on possible further offences.",
+      "sources": [
+        {
+          "name": "BBC News NI",
+          "url": "https://www.bbc.co.uk/news/articles/cqvg23kzd1p9o"
+        },
+        {
+          "name": "Derry Journal",
+          "url": "https://www.derryjournal.com/news/courts/derry-priest-eddie-gallagher-jailed-for-five-years-for-109-sex-offences-9505237"
+        },
+        {
+          "name": "Derry Journal",
+          "url": "https://www.derryjournal.com/news/courts/nspcc-says-terrible-gallagher-case-highlights-how-online-platforms-are-abused-by-child-sex-offenders-9505732"
+        }
+      ],
+      "publishedAt": "2026-12-15T05:35:00Z",
+      "imageURL": "/images/2026-12-15-northernIreland-001.jpg"
+    },
+    {
+      "id": "2026-12-15-global-001",
+      "category": "global",
+      "headline": "Putin denies invading Ukraine at G20 as Trump turns the pressure on Zelensky",
+      "subtitle": "Russia's president addressed the Miami summit by video link, ending a five-year absence; Ukraine was not invited at all, and Trump said ending the war \"takes two to tango\".",
+      "body": "Russia's President Vladimir Putin told the G20 summit in Miami that his country had not invaded Ukraine, appearing by video link at the gathering of the world's largest economies for the first time in almost five years. Donald Trump, the host, invited him. Ukraine was not invited at all.\n\nSpeaking at his National Doral golf resort, Trump pushed back at European leaders who blamed Moscow alone. \"It takes two to tango,\" he told reporters. \"You have to get President Zelensky also. He has to work on it also.\"\n\nPutin, who declined to attend in person, argued the war was a defence of self-determination in the Donbas. He spoke sixth in the running order, according to El País, and the session was broadcast in full — unusual for a G20, where cameras normally leave after the host's remarks.\n\n## Kyiv's answer\n\nZelensky, who had wanted to travel to Miami, said only pressure from the world — and above all from Washington — could end the fighting. In a post on X he thanked leaders who \"pushed back on Putin\", adding that Russia was the only cause of the war and was looking for excuses to drag it into next year.\n\nThe UK prime minister, Andy Burnham, told the room that Putin was \"the one person who could end the killing now\". Tuesday is the final day of talks before the G20 presidency passes to the UK for next year's summit.",
+      "sources": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko"
+        },
+        {
+          "name": "El País",
+          "url": "https://elpais.com/us/2026-12-14/putin-vuelve-al-g-20-para-defender-ante-los-lideres-mundiales-en-doral-que-la-guerra-en-ucrania-no-es-una-invasion-ilegal.html"
+        },
+        {
+          "name": "20minutos",
+          "url": "https://www.20minutos.es/internacional/putin-niega-invasion-ucrania-ante-g20-condiciona-firma-paz-que-kiev-acredite-su-legitimidad_7073395_0.html"
+        }
+      ],
+      "publishedAt": "2026-12-15T05:40:00Z",
+      "imageURL": "/images/2026-12-15-global-001.jpg"
+    },
+    {
+      "id": "2026-12-15-global-002",
+      "category": "global",
+      "headline": "Euro banknotes get their first redesign in 25 years: birds and rivers",
+      "subtitle": "Almost 10 million people voted and the winning entry took 20 of the 21 euro-area countries; the first new notes, with no €500 among them, are due in circulation in the early 2030s.",
+      "body": "The European Central Bank has unveiled the first redesign of euro banknotes since the currency entered circulation, choosing a theme of rivers and birds after a public vote in which almost 10 million people took part.\n\nThe winning entry, known as Design H, carries a different bird on each note above a river that runs from snow on a mountain peak on the €5 to a coastline on the €200. The reverse shows the buildings of EU institutions. \"Rivers and birds symbolise freedom and our connection to nature. European institutions express our unity: a shared home built on common values,\" said ECB president Christine Lagarde.\n\nThe design won the popular vote in 20 of the 21 euro-area countries, losing only in Greece to a series featuring European figures such as Maria Callas and Marie Curie. El País reports that the winning studio is German, Goppel-Toperngpong, and that the Spanish entry among the ten finalists missed out. The first notes are expected to go into use in the early 2030s.\n\n## Same colours, new faces\n\nThe denomination colours are unchanged: grey for €5, red for €10, blue for €20, orange for €50, green for €100 and yellow for €200. There is still no €500 note, dropped from the previous series. The ECB says the new designs will carry updated anti-counterfeiting technology and will be developed further before launch.",
+      "sources": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cxdd1v8p9844o"
+        },
+        {
+          "name": "El País",
+          "url": "https://elpais.com/economia/2026-12-14/los-billetes-de-euro-celebran-su-cuarto-de-siglo-con-aves-y-cascadas.html"
+        },
+        {
+          "name": "elDiario.es",
+          "url": "https://www.eldiario.es/economia/son-nuevos-billetes-euro-rios-aves-simbolizar-libertad-conexion-naturaleza_1_13735911.html"
+        }
+      ],
+      "publishedAt": "2026-12-15T05:45:00Z",
+      "imageURL": "/images/2026-12-15-global-002.jpg"
+    },
+    {
+      "id": "2026-12-15-global-003",
+      "category": "global",
+      "headline": "Israel's new cabinet approves state inquiry into the 7 October attack",
+      "subtitle": "The unanimous vote breaks with Benjamin Netanyahu, who called the commission a \"whitewash\"; its mandate reaches back to 2014 and it must report interim findings within a year.",
+      "body": "Israel's cabinet has unanimously approved a state commission of inquiry into the Hamas-led attack of 7 October 2023, the first time the country will formally examine the failures that allowed it. Prime Minister Gadi Eisenkot told ministers his government was \"taking responsibility for our past\".\n\nThe panel's mandate covers diplomatic, military and intelligence decisions going back to 2014 — a period that includes Eisenkot's own tenure as military chief of staff — and the war that followed the attack, in which about 1,200 people were killed and 251 taken hostage.\n\nBenjamin Netanyahu, whom Eisenkot replaced, had refused for three years to establish such a body, arguing that a panel led by a retired Supreme Court justice would be biased against him. He called the decision a \"whitewash\". The inquiry was a campaign promise of Eisenkot's bloc and a core demand of most bereaved and hostage families; polls suggest about 70% of Israelis supported it.\n\n## An open wound\n\nFamilies of those killed welcomed the decision, as did former hostages. Eisenkot, whose son was killed fighting in Gaza, said the country had been \"left with an open wound\" for too long and that the commission was \"the path to healing\". The state commission is the highest level of inquiry Israel can convene, and the panel must publish initial findings within a year.",
+      "sources": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o"
+        },
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/12/14/nx-s1-6078064/israels-new-govt-oct-7-inquiry"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/14/what-are-the-powers-of-israels-new-october-7-commission"
+        }
+      ],
+      "publishedAt": "2026-12-15T05:50:00Z",
+      "imageURL": "/images/2026-12-15-global-003.jpg"
+    },
+    {
+      "id": "2026-12-15-global-004",
+      "category": "global",
+      "headline": "Venezuela's acting president pardons more than 1,000 people",
+      "subtitle": "Delcy Rodríguez called it the largest amnesty in the country's history; more than 300 of those covered were in custody, and releases began within hours.",
+      "body": "Venezuela's acting president, Delcy Rodríguez, has signed a decree pardoning more than 1,000 people prosecuted or convicted over what she called acts of violence and political destabilisation, describing it as the largest amnesty in the country's history.\n\nMore than 300 of those covered were in custody, Rodríguez said in a televised address; the rest were on precautionary measures or alternative sentences. She asked prosecutors to complete the releases before the end of the year and said a body overseeing reform of the justice system would offer further measures to more than 200 others.\n\n## Releases begin\n\nWithin hours, the rights group Foro Penal said it was verifying the first releases. Video circulated online showing the electronic tag being removed from Perkins Rocha, a lawyer who advises María Corina Machado's political team and had been under house arrest for more than two years.\n\nRodríguez, sworn in as interim leader on 5 January after a period of upheaval inside the governing chavista movement, framed the pardon as national reconciliation. Her interim government has faced sustained pressure from Washington and from opposition groups to free all political prisoners. Dinorah Figuera, who leads the opposition's negotiating team in talks with the government now in their fifth round since August, welcomed the move as evidence that dialogue works.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/america/2026-12-14/delcy-rodriguez-anuncia-un-indulto-para-mas-de-1000-personas-vinculadas-al-conflicto-politico-en-venezuela.html"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/15/delcy-rodriguez-announces-venezuelas-largest-presidential-pardon"
+        },
+        {
+          "name": "20minutos",
+          "url": "https://www.20minutos.es/internacional/delcy-rodriguez-anuncia-mas-mil-indultos-comienzan-las-liberaciones-presos-politicos-venezuela_7073465_0.html"
+        }
+      ],
+      "publishedAt": "2026-12-15T05:55:00Z",
+      "imageURL": "/images/2026-12-15-global-004.jpg"
+    },
+    {
+      "id": "2026-12-15-global-005",
+      "category": "global",
+      "headline": "Chief Raoni, who took the fight for the Amazon to the world, dies at 94",
+      "subtitle": "Brazil's best-known Indigenous leader had been receiving palliative care after a cancer diagnosis; Lula declared three days of mourning and called him \"a giant\".",
+      "body": "Chief Raoni Metuktire, Brazil's most prominent Indigenous leader and for half a century a global face of the campaign to protect the Amazon, has died at an estimated age of 94. The institute bearing his name said he had been receiving palliative care after a cancer diagnosis.\n\nRecognisable by his wooden lip plate and yellow feather headdress, Raoni was a Kayapó from a village in Mato Grosso, in the Xingu river basin. He learned Portuguese after an expedition led by the Villas-Bôas brothers reached the region, and spent the following decades pressing Brazilian governments and foreign audiences on land rights.\n\nHis campaigns against logging, mining and dams made him a thorn in the side of successive administrations. He was a stern critic of development projects approved under Luiz Inácio Lula da Silva, and an outright opponent of Jair Bolsonaro, who refused to meet him. His profile drew in environmentalists, film-makers and musicians; Sting championed his cause in the 1980s.\n\nLula declared three days of official mourning, calling Raoni \"a giant, a leading voice in defence of the environment and of peoples who live in harmony with nature\". Made an honorary member of the International Union for Conservation of Nature in 2021, Raoni said then: \"Our ancestors got here first. You came later, and took all our riches.\"",
+      "sources": [
+        {
+          "name": "DW",
+          "url": "https://www.dw.com/en/brazil-indigenous-amazonian-leader-raoni-metuktire-dies/a-80224308"
+        },
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/12/14/nx-s1-5884852/brazil-chief-raoni-dies"
+        },
+        {
+          "name": "20minutos",
+          "url": "https://www.20minutos.es/internacional/muere-los-94-anos-cacique-raoni-metuktire-simbolo-lucha-indigena-defensa-amazonia_7073453_0.html"
+        }
+      ],
+      "publishedAt": "2026-12-15T06:00:00Z",
+      "imageURL": "/images/2026-12-15-global-005.jpg"
+    },
+    {
+      "id": "2026-12-15-tech-001",
+      "category": "tech",
+      "headline": "Microsoft's cloud suffers a second major outage in 48 hours",
+      "subtitle": "An 11-hour Azure storage failure at the weekend was followed on Monday by a Teams and Office outage traced to Azure Front Door in western Europe.",
+      "body": "The weekend's Azure storage failure began at about 17:30 UTC on Sunday and left more than a dozen services inaccessible in every region except China, including Backup, Cosmos DB, SQL Database, Key Vault, Service Bus and virtual machines. Microsoft's status page said the problem was mostly fixed by early Monday.\n\nIt blamed a host agent called RDAgent, which manages the servers behind Azure Storage. The component was \"unexpectedly terminating or failing to start\", putting affected machines into an unhealthy state. Microsoft said it had found indications of memory corruption and that a recent software or configuration change appeared to contain the bug; stopping deployments stabilised the failure rate. The Register puts the outage at 11 hours.\n\nOn Monday the company was investigating a second, separate incident affecting Microsoft 365. Teams, SharePoint Online, OneDrive for Business, Office for the web, Defender for Office 365 and Microsoft Graph were all listed, according to TechCrunch, with most reports coming from Europe.\n\n## Still not out of Code Red\n\nMicrosoft said the new problem was in the Azure Front Door networking routing layer in western Europe, and that it was rerouting requests to other infrastructure while it searched for the root cause. Ars Technica notes the timing: a month after declaring a \"Code Red\" over cloud reliability, the company has suffered an 11-hour Azure outage and, a day later, another disruption to its productivity suite. Microsoft has said neither incident was a cyberattack.",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/14/microsoft-is-investigating-a-new-outage-affecting-microsoft-365-services-including-teams/"
+        },
+        {
+          "name": "The Register",
+          "url": "https://www.theregister.com/off-prem/2026/12/13/microsofts-latest-outage-is-mostly-over/5316267"
+        },
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/gadgets/2026/12/microsoft-cloud-reliability-woes-continue-with-11-hour-azure-outage/"
+        }
+      ],
+      "publishedAt": "2026-12-15T06:05:00Z",
+      "imageURL": "/images/2026-12-15-tech-001.jpg"
+    },
+    {
+      "id": "2026-12-15-tech-002",
+      "category": "tech",
+      "headline": "Instagram, Facebook and WhatsApp go down for hours in global outage",
+      "subtitle": "More than 30,000 reports hit Downdetector within minutes of 05:00 GMT; Meta apologised and blamed a technical issue inside an internal system.",
+      "body": "Instagram, Facebook and WhatsApp went down for several hours on Monday morning in an outage that hit users in the US, India, Spain and elsewhere. Downdetector received more than 30,000 reports of problems shortly after 05:00 GMT.\n\nIn Spain the three apps began failing at 05:00 local time and recovered around 07:20, according to 20minutos. Instagram stopped loading feeds and searches and blocked uploads of photos and stories; WhatsApp first lost the ability to send images, video and documents, then messages more broadly. Some users also reported trouble with Meta AI and the Muse agent, while businesses saw errors in the WhatsApp Business Platform and Ads Manager.\n\nMeta said the issue had been resolved \"as quickly as possible\" and apologised, but did not say what caused it. The BBC understands it was a technical problem inside an internal system. The company's public status page never listed the consumer apps, only the business tools.\n\n## A shrinking pool of platforms\n\nThe disruption was the latest in a run of outages concentrated in a handful of companies: in mid-November, problems at Microsoft took Outlook and Teams offline for millions of users for more than 24 hours. Users flocked to X to compare notes on whether WhatsApp was down or their own connection had dropped.",
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o"
+        },
+        {
+          "name": "20minutos",
+          "url": "https://www.20minutos.es/tecnologia/aplicaciones/caida-whatsapp-instagram-facebook-las-aplicaciones-meta-no-funcionan-espana_7072934_0.html"
+        },
+        {
+          "name": "Sky News",
+          "url": "https://news.sky.com/story/facebook-instagram-and-whatsapp-outages-reported-as-high-disruptions-hit-meta-13622012"
+        }
+      ],
+      "publishedAt": "2026-12-15T06:10:00Z",
+      "imageURL": "/images/2026-12-15-tech-002.jpg"
+    },
+    {
+      "id": "2026-12-15-tech-003",
+      "category": "tech",
+      "headline": "Apple holds Siri Recap and Live Rewind back from its 27.3 release",
+      "subtitle": "The always-listening Audio Intelligence features stay in beta while Apple refines them; the update instead pushes the rebuilt Siri into more apps and four new languages.",
+      "body": "Apple released iOS, iPadOS, macOS and watchOS 27.3 on Monday without two of the features it had promised for this year. Siri Recap and Live Rewind, the Audio Intelligence tools that turn the Apple Watch Series 12 and Ultra 4 into always-listening devices, remain in developer and public betas.\n\n\"We are delaying the public release of Siri Recap and Live Rewind while we continue to refine them and address feedback from customers and the broader community,\" an Apple spokesperson told The Verge. Engadget notes the company gave no date for when the delay will end.\n\nSiri Recap produces summaries of real-world conversations, and Live Rewind shows the last 15 seconds of a transcript on the watch. Both are opt-in, rely on the secure enclave in the S11 chip and delete audio immediately after processing. They have still drawn privacy criticism, and testers have found faults: The Verge reported Recap treating TikTok audio as a conversation worth summarising, while Engadget says the chime meant to signal Live Rewind is easy to miss.\n\n## What did ship\n\nApple used the release to push Siri AI deeper into its own software. The assistant can now take actions in Calendar, Messages, Mail, Safari, Photos, Notes, Maps, Weather and Health, and it arrives on the HomePod mini 2 and in the iPad Camera app. Four languages were added — Chinese (Traditional), Norwegian, Turkish and Vietnamese — and the redesigned Health app also goes live.",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/"
+        },
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind"
+        },
+        {
+          "name": "Engadget",
+          "url": "https://www.engadget.com/2345768/apple-is-delaing-siri-recap-and-live-rewind-audio-intelligence-apple-watch-features/"
+        }
+      ],
+      "publishedAt": "2026-12-15T06:15:00Z",
+      "imageURL": "/images/2026-12-15-tech-003.jpg"
+    },
+    {
+      "id": "2026-12-15-tech-004",
+      "category": "tech",
+      "headline": "Kodiak starts daily driverless truck runs between Dallas and Houston",
+      "subtitle": "After four years and 800,000 supervised miles hauling Ikea goods, the company has pulled the safety drivers out of five rigs on Interstate 45.",
+      "body": "Kodiak AI has begun running self-driving lorries on public highways without a human safety operator, carrying freight for Ikea on an overnight route between Dallas and Houston. The first driverless run took place on 5 December.\n\nThe company is starting with five trucks making a single nightly trip each on Interstate 45, alongside a fleet of about 30 supervised rigs working for customers including Werner, J.B. Hunt and Roehl Transport. TechCrunch reports that Kodiak expects to have five driverless trucks operating by the end of 2026 and intends to move to round-the-clock operations in 2027.\n\nKodiak was founded in 2018 by Don Burnette, a veteran of Google's original self-driving project, and has been listed since September 2025. It spent four years preparing the Ikea lane: almost 1,400 loads and more than 800,000 miles, with someone in the cab every time until last week. That puts it alongside Aurora, which already runs driverless commercial freight in Texas.\n\n## Proving safety was the hard part\n\n\"We, as an industry, underestimated how complicated it is to prove safety,\" Burnette told TechCrunch. He said the company chose overnight runs deliberately — less daytime traffic, but more active construction zones — and wanted to master one operating profile before expanding. Its contract with Atlas Energy Solutions, which bought 37 trucks for off-highway work in the Permian Basin, paid for much of the development.",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/14/kodiak-ai-makes-the-leap-to-commercial-driverless-trucking-on-public-highways/"
+        },
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/transportation/1055949/kodiak-ai-driverless-trucks-ikea-freight-texas"
+        },
+        {
+          "name": "Fox News",
+          "url": "https://www.foxnews.com/tech/ikea-turns-driverless-semis-nobody-cab"
+        }
+      ],
+      "publishedAt": "2026-12-15T06:20:00Z",
+      "imageURL": "/images/2026-12-15-tech-004.jpg"
+    },
+    {
+      "id": "2026-12-15-ai-001",
+      "category": "ai",
+      "headline": "OpenAI launches Skydive, letting you drive your Mac by voice",
+      "subtitle": "The desktop feature clicks 300 times a minute in its fastest mode and is 17 times quicker than ChatGPT's Voice; it is barred in the UK, EEA and Switzerland for now.",
+      "body": "OpenAI has launched Skydive, a feature in the ChatGPT desktop app for macOS that lets users control their computer by speaking or typing, with the model watching the screen and acting in real time. OpenAI says it is more than 10 times faster than its existing computer-use tools.\n\nThe pitch is speed. In its fastest mode Skydive can click 300 times a minute — about 26 times faster than ChatGPT's Terra model, according to research staff — and OpenAI claims it is 17 times quicker than its existing Voice feature. A trio of engineers demonstrated it on Monday playing a number game, writing an email and sketching a diagram live.\n\nIt is expensive to run. Skydive is limited to Pro and Business Premium subscribers outside the European Economic Area, Switzerland and the UK, and burns tokens quickly: on the $100-a-month plan it exhausts a week's allowance in five hours, or 25 hours on the $500 tier. The Register notes the feature streams the screen to OpenAI's servers, though OpenAI says the stream is not retained.\n\n## A safety stack built for real time\n\nBecause the interaction is continuous, the prompt-by-prompt screening used in OpenAI's other agent products no longer works. An engineer said Skydive runs a probe that inspects the model's internal activations and flags suspect behaviour for review by a second reasoning system. The model underneath is Astra, which OpenAI has been shipping across its agent products.",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/"
+        },
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use"
+        },
+        {
+          "name": "The Register",
+          "url": "https://www.theregister.com/ai-and-ml/2026/12/15/pack-a-parachute-openai-skydive-aims-to-get-you-jumping-into-agentic-pc-ops/5316574"
+        }
+      ],
+      "publishedAt": "2026-12-15T06:25:00Z",
+      "imageURL": "/images/2026-12-15-ai-001.jpg"
+    },
+    {
+      "id": "2026-12-15-ai-002",
+      "category": "ai",
+      "headline": "Google starts rolling out a free Gemini Agent in four countries",
+      "subtitle": "One conversation thread can book appointments, order goods and read your email; it is Google's second attempt at a consumer agent after Spark was folded into Tasks.",
+      "body": "Google has begun rolling out Gemini Agent, a consumer assistant that lives in its own tab in the Gemini app and keeps a single conversation thread across mobile, web, macOS and Windows. It is free, and starts in the US, Canada, Australia and South Korea, according to Ars Technica.\n\nBecause it sits inside Google's ecosystem, the agent can reach Calendar, Gmail, Drive, Docs, Sheets and Google Messages once the user grants permission. It can research and monitor products, place orders through the Universal Commerce Protocol, ring shops to check stock and pricing, book appointments and summarise what it did — capabilities built on new voice models. It keeps working while the phone is locked.\n\nThe launch is a do-over. Google shipped an agent called Spark earlier this year, then folded it into a Tasks section in the Gemini app, and the two are now being merged. Processing runs in secure virtual machines on Google's Agent Compute Engine, and the agent can pull credentials from Password Manager or pay with Google Pay after checking with the user.\n\n## Everyone has an agent now\n\nGemini Agent joins Meta's Muse, OpenAI's Dots and Anthropic's computer-use tools in a crowded field, and TechCrunch notes that Google's own line-up — Minis, Tasks and a separate enterprise agent — overlaps confusingly. Gemini Live also picked up new features across more than 70 languages, including reading video feeds and building shopping lists.",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/"
+        },
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/"
+        },
+        {
+          "name": "Wired",
+          "url": "https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent/"
+        }
+      ],
+      "publishedAt": "2026-12-15T06:30:00Z",
+      "imageURL": "/images/2026-12-15-ai-002.jpg"
+    },
+    {
+      "id": "2026-12-15-ai-003",
+      "category": "ai",
+      "headline": "DeepSeek's V4.1-Flash-1214 adds parallel tool calls and longer computer control",
+      "subtitle": "The MIT-licensed update is the first DeepSeek model the company says was trained jointly on Nvidia GPUs and Huawei's Ascend 950DT accelerators.",
+      "body": "DeepSeek has released V4.1-Flash-1214, an update to its open-weight model that lets it call several tools at once rather than in sequence, cutting the intermediate steps in agentic tasks. Weights are on Hugging Face and ModelScope under the MIT licence, and the model is live on the web, in the app and through the API.\n\nThe company reports faster results on agentic coding and longer-running task benchmarks, and says the model is markedly better at controlling a computer over extended periods: with the right framework and permissions it can read the screen and operate the machine in the background. DeepSeek used Claude Code as the harness for its agentic coding evaluations.\n\nThe Register highlights the training disclosure: DeepSeek says the model was jointly trained on Nvidia GPUs and Huawei's Ascend 950DT accelerators, a step beyond using Huawei silicon only for inference. Chinese labs have been under pressure from Beijing to reduce reliance on Nvidia, whose chips are hard to obtain in China.\n\n## Closing the gap, more slowly\n\nThe Decoder notes the update arrived later than usual and that the model still trails comparable proprietary systems, with OpenAI and Anthropic already preparing new midrange releases. DeepSeek also says it is stronger at kernel development and framework design — the work needed to train better models — while offering no detail on how far that goes.",
+      "sources": [
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/deepseeks-v4-1-flash-1214-update-speeds-up-agents-with-parallel-tool-calls-and-expanded-computer-control/"
+        },
+        {
+          "name": "The Register",
+          "url": "https://www.theregister.com/ai-and-ml/2026/12/14/deepseek-hasnt-kicked-its-nvidia-habit-yet-but-its-spreading-the-wealth-to-huawei-npus/5316510"
+        },
+        {
+          "name": "DeepSeek API",
+          "url": "https://api-docs.deepseek.com/zh-cn/updates/"
+        }
+      ],
+      "publishedAt": "2026-12-15T06:35:00Z",
+      "imageURL": "/images/2026-12-15-ai-003.jpg"
+    },
+    {
+      "id": "2026-12-15-ai-004",
+      "category": "ai",
+      "headline": "Court filings detail Meta's plan to scan 20 million books for AI training",
+      "subtitle": "Unsealed documents describe Project Vellum, an effort to buy print books, cut off their spines and scan them, with one proposal to spend up to $80 million in a fortnight.",
+      "body": "Newly unsealed filings in the copyright cases against Meta describe Project Vellum, an operation to buy physical books in bulk, slice off their spines and scan the pages to train its Muse models. Politico first reported the documents.\n\nInternal papers at one stage contemplated purchasing and scanning up to 20 million titles. One document floated spending up to $80 million on a million books inside two weeks, and a staffer warned the effort was starting to affect the global supply of scanners.\n\nAnother slide deck, quoted by The Verge, framed the pivot as an \"edict from up on high\", citing the 2025 ruling in Bartz v. Anthropic that buying a book, cutting off the spine and scanning it was acceptable where training on pirated copies was not.\n\nMeta's own ablation studies, filed as exhibits, recorded regressions across major STEM and reasoning benchmarks when pirated ebook data was removed from training. The Register reports the programme was on track to reach a million scanned books by October, with a proposed surge to three million by the end of that month and capacity booked at a Texas site.\n\nMeta has admitted in filings that books acquired and scanned under Vellum were used to train models in the Muse Spark family, according to the complaints. The litigation began with a 2023 suit by Sarah Silverman and other authors; none of the claims has been tested in court.",
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning"
+        },
+        {
+          "name": "The Register",
+          "url": "https://www.theregister.com/ai-and-ml/2026/12/14/meta-is-ripping-books-apart-to-scan-them-in-a-desperate-bid-to-catch-up-with-ai-competitors/5316523"
+        },
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/how-metas-secret-ai-book-project-made-scanners-the-next-hardware-casualty-after-gpus-and-memory"
+        }
+      ],
+      "publishedAt": "2026-12-15T06:40:00Z",
+      "imageURL": "/images/2026-12-15-ai-004.jpg"
+    }
+  ]
+}
