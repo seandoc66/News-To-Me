@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-16",
+  "published": true,
+  "publishedAt": "2026-12-16T05:06:44Z",
+  "sections": {
+    "present": ["local", "national", "northernIreland", "global", "tech", "ai"],
+    "missing": []
+  },
+  "storiesWithoutPhoto": [],
+  "validatorWarnings": [],
+  "validatorErrors": [],
+  "workarounds": [
+    "Belfast Telegraph 403s to curl (bot-block); used its two headlines for the Unite health strike and relied on The Irish News and GMB for body detail and facts.",
+    "Reuters, France 24, Courthouse News, Crypto Briefing and MLQ all 403/401 to curl but load in a browser; treated as inconclusive rather than dead and cited alongside outlets that did return content.",
+    "Local section carries two stories rather than three: the Christmas lottery sales piece and the Xove caravan-water ordinance each had a single outlet (El Progreso) and could not reach three independent sources.",
+    "Dropped the Consejo de Ministros pension-cost story and the Ceuta airspace restriction (El Mundo only) for the same reason — single-source stories do not pass the validator."
+  ],
+  "needsHumanAttention": false,
+  "humanAttentionReason": null,
+  "notes": "22 articles, all six sections, all 22 with photos. Global leads on the largest prisoner exchange of the war (500 a side in Belarus, strike on Kyiv the same night); national leads on the Kitchen sentence (Fernández Díaz, 12 years). Tech is pinned to five and meets it without padding. No duplicate-source warnings this run."
+}
