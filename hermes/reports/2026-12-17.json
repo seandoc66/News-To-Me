@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-17",
+  "published": true,
+  "publishedAt": "2026-12-17T05:05:46Z",
+  "sections": {
+    "present": ["local", "national", "northernIreland", "global", "tech", "ai"],
+    "missing": []
+  },
+  "storiesWithoutPhoto": 0,
+  "validatorWarnings": [],
+  "validatorErrors": [],
+  "workarounds": [
+    "El País and The Guardian world RSS feeds returned empty or stale payloads (El País served a 2020 archive), so national was built from El Mundo, Europa Press, RTVE and El Progreso instead.",
+    "The first URL-verification attempt via bash xargs mis-split the tab-delimited list and reported false 000s; replaced with a Node verifier and re-ran the full 81-URL check.",
+    "Ten URLs returned 403 to programmatic fetch (Consilium, Belfast Telegraph, France24 x3, Sky News, Ouest-France, Investing.com, Dealroom). All are known bot-blocks, not dead links; each was reachable via its own RSS feed during research.",
+    "ca.finance.yahoo.com triggered HPE_HEADER_OVERFLOW in Node (oversized response headers); confirmed 200 with curl before publishing.",
+    "Vision Pro and Tesla robotaxi stories were sourced by adding MacRumors, 9to5Mac and Electrek RSS feeds rather than spending search budget, keeping the run at 15 web_search calls."
+  ],
+  "needsHumanAttention": false,
+  "humanAttentionReason": "",
+  "notes": "Full six-section edition, 19 articles, all 19 with photos, validator clean with no warnings. Local lead is the Apec warning that new-build prices in Lugo have reached 330,000 euros, paired with INE sales data for the province; the second Lugo story is the BNG's early municipal ticket. National leads on the PP closing ranks behind Rajoy after the Kitchen convictions, plus the Aena data breach and Hernández de Cos's formal appointment at the ECB. Northern Ireland is the PSNI's Drumcree suspect count given to the Northern Ireland Affairs Committee. Global covers the killing of four Nepalese peacekeepers by an Israeli shell in southern Syria, the Security Council deadlock over Guterres's successor, the Court of Cassation refusing Le Pen's challenge, and the row over the National Rally attending Ginette Kolinka's tribute. Tech is five stories at the pinned size: Vision Pro's retail collapse, the Nvidia/Huang disclosures, Tesla's California driverless permit application, the CDS Superstores breach, and Fervo's $4.8bn DOE loan. AI covers the four-state 'ultrahazardous' lawsuit, Google's $1bn FTC settlement, Muse's image and video generation on Ray-Ban glasses, and Gemini Titanium. Research stayed at the 15-search cap by leaning on RSS discovery: roughly 40 feeds were fetched, including Spanish, Northern Irish, global and AI-category feeds. Word-limit self-check caught three paragraphs over the 80-word cap (tech-003, tech-004, ai-004) and they were split before merge."
+}
