@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-18",
+  "published": true,
+  "publishedAt": "2026-12-18T05:06:41Z",
+  "sections": {
+    "present": ["local", "national", "northernIreland", "global", "tech", "ai"],
+    "missing": []
+  },
+  "storiesWithoutPhoto": [
+    { "id": "2026-12-18-local-002", "section": "local" }
+  ],
+  "validatorWarnings": [
+    "1 article(s) publishing without a photo — these render with the category gradient: 2026-12-18-local-002"
+  ],
+  "validatorErrors": [],
+  "workarounds": [
+    "El Progreso blocks curl on both its RSS feed and its HTML (HTTP 403), but web_extract reached the article pages, so local news came from El Progreso via web_extract with URLs taken from web search results.",
+    "La Voz de Galicia's Lugo and Galicia RSS endpoints return HTML rather than XML; used Google News RSS (free, not counted against the search cap) plus COPE Lugo for local discovery instead.",
+    "Guardian, Reuters, El País and RTVE RSS feeds were dead or stale, so global coverage was assembled from BBC, Al Jazeera, France 24, NPR and Sky News feeds, all of which returned live items.",
+    "The COPE image chosen for local-002 (850x478, HTTP 200) was not attached by the photo step; the story shipped with the category gradient rather than a substituted stock image.",
+    "Re-merged and re-published once to split five paragraphs that validate.mjs flagged as over 80 words (local-002, national-001, global-004, ai-003, ai-004)."
+  ],
+  "needsHumanAttention": false,
+  "humanAttentionReason": null,
+  "notes": "19 stories across all six sections; 18 with photos. Edition commit 83d4eb1 (first publish 6fe0188, superseded by the paragraph-length cleanup). Bloomberg, Belfast Telegraph, News Letter, El País, El Progreso and France 24 all answered 403 to curl and were treated as bot-blocks, not dead links. Tech pinned at 5 and northernIreland at 1 as configured."
+}
