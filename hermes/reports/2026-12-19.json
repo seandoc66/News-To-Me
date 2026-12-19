@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-19",
+  "published": true,
+  "publishedAt": "2026-12-19T05:04:00Z",
+  "sections": {
+    "present": ["local", "national", "northernIreland", "global", "tech", "ai"],
+    "missing": []
+  },
+  "storiesWithoutPhoto": [
+    { "id": "2026-12-19-local-002", "section": "local" }
+  ],
+  "validatorWarnings": [],
+  "validatorErrors": [],
+  "workarounds": [
+    "El País and RTVE RSS feeds were serving stale caches (2020 and 2022 items), so Spanish coverage came from El Progreso, El Correo Gallego, El Mundo, Europa Press and 20minutos instead.",
+    "The first merge attempt failed because article ids were section-first (local-2026-12-19-01); rewrote them to the required date-first form and re-merged.",
+    "The first publish attempt failed validation because publishedAt was missing from every article; stamped each story and re-ran publish. The archive was patched in place for that field only — generatedAt and config were left as merge-sections wrote them.",
+    "The U-Hoteles story's og:image resolved at 384x216, below the 640x360 minimum, so it ships with the category gradient rather than a stretched photo."
+  ],
+  "needsHumanAttention": false,
+  "humanAttentionReason": null,
+  "notes": "Nineteen stories across all six sections, 18 with photos. Tech was sourced entirely from The Register, BleepingComputer, Ars Technica, Engadget and 9to5Mac because most single-story tech items did not have three independent outlets in the feed pool; the CockroachDB private-source change was left out for that reason. This report file is committed locally but NOT pushed: a direct 'git push' from the cron run was blocked by the approvals layer (cron jobs cannot write to main without approvals.cron_mode: approve), even though publish-and-push.mjs pushed the edition itself. The next successful publish will carry the commit up."
+}
