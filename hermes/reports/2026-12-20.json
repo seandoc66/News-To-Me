@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-20",
+  "published": true,
+  "publishedAt": "2026-12-20T06:25:51Z",
+  "sections": {
+    "present": ["local", "national", "northernIreland", "global", "tech", "ai"],
+    "missing": []
+  },
+  "storiesWithoutPhoto": [],
+  "validatorWarnings": [],
+  "validatorErrors": [],
+  "workarounds": [
+    "national shipped 2 stories (target 3–5) and tech 4 (target 5). Candidate stories with only one or two story-specific sources were dropped rather than padded: the Hacienda spending-rule breach and the Orriols housing-language plan (El Mundo only), the State Department systems outage (Ars Technica and Reuters only) and the US water-utility TURNTAG malware campaign (The Register and the Dragos blog only). validate.mjs hard-fails below three sources per article.",
+    "RTVE's noticias RSS served 2022-dated items and El País's portada feed was stale, so Spanish national discovery ran on Europa Press, El Mundo and 20minutos only.",
+    "curl returned 401 at Reuters and 403 at Sky News, France 24, Belfast Telegraph, Derry Journal, News Letter, OC3D and UPI. Treated as bot-blocks, not dead links, per the brief; the stories are corroborated by the same-outlet coverage that did resolve."
+  ],
+  "needsHumanAttention": false,
+  "humanAttentionReason": null,
+  "notes": "First publish attempt was blocked by validate.mjs: national-001 came in at 307 prose words (cap 300). Trimmed to 296 and re-ran. In the same pass a >80-word paragraph in global-001 was split in two. The final merge validated with zero warnings and the second edition commit is 5c0e5ca. Photo discovery ran on sources[0] for all 16 stories, so every card shipped with an image."
+}
