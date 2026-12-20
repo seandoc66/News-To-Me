@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T05:03:50Z",
+  "generatedAt": "2026-12-20T06:25:09Z",
   "config": {
     "sections": {
       "local": {
@@ -8,15 +8,19 @@
         "sources": [
           {
             "name": "El Progreso",
-            "url": "https://www.elprogreso.es/"
+            "url": "https://www.elprogreso.es"
           },
           {
-            "name": "El Mundo",
-            "url": "https://www.elmundo.es/"
+            "name": "Galicia Confidencial",
+            "url": "https://www.galiciaconfidencial.com"
+          },
+          {
+            "name": "La Voz de Galicia",
+            "url": "https://www.lavozdegalicia.es"
           },
           {
             "name": "20minutos",
-            "url": "https://www.20minutos.es/"
+            "url": "https://www.20minutos.es"
           }
         ]
       },
@@ -26,23 +30,15 @@
         "sources": [
           {
             "name": "El Mundo",
-            "url": "https://www.elmundo.es/"
-          },
-          {
-            "name": "20minutos",
-            "url": "https://www.20minutos.es/"
+            "url": "https://www.elmundo.es"
           },
           {
             "name": "Europa Press",
-            "url": "https://www.europapress.es/"
+            "url": "https://www.europapress.es"
           },
           {
-            "name": "El Periódico",
-            "url": "https://www.elperiodico.com/"
-          },
-          {
-            "name": "El Correo Gallego",
-            "url": "https://www.elcorreogallego.es/"
+            "name": "20minutos",
+            "url": "https://www.20minutos.es"
           }
         ]
       },
@@ -55,12 +51,16 @@
             "url": "https://www.bbc.co.uk/news/northern_ireland"
           },
           {
-            "name": "Belfast News Letter",
-            "url": "https://www.newsletter.co.uk/"
+            "name": "Derry Journal",
+            "url": "https://www.derryjournal.com"
           },
           {
             "name": "Belfast Telegraph",
-            "url": "https://www.belfasttelegraph.co.uk/"
+            "url": "https://www.belfasttelegraph.co.uk"
+          },
+          {
+            "name": "Belfast News Letter",
+            "url": "https://www.newsletter.co.uk"
           }
         ]
       },
@@ -74,19 +74,15 @@
           },
           {
             "name": "Al Jazeera",
-            "url": "https://www.aljazeera.com/"
+            "url": "https://www.aljazeera.com"
           },
           {
             "name": "France 24",
-            "url": "https://www.france24.com/"
+            "url": "https://www.france24.com"
           },
           {
-            "name": "NPR",
-            "url": "https://www.npr.org/"
-          },
-          {
-            "name": "El Mundo",
-            "url": "https://www.elmundo.es/"
+            "name": "RTÉ",
+            "url": "https://www.rte.ie/news/world/"
           }
         ]
       },
@@ -95,24 +91,20 @@
         "max": 5,
         "sources": [
           {
-            "name": "The Register",
-            "url": "https://www.theregister.com/"
-          },
-          {
-            "name": "BleepingComputer",
-            "url": "https://www.bleepingcomputer.com/"
-          },
-          {
-            "name": "Ars Technica",
-            "url": "https://arstechnica.com/"
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com"
           },
           {
             "name": "Engadget",
-            "url": "https://www.engadget.com/"
+            "url": "https://www.engadget.com"
           },
           {
-            "name": "9to5Mac",
-            "url": "https://9to5mac.com/"
+            "name": "GSMArena",
+            "url": "https://www.gsmarena.com"
+          },
+          {
+            "name": "Hacker News",
+            "url": "https://news.ycombinator.com"
           }
         ]
       },
@@ -121,24 +113,20 @@
         "max": 7,
         "sources": [
           {
-            "name": "TechCrunch",
-            "url": "https://techcrunch.com/"
+            "name": "The Decoder",
+            "url": "https://the-decoder.com"
           },
           {
-            "name": "The Register",
-            "url": "https://www.theregister.com/"
+            "name": "Reuters",
+            "url": "https://www.reuters.com/technology/"
           },
           {
-            "name": "Engadget",
-            "url": "https://www.engadget.com/"
+            "name": "SiliconANGLE",
+            "url": "https://siliconangle.com"
           },
           {
-            "name": "Ars Technica",
-            "url": "https://arstechnica.com/"
-          },
-          {
-            "name": "9to5Google",
-            "url": "https://9to5google.com/"
+            "name": "NPR",
+            "url": "https://www.npr.org"
           }
         ]
       }
@@ -146,445 +134,388 @@
   },
   "articles": [
     {
-      "id": "2026-12-19-local-001",
+      "id": "2026-12-20-local-001",
       "category": "local",
-      "headline": "Un mastín mata a un vecino de O Corgo y deja grave a otro que acudió en su ayuda",
-      "subtitle": "El suceso ocurrió el viernes en la parroquia de San Miguel de Lapío. El perro, ya cercado, atacó al segundo hombre cuando este intentaba auxiliar al primero. El juzgado de guardia ha abierto diligencias.",
-      "body": "Un hombre de unos setenta años falleció este viernes y otro de alrededor de 55 resultó herido grave al ser atacados por un perro de tipo mastín en el lugar de Lapío, en el municipio lucense de O Corgo. Los hechos se produjeron hacia las 12.45 horas, en la era aneja a una vivienda particular, según los datos facilitados por el 112 Galicia.\n\nLos primeros indicios apuntan a que el animal atacó primero a uno de los hombres y que el segundo acudió en su auxilio, momento en el que el perro también lo embistió. Los servicios sanitarios de Urxencias Sanitarias de Galicia-061 solo pudieron confirmar el fallecimiento de una de las víctimas; la otra recibió asistencia en el lugar y fue trasladada de urgencia al Hospital Universitario Lucus Augusti (Hula).\n\nLa Guardia Civil aseguró el recinto en el que quedó recluido el animal, cuyo dueño fue localizado poco después. El alcalde de O Corgo, Felipe Labrada Reija, explicó que el Ayuntamiento ha requerido a la Protectora de Animales de Lugo para que se haga cargo del perro, en virtud del convenio que el municipio mantiene con la entidad. El regidor trasladó que la decisión sobre su futuro corresponde a las autoridades competentes, y el propietario se ha mostrado partidario de la eutanasia.\n\nEl Juzgado de Instrucción número 3 de Lugo, en funciones de guardia, ha abierto un procedimiento para esclarecer lo ocurrido, según ha informado el Tribunal Superior de Xustiza de Galicia.",
+      "headline": "La costa de Lugo afronta las últimas horas de alerta roja por olas de 12 metros",
+      "subtitle": "El 112 registró 167 incidencias en Galicia hasta el mediodía del sábado, 19 de ellas en Lugo, y el aviso rojo se mantiene en todo el litoral hasta el mediodía del domingo, cuando bajará a naranja.",
+      "body": "El litoral de la provincia de Lugo afronta este domingo las últimas horas de aviso rojo por temporal costero, con olas que pueden superar los doce metros mar adentro y rachas de hasta 88 kilómetros por hora en el mar. La alerta, la primera de nivel rojo que la Aemet activa en la costa gallega este otoño, se mantendrá hasta el mediodía, cuando está previsto que baje a nivel naranja.\n\nEl 112 Galicia había registrado 167 incidencias relacionadas con la borrasca Diane hasta el mediodía del sábado: 91 en A Coruña, 47 en Pontevedra, 19 en Lugo y nueve en Ourense. El Progreso cifraba después en 37 los servicios atendidos en la provincia lucense, entre ellos la retirada de árboles y ramas caídas sobre vías y tendidos eléctricos.\n\nLa Xunta advirtió de que el mar de fondo puede arrastrar personas, dañar estructuras y superar muros de contención, y pidió no acercarse a la primera línea de costa. MeteoGalicia mantiene además el aviso amarillo por nieve en las montañas de Lugo y Ourense, donde pueden acumularse más de cinco centímetros por encima de los 1.000 metros.\n\nEl temporal dejó también rastro fuera de Galicia. Un árbol caído sobre la catenaria interrumpió la circulación de alta velocidad entre Madrid y Andalucía durante la tarde del sábado, restablecida después por una sola vía, y el Principado de Asturias envió un mensaje ES-Alert a los móviles de 21 concejos costeros.",
       "sources": [
         {
           "name": "El Progreso",
-          "url": "https://www.elprogreso.es/lugo/ataque-perro-mata-persona-hiere-otra/202612181430402021574.html"
+          "url": "https://www.elprogreso.es/galicia/costa-gallega-continua-alerta-roja-olas-12-metros-mitad-domingo-cuando-bajara-nivel-naranja/202612192046592021867.html"
         },
         {
-          "name": "El Mundo",
-          "url": "https://www.elmundo.es/galicia/2026/12/18/6b253410e85ecebe6b8b457b.html"
+          "name": "Galicia Confidencial",
+          "url": "https://www.galiciaconfidencial.com/noticia/6138858-112-galicia-rexistra-mais-160-incidencias-vinculadas-borrasca-diane"
+        },
+        {
+          "name": "La Voz de Galicia",
+          "url": "https://www.lavozdegalicia.es/noticia/sociedad/2026/12/17/borrasca-diane-pone-alerta-galicia-fin-semana/00031797524704775988847.htm"
         },
         {
           "name": "20minutos",
-          "url": "https://www.20minutos.es/galicia/muere-un-hombre-otro-resulta-herido-grave-tras-ataque-un-perro-lugo_7075415_0.html"
+          "url": "https://www.20minutos.es/nacional/ultima-hora-borrasca-diane-directo-temporal-golpea-con-fuertes-vientos-lluvia-nieve-con-maxima-alerta-norte_7075709_6.html"
         }
       ],
-      "imageURL": "/images/2026-12-19-local-001.jpg",
-      "publishedAt": "2026-12-19T05:35:00Z"
+      "publishedAt": "2026-12-20T06:40:00Z",
+      "imageURL": "/images/2026-12-20-local-001.jpg"
     },
     {
-      "id": "2026-12-19-local-002",
-      "category": "local",
-      "headline": "U-Hoteles gestionará los 32 apartamentos turísticos del Carril das Hortas desde 2027",
-      "subtitle": "La cadena asturiana estrena en Lugo una división de alojamientos con la que aspira a operar edificios de terceros. La ciudad suma ya 421 viviendas de uso turístico con 2.174 plazas.",
-      "body": "La cadena asturiana U-Hoteles ha alcanzado un acuerdo con la propiedad del edificio Cidade de Lugo, en el número 29 del Carril das Hortas, para asumir su explotación. La compañía prevé empezar a gestionar los 32 apartamentos turísticos del inmueble en el primer trimestre de 2027, una vez concluyan las obras de renovación que se están ejecutando.\n\nEl complejo dispone de 25 apartamentos de un dormitorio y siete de dos, todos exteriores, y está a tres minutos a pie de la muralla. La operación supone además el estreno de una nueva línea de negocio para el grupo, que amplía su denominación a U Hoteles & Apartamentos y ofrecerá ese modelo de gestión a otros propietarios de edificios. En la provincia ya opera el U-Hotel Darío, en la capital, y el Aduana, en Ribadeo.\n\nLa llegada de la cadena se produce en pleno crecimiento del alojamiento turístico en la ciudad, que cuenta con 421 viviendas de uso turístico y 2.174 plazas. A ellas se sumará el hotel previsto en la Praza do Ferrol, con 43 plazas, y la provincia acumula ya 496 establecimientos y 5.487 plazas. La ocupación hotelera superó el 80% en el puente de diciembre, según los datos de la patronal Apehl.",
-      "sources": [
-        {
-          "name": "El Progreso",
-          "url": "https://www.elprogreso.es/lugo/cadena-u-hoteles-hace-cargo-apartamentos-carril-das-hortas/202612190500242021711.html"
-        },
-        {
-          "name": "El Progreso",
-          "url": "https://www.elprogreso.es/lugo/ocupacion-hotelera-provincia-lugo-supero-80-puente-diciembre/202612101332502019779.html"
-        },
-        {
-          "name": "El Progreso",
-          "url": "https://www.elprogreso.es/galicia/hosteleria-gallega-crece-dos-velocidades-despega-alojamiento-estanca-restauracion/202612101834532019872.html"
-        }
-      ],
-      "photoCandidate": {
-        "url": "https://www.elprogreso.es/media/elprogreso/images/2026/12/18/2026121821570951482.jpg",
-        "description": "og:image from El Progreso",
-        "license": "fair-use"
-      },
-      "publishedAt": "2026-12-19T05:36:00Z"
-    },
-    {
-      "id": "2026-12-19-national-001",
+      "id": "2026-12-20-national-001",
       "category": "national",
-      "headline": "Las hijas de Zapatero entregan al juez facturas por 1,08 millones por maquetar los informes de la trama",
-      "subtitle": "La documentación remitida a la Audiencia Nacional abarca de junio de 2020 a abril de 2026, con una media de 15.235 euros al mes. Los investigadores dan por hecho que las sociedades pagadoras no tenían actividad real.",
-      "body": "Laura y Alba Rodríguez Espinosa, hijas del expresidente José Luis Rodríguez Zapatero, han entregado al juez de la Audiencia Nacional José Calama las facturas emitidas por su empresa, What the Fav, entre junio de 2020 y abril de 2026. Los documentos suman 1.081.740 euros por trabajos de diseño y maquetación de los informes de consultoría que realizaba su padre, lo que arroja una media de 15.235 euros al mes.\n\nLos pagos proceden de dos sociedades, Análisis Relevante e Inteligencia Prospectiva, que la Policía y el instructor consideran sin actividad real. De la primera cobraron 239.580 euros en 66 mensualidades de 3.630 euros; de la segunda, 842.160 euros mediante 61 facturas que llegaron a los 18.150 euros al mes entre noviembre de 2022 y abril de 2026.\n\nEl juez investiga si esas facturas encubrían comisiones vinculadas al rescate de la aerolínea Plus Ultra, que recibió más de 50 millones de euros en préstamos públicos. El responsable de Análisis Relevante admitió ante Calama que mantuvo el pago de 3.000 euros mensuales después de terminar el contrato «por ser ellas hijas del ex presidente», según recoge El Mundo. La defensa de las hermanas sostiene que los trabajos fueron reales.\n\nCalama ha incorporado también al sumario la documentación enviada por el financiero holandés Simon Leendert Verhoeven, detenido en agosto en Fráncfort, sobre los préstamos concedidos a la aerolínea.",
+      "headline": "La 'prioridad nacional' de Vox choca con la Constitución y con el derecho europeo",
+      "subtitle": "El Constitucional aún no ha resuelto el recurso contra la ley valenciana que exige hasta diez años de empadronamiento, y Bruselas cuestiona el requisito mientras Vox llega al Congreso con capacidad de condicionar la Ley de Extranjería.",
+      "body": "Vox afronta su cuarta legislatura en el Congreso en una posición inédita: sus votos ya no solo condicionan medidas autonómicas, sino las políticas estatales. La formación de Santiago Abascal llega con la inmigración como prioridad declarada y un programa que ahora sí puede intentar convertir en ley.\n\nLos límites siguen siendo los mismos: la Constitución, el derecho de la Unión Europea y los convenios internacionales, además del visto bueno de Alberto Núñez Feijóo. Según el último sondeo de Sigma Dos, el 80% de los votantes de Vox y el 60% de los del PP piden abordar la inmigración con urgencia.\n\nPor eso los populares han aceptado negociar la 'prioridad nacional', el eje del programa de mínimos de sus socios, ya aplicado en algunas comunidades. En la Comunidad Valenciana, ambos partidos pactaron elevar ese principio a ley vinculándolo a un «arraigo real, duradero y verificable».\n\n## El precedente valenciano\n\nEn la práctica, ese arraigo puede exigir hasta diez años de empadronamiento para acceder a la renta de inclusión o a una vivienda pública. La Generalitat sostiene que no es un requisito excluyente, sino una opción que se ofrece a los ayuntamientos.\n\nEl Consejo de Estado fue claro al analizarlo: «Introduce una discriminación entre españoles y extranjeros, y también entre españoles». La Comisión Europea cuestiona la norma y el Gobierno de Pedro Sánchez la recurrió ante el Tribunal Constitucional, que aún no ha resuelto.\n\nJosé María Porras, catedrático de Derecho Constitucional de la Universidad de Granada, advierte de que las propuestas de Vox «requieren cambios legislativos y ajustarse al derecho de la Unión Europea, con lo cual se limita mucho su margen de maniobra». Donde puede actuar antes es en el arraigo, que la Ley de Extranjería articula en cinco modalidades y que Vox quiere suprimir.",
       "sources": [
         {
           "name": "El Mundo",
-          "url": "https://www.elmundo.es/espana/2026/12/18/6b257ee7e85eceaf4d8b45d2.html"
-        },
-        {
-          "name": "20minutos",
-          "url": "https://www.20minutos.es/nacional/hijas-zapatero-cobraron-millon-euros-empresas-caso-plus-ultra_7075581_0.html"
-        },
-        {
-          "name": "El Periódico",
-          "url": "https://www.elperiodico.com/es/politica/20260625/empresarios-venezolanos-pagaron-millon-zapatero-131779497"
-        }
-      ],
-      "imageURL": "/images/2026-12-19-national-001.jpg",
-      "publishedAt": "2026-12-19T05:37:00Z"
-    },
-    {
-      "id": "2026-12-19-national-002",
-      "category": "national",
-      "headline": "El Gobierno en funciones remite 2.200 páginas a PP y Vox y reserva los informes del CNI",
-      "subtitle": "Moncloa da por respondidas las peticiones de los equipos de Feijóo y de Vox, que volverán a verse el martes en una cita técnica centrada en economía y política exterior.",
-      "body": "El Gobierno en funciones ha remitido a PP y Vox 28 documentos que suman 2.200 páginas y con los que considera respondidas todas las peticiones de información planteadas para el traspaso de poderes. La entrega se produce un día después de que las representantes populares Alma Ezcurra y Marta Varela registraran su listado en Moncloa.\n\nEl paquete incluye información sobre el próximo Consejo Europeo que debe decidir el Marco Financiero Plurianual, los acuerdos sobre Gibraltar, el siguiente Consejo de Ministros, los Presupuestos Generales del Estado, la contabilidad estatal y los fondos europeos de recuperación. La única excepción son los informes del CNI, que el Ejecutivo justifica porque no pueden compartirse con personal no acreditado.\n\nLas dos delegaciones mantuvieron el jueves un encuentro que ambas partes describieron como cordial, con el ministro de Presidencia, Félix Bolaños, y el director de Gabinete de la Presidencia, Diego Rubio, además de la secretaria general adjunta de Vox, Montserrat Lluis. Acordaron una nueva reunión el martes 22 de diciembre, de carácter técnico, a la que se sumarán los ministros Carlos Cuerpo, Arcadi España y José Manuel Albares.",
-      "sources": [
-        {
-          "name": "Europa Press",
-          "url": "https://www.europapress.es/nacional/noticia-gobierno-remite-2200-paginas-pp-vox-dice-responder-peticiones-traspaso-poderes-20261218191018.html"
-        },
-        {
-          "name": "20minutos",
-          "url": "https://www.20minutos.es/nacional/gobierno-funciones-remite-pp-vox-28-documentos-2-200-paginas-respuesta-las-peticiones-para-traspaso-poderes_7075540_0.html"
-        },
-        {
-          "name": "El Correo Gallego",
-          "url": "https://www.elcorreogallego.es/videos/nacional/2026/12/18/gobierno-envia-2-200-paginas-137658072.html"
-        }
-      ],
-      "imageURL": "/images/2026-12-19-national-002.jpg",
-      "publishedAt": "2026-12-19T05:38:00Z"
-    },
-    {
-      "id": "2026-12-19-national-003",
-      "category": "national",
-      "headline": "La número dos de Interior sitúa en Marlaska la decisión de agradecer a Marruecos antes de la crisis de Ceuta",
-      "subtitle": "Aina Calvo declara como investigada ante la jueza Tardón y sostiene que su ministerio no recibió ninguna alerta que anticipase una entrada masiva como la de julio.",
-      "body": "La secretaria de Estado de Seguridad, Aina Calvo, ha declarado como investigada ante la jueza de la Audiencia Nacional María Tardón y ha situado en el ministro Fernando Grande-Marlaska las decisiones clave de la gestión de la crisis migratoria de Ceuta. Según las fuentes presentes en su comparecencia, Calvo aseguró que la decisión de agradecer a Marruecos su colaboración en la frontera, la víspera de la entrada masiva, fue compartida con el ministro.\n\nLa número dos de Interior mantuvo que el ministerio no recibió ninguna alerta que anticipase un traspaso de la frontera de la magnitud del ocurrido entre el 30 y el 31 de julio, y que en esos días consideró la situación «gestionable». Admitió, en cambio, que la valoración de Interior difirió de la que trasladaba la Delegación del Gobierno en la ciudad autónoma, que manejaba cifras más altas de migrantes.\n\nLa jueza la citó después de que el exdelegado del Gobierno declarase que mantuvo con ella una «interlocución permanente» durante la crisis, y precisó en su escrito que la condición de investigada no implica atribuirle responsabilidad penal. Tras su testimonio, la acusación popular de Vox ha reclamado que declaren como investigados Marlaska y el ministro de Exteriores en funciones, José Manuel Albares, ambos aforados ante el Supremo.",
-      "sources": [
-        {
-          "name": "20minutos",
-          "url": "https://www.20minutos.es/nacional/numero-dos-marlaska-dice-jueza-que-sus-decisiones-gestion-crisis-ceuta-fueron-compartidas-con-ministro_7075340_0.html"
+          "url": "https://www.elmundo.es/espana/2026/12/20/6b26c33efdddff55528b459c.html"
         },
         {
           "name": "Europa Press",
-          "url": "https://www.europapress.es/nacional/noticia-numero-dos-interior-niega-avisos-cni-antes-crisis-ceuta-dice-preveia-riesgo-gestionable-20261218134043.html"
+          "url": "https://www.europapress.es/nacional/noticia-celima-gallego-jjpd-exige-feijoo-no-recortar-derechos-ve-aroma-algo-inconstitucional-prioridad-nacional-20261219172722.html"
+        },
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/nacional/noticia-militar-vox-dos-jovenes-psoe-vox-dirigiran-primer-pleno-congreso-nueva-legislatura-20261219125955.html"
+        }
+      ],
+      "publishedAt": "2026-12-20T06:55:00Z",
+      "imageURL": "/images/2026-12-20-national-001.jpg"
+    },
+    {
+      "id": "2026-12-20-national-002",
+      "category": "national",
+      "headline": "Los barones del PP presentan su lista de deberes al futuro Gobierno de Feijóo",
+      "subtitle": "Moreno quiere recuperar la alta velocidad con seguridad, Mañueco hablar de «borrar el atraco» de la financiación y Ayuso derogar leyes de vivienda y datos; once presidentes populares presentan sus prioridades.",
+      "body": "El PP gobernará con hasta once presidentes autonómicos y, de cara a las elecciones municipales y autonómicas del próximo año, cada uno ha empezado a presentar su factura. Los barones populares prometen reclamar al futuro Gobierno de Alberto Núñez Feijóo «lo mismo» que exigían a Pedro Sánchez, según han ido desgranando en los últimos días.\n\nJuanma Moreno trasladará tres primeras demandas: recuperar «con seguridad» la alta velocidad entre Madrid y Sevilla, reformar la financiación autonómica y un plan de choque energético. Alfonso Fernández Mañueco pide «borrar el atraco de la financiación autonómica» que, a su juicio, planteaba el Ejecutivo anterior, y Juanfran Pérez Llorca reclama la reforma del sistema, el Corredor Mediterráneo y compromiso con la reconstrucción tras la dana de 2024.\n\nIsabel Díaz Ayuso centrará su presión en derogar medidas de Sánchez, entre ellas leyes y decretos sobre centros de datos y vivienda. El lehendakari, Imanol Pradales, dijo esperar que Feijóo «gobierne para todos» y que le trasladará la agenda vasca en cuanto forme Gobierno.\n\nLa relación entre los territorios y la dirección nacional no es pacífica. En una entrevista, el presidente de Castilla-La Mancha, Emiliano García-Page, sostuvo que los líderes autonómicos «no debemos pintar nada» a la hora de decidir quién dirige el partido, en plena discusión sobre el liderazgo del PP.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/nacional/noticia-presidentes-autonomicos-ya-ponen-deberes-feijoo-conforman-lista-deseos-reforma-financiacion-pge-20261219111651.html"
+        },
+        {
+          "name": "20minutos",
+          "url": "https://www.20minutos.es/nacional/los-presidentes-autonomicos-ya-ponen-deberes-feijoo-conforman-su-lista-deseos-reforma-financiacion-pge_7075651_0.html"
         },
         {
           "name": "El Mundo",
-          "url": "https://www.elmundo.es/espana/2026/12/18/6b2580ffe85ece533e8b459f.html"
+          "url": "https://www.elmundo.es/espana/2026/12/19/6b2431a921efa09c398b45b3.html"
         }
       ],
-      "imageURL": "/images/2026-12-19-national-003.jpg",
-      "publishedAt": "2026-12-19T05:39:00Z"
+      "publishedAt": "2026-12-20T07:00:00Z",
+      "imageURL": "/images/2026-12-20-national-002.jpg"
     },
     {
-      "id": "2026-12-19-northernIreland-001",
+      "id": "2026-12-20-northernIreland-001",
       "category": "northernIreland",
-      "headline": "PSNI says it is 'only a matter of time' before a letter bomb injures someone",
-      "subtitle": "Nine devices have been posted since October and the latest ignited in an Enniskillen sorting office. Police expect the New IRA to claim responsibility and say the group has changed tactics.",
-      "body": "A viable device hidden in a red envelope ignited at a Royal Mail sorting office in Enniskillen on Thursday morning, starting a small fire. The PSNI says it was addressed to Enniskillen police station and is the ninth in a series of postal devices recovered since the end of October.\n\nAssistant Chief Constable Davy Beck told a briefing at PSNI headquarters on Friday that six of the devices were found in Northern Ireland and three at Vauxhall Barracks in Oxfordshire. Earlier targets have included the Ebrington Hotel in Derry, a police officer's home in the city, a sorting office on Great James Street, an Army barracks in Portadown and the Mourne Country Hotel in Newry. Some appear to have been posted from the Republic.\n\nBeck said the New IRA was believed to be behind the campaign and that he expected the group to issue a \"claim of responsibility, or as I would call it, a claim of shame\" within days or weeks. He described the devices as crude and low in sophistication but dangerous, and linked them to a shift in tactics from the car bombs left at police stations in Lurgan and Dunmurry earlier this year.\n\nHe asked the public to report unexpected deliveries, uneven weight, unusual addressing, stains or leaking substances without touching them, and warned that post volumes rise sharply in the week before Christmas. Two men arrested in connection with earlier devices in Derry remain subject to investigation by detectives from the Terrorism Investigation Unit.",
+      "headline": "Three dead in house fire in Derry days before Christmas",
+      "subtitle": "Torrie Canning, her partner Patrick Maguire and his brother-in-law Matt Thomas died at the scene in Marlborough Avenue, and one of the dead is said to have escaped before going back inside to reach the others.",
+      "body": "Three people died in a house fire in the Marlborough Avenue area of Derry in the early hours of Saturday morning, a loss that has left the city in shock a week before Christmas. The PSNI said the three adults were pronounced dead at the scene after the blaze was reported shortly after 01:55 GMT.\n\nThey have been named locally as Torrie Canning, her partner Patrick Maguire, and Matt Thomas, a brother-in-law of Maguire. It is understood that one of those who died had got out of the house and then turned back to try to save two others trapped inside, becoming trapped himself.\n\nThe Northern Ireland Fire and Rescue Service said crews arrived to find a well-developed fire on the ground floor. At its height the response involved six fire appliances, a command support unit and 37 personnel, drawn from stations in Northland Road, Crescent Link, Strabane, Limavady, Castlederg and Magherafelt, with the command unit travelling from Kilrea.\n\nTwo other occupants who had escaped were taken to hospital for smoke inhalation; one is being treated in intensive care. Western area commander David Doherty said the cause had not been determined and was under investigation, and that the service would support crews dealing with the trauma of the call.\n\nMs Canning was a youth worker in the city. Her GAA club, Sean Dolan's, said it would open its clubhouse on Sunday afternoon for anyone who wanted company. SDLP councillor John Boyle said the community had woken to devastating news.",
       "sources": [
+        {
+          "name": "Derry Journal",
+          "url": "https://www.derryjournal.com/news/three-people-who-died-in-devastating-derry-house-fire-named-locally-9517179"
+        },
         {
           "name": "BBC News NI",
-          "url": "https://www.bbc.co.uk/news/articles/cm93035g8731o"
-        },
-        {
-          "name": "Belfast News Letter",
-          "url": "https://www.newsletter.co.uk/news/crime/enniskillen-letter-bomb-injuries-are-only-a-matter-of-time-says-senior-psni-officer-9516570"
+          "url": "https://www.bbc.co.uk/news/articles/cqly4y6nd0rzo"
         },
         {
           "name": "Belfast Telegraph",
-          "url": "https://www.belfasttelegraph.co.uk/news/northern-ireland/images-of-letter-bombs-released-as-police-warn-public-to-be-vigilant/a/165878501.html"
+          "url": "https://www.belfasttelegraph.co.uk/news/northern-ireland/three-dead-following-house-fire-in-londonderry/a/166511153.html"
+        },
+        {
+          "name": "Belfast News Letter",
+          "url": "https://www.newsletter.co.uk/news/emergency-incident/three-dead-following-house-fire-in-londonderry-9516899"
         }
       ],
-      "imageURL": "/images/2026-12-19-northernIreland-001.jpg",
-      "publishedAt": "2026-12-19T05:40:00Z"
+      "publishedAt": "2026-12-20T06:50:00Z",
+      "imageURL": "/images/2026-12-20-northernIreland-001.jpg"
     },
     {
-      "id": "2026-12-19-global-001",
+      "id": "2026-12-20-global-001",
       "category": "global",
-      "headline": "Mangione sentenced to 35 years and four months for killing UnitedHealthcare's chief executive",
-      "subtitle": "The federal term exceeds sentencing guidelines and will run alongside a separate state murder trial due in February. Brian Thompson's family said they were \"deeply disappointed\" it was not longer.",
-      "body": "Luigi Mangione, 28, was sentenced on Friday in New York to 35 years and four months in federal prison for stalking and killing Brian Thompson, chief executive of UnitedHealthcare, on a Manhattan street in December 2024. Judge Margaret Garnett called it \"an assassination\" for political or ideological reasons, rather than terrorism as prosecutors had argued.\n\nProsecutors and Thompson's family had sought life without parole; his lawyers asked for 25 years. The judge added five years of supervised release and mandatory mental health treatment, and described the case as \"a story of so much suffering\". Thompson's widow told the court that their sons \"did not lose an executive, they lost a father\".\n\nMangione apologised and said the idea that he could be a hero while Thompson was the villain was \"completely backwards\", but he also defended his anger at the US health insurance system. He pleaded guilty in August to federal stalking charges. A state murder trial is scheduled for February, and his lawyers argue that trying him twice would violate double jeopardy rules.",
+      "headline": "Dozens injured as anti-government protests turn violent in Tel Aviv",
+      "subtitle": "Forty-three police officers were hurt and 45 people arrested as thousands answered Benjamin Netanyahu's call to bring down Gadi Eisenkot's coalition, in what the Times of Israel called the largest and most violent rally yet.",
+      "body": "Thousands of protesters took to the streets of Tel Aviv on Saturday night in the largest and most violent rally against Israel's new government so far, throwing stones and setting fires and fireworks. Police said 43 officers were injured, 45 people were arrested, and water cannon and tear gas were used to control the crowds. Citing police figures, the Times of Israel said 34 people were taken to hospital, 13 of them officers, and that roads reopened at about 03:00.\n\nBenjamin Netanyahu, ousted in a Knesset vote last week, has called on his supporters to keep protesting until the coalition led by Gadi Eisenkot is brought down. In a video address he described the new administration as «a government of leftists and terrorism supporters» and said: «We will fight in the Knesset, in the streets, and everywhere for our identity and our very existence.» He argued that a coalition formed with the support of Arab parties should rest on a «solid Jewish majority».\n\nSome demonstrators stamped on photographs of Eisenkot and chanted «death to Arabs», according to the BBC. Eisenkot appealed for calm after a series of attacks on Arab citizens, and police declared the protest over in the early hours of Sunday.",
       "sources": [
         {
           "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo"
+          "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o"
         },
         {
-          "name": "France 24",
-          "url": "https://www.france24.com/en/americas/20261218-luigi-mangione-sentenced-35-years-in-prison-over-healthcare-ceo-killing"
-        },
-        {
-          "name": "El Mundo",
-          "url": "https://www.elmundo.es/internacional/2026/12/18/6b256ba8fc6c8300448b456d.html"
-        }
-      ],
-      "imageURL": "/images/2026-12-19-global-001.jpg",
-      "publishedAt": "2026-12-19T05:41:00Z"
-    },
-    {
-      "id": "2026-12-19-global-002",
-      "category": "global",
-      "headline": "German states back a commission that could pave the way for banning the AfD",
-      "subtitle": "Twelve of the sixteen states voted for the review in the Bundesrat, days after the far-right party took power in Saxony-Anhalt. Its new premier called the move an \"attack on our democracy\".",
-      "body": "Germany's upper house of parliament has voted to set up a working group of federal and state officials to examine whether a ban on the far-right Alternative for Germany would be legally possible, and to consider softer options such as cutting off state funding. Twelve of the sixteen states backed the motion, while Bavaria and Saxony-Anhalt voted against it.\n\nThe review must report back by 1 November 2027. Any application would ultimately go to the federal constitutional court in Karlsruhe, where the bar is high: a party must be judged to hold an anti-constitutional attitude and to pursue it in a militant, aggressive way. Only two parties have been banned in Germany since 1945, in 1952 and 1956.\n\nThe vote follows the AfD's takeover of the state government in Saxony-Anhalt under premier Ulrich Siegmund, the first far-right state leader since the Nazi era, who called the motion \"an attack on our democracy\". Chancellor Friedrich Merz has said he doubts a ban would solve the problem, and Interior Minister Alexander Dobrindt proposed an alternative panel of six judges instead. The party polls around 28% nationally.",
-      "sources": [
-        {
-          "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o"
+          "name": "RTÉ",
+          "url": "https://www.rte.ie/news/world/2026/1220/1603525-israel-protests/"
         },
         {
           "name": "Sky News",
-          "url": "https://news.sky.com/story/german-states-back-motion-which-could-lead-to-ban-of-far-right-afd-party-13625362"
+          "url": "https://news.sky.com/story/dozens-of-protesters-arrested-and-police-officers-injured-in-violent-clashes-in-israel-13625972"
         },
         {
-          "name": "El Mundo",
-          "url": "https://www.elmundo.es/internacional/2026/12/18/6b256f5ffc6c83d4628b458a.html"
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government"
         }
       ],
-      "imageURL": "/images/2026-12-19-global-002.jpg",
-      "publishedAt": "2026-12-19T05:42:00Z"
+      "publishedAt": "2026-12-20T07:05:00Z",
+      "imageURL": "/images/2026-12-20-global-001.jpg"
     },
     {
-      "id": "2026-12-19-global-003",
+      "id": "2026-12-20-global-002",
       "category": "global",
-      "headline": "Ukraine strikes the Crimean Bridge again as Kyiv keeps up pressure before the holiday truces",
-      "subtitle": "Russian-installed officials halted traffic and rail services on the 19km crossing overnight. Moscow says 341 drones were intercepted and that no critical damage was done.",
-      "body": "Ukraine attacked the bridge linking Russia to occupied Crimea overnight, the Russian-installed head of the peninsula, Sergei Aksyonov, said on Friday. Traffic and rail services were suspended before Russia's transport ministry said trains had resumed, and Deputy Prime Minister Marat Khusnullin said there had been \"no critical damage\".\n\nMoscow's defence ministry said its air defences intercepted 341 Ukrainian drones over Crimea and other Russian territory. Four people were killed and eleven injured in Ukrainian attacks on Russian-controlled parts of Luhansk and Zaporizhzhia, according to Moscow-installed governors, while one person died in Russian strikes on settlements in Ukraine's Sumy region.\n\nThe strike comes a month after Ukrainian drones and missiles destroyed the road section and one of two arches of the 19km (12-mile) bridge, and a week before three separate 48-hour ceasefires agreed at Donald Trump's urging take effect between 24 December and 8 January. Romania reported three merchant ships hit by drones in its Black Sea waters, bringing the ten-week total to eighteen cargo vessels.",
+      "headline": "Serbia asks for international help to investigate the Barič factory blast",
+      "subtitle": "Sixteen people died and more than 1,700 were injured in the 12 December explosion at the Prva Iskra plant, and Belgrade is now seeking foreign experts as US intelligence points to Russia's GRU.",
+      "body": "Sixteen people were killed and more than 1,700 injured when the Prva Iskra factory exploded at Barič, about 30 kilometres south-west of Belgrade, on 12 December. The blast devastated much of the small town and displaced around 6,000 residents. The fire was only put out on Wednesday, and the interior ministry said on Friday that 48 people had been rescued from the rubble.\n\nAfter a meeting of the National Security Council on Saturday, interim president Aleksandar Čupić said prosecutors had entered the destroyed site for the first time on Thursday and were ruling out no possible cause. «A conclusion was reached that this investigation should be internationalised and that, at the request of the prosecutor's office, international expert assistance should be requested,» he said, adding that public trust in establishing the truth was the priority.\n\nThe New York Times reported on Saturday that US intelligence believes Russia's military intelligence agency, the GRU, was responsible, citing unnamed US officials and an allied intelligence figure. A Russian spokeswoman said Moscow was outraged by suggestions of a «Russian connection» to the blast.\n\nSerbia's request for assistance opens the inquiry to outside forensic and explosives experts, and to the European Union's civil protection mechanism. Serbian prosecutors have not named a suspect or a cause, and officials have stressed that the investigation is at an early stage.",
       "sources": [
         {
           "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro"
-        },
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/18/ukraine-strikes-key-bridge-that-connects-russia-with-crimea"
-        },
-        {
-          "name": "The Business Standard (Reuters)",
-          "url": "https://www.tbsnews.net/world/ukraine-strikes-bridge-connecting-russia-crimea-1316536"
-        }
-      ],
-      "imageURL": "/images/2026-12-19-global-003.jpg",
-      "publishedAt": "2026-12-19T05:43:00Z"
-    },
-    {
-      "id": "2026-12-19-global-004",
-      "category": "global",
-      "headline": "The UN will name a caretaker chief after a fifth month without agreement on Guterres's successor",
-      "subtitle": "Diplomats say Catherine Pollard, a Guyanese budget official, has been proposed to serve for two months. The Security Council has failed in eleven ballots since July.",
-      "body": "The Security Council has agreed to appoint an interim secretary-general after failing to choose a successor to António Guterres, whose ten-year term ends on 31 December. Panama's ambassador, Eloy Alfaro de Alba, said the fifteen members would consult their capitals over the weekend and meet again on Monday, with the 193-member General Assembly then taking the final decision.\n\nDiplomats told Reuters and the Associated Press that Catherine Pollard, a 66-year-old Guyanese accountant who oversees management strategy, policy and compliance at the UN, had been put forward. She would serve initially for two months, a term that could be extended, and would run the bureaucracy without making appointments or launching diplomatic initiatives.\n\nThe council has failed in eleven votes since July. None of seven candidates won the backing of all five veto-holding members; Costa Rica's Rebeca Grynspan topped most informal polls but faced US and Russian objections. It is the first time since 1961 that the council has failed to agree on a secretary-general. Guterres said in his farewell press conference that he was \"deeply troubled by the state of our world\".",
-      "sources": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/19/un-to-appoint-caretaker-leader-after-failing-to-pick-new-secretary-general"
-        },
-        {
-          "name": "NPR",
-          "url": "https://www.npr.org/2026/12/18/nx-s1-6081624/un-secretary-general-antonio-guterres"
+          "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo"
         },
         {
           "name": "France 24",
-          "url": "https://www.france24.com/en/americas/20261218-un-races-to-replace-guterres-as-deadline-to-appoint-new-leader-looms"
+          "url": "https://www.france24.com/en/europe/20261220-us-suspects-russia-was-behind-deadly-serbia-factory-explosion-nyt-reports"
+        },
+        {
+          "name": "RTÉ",
+          "url": "https://www.rte.ie/news/2026/1219/1603517-serbia-international-help-explosion/"
         }
       ],
-      "imageURL": "/images/2026-12-19-global-004.jpg",
-      "publishedAt": "2026-12-19T05:44:00Z"
+      "publishedAt": "2026-12-20T07:08:00Z",
+      "imageURL": "/images/2026-12-20-global-002.jpg"
     },
     {
-      "id": "2026-12-19-tech-001",
-      "category": "tech",
-      "headline": "Redis breach reached the signing key behind its Linux packages",
-      "subtitle": "Attackers hijacked two engineers' GitHub accounts and pushed secret-dumping workflows into nine repositories. Redis has rotated its APT and RPM keys and says no release was tampered with.",
-      "body": "Redis has disclosed a breach of its development and release infrastructure that exposed credentials, customer database backups and the private key used to sign its Linux packages. The company traced the entry point to a third-party service it uses to manage test results, compromised on 13 December; the next day stolen GitHub tokens for two engineers were used to push 27 commits across at least nine repositories.\n\nThe workflows used GitHub Actions' toJSON(secrets) expression to dump everything available to the job, including cloud credentials, GitHub App keys and the environment holding the APT signing key. Redis disabled Actions across 208 repositories, replaced its open-source key and issued new APT and RPM keys held in AWS Key Management Service, and said it found no modified package, client library or container image.\n\nThe attacker also pulled 8.4MB of backups from 26 entry-level databases bought through third-party services. Downstream projects pinning the old key began failing apt-get update with NO_PUBKEY errors on 17 December. It is the third hijacked-CI incident at a major vendor this month, after HashiCorp and the bex repository.\n\nAnyone who installed or updated Redis from packages.redis.io on or after 14 December should remove the old trusted key and add the replacement.",
+      "id": "2026-12-20-global-003",
+      "category": "global",
+      "headline": "Romania blames Russia for drone attacks on three cargo ships in Nato waters",
+      "subtitle": "President Nicușor Dan said the drones were launched from Crimea and that there is «no doubt» about responsibility, as the Turkish captain of the worst-damaged vessel remains missing at sea.",
+      "body": "President Nicușor Dan said on Saturday that Russia was to blame for Friday's drone attacks on three cargo ships off the Romanian coast, and that there «is no doubt» the drones were launched from Crimea, judging by their flight paths. The strikes in the western Black Sea, close to the border with Ukraine, came in three waves: one in the morning and two in the afternoon.\n\nEighteen commercial ships have been hit in the area in recent weeks, and the Black Sea is now described as the deadliest shipping route in the world, overtaking the risks faced by crews in the Strait of Hormuz. Romanian maritime rescue officials said the most badly damaged vessel was the Oris Sofi, a Panama-flagged tanker; its Turkish captain is still missing after the first engineer reported seeing him jump overboard to escape a blaze.\n\nMoscow denies targeting merchant shipping in the corridor Ukraine relies on to export grain and sunflower oil from its own and Romania's Danube ports. The EU's foreign policy chief condemned the «Russian drone attacks» on commercial vessels, and Bucharest has cast the strikes as an escalation against a Nato ally.",
       "sources": [
         {
-          "name": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/"
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo"
         },
         {
-          "name": "The Register",
-          "url": "https://www.theregister.com/security/2026/12/17/redis-recovering-after-attackers-creamed-creds-boosted-backups/5317186"
+          "name": "RTÉ",
+          "url": "https://www.rte.ie/news/world/2026/1219/1603506-romania-russia-drones/"
         },
         {
-          "name": "StepSecurity",
-          "url": "https://www.stepsecurity.io/blog/redis-ci-account-compromise-timeline"
+          "name": "France 24",
+          "url": "https://www.france24.com/en/europe/20261219-eu-chief-condemns-russian-drone-attacks-on-commercial-vessels-in-romanian-waters"
         }
       ],
-      "imageURL": "/images/2026-12-19-tech-001.jpg",
-      "publishedAt": "2026-12-19T05:45:00Z"
+      "publishedAt": "2026-12-20T07:11:00Z",
+      "imageURL": "/images/2026-12-20-global-003.jpg"
     },
     {
-      "id": "2026-12-19-tech-002",
-      "category": "tech",
-      "headline": "Apple and Micron sign an $8.5bn deal to make memory for Apple's own 5G modems in Virginia",
-      "subtitle": "Micron will produce LPDDR5X at Manassas from 2028, the first of its kind made in the US. The companies announced the deal while consumer memory is still heavily constrained.",
-      "body": "Apple and Micron have announced roughly $8.5 billion in financial commitments covering memory purchases from Micron's plant in Manassas, Virginia, to be used in Apple's own 5G modems. Micron expects production to begin in 2028 and continue beyond 2030, and says it will be the first time LPDDR5X, a low-power form of RAM, has been manufactured in the United States.\n\nMicron plans to spend more than $1 billion expanding the site, taking its total investment in Virginia above $3.5 billion. Apple's modem programme has been replacing Qualcomm parts since the C1 chip arrived in the iPhone 16e; the C2 now ships in the iPhone 18 Pro and iPhone Duo, though the iPhone 18 Pro Max still uses a Qualcomm modem in the US.\n\nNeither company has said which modem will get the Virginia-made memory first. Apple chief executive John Ternus acknowledged the shortage that has pushed up component prices this year: \"While memory for consumer products remains constrained, our announcement today is a step forward in producing new American-made memory.\"\n\nMicron joins Apple's American Manufacturing Program, part of a $600 billion US commitment that has already seen Mac minis assembled in Houston ship to customers this week.",
+      "id": "2026-12-20-global-004",
+      "category": "global",
+      "headline": "Australia's Home Affairs department hit by cyber-attack as portals go offline",
+      "subtitle": "The ministry responsible for cyber security says a «limited number» of non-core services are affected, after weeks of intrusions at Woolworths, Kmart, Coles, Aldi, Australia Post and National Australia Bank.",
+      "body": "Australia's Department of Home Affairs, the ministry responsible for cyber security, said on Sunday that it was responding to a cyber-incident affecting «a limited number of non-core online services», and that some online forms and portals had been taken offline as a precaution while investigations continued. It did not specify which services were hit, adding that alternative arrangements had been put in place where possible.\n\nThe disclosure follows weeks of attacks on Australian organisations, including the retailers Woolworths, Kmart, Coles and Aldi, Australia Post, National Australia Bank and a string of federal and state government departments.\n\nHome Affairs and Cyber Security minister Tony Burke said on Thursday that businesses and governments were being attacked «at a rate not previously seen», and that tools powered by artificial intelligence had been linked to the intrusions at Woolworths and Australia Post. Cyber-crime, he said, was being «supercharged by criminal gangs».\n\nBurke has also urged Australians to buy only what they need over Christmas, after the attacks on Woolworths disrupted its systems and supply chain and raised the prospect of shortages and panic buying in the final week of the year.",
       "sources": [
         {
-          "name": "9to5Mac",
-          "url": "https://9to5mac.com/2026/12/16/apple-5g-modem-memory-micron-virginia/"
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o"
         },
         {
-          "name": "Ars Technica",
-          "url": "https://arstechnica.com/gadgets/2026/12/apple-and-micron-announce-8-5-billion-deal-for-american-made-memory/"
+          "name": "Sky News",
+          "url": "https://news.sky.com/story/australias-department-for-national-security-hit-by-cyber-attack-13625974"
         },
         {
-          "name": "Apple Newsroom",
-          "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/"
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/australias-department-of-home-affairs-hit-by-cyberattack"
         }
       ],
-      "imageURL": "/images/2026-12-19-tech-002.jpg",
-      "publishedAt": "2026-12-19T05:46:00Z"
+      "publishedAt": "2026-12-20T07:14:00Z",
+      "imageURL": "/images/2026-12-20-global-004.jpg"
     },
     {
-      "id": "2026-12-19-tech-003",
+      "id": "2026-12-20-tech-001",
       "category": "tech",
-      "headline": "A fake job interview led to the 1Password breach, and the company is dropping corporate Linux devices",
-      "subtitle": "A developer ran a \"live coding challenge\" on a personal machine in November, giving attackers an SSH path into company systems. Customer vaults were not decrypted.",
-      "body": "1Password has published a root-cause analysis of the November breach that stole customer records, tracing it to a fake recruitment process. A \"recruiter\" contacted a developer on LinkedIn in early November about a backend role at a large European fintech; on 14 November the developer downloaded a repository onto a personal computer to complete a live coding challenge, and that download carried the attacker's malicious code.\n\nFrom there the attackers used an established SSH connection to pivot to the developer's 1Password Linux device, which had only partial security tooling deployed, then stole a GitHub CLI OAuth token and used it to clone private repositories and take CI/CD secrets and GitHub App private keys. A new tag with misconfigured protection rules bypassed approval and deployed malicious code to production.\n\nThat code added a database export, changed an API path, removed test steps from the release workflow and wrote customer rows as files into the attachment bucket. Attackers took over a route issuing 24-hour signed CDN links, letting them download files without touching the database directly. Only the US environment was affected, and 1Password says no encrypted vaults were taken.\n\nThe company is now removing Linux from its fleet of corporate laptops. Users should treat any message about the breach that asks them to reset a password or share a Secret Key as a phishing attempt.",
-      "sources": [
-        {
-          "name": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/"
-        },
-        {
-          "name": "The Register",
-          "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662"
-        },
-        {
-          "name": "1Password",
-          "url": "https://1password.com/blog/security-incident-technical-analysis-nov-2026"
-        }
-      ],
-      "imageURL": "/images/2026-12-19-tech-003.jpg",
-      "publishedAt": "2026-12-19T05:47:00Z"
-    },
-    {
-      "id": "2026-12-19-tech-004",
-      "category": "tech",
-      "headline": "NemesIIS is now delivering ransomware, and UK councils are still picking up the pieces",
-      "subtitle": "The IIS flaw patched on 8 December went from reconnaissance to encryption in about 22 hours on one server. South Cambridgeshire has restored services; Cambridge and Huntingdonshire have not.",
-      "body": "The NemesIIS vulnerability, tracked as CVE-2026-142748, allows unauthenticated remote code execution in classic ASP.NET applications hosted on Microsoft's IIS web server. Microsoft shipped a fix on 8 December, but exploitation has escalated well beyond the reconnaissance researchers documented on 9 December: ransomware is now a recorded outcome, along with attempts to steal ASP.NET machine keys that can let an attacker back in after patching.\n\nHuntress reported ransomware following exploitation in a limited number of cases on Windows Server 2012 R2, on hosts that had been isolated and then returned to service without a fix. In one environment roughly 22 hours passed between the first signs of exploitation and an attempt to encrypt the server.\n\nThe fallout has reached government systems. The US Justice Department took a legacy alert system offline after researchers reported possible theft of staff phone numbers and messages. Three English councils have reported disruption: South Cambridgeshire has restored services while Cambridge and Huntingdonshire work through remaining outages.\n\nResearchers stress that a patched server is not necessarily a clean one, and that IIS servers often sit in application inventories nobody has audited for years.",
-      "sources": [
-        {
-          "name": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/"
-        },
-        {
-          "name": "The Register",
-          "url": "https://www.theregister.com/security/2026/12/18/three-uk-councils-suffer-disruption-amid-suspected-nemesiis-fallout/5317639"
-        },
-        {
-          "name": "The Register",
-          "url": "https://www.theregister.com/security/2026/12/17/us-justice-department-caught-up-in-ai-powered-nemesiis-spree/5317290"
-        }
-      ],
-      "imageURL": "/images/2026-12-19-tech-004.jpg",
-      "publishedAt": "2026-12-19T05:48:00Z"
-    },
-    {
-      "id": "2026-12-19-tech-005",
-      "category": "tech",
-      "headline": "Foldables stopped being a sideshow in 2026",
-      "subtitle": "Wide book-style screens, better hinge cases and the iPhone Duo turned a niche format into the shape the rest of the industry is copying. The trade-off is that phones are now properly two-handed.",
-      "body": "For most of the past decade the foldable was a demo you admired and did not buy. This year it became the default direction of travel: Samsung widened its book-style devices, Chinese manufacturers pushed thinness records, and Apple's iPhone Duo arrived with a case design that fixes the awkward cover-screen problem rivals had left unsolved.\n\nThe result is that the large-format foldable has stopped being a premium curiosity and started setting the template. Engadget's review of the year argues foldables finally went mainstream in 2026, while Ars Technica makes the blunter point that smartphones have been two-handed devices for years and wide foldables simply make it official.\n\nThe costs are real. These are the most expensive phones in each range, repairs are dearer, and app layouts still break at odd aspect ratios. But the direction of travel is now one-way: the next round of Android flagships is being designed around a hinge, and the software defaults that assumed a single fixed screen are being rewritten.",
-      "sources": [
-        {
-          "name": "Ars Technica",
-          "url": "https://arstechnica.com/gadgets/2026/12/smartphones-have-been-two-handed-devices-for-years-wide-foldables-make-it-official/"
-        },
-        {
-          "name": "Engadget",
-          "url": "https://www.engadget.com/2345821/foldable-phones-finally-went-mainstream-in-2026/"
-        },
-        {
-          "name": "9to5Google",
-          "url": "https://9to5google.com/2026/12/11/the-iphone-duo-may-have-fixed-foldable-cases-and-i-hope-android-phones-take-note/"
-        }
-      ],
-      "imageURL": "/images/2026-12-19-tech-005.jpg",
-      "publishedAt": "2026-12-19T05:49:00Z"
-    },
-    {
-      "id": "2026-12-19-ai-001",
-      "category": "ai",
-      "headline": "ChatGPT's voice mode can now see through your camera and watch your screen",
-      "subtitle": "OpenAI's GPT-Live-1.2 becomes the default for paying users, with a lighter Quip variant for free accounts. Fifteen new voices follow, including Irish English.",
-      "body": "OpenAI has released a new version of its full-duplex speech model, GPT-Live-1.2, that can process video from a phone camera as well as audio. Users in voice mode can point the camera at a menu, a spare part or flat-pack instructions and get answers based on what the model sees, or share their screen for help with an app.\n\nThe model is now the default for voice mode on Plus, Pro, Business and Enterprise plans, with the ability to share video and screen. A lighter variant, GPT-Live-1.2-Quip, becomes the default for Free and Go users. OpenAI also added 15 voices in English for the UK, India, Australia and Ireland, plus Egyptian Arabic, Mandarin, Spanish and Turkish, and is making the model available through its API.\n\nThe launch puts ChatGPT directly against Gemini Live, which began taking actions such as updating lists earlier this month, and it is a plausible precursor to OpenAI's planned hardware — a device with a camera would have an obvious use for the capability. Be My Eyes, the visual-assistant app, is among the organisations testing it.",
+      "headline": "Hochul's veto leaves New York City's ban on surveillance pricing standing",
+      "subtitle": "The governor blocked a statewide bill, arguing it would stop «honest businesses» offering real savings; with no state law to preempt it, the city's own ban takes effect in December 2027.",
+      "body": "New York governor Kathy Hochul has said she will veto a bill passed by state lawmakers in June that would have banned surveillance pricing, the practice of charging customers different prices according to the data held about them. She told the New York Times that she wanted to protect consumers from «exploitative practices», but that «by the same token, we should not prevent honest businesses from offering real savings to consumers».\n\nNegotiations over amendments collapsed this week. Hochul had proposed limiting the ban to goods rather than services such as ride-hailing, and letting retailers keep using the technique to hand out discounts; in the American Prospect, David Dayen described those changes as the «near-total evisceration» of the bill.\n\nThe veto is, unexpectedly, a win for the ban's supporters. A statewide law would have preempted New York City's prohibition, which the council passed on 12 December and which is due to take effect in December 2027. Killing the state bill leaves the city measure able to proceed without amendment, and leaves the state with no rules at all on a practice that runs on purchase histories, device fingerprints and location data.\n\nThe politics are awkward for a governor who has positioned herself on consumer protection. Surveillance pricing is popular to attack and hard to define, and the amendment fight shows why: a ban that covers goods but not services, or that exempts discounts, is a ban on very little.",
       "sources": [
         {
           "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/"
+          "url": "https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/"
         },
+        {
+          "name": "NBC New York",
+          "url": "https://www.nbcnewyork.com/new-york/hochul-vetoes-new-york-bill-banning-surveillance-pricing/6586758"
+        },
+        {
+          "name": "New York Focus",
+          "url": "https://nysfocus.com/interactives/2026-veto-watch"
+        }
+      ],
+      "publishedAt": "2026-12-20T07:34:00Z",
+      "imageURL": "/images/2026-12-20-tech-001.jpg"
+    },
+    {
+      "id": "2026-12-20-tech-002",
+      "category": "tech",
+      "headline": "RTINGS found its own name inside TV firmware built to beat its tests",
+      "subtitle": "The review site combed through firmwares and found references to itself in sets from LG, Samsung, TCL and Hisense; LG's software spotted its judder pattern and switched to settings that only looked right mid-test.",
+      "body": "RTINGS has spent a decade publishing unusually forensic television reviews, and it has now found its own name inside the software of the TVs it reviews. After combing through the firmware of sets from every major brand, the site reported references to RTINGS in LG, Samsung, TCL and Hisense models.\n\nLG is the clearest case. Its firmware looked for the publication's judder test pattern by running a histogram against that pattern's specific colour values, and once it recognised the image, switched to custom settings that would pass. When RTINGS altered the pattern, or showed ordinary video instead, the same set produced visible judder — which is what turned a curiosity into a finding.\n\nSamsung's references look innocent: the company did fix judder for 25 frames-per-second content delivered in a 60Hz signal, and the firmware notes where the complaint came from. That distinction is the story. A brand name in a firmware string is not proof of cheating; a test-specific optimisation that vanishes off-test is.\n\nRTINGS had already noticed that televisions mysteriously got better at its judder test during 2026. Some of them were simply better at being measured, and the practical consequence is that a narrow class of review scores across the industry is now hard to trust.",
+      "sources": [
+        {
+          "name": "GSMArena",
+          "url": "https://www.gsmarena.com/lg_caught_cheating_in_rtings_tv_testing_by_applying_test_specific_optimizations-news-75938.php"
+        },
+        {
+          "name": "OC3D",
+          "url": "https://overclock3d.net/news/gpu-displays/rtings-discovers-tv-firmware-that-targets-their-review-tests"
+        },
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/tech/1059729/tv-companies-naming-rtings-firmware"
+        }
+      ],
+      "publishedAt": "2026-12-20T07:38:00Z",
+      "imageURL": "/images/2026-12-20-tech-002.jpg"
+    },
+    {
+      "id": "2026-12-20-tech-003",
+      "category": "tech",
+      "headline": "The Chromebooks whose last security update arrives in 2027",
+      "subtitle": "Around sixty models reach their auto-update expiry next year, most of them Apollo Lake machines that administrators had to opt into extended support for — with June and August the months to watch.",
+      "body": "Roughly sixty Chromebook models reach their auto-update expiration next year, after which Google stops shipping ChromeOS updates to them, security patches included. Most of that group are machines sold into schools and offices that only received a full decade of support if a fleet administrator opted them in, a choice that also cost the device its integrated Android layer and the app data attached to it.\n\nThe bulk of the list expires in June, and most of those run Intel's Apollo Lake-era processors: the N3350, N3450 and N4200. Some better-known names sit in the automatic cohort — Google's own Pixelbook, and the Edxis Chromebook 11 and x11, take a final update in June — while the HP Chromebook x2 in its 12-f0 variants and Samsung's Chromebook Plus v2, in Wi-Fi and LTE versions, finish in August.\n\nA device past its expiry still boots and still browses; it simply stops receiving fixes, which is a different kind of risk for a child's homework machine than for a machine holding payroll. Second-hand Chromebooks are cheap, plentiful and now frequently past the line, so the expiry date matters more than the spec sheet when buying one.\n\nGoogle has said it will support ChromeOS until 2034 as it moves the platform toward Googlebook OS, so the question for anyone buying today is which side of that transition a given model lands on.",
+      "sources": [
         {
           "name": "Engadget",
-          "url": "https://www.engadget.com/2350512/chatgpts-voice-mode-can-see-now-too/"
+          "url": "https://www.engadget.com/2345332/chromebooks-stop-getting-updates-2027/"
         },
         {
-          "name": "9to5Mac",
-          "url": "https://9to5mac.com/2026/12/18/chatgpt-voice-iphone-gpt-live-video-screen-sharing/"
+          "name": "About Chromebooks",
+          "url": "https://www.aboutchromebooks.com/chromebook-auto-update-expiration-list"
+        },
+        {
+          "name": "Google Support",
+          "url": "https://support.google.com/chrome/a/answer/6220366?hl=en"
         }
       ],
-      "imageURL": "/images/2026-12-19-ai-001.jpg",
-      "publishedAt": "2026-12-19T05:50:00Z"
+      "publishedAt": "2026-12-20T07:42:00Z",
+      "imageURL": "/images/2026-12-20-tech-003.jpg"
     },
     {
-      "id": "2026-12-19-ai-002",
-      "category": "ai",
-      "headline": "Google replaces Gemini 4 Hydrogen with a lighter Helium model, and drops the version numbers",
-      "subtitle": "Helium is available today and replaces a model launched barely a month ago. Google is also retiring the numbered naming scheme that produced \"4\".",
-      "body": "Google has announced Gemini Helium, available from today as its new lightweight option, replacing Gemini 4 Hydrogen a month after that model launched. Alongside the release the company is dropping version numbers from its AI model names, ending the increments that produced Hydrogen's \"4\".\n\nThe switch lands in a crowded month for Google's assistant stack. An upgraded Gemini Live audio model arrived 14 days after its predecessor, the Gemini agent began rolling out free in four countries, and a frontier cybersecurity model, Gemini Titanium, was announced. Gemini for Mac picked up Messages and Mail integrations as computer use moved out of paid tiers.\n\nThe practical question for developers is churn. A model that is replaced within weeks forces teams to re-test prompts and pin versions explicitly, and \"lightweight\" now signals a cheaper, faster default rather than a smaller experiment. Google has not said how long Hydrogen will stay available through the API.",
+      "id": "2026-12-20-tech-004",
+      "category": "tech",
+      "headline": "A DECT base station on a five-dollar ESP32-S3, with no DECT chip",
+      "subtitle": "The project turns Espressif's microcontroller into a working base station for cordless telephones, a radio job normally handed to dedicated silicon sitting in the 1.9GHz band.",
+      "body": "DECT, the standard behind most cordless landline phones in Europe, has always wanted a dedicated baseband chip. A developer publishing as gianklug has built a base station that does the job on an ESP32-S3 — a microcontroller that costs a few dollars — with no DECT-specific hardware in the design.\n\nThe repository is a from-scratch implementation of the physical layer and the protocol stack rather than a wrapper around an existing modem, which is why the project landed on the front page of Hacker News. The ESP32-S3's radio, normally pointed at Wi-Fi and Bluetooth, is being driven outside its documented lane; DECT sits in the 1.9GHz band and expects tight timing, which is the hard part.\n\nWhat makes it more than a curiosity is the economics of the missing half. Cordless handsets are cheap, abundant and increasingly electronic waste; base stations that can talk to them are not. If the timing holds, a five-dollar board replaces a device people currently throw away.\n\nTwo caveats worth stating: transmitting in the DECT band is the builder's regulatory problem, not the repository's, and this is a work in progress rather than a shipping product.",
       "sources": [
         {
-          "name": "Ars Technica",
-          "url": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/"
+          "name": "GitHub",
+          "url": "https://github.com/gianklug/esp-dect"
         },
         {
-          "name": "9to5Google",
-          "url": "https://9to5google.com/2026/12/18/gemini-helium/"
+          "name": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50972864"
         },
         {
-          "name": "Google",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+          "name": "LavX News",
+          "url": "https://news.lavx.hu/article/esp32-s3-becomes-a-dect-base-station-with-no-dect-chip"
         }
       ],
-      "imageURL": "/images/2026-12-19-ai-002.jpg",
-      "publishedAt": "2026-12-19T05:51:00Z"
+      "publishedAt": "2026-12-20T07:46:00Z",
+      "imageURL": "/images/2026-12-20-tech-004.jpg"
     },
     {
-      "id": "2026-12-19-ai-003",
+      "id": "2026-12-20-ai-001",
       "category": "ai",
-      "headline": "Meta's Muse assistant starts feeding what you tell it into Facebook and Instagram ads",
-      "subtitle": "A feature called Interests passes interests and shopping preferences from the assistant to Meta's ad systems, as the realtime voice model behind Muse opens to outside developers.",
-      "body": "Meta has added a feature called Interests that lets its Muse assistant share users' interests and shopping preferences with Facebook and Instagram, where they can inform advertising and recommendations. The effect is to turn conversations with an assistant into targeting signals for the company's core ad business.\n\nThe move comes as Meta pushes Muse across its products. The assistant is rolling out to Meta AI glasses, the realtime voice model behind it is being opened to other apps through developer tools, and the company released Muse Glimmer 1.5, a dense 30-billion-parameter open-weight model it says is competitive with Anthropic's Haiku 5.5. A separate video model, Muse Video 2, was published on the same developer site.\n\nMeta is not the only company sitting an assistant next to an advertising business, but it is the most direct about wiring the two together. Users who care about the distinction between a private assistant and a personalised feed should check what Interests has already inferred before the feature reaches their region.",
+      "headline": "Anthropic will block Claude from helping anyone pretrain a language model",
+      "subtitle": "From the next Opus release, requests touching pretraining data, tokenizers, architectures, optimizers and scaling will be refused — unless the work happens inside Anthropic's own labs.",
+      "body": "Anthropic will start refusing requests that amount to research on pretraining, the first and most expensive phase of building a large language model, beginning with its next Opus release. The policy covers work on pretraining data, tokenizers, model architectures, optimizers and scaling, at any model size, and applies to the versions of Claude the public can use.\n\nGeneral programming, and traditional machine learning outside language models — fraud detection, recommendation systems, financial modelling — stay out of scope. Anthropic's own researchers are exempt, and the company has been softening those capabilities during training since November.\n\nThe stated aim is a ceiling on how much help outsiders can extract. Anthropic wants publicly available models to stay clearly behind Claude Opus 5.5 at language-model research, and worries about what it calls compute multipliers: algorithmic gains that cut by orders of magnitude the number of chips needed to reach a given level of performance.\n\nCofounder Sam McCandlish argues that leading models can now deliver in a few hours results that took human researchers more than a year, which is the case for a gate rather than a filter. The exemption for Anthropic's own labs is the contested part: rival researchers read the rule as capping their work while the company keeps the capability in-house, and as arriving just as Washington is being lobbied hard on open weights.",
       "sources": [
         {
-          "name": "Engadget",
-          "url": "https://www.engadget.com/2351296/meta-interests-personalize-ads-facebook-and-instagram/"
+          "name": "Reuters",
+          "url": "https://www.reuters.com/business/anthropic-expands-claude-safeguards-block-pretraining-research-2026-12-19/"
         },
         {
-          "name": "9to5Mac",
-          "url": "https://9to5mac.com/2026/12/17/meta-muse-realtime-voice-developers/"
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/anthropic-to-block-claude-users-from-ai-pretraining-research-while-exempting-its-own-labs/"
         },
         {
-          "name": "Meta Developer",
-          "url": "https://dev.meta.ai/models/muse-glimmer"
+          "name": "XDA Developers",
+          "url": "https://www.xda-developers.com/anthropic-will-block-claude-from-assisting-with-llm-pretraining-starting-with-the-next-opus-model/"
+        },
+        {
+          "name": "Business Insider",
+          "url": "https://www.businessinsider.com/anthropic-claude-ai-safety-backlash-distillation-china-model-training-2026-12"
         }
       ],
-      "imageURL": "/images/2026-12-19-ai-003.jpg",
-      "publishedAt": "2026-12-19T05:52:00Z"
+      "publishedAt": "2026-12-20T07:18:00Z",
+      "imageURL": "/images/2026-12-20-ai-001.jpg"
     },
     {
-      "id": "2026-12-19-ai-004",
+      "id": "2026-12-20-ai-002",
       "category": "ai",
-      "headline": "EFF tells Google to give every user the AI-free search it already gives schoolchildren",
-      "subtitle": "The advocacy group has released a browser extension that strips AI Overviews, arguing that the toggle Google built for parents and schools should be universal.",
-      "body": "The Electronic Frontier Foundation is calling on Google to let every user switch AI features off in Search, and has released a browser extension that removes AI Overviews and related summaries for anyone who installs it. Its argument rests on a control Google already ships: parents and schools can turn AI features off for children's accounts.\n\nThat capability emerged from a $1 billion payout Google made after switching Gemini on for children's accounts, an episode the EFF cites as proof the company can build an off switch when it wants one. If the mechanism exists for schools, the group argues, adults should be able to apply it to their own accounts.\n\nGoogle has said AI summaries are now central to how Search works and that they improve results for most queries, and it has added opt-outs incrementally rather than universally. The dispute is one of several this month over how much control people get over AI features they did not ask for, alongside lawsuits by US states against OpenAI, Anthropic and Google over what they call \"ultrahazardous\" systems.",
+      "headline": "Anthropic releases Rattle, a language built to prove that AI-written code is correct",
+      "subtitle": "The Rust-inspired language formally verifies programs down to machine level, an attempt to answer the question that decides whether coding agents can be trusted with production software.",
+      "body": "Anthropic has published Rattle, a Rust-inspired programming language whose design lets code be formally verified rather than merely tested. The company's claim is that verification carries down to machine-level behaviour, so a proof about a function is a statement about the instructions that will actually execute, not about the source as a human reads it.\n\nThe motivation is the widening gap between what a model can generate and what a team can vouch for. Tests sample behaviour; proofs cover it. As coding agents write more of the code that ships, checking a machine-generated program against a specification — instead of reading it line by line — becomes the difference between delegation and abdication.\n\nRattle is open source, with the language, compiler and verification tooling on GitHub. It lands in the same week as the company's expanded restrictions on what Claude may help with, which makes for an odd pairing: a lab tightening what its model is allowed to assist with, while shipping the tooling that would make the model's output checkable.\n\nOther groups have taken the same path from different directions, from verified kernels in aerospace to proof-carrying smart contracts. What is new is a vendor of general-purpose models building the verification layer its own products are meant to supply code for.",
       "sources": [
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/anthropic-built-rattle-a-rust-inspired-language-that-formally-verifies-code-down-to-machine-level/"
+        },
+        {
+          "name": "Tech Startups",
+          "url": "https://techstartups.com/2026/12/18/anthropic-releases-rattle-a-new-programming-language-designed-to-mathematically-prove-ai-written-code-is-correct"
+        },
+        {
+          "name": "GitHub",
+          "url": "https://github.com/anthropics/rattle"
+        }
+      ],
+      "publishedAt": "2026-12-20T07:22:00Z",
+      "imageURL": "/images/2026-12-20-ai-002.jpg"
+    },
+    {
+      "id": "2026-12-20-ai-003",
+      "category": "ai",
+      "headline": "Mistral's Nano and Flash put open weights back alongside China's best",
+      "subtitle": "Nano carries 95 billion parameters with 7 billion active, Flash 422 billion with 24 billion active, and Mistral claims the pair beat every US open-weight model on intelligence for the price.",
+      "body": "Mistral has opened the Mistral 5 family with two models released under open weights: Nano, a 95-billion-parameter model with 7 billion parameters active at inference, and Flash, a 422-billion-parameter model with 24 billion active. The Paris company calls them the best open models ever released weight for weight.\n\nNano scores 35.6 on Artificial Analysis' index, a point above Claude Haiku 5.5, and Mistral says it performs well on vulnerability discovery and patching while holding the industry's highest refusal rates for malicious requests. Flash is pitched at matching DeepSeek, GLM and Qwen at a fraction of their weight, with what the company calls the best balance of intelligence, speed, cost and trust for the great majority of workloads.\n\nBoth were built with Nvidia and the Nemotron Coalition. The strategic claim is blunt: that open frontier models from Europe and the United States are now toe-to-toe with China's, at a size that fits on hardware most companies can actually rent.\n\nThat is an economic argument rather than a benchmark one. Chinese open models took much of the past year on price per token, and Mistral is betting that a smaller, cheaper, well-behaved model is what an enterprise deploys when it wants the weights inside its own walls.",
+      "sources": [
+        {
+          "name": "SiliconANGLE",
+          "url": "https://siliconangle.com/2026/12/17/mistral-announces-nano-and-flash-the-first-two-mistral-5-ai-family-models/"
+        },
+        {
+          "name": "Wired",
+          "url": "https://www.wired.com/story/mistral-nano-flash-5-ai-models-china/"
+        },
+        {
+          "name": "Mistral AI",
+          "url": "https://mistral.ai/news/mistral-5/"
+        }
+      ],
+      "publishedAt": "2026-12-20T07:26:00Z",
+      "imageURL": "/images/2026-12-20-ai-003.jpg"
+    },
+    {
+      "id": "2026-12-20-ai-004",
+      "category": "ai",
+      "headline": "FAA whistleblower says its AI route tool is being tested on live air traffic",
+      "subtitle": "Michael Rejent, a controller with more than a decade at the agency, told Congress that managers are pressing facilities to accept the system's suggestions — «that's not validation, that's coercion».",
+      "body": "An air traffic controller with more than a decade at the Federal Aviation Administration has gone to Congress with a whistleblower disclosure alleging that the agency's rollout of an AI-assisted tool is being validated on live traffic. Michael Rejent's letter, sent through the Government Accountability Project, says controllers are being pushed to accept the system's proposed routes whether or not those routes fit the situation in front of them.\n\n«When you have management calling the air traffic facilities, essentially demanding that they approve the routes regardless of the situation that they're working through, that's not validation, that's coercion,» he said. Controllers have described the rollout as leaving them confused and frustrated.\n\nSMART, the FAA's system for proposing more efficient flight paths, sits at the centre of the agency's plan to modernise airspace it has struggled to staff. Rejent said he would welcome a tool that made the job easier and expects this software eventually to get there. What he objects to is using working controllers as the test set: «We don't need to validate it and test it at the risk of human lives.»\n\nThe FAA has not accepted the characterisation, and the disclosure follows a pattern in which safety-critical agencies adopt automation under staffing pressure and audit afterwards. The question Congress now faces is not whether the software works in a lab, but who carries the risk while it is proven in the air.",
+      "sources": [
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/12/18/nx-s1-6082261/faa-whistleblower-ai-safety-risk"
+        },
         {
           "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/"
+          "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/"
         },
         {
-          "name": "The Register",
-          "url": "https://www.theregister.com/ai-and-ml/2026/12/18/if-google-can-turn-off-ai-overviews-for-school-kids-what-about-the-rest-of-us/5317788"
-        },
-        {
-          "name": "The Register",
-          "url": "https://www.theregister.com/legal/2026/12/17/google-coughs-up-1b-payout-after-switching-gemini-on-for-kids/5317278"
+          "name": "UPI",
+          "url": "https://www.upi.com/Top_News/US/2026/12/18/faa-AI-air-traffic-system-risks/7461797634988/"
         }
       ],
-      "imageURL": "/images/2026-12-19-ai-004.jpg",
-      "publishedAt": "2026-12-19T05:53:00Z"
+      "publishedAt": "2026-12-20T07:30:00Z",
+      "imageURL": "/images/2026-12-20-ai-004.jpg"
     }
   ]
 }

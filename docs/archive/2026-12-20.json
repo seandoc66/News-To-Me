@@ -1,0 +1,521 @@
+{
+  "generatedAt": "2026-12-20T06:25:09Z",
+  "config": {
+    "sections": {
+      "local": {
+        "min": 1,
+        "max": 3,
+        "sources": [
+          {
+            "name": "El Progreso",
+            "url": "https://www.elprogreso.es"
+          },
+          {
+            "name": "Galicia Confidencial",
+            "url": "https://www.galiciaconfidencial.com"
+          },
+          {
+            "name": "La Voz de Galicia",
+            "url": "https://www.lavozdegalicia.es"
+          },
+          {
+            "name": "20minutos",
+            "url": "https://www.20minutos.es"
+          }
+        ]
+      },
+      "national": {
+        "min": 3,
+        "max": 5,
+        "sources": [
+          {
+            "name": "El Mundo",
+            "url": "https://www.elmundo.es"
+          },
+          {
+            "name": "Europa Press",
+            "url": "https://www.europapress.es"
+          },
+          {
+            "name": "20minutos",
+            "url": "https://www.20minutos.es"
+          }
+        ]
+      },
+      "northernIreland": {
+        "min": 1,
+        "max": 1,
+        "sources": [
+          {
+            "name": "BBC News NI",
+            "url": "https://www.bbc.co.uk/news/northern_ireland"
+          },
+          {
+            "name": "Derry Journal",
+            "url": "https://www.derryjournal.com"
+          },
+          {
+            "name": "Belfast Telegraph",
+            "url": "https://www.belfasttelegraph.co.uk"
+          },
+          {
+            "name": "Belfast News Letter",
+            "url": "https://www.newsletter.co.uk"
+          }
+        ]
+      },
+      "global": {
+        "min": 4,
+        "max": 8,
+        "sources": [
+          {
+            "name": "BBC News",
+            "url": "https://www.bbc.co.uk/news/world"
+          },
+          {
+            "name": "Al Jazeera",
+            "url": "https://www.aljazeera.com"
+          },
+          {
+            "name": "France 24",
+            "url": "https://www.france24.com"
+          },
+          {
+            "name": "RTÉ",
+            "url": "https://www.rte.ie/news/world/"
+          }
+        ]
+      },
+      "tech": {
+        "min": 5,
+        "max": 5,
+        "sources": [
+          {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com"
+          },
+          {
+            "name": "Engadget",
+            "url": "https://www.engadget.com"
+          },
+          {
+            "name": "GSMArena",
+            "url": "https://www.gsmarena.com"
+          },
+          {
+            "name": "Hacker News",
+            "url": "https://news.ycombinator.com"
+          }
+        ]
+      },
+      "ai": {
+        "min": 4,
+        "max": 7,
+        "sources": [
+          {
+            "name": "The Decoder",
+            "url": "https://the-decoder.com"
+          },
+          {
+            "name": "Reuters",
+            "url": "https://www.reuters.com/technology/"
+          },
+          {
+            "name": "SiliconANGLE",
+            "url": "https://siliconangle.com"
+          },
+          {
+            "name": "NPR",
+            "url": "https://www.npr.org"
+          }
+        ]
+      }
+    }
+  },
+  "articles": [
+    {
+      "id": "2026-12-20-local-001",
+      "category": "local",
+      "headline": "La costa de Lugo afronta las últimas horas de alerta roja por olas de 12 metros",
+      "subtitle": "El 112 registró 167 incidencias en Galicia hasta el mediodía del sábado, 19 de ellas en Lugo, y el aviso rojo se mantiene en todo el litoral hasta el mediodía del domingo, cuando bajará a naranja.",
+      "body": "El litoral de la provincia de Lugo afronta este domingo las últimas horas de aviso rojo por temporal costero, con olas que pueden superar los doce metros mar adentro y rachas de hasta 88 kilómetros por hora en el mar. La alerta, la primera de nivel rojo que la Aemet activa en la costa gallega este otoño, se mantendrá hasta el mediodía, cuando está previsto que baje a nivel naranja.\n\nEl 112 Galicia había registrado 167 incidencias relacionadas con la borrasca Diane hasta el mediodía del sábado: 91 en A Coruña, 47 en Pontevedra, 19 en Lugo y nueve en Ourense. El Progreso cifraba después en 37 los servicios atendidos en la provincia lucense, entre ellos la retirada de árboles y ramas caídas sobre vías y tendidos eléctricos.\n\nLa Xunta advirtió de que el mar de fondo puede arrastrar personas, dañar estructuras y superar muros de contención, y pidió no acercarse a la primera línea de costa. MeteoGalicia mantiene además el aviso amarillo por nieve en las montañas de Lugo y Ourense, donde pueden acumularse más de cinco centímetros por encima de los 1.000 metros.\n\nEl temporal dejó también rastro fuera de Galicia. Un árbol caído sobre la catenaria interrumpió la circulación de alta velocidad entre Madrid y Andalucía durante la tarde del sábado, restablecida después por una sola vía, y el Principado de Asturias envió un mensaje ES-Alert a los móviles de 21 concejos costeros.",
+      "sources": [
+        {
+          "name": "El Progreso",
+          "url": "https://www.elprogreso.es/galicia/costa-gallega-continua-alerta-roja-olas-12-metros-mitad-domingo-cuando-bajara-nivel-naranja/202612192046592021867.html"
+        },
+        {
+          "name": "Galicia Confidencial",
+          "url": "https://www.galiciaconfidencial.com/noticia/6138858-112-galicia-rexistra-mais-160-incidencias-vinculadas-borrasca-diane"
+        },
+        {
+          "name": "La Voz de Galicia",
+          "url": "https://www.lavozdegalicia.es/noticia/sociedad/2026/12/17/borrasca-diane-pone-alerta-galicia-fin-semana/00031797524704775988847.htm"
+        },
+        {
+          "name": "20minutos",
+          "url": "https://www.20minutos.es/nacional/ultima-hora-borrasca-diane-directo-temporal-golpea-con-fuertes-vientos-lluvia-nieve-con-maxima-alerta-norte_7075709_6.html"
+        }
+      ],
+      "publishedAt": "2026-12-20T06:40:00Z",
+      "imageURL": "/images/2026-12-20-local-001.jpg"
+    },
+    {
+      "id": "2026-12-20-national-001",
+      "category": "national",
+      "headline": "La 'prioridad nacional' de Vox choca con la Constitución y con el derecho europeo",
+      "subtitle": "El Constitucional aún no ha resuelto el recurso contra la ley valenciana que exige hasta diez años de empadronamiento, y Bruselas cuestiona el requisito mientras Vox llega al Congreso con capacidad de condicionar la Ley de Extranjería.",
+      "body": "Vox afronta su cuarta legislatura en el Congreso en una posición inédita: sus votos ya no solo condicionan medidas autonómicas, sino las políticas estatales. La formación de Santiago Abascal llega con la inmigración como prioridad declarada y un programa que ahora sí puede intentar convertir en ley.\n\nLos límites siguen siendo los mismos: la Constitución, el derecho de la Unión Europea y los convenios internacionales, además del visto bueno de Alberto Núñez Feijóo. Según el último sondeo de Sigma Dos, el 80% de los votantes de Vox y el 60% de los del PP piden abordar la inmigración con urgencia.\n\nPor eso los populares han aceptado negociar la 'prioridad nacional', el eje del programa de mínimos de sus socios, ya aplicado en algunas comunidades. En la Comunidad Valenciana, ambos partidos pactaron elevar ese principio a ley vinculándolo a un «arraigo real, duradero y verificable».\n\n## El precedente valenciano\n\nEn la práctica, ese arraigo puede exigir hasta diez años de empadronamiento para acceder a la renta de inclusión o a una vivienda pública. La Generalitat sostiene que no es un requisito excluyente, sino una opción que se ofrece a los ayuntamientos.\n\nEl Consejo de Estado fue claro al analizarlo: «Introduce una discriminación entre españoles y extranjeros, y también entre españoles». La Comisión Europea cuestiona la norma y el Gobierno de Pedro Sánchez la recurrió ante el Tribunal Constitucional, que aún no ha resuelto.\n\nJosé María Porras, catedrático de Derecho Constitucional de la Universidad de Granada, advierte de que las propuestas de Vox «requieren cambios legislativos y ajustarse al derecho de la Unión Europea, con lo cual se limita mucho su margen de maniobra». Donde puede actuar antes es en el arraigo, que la Ley de Extranjería articula en cinco modalidades y que Vox quiere suprimir.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/espana/2026/12/20/6b26c33efdddff55528b459c.html"
+        },
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/nacional/noticia-celima-gallego-jjpd-exige-feijoo-no-recortar-derechos-ve-aroma-algo-inconstitucional-prioridad-nacional-20261219172722.html"
+        },
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/nacional/noticia-militar-vox-dos-jovenes-psoe-vox-dirigiran-primer-pleno-congreso-nueva-legislatura-20261219125955.html"
+        }
+      ],
+      "publishedAt": "2026-12-20T06:55:00Z",
+      "imageURL": "/images/2026-12-20-national-001.jpg"
+    },
+    {
+      "id": "2026-12-20-national-002",
+      "category": "national",
+      "headline": "Los barones del PP presentan su lista de deberes al futuro Gobierno de Feijóo",
+      "subtitle": "Moreno quiere recuperar la alta velocidad con seguridad, Mañueco hablar de «borrar el atraco» de la financiación y Ayuso derogar leyes de vivienda y datos; once presidentes populares presentan sus prioridades.",
+      "body": "El PP gobernará con hasta once presidentes autonómicos y, de cara a las elecciones municipales y autonómicas del próximo año, cada uno ha empezado a presentar su factura. Los barones populares prometen reclamar al futuro Gobierno de Alberto Núñez Feijóo «lo mismo» que exigían a Pedro Sánchez, según han ido desgranando en los últimos días.\n\nJuanma Moreno trasladará tres primeras demandas: recuperar «con seguridad» la alta velocidad entre Madrid y Sevilla, reformar la financiación autonómica y un plan de choque energético. Alfonso Fernández Mañueco pide «borrar el atraco de la financiación autonómica» que, a su juicio, planteaba el Ejecutivo anterior, y Juanfran Pérez Llorca reclama la reforma del sistema, el Corredor Mediterráneo y compromiso con la reconstrucción tras la dana de 2024.\n\nIsabel Díaz Ayuso centrará su presión en derogar medidas de Sánchez, entre ellas leyes y decretos sobre centros de datos y vivienda. El lehendakari, Imanol Pradales, dijo esperar que Feijóo «gobierne para todos» y que le trasladará la agenda vasca en cuanto forme Gobierno.\n\nLa relación entre los territorios y la dirección nacional no es pacífica. En una entrevista, el presidente de Castilla-La Mancha, Emiliano García-Page, sostuvo que los líderes autonómicos «no debemos pintar nada» a la hora de decidir quién dirige el partido, en plena discusión sobre el liderazgo del PP.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/nacional/noticia-presidentes-autonomicos-ya-ponen-deberes-feijoo-conforman-lista-deseos-reforma-financiacion-pge-20261219111651.html"
+        },
+        {
+          "name": "20minutos",
+          "url": "https://www.20minutos.es/nacional/los-presidentes-autonomicos-ya-ponen-deberes-feijoo-conforman-su-lista-deseos-reforma-financiacion-pge_7075651_0.html"
+        },
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/espana/2026/12/19/6b2431a921efa09c398b45b3.html"
+        }
+      ],
+      "publishedAt": "2026-12-20T07:00:00Z",
+      "imageURL": "/images/2026-12-20-national-002.jpg"
+    },
+    {
+      "id": "2026-12-20-northernIreland-001",
+      "category": "northernIreland",
+      "headline": "Three dead in house fire in Derry days before Christmas",
+      "subtitle": "Torrie Canning, her partner Patrick Maguire and his brother-in-law Matt Thomas died at the scene in Marlborough Avenue, and one of the dead is said to have escaped before going back inside to reach the others.",
+      "body": "Three people died in a house fire in the Marlborough Avenue area of Derry in the early hours of Saturday morning, a loss that has left the city in shock a week before Christmas. The PSNI said the three adults were pronounced dead at the scene after the blaze was reported shortly after 01:55 GMT.\n\nThey have been named locally as Torrie Canning, her partner Patrick Maguire, and Matt Thomas, a brother-in-law of Maguire. It is understood that one of those who died had got out of the house and then turned back to try to save two others trapped inside, becoming trapped himself.\n\nThe Northern Ireland Fire and Rescue Service said crews arrived to find a well-developed fire on the ground floor. At its height the response involved six fire appliances, a command support unit and 37 personnel, drawn from stations in Northland Road, Crescent Link, Strabane, Limavady, Castlederg and Magherafelt, with the command unit travelling from Kilrea.\n\nTwo other occupants who had escaped were taken to hospital for smoke inhalation; one is being treated in intensive care. Western area commander David Doherty said the cause had not been determined and was under investigation, and that the service would support crews dealing with the trauma of the call.\n\nMs Canning was a youth worker in the city. Her GAA club, Sean Dolan's, said it would open its clubhouse on Sunday afternoon for anyone who wanted company. SDLP councillor John Boyle said the community had woken to devastating news.",
+      "sources": [
+        {
+          "name": "Derry Journal",
+          "url": "https://www.derryjournal.com/news/three-people-who-died-in-devastating-derry-house-fire-named-locally-9517179"
+        },
+        {
+          "name": "BBC News NI",
+          "url": "https://www.bbc.co.uk/news/articles/cqly4y6nd0rzo"
+        },
+        {
+          "name": "Belfast Telegraph",
+          "url": "https://www.belfasttelegraph.co.uk/news/northern-ireland/three-dead-following-house-fire-in-londonderry/a/166511153.html"
+        },
+        {
+          "name": "Belfast News Letter",
+          "url": "https://www.newsletter.co.uk/news/emergency-incident/three-dead-following-house-fire-in-londonderry-9516899"
+        }
+      ],
+      "publishedAt": "2026-12-20T06:50:00Z",
+      "imageURL": "/images/2026-12-20-northernIreland-001.jpg"
+    },
+    {
+      "id": "2026-12-20-global-001",
+      "category": "global",
+      "headline": "Dozens injured as anti-government protests turn violent in Tel Aviv",
+      "subtitle": "Forty-three police officers were hurt and 45 people arrested as thousands answered Benjamin Netanyahu's call to bring down Gadi Eisenkot's coalition, in what the Times of Israel called the largest and most violent rally yet.",
+      "body": "Thousands of protesters took to the streets of Tel Aviv on Saturday night in the largest and most violent rally against Israel's new government so far, throwing stones and setting fires and fireworks. Police said 43 officers were injured, 45 people were arrested, and water cannon and tear gas were used to control the crowds. Citing police figures, the Times of Israel said 34 people were taken to hospital, 13 of them officers, and that roads reopened at about 03:00.\n\nBenjamin Netanyahu, ousted in a Knesset vote last week, has called on his supporters to keep protesting until the coalition led by Gadi Eisenkot is brought down. In a video address he described the new administration as «a government of leftists and terrorism supporters» and said: «We will fight in the Knesset, in the streets, and everywhere for our identity and our very existence.» He argued that a coalition formed with the support of Arab parties should rest on a «solid Jewish majority».\n\nSome demonstrators stamped on photographs of Eisenkot and chanted «death to Arabs», according to the BBC. Eisenkot appealed for calm after a series of attacks on Arab citizens, and police declared the protest over in the early hours of Sunday.",
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o"
+        },
+        {
+          "name": "RTÉ",
+          "url": "https://www.rte.ie/news/world/2026/1220/1603525-israel-protests/"
+        },
+        {
+          "name": "Sky News",
+          "url": "https://news.sky.com/story/dozens-of-protesters-arrested-and-police-officers-injured-in-violent-clashes-in-israel-13625972"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government"
+        }
+      ],
+      "publishedAt": "2026-12-20T07:05:00Z",
+      "imageURL": "/images/2026-12-20-global-001.jpg"
+    },
+    {
+      "id": "2026-12-20-global-002",
+      "category": "global",
+      "headline": "Serbia asks for international help to investigate the Barič factory blast",
+      "subtitle": "Sixteen people died and more than 1,700 were injured in the 12 December explosion at the Prva Iskra plant, and Belgrade is now seeking foreign experts as US intelligence points to Russia's GRU.",
+      "body": "Sixteen people were killed and more than 1,700 injured when the Prva Iskra factory exploded at Barič, about 30 kilometres south-west of Belgrade, on 12 December. The blast devastated much of the small town and displaced around 6,000 residents. The fire was only put out on Wednesday, and the interior ministry said on Friday that 48 people had been rescued from the rubble.\n\nAfter a meeting of the National Security Council on Saturday, interim president Aleksandar Čupić said prosecutors had entered the destroyed site for the first time on Thursday and were ruling out no possible cause. «A conclusion was reached that this investigation should be internationalised and that, at the request of the prosecutor's office, international expert assistance should be requested,» he said, adding that public trust in establishing the truth was the priority.\n\nThe New York Times reported on Saturday that US intelligence believes Russia's military intelligence agency, the GRU, was responsible, citing unnamed US officials and an allied intelligence figure. A Russian spokeswoman said Moscow was outraged by suggestions of a «Russian connection» to the blast.\n\nSerbia's request for assistance opens the inquiry to outside forensic and explosives experts, and to the European Union's civil protection mechanism. Serbian prosecutors have not named a suspect or a cause, and officials have stressed that the investigation is at an early stage.",
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo"
+        },
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/en/europe/20261220-us-suspects-russia-was-behind-deadly-serbia-factory-explosion-nyt-reports"
+        },
+        {
+          "name": "RTÉ",
+          "url": "https://www.rte.ie/news/2026/1219/1603517-serbia-international-help-explosion/"
+        }
+      ],
+      "publishedAt": "2026-12-20T07:08:00Z",
+      "imageURL": "/images/2026-12-20-global-002.jpg"
+    },
+    {
+      "id": "2026-12-20-global-003",
+      "category": "global",
+      "headline": "Romania blames Russia for drone attacks on three cargo ships in Nato waters",
+      "subtitle": "President Nicușor Dan said the drones were launched from Crimea and that there is «no doubt» about responsibility, as the Turkish captain of the worst-damaged vessel remains missing at sea.",
+      "body": "President Nicușor Dan said on Saturday that Russia was to blame for Friday's drone attacks on three cargo ships off the Romanian coast, and that there «is no doubt» the drones were launched from Crimea, judging by their flight paths. The strikes in the western Black Sea, close to the border with Ukraine, came in three waves: one in the morning and two in the afternoon.\n\nEighteen commercial ships have been hit in the area in recent weeks, and the Black Sea is now described as the deadliest shipping route in the world, overtaking the risks faced by crews in the Strait of Hormuz. Romanian maritime rescue officials said the most badly damaged vessel was the Oris Sofi, a Panama-flagged tanker; its Turkish captain is still missing after the first engineer reported seeing him jump overboard to escape a blaze.\n\nMoscow denies targeting merchant shipping in the corridor Ukraine relies on to export grain and sunflower oil from its own and Romania's Danube ports. The EU's foreign policy chief condemned the «Russian drone attacks» on commercial vessels, and Bucharest has cast the strikes as an escalation against a Nato ally.",
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo"
+        },
+        {
+          "name": "RTÉ",
+          "url": "https://www.rte.ie/news/world/2026/1219/1603506-romania-russia-drones/"
+        },
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/en/europe/20261219-eu-chief-condemns-russian-drone-attacks-on-commercial-vessels-in-romanian-waters"
+        }
+      ],
+      "publishedAt": "2026-12-20T07:11:00Z",
+      "imageURL": "/images/2026-12-20-global-003.jpg"
+    },
+    {
+      "id": "2026-12-20-global-004",
+      "category": "global",
+      "headline": "Australia's Home Affairs department hit by cyber-attack as portals go offline",
+      "subtitle": "The ministry responsible for cyber security says a «limited number» of non-core services are affected, after weeks of intrusions at Woolworths, Kmart, Coles, Aldi, Australia Post and National Australia Bank.",
+      "body": "Australia's Department of Home Affairs, the ministry responsible for cyber security, said on Sunday that it was responding to a cyber-incident affecting «a limited number of non-core online services», and that some online forms and portals had been taken offline as a precaution while investigations continued. It did not specify which services were hit, adding that alternative arrangements had been put in place where possible.\n\nThe disclosure follows weeks of attacks on Australian organisations, including the retailers Woolworths, Kmart, Coles and Aldi, Australia Post, National Australia Bank and a string of federal and state government departments.\n\nHome Affairs and Cyber Security minister Tony Burke said on Thursday that businesses and governments were being attacked «at a rate not previously seen», and that tools powered by artificial intelligence had been linked to the intrusions at Woolworths and Australia Post. Cyber-crime, he said, was being «supercharged by criminal gangs».\n\nBurke has also urged Australians to buy only what they need over Christmas, after the attacks on Woolworths disrupted its systems and supply chain and raised the prospect of shortages and panic buying in the final week of the year.",
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o"
+        },
+        {
+          "name": "Sky News",
+          "url": "https://news.sky.com/story/australias-department-for-national-security-hit-by-cyber-attack-13625974"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/australias-department-of-home-affairs-hit-by-cyberattack"
+        }
+      ],
+      "publishedAt": "2026-12-20T07:14:00Z",
+      "imageURL": "/images/2026-12-20-global-004.jpg"
+    },
+    {
+      "id": "2026-12-20-tech-001",
+      "category": "tech",
+      "headline": "Hochul's veto leaves New York City's ban on surveillance pricing standing",
+      "subtitle": "The governor blocked a statewide bill, arguing it would stop «honest businesses» offering real savings; with no state law to preempt it, the city's own ban takes effect in December 2027.",
+      "body": "New York governor Kathy Hochul has said she will veto a bill passed by state lawmakers in June that would have banned surveillance pricing, the practice of charging customers different prices according to the data held about them. She told the New York Times that she wanted to protect consumers from «exploitative practices», but that «by the same token, we should not prevent honest businesses from offering real savings to consumers».\n\nNegotiations over amendments collapsed this week. Hochul had proposed limiting the ban to goods rather than services such as ride-hailing, and letting retailers keep using the technique to hand out discounts; in the American Prospect, David Dayen described those changes as the «near-total evisceration» of the bill.\n\nThe veto is, unexpectedly, a win for the ban's supporters. A statewide law would have preempted New York City's prohibition, which the council passed on 12 December and which is due to take effect in December 2027. Killing the state bill leaves the city measure able to proceed without amendment, and leaves the state with no rules at all on a practice that runs on purchase histories, device fingerprints and location data.\n\nThe politics are awkward for a governor who has positioned herself on consumer protection. Surveillance pricing is popular to attack and hard to define, and the amendment fight shows why: a ban that covers goods but not services, or that exempts discounts, is a ban on very little.",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/"
+        },
+        {
+          "name": "NBC New York",
+          "url": "https://www.nbcnewyork.com/new-york/hochul-vetoes-new-york-bill-banning-surveillance-pricing/6586758"
+        },
+        {
+          "name": "New York Focus",
+          "url": "https://nysfocus.com/interactives/2026-veto-watch"
+        }
+      ],
+      "publishedAt": "2026-12-20T07:34:00Z",
+      "imageURL": "/images/2026-12-20-tech-001.jpg"
+    },
+    {
+      "id": "2026-12-20-tech-002",
+      "category": "tech",
+      "headline": "RTINGS found its own name inside TV firmware built to beat its tests",
+      "subtitle": "The review site combed through firmwares and found references to itself in sets from LG, Samsung, TCL and Hisense; LG's software spotted its judder pattern and switched to settings that only looked right mid-test.",
+      "body": "RTINGS has spent a decade publishing unusually forensic television reviews, and it has now found its own name inside the software of the TVs it reviews. After combing through the firmware of sets from every major brand, the site reported references to RTINGS in LG, Samsung, TCL and Hisense models.\n\nLG is the clearest case. Its firmware looked for the publication's judder test pattern by running a histogram against that pattern's specific colour values, and once it recognised the image, switched to custom settings that would pass. When RTINGS altered the pattern, or showed ordinary video instead, the same set produced visible judder — which is what turned a curiosity into a finding.\n\nSamsung's references look innocent: the company did fix judder for 25 frames-per-second content delivered in a 60Hz signal, and the firmware notes where the complaint came from. That distinction is the story. A brand name in a firmware string is not proof of cheating; a test-specific optimisation that vanishes off-test is.\n\nRTINGS had already noticed that televisions mysteriously got better at its judder test during 2026. Some of them were simply better at being measured, and the practical consequence is that a narrow class of review scores across the industry is now hard to trust.",
+      "sources": [
+        {
+          "name": "GSMArena",
+          "url": "https://www.gsmarena.com/lg_caught_cheating_in_rtings_tv_testing_by_applying_test_specific_optimizations-news-75938.php"
+        },
+        {
+          "name": "OC3D",
+          "url": "https://overclock3d.net/news/gpu-displays/rtings-discovers-tv-firmware-that-targets-their-review-tests"
+        },
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/tech/1059729/tv-companies-naming-rtings-firmware"
+        }
+      ],
+      "publishedAt": "2026-12-20T07:38:00Z",
+      "imageURL": "/images/2026-12-20-tech-002.jpg"
+    },
+    {
+      "id": "2026-12-20-tech-003",
+      "category": "tech",
+      "headline": "The Chromebooks whose last security update arrives in 2027",
+      "subtitle": "Around sixty models reach their auto-update expiry next year, most of them Apollo Lake machines that administrators had to opt into extended support for — with June and August the months to watch.",
+      "body": "Roughly sixty Chromebook models reach their auto-update expiration next year, after which Google stops shipping ChromeOS updates to them, security patches included. Most of that group are machines sold into schools and offices that only received a full decade of support if a fleet administrator opted them in, a choice that also cost the device its integrated Android layer and the app data attached to it.\n\nThe bulk of the list expires in June, and most of those run Intel's Apollo Lake-era processors: the N3350, N3450 and N4200. Some better-known names sit in the automatic cohort — Google's own Pixelbook, and the Edxis Chromebook 11 and x11, take a final update in June — while the HP Chromebook x2 in its 12-f0 variants and Samsung's Chromebook Plus v2, in Wi-Fi and LTE versions, finish in August.\n\nA device past its expiry still boots and still browses; it simply stops receiving fixes, which is a different kind of risk for a child's homework machine than for a machine holding payroll. Second-hand Chromebooks are cheap, plentiful and now frequently past the line, so the expiry date matters more than the spec sheet when buying one.\n\nGoogle has said it will support ChromeOS until 2034 as it moves the platform toward Googlebook OS, so the question for anyone buying today is which side of that transition a given model lands on.",
+      "sources": [
+        {
+          "name": "Engadget",
+          "url": "https://www.engadget.com/2345332/chromebooks-stop-getting-updates-2027/"
+        },
+        {
+          "name": "About Chromebooks",
+          "url": "https://www.aboutchromebooks.com/chromebook-auto-update-expiration-list"
+        },
+        {
+          "name": "Google Support",
+          "url": "https://support.google.com/chrome/a/answer/6220366?hl=en"
+        }
+      ],
+      "publishedAt": "2026-12-20T07:42:00Z",
+      "imageURL": "/images/2026-12-20-tech-003.jpg"
+    },
+    {
+      "id": "2026-12-20-tech-004",
+      "category": "tech",
+      "headline": "A DECT base station on a five-dollar ESP32-S3, with no DECT chip",
+      "subtitle": "The project turns Espressif's microcontroller into a working base station for cordless telephones, a radio job normally handed to dedicated silicon sitting in the 1.9GHz band.",
+      "body": "DECT, the standard behind most cordless landline phones in Europe, has always wanted a dedicated baseband chip. A developer publishing as gianklug has built a base station that does the job on an ESP32-S3 — a microcontroller that costs a few dollars — with no DECT-specific hardware in the design.\n\nThe repository is a from-scratch implementation of the physical layer and the protocol stack rather than a wrapper around an existing modem, which is why the project landed on the front page of Hacker News. The ESP32-S3's radio, normally pointed at Wi-Fi and Bluetooth, is being driven outside its documented lane; DECT sits in the 1.9GHz band and expects tight timing, which is the hard part.\n\nWhat makes it more than a curiosity is the economics of the missing half. Cordless handsets are cheap, abundant and increasingly electronic waste; base stations that can talk to them are not. If the timing holds, a five-dollar board replaces a device people currently throw away.\n\nTwo caveats worth stating: transmitting in the DECT band is the builder's regulatory problem, not the repository's, and this is a work in progress rather than a shipping product.",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/gianklug/esp-dect"
+        },
+        {
+          "name": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50972864"
+        },
+        {
+          "name": "LavX News",
+          "url": "https://news.lavx.hu/article/esp32-s3-becomes-a-dect-base-station-with-no-dect-chip"
+        }
+      ],
+      "publishedAt": "2026-12-20T07:46:00Z",
+      "imageURL": "/images/2026-12-20-tech-004.jpg"
+    },
+    {
+      "id": "2026-12-20-ai-001",
+      "category": "ai",
+      "headline": "Anthropic will block Claude from helping anyone pretrain a language model",
+      "subtitle": "From the next Opus release, requests touching pretraining data, tokenizers, architectures, optimizers and scaling will be refused — unless the work happens inside Anthropic's own labs.",
+      "body": "Anthropic will start refusing requests that amount to research on pretraining, the first and most expensive phase of building a large language model, beginning with its next Opus release. The policy covers work on pretraining data, tokenizers, model architectures, optimizers and scaling, at any model size, and applies to the versions of Claude the public can use.\n\nGeneral programming, and traditional machine learning outside language models — fraud detection, recommendation systems, financial modelling — stay out of scope. Anthropic's own researchers are exempt, and the company has been softening those capabilities during training since November.\n\nThe stated aim is a ceiling on how much help outsiders can extract. Anthropic wants publicly available models to stay clearly behind Claude Opus 5.5 at language-model research, and worries about what it calls compute multipliers: algorithmic gains that cut by orders of magnitude the number of chips needed to reach a given level of performance.\n\nCofounder Sam McCandlish argues that leading models can now deliver in a few hours results that took human researchers more than a year, which is the case for a gate rather than a filter. The exemption for Anthropic's own labs is the contested part: rival researchers read the rule as capping their work while the company keeps the capability in-house, and as arriving just as Washington is being lobbied hard on open weights.",
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/business/anthropic-expands-claude-safeguards-block-pretraining-research-2026-12-19/"
+        },
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/anthropic-to-block-claude-users-from-ai-pretraining-research-while-exempting-its-own-labs/"
+        },
+        {
+          "name": "XDA Developers",
+          "url": "https://www.xda-developers.com/anthropic-will-block-claude-from-assisting-with-llm-pretraining-starting-with-the-next-opus-model/"
+        },
+        {
+          "name": "Business Insider",
+          "url": "https://www.businessinsider.com/anthropic-claude-ai-safety-backlash-distillation-china-model-training-2026-12"
+        }
+      ],
+      "publishedAt": "2026-12-20T07:18:00Z",
+      "imageURL": "/images/2026-12-20-ai-001.jpg"
+    },
+    {
+      "id": "2026-12-20-ai-002",
+      "category": "ai",
+      "headline": "Anthropic releases Rattle, a language built to prove that AI-written code is correct",
+      "subtitle": "The Rust-inspired language formally verifies programs down to machine level, an attempt to answer the question that decides whether coding agents can be trusted with production software.",
+      "body": "Anthropic has published Rattle, a Rust-inspired programming language whose design lets code be formally verified rather than merely tested. The company's claim is that verification carries down to machine-level behaviour, so a proof about a function is a statement about the instructions that will actually execute, not about the source as a human reads it.\n\nThe motivation is the widening gap between what a model can generate and what a team can vouch for. Tests sample behaviour; proofs cover it. As coding agents write more of the code that ships, checking a machine-generated program against a specification — instead of reading it line by line — becomes the difference between delegation and abdication.\n\nRattle is open source, with the language, compiler and verification tooling on GitHub. It lands in the same week as the company's expanded restrictions on what Claude may help with, which makes for an odd pairing: a lab tightening what its model is allowed to assist with, while shipping the tooling that would make the model's output checkable.\n\nOther groups have taken the same path from different directions, from verified kernels in aerospace to proof-carrying smart contracts. What is new is a vendor of general-purpose models building the verification layer its own products are meant to supply code for.",
+      "sources": [
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/anthropic-built-rattle-a-rust-inspired-language-that-formally-verifies-code-down-to-machine-level/"
+        },
+        {
+          "name": "Tech Startups",
+          "url": "https://techstartups.com/2026/12/18/anthropic-releases-rattle-a-new-programming-language-designed-to-mathematically-prove-ai-written-code-is-correct"
+        },
+        {
+          "name": "GitHub",
+          "url": "https://github.com/anthropics/rattle"
+        }
+      ],
+      "publishedAt": "2026-12-20T07:22:00Z",
+      "imageURL": "/images/2026-12-20-ai-002.jpg"
+    },
+    {
+      "id": "2026-12-20-ai-003",
+      "category": "ai",
+      "headline": "Mistral's Nano and Flash put open weights back alongside China's best",
+      "subtitle": "Nano carries 95 billion parameters with 7 billion active, Flash 422 billion with 24 billion active, and Mistral claims the pair beat every US open-weight model on intelligence for the price.",
+      "body": "Mistral has opened the Mistral 5 family with two models released under open weights: Nano, a 95-billion-parameter model with 7 billion parameters active at inference, and Flash, a 422-billion-parameter model with 24 billion active. The Paris company calls them the best open models ever released weight for weight.\n\nNano scores 35.6 on Artificial Analysis' index, a point above Claude Haiku 5.5, and Mistral says it performs well on vulnerability discovery and patching while holding the industry's highest refusal rates for malicious requests. Flash is pitched at matching DeepSeek, GLM and Qwen at a fraction of their weight, with what the company calls the best balance of intelligence, speed, cost and trust for the great majority of workloads.\n\nBoth were built with Nvidia and the Nemotron Coalition. The strategic claim is blunt: that open frontier models from Europe and the United States are now toe-to-toe with China's, at a size that fits on hardware most companies can actually rent.\n\nThat is an economic argument rather than a benchmark one. Chinese open models took much of the past year on price per token, and Mistral is betting that a smaller, cheaper, well-behaved model is what an enterprise deploys when it wants the weights inside its own walls.",
+      "sources": [
+        {
+          "name": "SiliconANGLE",
+          "url": "https://siliconangle.com/2026/12/17/mistral-announces-nano-and-flash-the-first-two-mistral-5-ai-family-models/"
+        },
+        {
+          "name": "Wired",
+          "url": "https://www.wired.com/story/mistral-nano-flash-5-ai-models-china/"
+        },
+        {
+          "name": "Mistral AI",
+          "url": "https://mistral.ai/news/mistral-5/"
+        }
+      ],
+      "publishedAt": "2026-12-20T07:26:00Z",
+      "imageURL": "/images/2026-12-20-ai-003.jpg"
+    },
+    {
+      "id": "2026-12-20-ai-004",
+      "category": "ai",
+      "headline": "FAA whistleblower says its AI route tool is being tested on live air traffic",
+      "subtitle": "Michael Rejent, a controller with more than a decade at the agency, told Congress that managers are pressing facilities to accept the system's suggestions — «that's not validation, that's coercion».",
+      "body": "An air traffic controller with more than a decade at the Federal Aviation Administration has gone to Congress with a whistleblower disclosure alleging that the agency's rollout of an AI-assisted tool is being validated on live traffic. Michael Rejent's letter, sent through the Government Accountability Project, says controllers are being pushed to accept the system's proposed routes whether or not those routes fit the situation in front of them.\n\n«When you have management calling the air traffic facilities, essentially demanding that they approve the routes regardless of the situation that they're working through, that's not validation, that's coercion,» he said. Controllers have described the rollout as leaving them confused and frustrated.\n\nSMART, the FAA's system for proposing more efficient flight paths, sits at the centre of the agency's plan to modernise airspace it has struggled to staff. Rejent said he would welcome a tool that made the job easier and expects this software eventually to get there. What he objects to is using working controllers as the test set: «We don't need to validate it and test it at the risk of human lives.»\n\nThe FAA has not accepted the characterisation, and the disclosure follows a pattern in which safety-critical agencies adopt automation under staffing pressure and audit afterwards. The question Congress now faces is not whether the software works in a lab, but who carries the risk while it is proven in the air.",
+      "sources": [
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/12/18/nx-s1-6082261/faa-whistleblower-ai-safety-risk"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/"
+        },
+        {
+          "name": "UPI",
+          "url": "https://www.upi.com/Top_News/US/2026/12/18/faa-AI-air-traffic-system-risks/7461797634988/"
+        }
+      ],
+      "publishedAt": "2026-12-20T07:30:00Z",
+      "imageURL": "/images/2026-12-20-ai-004.jpg"
+    }
+  ]
+}
