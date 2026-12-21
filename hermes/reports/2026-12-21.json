@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-21",
+  "published": true,
+  "publishedAt": "2026-12-21T05:05:18Z",
+  "sections": {
+    "present": ["local", "national", "northernIreland", "global", "tech", "ai"],
+    "missing": []
+  },
+  "storiesWithoutPhoto": [
+    { "id": "2026-12-21-tech-002", "section": "tech" }
+  ],
+  "validatorWarnings": [
+    "articles[12].body (2026-12-21-tech-003) paragraph 2 is 81 words — over 80, which reads as a wall of text on a phone. Aim for 30–80",
+    "1 article(s) publishing without a photo — these render with the category gradient: 2026-12-21-tech-002"
+  ],
+  "validatorErrors": [],
+  "workarounds": [
+    "RSS discovery was widened from 18 to 40 feeds because several originals returned nothing: theguardian.com/rss/world and irishtimes.com both came back empty, and both La Voz de Galicia feeds returned unparseable payloads. Al Jazeera, France 24, Sky News, NPR, Ars Technica, The Register, BleepingComputer and Engadget were added and carried the corroboration work.",
+    "elprogreso.es article bodies could not be extracted (fetch failed on the full-page URL). local-001 and national-003 were rebuilt from Europa Press Galicia, RTVE, El Mundo Galicia, El Hierro Hoy and Mundiario, all of which resolved 200.",
+    "The three Senate chip bills had no single wire story to anchor to; tech-001 was assembled from TechCrunch, CNBC and Al Jazeera, which each covered a different part of it (the bills, the Nvidia scandal, the vote mechanics).",
+    "tech-004 (Japan smartphone act) had no OG image on any source that curl could reach — tokyobrief.com, ppc.land and jftc.go.jp all 403 to the harvester. fetch-photos.mjs resolved an image from the page itself, so the card shipped with a photo.",
+    "tech-002 (Bangladesh banks) had only a 600x314 OG image, below the 640x360 minimum; it shipped with the category gradient rather than a stock substitute."
+  ],
+  "needsHumanAttention": false,
+  "humanAttentionReason": null,
+  "notes": "Six of six sections. 19 articles, 18 with photos. local ran a single story: the Burela planeadora capsizing was the only Lugo story with three independent sources today; the El Progreso-only items (Christmas inflation, the San Roque petrol station closure) could not be corroborated and were dropped rather than padded. northernIreland follows up yesterday's Derry fire with the development that matters — the victims named and PSNI saying the deaths are not suspicious. The Ecuador flood copy states the toll spread between agencies (19 / 22) rather than picking one. 13 of 15 permitted web searches used; the rest of the discovery was RSS, which cost nothing."
+}
