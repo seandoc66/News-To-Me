@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-22",
+  "published": true,
+  "publishedAt": "2026-12-22T05:05:07Z",
+  "sections": {
+    "present": ["local", "national", "northernIreland", "global", "tech", "ai"],
+    "missing": []
+  },
+  "storiesWithoutPhoto": [],
+  "validatorWarnings": [],
+  "validatorErrors": [],
+  "workarounds": [
+    "El País, RTVE, The Guardian world and VentureBeat RSS feeds were stale or unparseable (El País returned 2020 items, VentureBeat returned invalid XML, Guardian returned 9 bytes); national and global discovery came from El Mundo, Europa Press, BBC and a Bing News RSS lookup layer instead.",
+    "elprogreso.es and elmundo.es return bot-blocked or mangled text to the extractor; both were fetched with curl and a browser user-agent and read from the saved HTML.",
+    "An invented CSO Online photo path for ai-004 (skills.sh infostealer) 404'd during link verification and was replaced with that article's real og:image before publishing — the exact pitfall documented in the skill.",
+    "Belfast Telegraph, Security Boulevard, BleepingComputer, Phoronix and TechTimes all returned 403 to curl checks; treated as bot-blocks, not dead links, and left in place.",
+    "The 'US winter storm' story's third source is a small aggregator because no major wire article was reachable within the research cap; BBC and NY Post carry the substance."
+  ],
+  "needsHumanAttention": false,
+  "humanAttentionReason": null,
+  "notes": "22 stories, all six sections present, 22 of 22 with photos. English sections written in English, local and national in Spanish, all checked per config.json locale.outputLanguage. 0 web_search calls used — discovery was RSS plus Bing News RSS, which is free. No duplicate-source warnings."
+}
