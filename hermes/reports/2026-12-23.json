@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-23",
+  "published": true,
+  "publishedAt": "2026-12-23T06:32:00Z",
+  "sections": {
+    "present": ["local", "national", "northernIreland", "global", "tech", "ai"],
+    "missing": []
+  },
+  "storiesWithoutPhoto": [],
+  "validatorWarnings": [],
+  "validatorErrors": [],
+  "workarounds": [
+    "Article-level sourcing forced several stories to be dropped despite being genuinely newsworthy that day (Beirut blast indictments, Serbia mine blast, Mistral Discovery, Cloudflare's quiet removal of its no-training pledge) because only one or two outlets had covered them and validate.mjs hard-fails below three sources per article.",
+    "fetch-photos.mjs initially rejected the SpaceX and LiteBox images as too small (477x397 and 498x315) and fell back to automatic og:image discovery, which picked the same undersized images. Fixed by writing explicit photoCandidate objects into the archive (20minutos 1920x1080 for Starship, GitHub's 1200x600 repository card for LiteBox) and re-running fetch-photos — 20/20 on the retry.",
+    "Anthropic's Claude Conjectures has no /news/ post; its only canonical URL is https://www.anthropic.com/conjectures, which validate.mjs rejects as a section/home page. Cited a specific catalogue entry (conjectures.claude.com/genome-gazing/29) instead, which is the artefact itself.",
+    "El País's portada RSS returned 2020-dated items and was abandoned; Reuters, The Guardian world feed, CNN and AP feeds were dead or stale. Sourcing leaned on BBC, Al Jazeera, DW, Sky, France24 and TechCrunch plus Spanish outlets for the two Spanish sections."
+  ],
+  "needsHumanAttention": false,
+  "humanAttentionReason": null,
+  "notes": "Full six-section edition, 20 stories, every one with a photo. Local lead: PSOE accuses Candia's government of opening Lugo's early-intervention service without plenary authorisation. National covered Cayetana Álvarez de Toledo's election as Congress speaker with Vox votes, the Supreme Court upholding Rubiales's sexual-assault conviction, the EU closing Spain's recovery plan 4bn below the government's announced figure, and the last decreto-ley of the outgoing Cortes. NI was the UUP's Donaldson review, which rests on two contributors. Tech led with SpaceX's first same-flight recovery of Starship and its booster, plus the MATCH Act, the FTC's Roblox suit, Aurora Silicon's M1-M6 Linux beta and Microsoft's LiteBox 0.2. AI: OpenAI's shut-down agent experiment, Claude Conjectures, OpenRouter's audited zero-retention tier and Google's Gemini post-training turnaround. Search budget used: 0 web_search calls this run; all discovery was RSS plus targeted web_extract."
+}
