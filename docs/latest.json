@@ -424,12 +424,7 @@
       "headline": "SpaceX catches Starship and its booster on the same tower for the first time",
       "subtitle": "The sixteenth test flight ended with both stages recovered, a milestone on the road to a fully reusable rocket. SpaceX has still to fly either one of them again.",
       "body": "SpaceX recovered both the first-stage booster and the Starship spacecraft on the same flight for the first time, a milestone on the company’s march toward a fully reusable rocket. The sixteenth test flight launched on Monday from Starbase, near Brownsville, Texas.\n\nThe booster, carrying 33 Raptor engines, pushed the spacecraft onto an orbital trajectory and then landed back at the launch site. Starship flew around the planet overnight before controllers cleared it to return. It survived its plunge through the atmosphere, flipped over and settled onto the same tower that had caught the booster the day before.\n\n“Starship has officially entered its full and rapid reusability era,” SpaceX engineer Kate Tice said on the company’s livestream. “We have completed the holy grail of rocketry.” Elon Musk wrote on X that both ship and booster were “in good shape and will be reflown”, calling reuse the fundamental breakthrough needed to make life multiplanetary.\n\n## The harder test comes next\n\nRecovering both stages is not the same as reusing them. Nasa’s shuttles needed expensive refurbishment between flights, and Falcon 9 boosters still take a week or more to prepare. Starship’s promise rests on turning a recovered vehicle around with minimal work, and SpaceX has not said when it will attempt a reflight.\n\nIt also remains unclear how much payload the vehicle can lift today, and whether it will reach its goal of 100 tonnes to low Earth orbit. Executives expect a steady cadence of Starlink launches next year and plan to add flights from Kennedy Space Center in Florida.",
-      "imageURL": "",
-      "photoCandidate": {
-        "url": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-22-at-11.45.42-AM.png?w=477",
-        "description": "og:image from TechCrunch",
-        "license": "fair-use"
-      },
+      "imageURL": "/images/2026-12-23-tech-001.jpg",
       "sources": [
         {
           "name": "TechCrunch",
@@ -521,12 +516,7 @@
       "headline": "Microsoft ships LiteBox 0.2, a Rust library OS that runs Linux programs unmodified on Windows",
       "subtitle": "The second release of the MIT-licensed sandbox adds symlink support, a redesigned page manager and hardening against speculative execution attacks.",
       "body": "Microsoft has released LiteBox 0.2, the second version of its open-source, MIT-licensed library OS. The project is a sandbox that shrinks the interface a program has with its host to reduce the attack surface, and it is designed to work both inside and outside a kernel.\n\nIts architecture splits into a “North” interface, modelled on the Rust nix and rustix crates, and a “South” platform layer. Any north-south pair can be connected, which is what lets the same code run unmodified Linux programs on Windows, sandbox Linux applications on Linux, run programs on top of AMD’s SEV-SNP confidential computing, or host OP-TEE trusted-execution programs.\n\nThe update adds symlink support and better file-system error handling to the Linux shim, along with a redesigned page management layer intended to widen platform support and improve allocation on Windows. It also brings improved mitigations against speculative execution, a reworked OP-TEE shim and entropy handling for SEV-SNP secure hosts.\n\nThe 0.2 release follows the first public version in October. Microsoft cautions that the project is still evolving and that APIs may change before a stable release, so anyone needing long-term stability should wait.\n\nLiteBox is one of several bets Redmond is making on memory-safe systems code. Its pitch is narrow enough to be credible: rather than reimplement whole operating systems, it exposes only what an application actually needs and leaves the rest of the host out of reach.",
-      "imageURL": "",
-      "photoCandidate": {
-        "url": "https://www.phoronix.net/image.php?id=2026&image=litebox_02",
-        "description": "og:image from Phoronix",
-        "license": "fair-use"
-      },
+      "imageURL": "/images/2026-12-23-tech-005.jpg",
       "sources": [
         {
           "name": "Phoronix",
