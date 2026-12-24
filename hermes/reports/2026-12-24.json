@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-24",
+  "published": true,
+  "publishedAt": "2026-12-24T05:06:33Z",
+  "sections": {
+    "present": ["local", "national", "northernIreland", "global", "tech", "ai"],
+    "missing": []
+  },
+  "storiesWithoutPhoto": [
+    { "id": "2026-12-24-ai-002", "section": "ai" }
+  ],
+  "validatorWarnings": [
+    "1 article(s) publishing without a photo — these render with the category gradient: 2026-12-24-ai-002"
+  ],
+  "validatorErrors": [],
+  "workarounds": [
+    "Guardian world RSS returned 9 bytes (empty) on both attempts — global was built from BBC World, Al Jazeera, DW and France 24 instead.",
+    "El Pais and RTVE RSS feeds are serving stale items (portada from 2020, temas from 2022); national came from El Mundo, Europa Press and elDiario.es. El Pais/RTVE should be treated as dead feeds in config until re-checked.",
+    "Europa Press topical feeds (the ?ch= codes) all ignore the channel parameter and return the same general feed, so they could not be used for per-topic corroboration.",
+    "Lugo local news is effectively single-outlet today: Google News RSS in both Spanish and Galician returned El Progreso only, and the BOE sumario for 23 December carried no Ribadeo notice, so the local section shipped one story (narcolanjas investigation) with four sources rather than padding a second, unsourceable one.",
+    "The ai-002 photo (TechCrunch/Getty for the Altman story) failed to download in fetch-photos; the story shipped with the category gradient.",
+    "Reuters returned 401 and autonext 429 to the link checker — treated as bot-blocking, not dead links."
+  ],
+  "needsHumanAttention": false,
+  "humanAttentionReason": null,
+  "notes": "Christmas Eve edition, 18 articles. tech shipped 4 against a pinned 5 and ai 4 against a 4-7 range: on a thin news day the binding constraint was the 3-distinct-sources-per-article rule, and several otherwise good stories (LG webOS 2027, Samsung QD-OLED, Nvidia crisis team, Italy's Google/Microsoft probe) had single-outlet coverage only. Nothing was padded. Two invented URLs (a TechCrunch and a Verge Cybercab path) were caught by the pre-publish link check and replaced with the real feed URLs before merge."
+}
