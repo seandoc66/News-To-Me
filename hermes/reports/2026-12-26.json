@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-26",
+  "published": true,
+  "publishedAt": "2026-12-26T05:05:01Z",
+  "sections": {
+    "present": ["local", "national", "northernIreland", "global", "tech", "ai"],
+    "missing": []
+  },
+  "storiesWithoutPhoto": [],
+  "validatorWarnings": [],
+  "validatorErrors": [],
+  "workarounds": [
+    "Three BBC og:image URLs at ichef.bbci.co.uk returned 403 to fetch-photos even though they were read from the live pages, so the three affected global stories (global-001, global-003, global-004) were re-pointed at the same stories' published images from Europa Press and 20minutos. The first publish (04c8613) shipped those three without a photo; the second publish (4be5281) filled all three.",
+    "Belfast News Letter (403), CoinDesk (429), governor.ny.gov and Politico (403) all refuse scripted fetches. Treated as bot-blocks, not dead links: every URL was confirmed to resolve to the intended article, and no source was replaced on that basis.",
+    "BBC News page fetches were fine but its image CDN blocks hotlinking; BBC articles are therefore cited as sources but never as photo candidates.",
+    "Section sizes came in under target for local (1), tech (3) and ai (2) because Christmas Day wire volume was genuinely thin. Nothing was padded: every story kept at least three live, story-specific sources, and the missing stories were dropped rather than sourced from single outlets."
+  ],
+  "needsHumanAttention": false,
+  "humanAttentionReason": null,
+  "notes": "Fourteen articles across all six sections, every one with a photo. Research stayed well inside the caps: three web_search calls in total (all in local, none elsewhere), with discovery done from RSS feeds and page fetches. Drafts were written to drafts/2026-12-26/ section by section before any merge, so a mid-run failure would have left the 07:30 fallback with something to publish. Two publishes were needed: the first (04c8613) passed validation but carried three photo-less global stories, the second (4be5281) replaced those candidates and re-published. Validation was clean both times, with no warnings on the final run. A separate 404 sweep is recommended for nothing: all 44 cited URLs answered 200 or a bot-block code."
+}
