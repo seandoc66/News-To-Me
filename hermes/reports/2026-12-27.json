@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-27",
+  "published": true,
+  "publishedAt": "2026-12-27T05:09:56Z",
+  "sections": {
+    "present": ["local", "national", "northernIreland", "global", "tech", "ai"],
+    "missing": []
+  },
+  "storiesWithoutPhoto": [],
+  "validatorWarnings": [],
+  "validatorErrors": [],
+  "workarounds": [
+    "El País and RTVE RSS feeds are stale (returning 2020 and 2022 items) — used El Mundo, Europa Press, elDiario.es, El Español, ABC, La Vanguardia and 20minutos for Spanish coverage instead.",
+    "web_extract refused theverge.com and wired.com URLs with \"Invalid URL format\" although the URLs are valid and resolve 200 — fetched and parsed those pages directly with curl instead.",
+    "Two source links were dead in the drafts stage and were swapped after HTTP checks: Diario de Ferrol's Cangas de Foz story returned 404 (replaced with El Correo Gallego's narcolancha coverage) and a 20minutos Zelenski link returned 404 (replaced with El Español's version of the same story).",
+    "northernIreland cites BBC plus its Yahoo and AOL syndications; no second independent outlet published the Education Authority's FOI figures today, so the three links carry the same reporting.",
+    "local carries a single story: the day's Lugo stories other than the A Mariña narcotics follow-up are hyper-local (two bookshops closing, a demand-responsive taxi service in Muras) and had no second or third outlet covering them, so they could not meet the 3-source minimum."
+  ],
+  "needsHumanAttention": true,
+  "humanAttentionReason": "web_extract rejects theverge.com and wired.com URLs outright with a false \"Invalid URL format\" error while the same URLs return 200 to curl — a tool bug worth checking, since those two outlets are the primary tech/AI sources.",
+  "notes": "19 articles. All six sections present, all 19 with photos, validate.mjs clean with no warnings. Pushed as commit 5974f20."
+}
