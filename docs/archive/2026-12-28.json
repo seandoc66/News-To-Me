@@ -1,0 +1,615 @@
+{
+  "generatedAt": "2026-12-28T05:05:20Z",
+  "config": {
+    "sections": {
+      "local": {
+        "min": 1,
+        "max": 3,
+        "sources": [
+          {
+            "name": "El Progreso",
+            "url": "https://www.elprogreso.es/a-marina/segismundo-garcia-dimite-lunes-frente-sargadelos-cierra-fabrica/202612280500002023345.html"
+          },
+          {
+            "name": "La Opinión de A Coruña",
+            "url": "https://www.laopinioncoruna.es/economia/2026/12/11/dueno-sargadelos-niega-reformar-fabrica-137343001.html"
+          },
+          {
+            "name": "El Español",
+            "url": "https://www.elespanol.com/quincemil/economia/empresas/20261219/sargadelos-nuevo-conflicto-reaviva-incertidumbre-marca-identitaria-galicia/1003744500234_0.html"
+          },
+          {
+            "name": "AQUÍ Diario",
+            "url": "https://www.aquidiario.com/concellos/xunta-adjudica-ejecucion-obras-mejora-capacidad-seguridad-lu-540-viveiro-cabreiros/20240717164002010356.html"
+          },
+          {
+            "name": "Xunta de Galicia",
+            "url": "https://www.xunta.gal/es/notas-de-prensa/-/nova/020097/rueda-avanza-variante-este-viveiro-con-una-propuesta-realista-consensuada-que"
+          }
+        ]
+      },
+      "national": {
+        "min": 3,
+        "max": 5,
+        "sources": [
+          {
+            "name": "El Mundo",
+            "url": "https://www.elmundo.es/espana/2026/12/28/6b3155ee21efa0dc578b45a3.html"
+          },
+          {
+            "name": "20minutos",
+            "url": "https://www.20minutos.es/nacional/feijoo-pide-rectificar-los-partidos-que-no-iran-ronda-rey-no-pueden-disfrazar-rebeldia-que-es-mala-educacion_7078022_0.html"
+          },
+          {
+            "name": "Europa Press",
+            "url": "https://www.europapress.es/nacional/noticia-feijoo-pide-formaciones-no-iran-ronda-rey-reconsideren-no-hay-epica-desconsideracion-20261227111158.html"
+          },
+          {
+            "name": "El Debate",
+            "url": "https://www.eldebate.com/espana/20261223/pp-vox-plantean-recortar-mitad-asignacion-economica-reciben-grupos-parlamentarios-congreso_495022.html"
+          },
+          {
+            "name": "El País",
+            "url": "https://elpais.com/espana/catalunya/2026-12-27/muere-la-pianista-rosa-capilla-tras-ser-asaltada-en-la-calle-en-vilassar-de-mar-el-dia-de-navidad.html"
+          }
+        ]
+      },
+      "northernIreland": {
+        "min": 1,
+        "max": 1,
+        "sources": [
+          {
+            "name": "BBC News NI",
+            "url": "https://www.bbc.co.uk/news/articles/cvj6ll17g3nyo"
+          },
+          {
+            "name": "Belfast Telegraph",
+            "url": "https://www.belfasttelegraph.co.uk/news/republic-of-ireland/adams-and-mcguinness-knew-about-northern-bank-robbery-blair/a/166785866.html"
+          },
+          {
+            "name": "BBC News NI",
+            "url": "https://www.bbc.com/news/articles/c5y27qd33pvo"
+          }
+        ]
+      },
+      "global": {
+        "min": 4,
+        "max": 8,
+        "sources": [
+          {
+            "name": "BBC",
+            "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro"
+          },
+          {
+            "name": "El Mundo",
+            "url": "https://www.elmundo.es/internacional/2026/12/27/6b3168e3e9cf4a590e8b4572.html"
+          },
+          {
+            "name": "El Progreso",
+            "url": "https://www.elprogreso.es/mundo/triunfo-universitarios-serbios-presidenciales-confirma-giro-politico/202612272354122023442.html"
+          },
+          {
+            "name": "Ukrinform",
+            "url": "https://www.ukrinform.net/rubric-ato/4199355-ukraines-own-ballistic-missiles-strike-russian-military-facility-for-first-time-zelensky.html"
+          },
+          {
+            "name": "Xinhua",
+            "url": "https://english.news.cn/20261227/c9238ad0202a46bb8bd3ab9938dd13f3/c.html"
+          },
+          {
+            "name": "AP",
+            "url": "https://www.usnews.com/news/world/articles/2026-12-27/several-killed-in-stampede-ahead-of-french-rapper-tiakolas-concert-in-cameroon"
+          },
+          {
+            "name": "Reuters",
+            "url": "https://www.straitstimes.com/world/crush-at-rappers-concert-in-cameroon-results-in-some-casualties-minister-says"
+          },
+          {
+            "name": "20minutos",
+            "url": "https://www.20minutos.es/internacional/estados-unidos-continua-concentrando-fuerzas-militares-cerca-cuba-incluidas-algunas-unidades-que-atacaron-venezuela_7078112_0.html"
+          }
+        ]
+      },
+      "tech": {
+        "min": 5,
+        "max": 5,
+        "sources": [
+          {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/"
+          },
+          {
+            "name": "TMC Insight",
+            "url": "https://insight.tmcnet.com/insight/cyberattack-exposes-vodafone-uk-customer-data-without-an-outage-d46573"
+          },
+          {
+            "name": "Gadgets Now",
+            "url": "https://gadgetsnow.indiatimes.com/tech-news/vodafone-cyber-attack-hackers-access-customer-data-emails-and-financial-details-may-be-exposed/articleshow/137086686.cms"
+          },
+          {
+            "name": "Startup Fortune",
+            "url": "https://startupfortune.com/ansible-galaxy-is-down-and-deploys-that-pull-from-it-are-failing"
+          },
+          {
+            "name": "KB Technologies",
+            "url": "https://www.kbytechnologies.com/news-security/ansible-galaxy-down-since-26-december-2026-no-eta-git-install-workaround"
+          },
+          {
+            "name": "exit1.dev",
+            "url": "https://exit1.dev/status/galaxy.ansible.com"
+          },
+          {
+            "name": "IACR ePrint",
+            "url": "https://eprint.iacr.org/2026/3595"
+          },
+          {
+            "name": "iMasters",
+            "url": "https://imasters.com/news/reduced-sha-512-gets-first-practical-collisions-at-37-and-38-steps"
+          },
+          {
+            "name": "audiotale",
+            "url": "https://audiotale.net/articles/sha-512-collisions-at-37-and-38-steps-eprint-2026-3595-claims-practical-attacks"
+          },
+          {
+            "name": "CASRAI",
+            "url": "https://casrai.org/news/university-arizona-cybersecurity-incident-systems-offline-2026"
+          },
+          {
+            "name": "University of Arizona",
+            "url": "https://it.arizona.edu/incident"
+          },
+          {
+            "name": "allaboutlawyer",
+            "url": "https://allaboutlawyer.com/elizabeth-holmes-motion-vacate-conviction"
+          }
+        ]
+      },
+      "ai": {
+        "min": 4,
+        "max": 7,
+        "sources": [
+          {
+            "name": "BBC",
+            "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo"
+          },
+          {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/"
+          },
+          {
+            "name": "El Correo Gallego",
+            "url": "https://www.elcorreogallego.es/mundo/2026/12/27/trump-cambia-opinion-firmara-ley-137865634.html"
+          },
+          {
+            "name": "CASRAI",
+            "url": "https://casrai.org/news/singapore-charge-megaspeed-criminal-proceeds-2026"
+          },
+          {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
+          },
+          {
+            "name": "Superpower Daily",
+            "url": "https://superpowerdaily.com/posts/google-adds-gemini-safeguards-to-restrict-help-that-could-weaken-cryptography"
+          }
+        ]
+      }
+    }
+  },
+  "articles": [
+    {
+      "id": "2026-12-28-local-001",
+      "category": "local",
+      "headline": "Segismundo García dimite al frente de Sargadelos y cierra la fábrica de Cervo",
+      "subtitle": "Los cerca de 80 trabajadores de la planta mariñana no podrán acceder a sus puestos este lunes y el grupo afronta la recta final de diciembre sin dirección y con pedidos pendientes de producir",
+      "body": "Segismundo García presenta este lunes por la mañana su dimisión como administrador único de Fábrica de Sargadelos SL, la planta de Cervo que es el centro productivo y el símbolo de todo el grupo. Lo hará ante una junta de accionistas sin margen de maniobra: controla el 88% de esa sociedad y el 97% del conjunto del grupo.\n\nEl efecto inmediato es que los alrededor de 80 empleados de la fábrica mariñana no podrán entrar a trabajar este lunes. La empresa tiene carga de trabajo contratada que ya no puede atender; por ahora se cubrirá con el stock disponible y con la producción de Cerámicas do Castro, en Sada, que no tiene la capacidad de Cervo ni decisión propia.\n\nEl detonante ha sido el pulso con la Inspección de Trabajo. García se declara incapaz de asumir las reformas de seguridad que le reclaman los inspectores y ha llegado a pedir por escrito el cierre de la planta, además de un problema con la Seguridad Social. No es el primer episodio: en diciembre de 2025 ya forzó un ERTE para 86 empleados y anunció una salida de la dirección ejecutiva que después no se consumó.\n\nAntes de irse, firmó el reparto de dos millones de euros entre la plantilla con más de dos años de antigüedad y garantizó el cobro de la próxima nómina. A partir de ahí queda abierta la incógnita de quién asume la fábrica y el grupo si la decisión se mantiene, algo que todo apunta a que ocurrirá.",
+      "imageURL": "/images/2026-12-28-local-001.jpg",
+      "sources": [
+        {
+          "name": "El Progreso",
+          "url": "https://www.elprogreso.es/a-marina/segismundo-garcia-dimite-lunes-frente-sargadelos-cierra-fabrica/202612280500002023345.html"
+        },
+        {
+          "name": "La Opinión de A Coruña",
+          "url": "https://www.laopinioncoruna.es/economia/2026/12/11/dueno-sargadelos-niega-reformar-fabrica-137343001.html"
+        },
+        {
+          "name": "El Español",
+          "url": "https://www.elespanol.com/quincemil/economia/empresas/20261219/sargadelos-nuevo-conflicto-reaviva-incertidumbre-marca-identitaria-galicia/1003744500234_0.html"
+        }
+      ],
+      "publishedAt": "2026-12-28T05:00:00Z"
+    },
+    {
+      "id": "2026-12-28-local-002",
+      "category": "local",
+      "headline": "Terminada la reforma de la LU-540 entre Viveiro y Ourol para poder circular a 90",
+      "subtitle": "La Xunta invierte más de siete millones en 15,5 kilómetros de la carretera de A Gañidoira, con carriles de adelantamiento, curvas rectificadas y una segunda fase en Muras y Xermade",
+      "body": "La reforma integral de la carretera LU-540 a lo largo de 15,5 kilómetros por los concellos de Viveiro y Ourol está terminada. La obra, impulsada por la Axencia Galega de Infraestruturas con un presupuesto superior a los siete millones de euros, no se limitó a renovar el firme: rectificó curvas, abrió carriles de adelantamiento y remodeló varias intersecciones.\n\nEl objetivo era que todo el tramo permita circular a 90 kilómetros por hora. Los trabajos empezaron en el punto kilométrico 5, en Landrove (Viveiro), y llegaron hasta el 20,090, en Ourol, una vía que soporta más de 3.000 vehículos al día. Antes de la obra, la prohibición de adelantar afectaba al 73% del trazado en sentido Lugo y al 83% en sentido Viveiro, y había curvas con radios mínimos de 70 metros.\n\nQueda pendiente una segunda fase en Muras y Xermade, centrada en el alto de A Gañidoira, donde se instalará un cierre perimetral y pasos canadienses para evitar que la fauna acceda a la calzada. La Xunta había adjudicado la primera fase por 7,2 millones y sitúa la inversión global del proyecto, con expropiaciones, en 8,2 millones.",
+      "imageURL": "/images/2026-12-28-local-002.jpg",
+      "sources": [
+        {
+          "name": "El Progreso",
+          "url": "https://www.elprogreso.es/a-marina/reforma-integral-lu-540-paso-viveiro-ourol-terminada/202612280500002023425.html"
+        },
+        {
+          "name": "AQUÍ Diario",
+          "url": "https://www.aquidiario.com/concellos/xunta-adjudica-ejecucion-obras-mejora-capacidad-seguridad-lu-540-viveiro-cabreiros/20240717164002010356.html"
+        },
+        {
+          "name": "Xunta de Galicia",
+          "url": "https://www.xunta.gal/es/notas-de-prensa/-/nova/020097/rueda-avanza-variante-este-viveiro-con-una-propuesta-realista-consensuada-que"
+        }
+      ],
+      "publishedAt": "2026-12-28T05:05:00Z"
+    },
+    {
+      "id": "2026-12-28-national-001",
+      "category": "national",
+      "headline": "El Rey abre la ronda de consultas con la investidura de Feijóo ya descontada",
+      "subtitle": "Felipe VI recibe este lunes y el martes a los grupos, cinco de los cuales no acudirán; el líder del PP sumaría al menos 186 votos con Vox y UPN y aún no está claro si su socio entrará en el Gobierno",
+      "body": "Felipe VI abre este lunes la preceptiva ronda de consultas con los partidos con representación en el Congreso, conforme al artículo 99.1 de la Constitución. Zarzuela ha citado a seis representantes este lunes —entre ellos UPN, Coalición Canaria y el PNV— y el martes a Santiago Abascal, Francina Armengol y Alberto Núñez Feijóo, en ese orden. El resultado no se considera una incógnita: el líder del PP será el candidato propuesto.\n\nLa única duda que queda es la forma del acuerdo con Vox. El pacto programático no está cerrado y tampoco se ha aclarado si los de Abascal entrarán en el Consejo de Ministros, de modo que puede haber coalición o solo un pacto de legislatura.\n\nVox ha confirmado que, salvo sorpresa, votará a favor, con lo que Feijóo superaría la investidura con una mayoría de al menos 186 escaños —PP, Vox y UPN— en torno al 12 o 13 de enero.\n\nCinco formaciones han anunciado que no irán a las consultas: ERC, Junts, EH Bildu, BNG y Adelante Andalucía. Feijóo les pidió este domingo que reconsideren su posición y sostuvo que «no hay épica en la desconsideración» ni se puede disfrazar de rebeldía «lo que en realidad es mala educación». Adelante Andalucía argumentó que un jefe del Estado «no elegido democráticamente» no debe intervenir en la investidura.",
+      "imageURL": "/images/2026-12-28-national-001.jpg",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/espana/2026/12/28/6b3155ee21efa0dc578b45a3.html"
+        },
+        {
+          "name": "20minutos",
+          "url": "https://www.20minutos.es/nacional/feijoo-pide-rectificar-los-partidos-que-no-iran-ronda-rey-no-pueden-disfrazar-rebeldia-que-es-mala-educacion_7078022_0.html"
+        },
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/nacional/noticia-feijoo-pide-formaciones-no-iran-ronda-rey-reconsideren-no-hay-epica-desconsideracion-20261227111158.html"
+        }
+      ],
+      "publishedAt": "2026-12-28T05:10:00Z"
+    },
+    {
+      "id": "2026-12-28-national-002",
+      "category": "national",
+      "headline": "PP y Vox quieren recortar a la mitad la subvención fija de los grupos del Congreso",
+      "subtitle": "La propuesta, que la Mesa votará el 7 de enero, quitaría en torno a un tercio de los ingresos a los grupos pequeños y cerca del 40% al Mixto; la oposición lo califica de intento de «amordazar» al Parlamento",
+      "body": "La Mesa del Congreso votará el 7 de enero la propuesta de PP y Vox para cambiar la financiación de los grupos parlamentarios. El planteamiento, presentado en la primera reunión del órgano tras la constitución de la Cámara, pasa por reducir a la mitad la subvención fija que recibe cada grupo y elevar la parte proporcional al número de diputados.\n\nLa subvención fija es idéntica para todos y asciende a 30.346,72 euros al mes, según el último régimen económico; la variable se situó en 1.746,16 euros mensuales por escaño. El recorte no afecta igual a todos: los grupos con menos diputados perderían en torno al 35-37% de sus ingresos ordinarios, y el Mixto, con cuatro escaños, rozaría el 40%.\n\nPSOE y ERC pidieron aplazar la decisión. Los socialistas acusan a PP y Vox de buscar «asfixiar económicamente» a las minorías, mientras los populares defienden que es una medida de ahorro y una reforma «justa» que evita que un diputado de un grupo pequeño reciba varias veces más recursos que uno del PP. El debate llega con la investidura de Feijóo pendiente y con Vox como socio imprescindible del futuro Gobierno.",
+      "imageURL": "/images/2026-12-28-national-002.jpg",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/espana/2026/12/27/6b315261fc6c8381698b459d.html"
+        },
+        {
+          "name": "El Debate",
+          "url": "https://www.eldebate.com/espana/20261223/pp-vox-plantean-recortar-mitad-asignacion-economica-reciben-grupos-parlamentarios-congreso_495022.html"
+        },
+        {
+          "name": "20minutos",
+          "url": "https://www.20minutos.es/nacional/psoe-acusa-pp-querer-amordazar-oposicion-por-recortar-recursos-congreso-los-diputados_7078073_0.html"
+        }
+      ],
+      "publishedAt": "2026-12-28T05:12:00Z"
+    },
+    {
+      "id": "2026-12-28-national-003",
+      "category": "national",
+      "headline": "Muere a los 93 años la pianista Rosa Capilla tras ser asaltada el día de Navidad",
+      "subtitle": "Dos desconocidos le dieron un tirón en una calle de Vilassar de Mar y la mujer cayó al suelo con un fuerte golpe en la cabeza; los Mossos buscan a los autores, que huyeron sin ser detenidos",
+      "body": "La pianista Rosa Capilla, de 93 años, murió el sábado por la tarde en el Hospital de Sant Pau de Barcelona después de ser asaltada el día de Navidad en Vilassar de Mar (Maresme). Dos desconocidos le dieron un tirón hacia las 14.00 horas en la calle de Montserrat para robarle objetos de valor, la mujer cayó al suelo y sufrió un golpe en la cabeza y una fuerte conmoción.\n\nEl Sistema d'Emergències Mèdiques la trasladó primero al Hospital Germans Trias i Pujol, en Badalona, y después a Sant Pau, donde falleció. Los Mossos d'Esquadra se han hecho cargo de la investigación para identificar y detener a los asaltantes, que huyeron del lugar.\n\nLos dos ladrones se enfrentaban inicialmente a delitos de robo con violencia y lesiones, pero la muerte de la víctima abre la puerta a que se les impute un homicidio por imprudencia. El Ayuntamiento de Vilassar de Mar expresó sus condolencias por una «vecina muy querida» y recordó su trayectoria concertística y su trabajo como formadora de generaciones de alumnos.\n\nCapilla se formó en la Academia Marshall de Barcelona, creada por Enric Granados, donde también estudió con Alicia de Larrocha. Estaba especializada en obras españolas y en 2022 el Centre d'Estudis Vilassarencs le dedicó un libro biográfico.",
+      "imageURL": "/images/2026-12-28-national-003.jpg",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/espana/catalunya/2026-12-27/muere-la-pianista-rosa-capilla-tras-ser-asaltada-en-la-calle-en-vilassar-de-mar-el-dia-de-navidad.html"
+        },
+        {
+          "name": "20minutos",
+          "url": "https://www.20minutos.es/cataluna/barcelona/muere-pianista-rosa-capilla-93-anos-tras-ser-asaltada-plena-calle-dia-navidad-vilassar-mar_7078040_0.html"
+        },
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/cataluna/2026/12/28/6b317486e85eced1298b456d.html"
+        }
+      ],
+      "publishedAt": "2026-12-28T05:14:00Z"
+    },
+    {
+      "id": "2026-12-28-northernIreland-001",
+      "category": "northernIreland",
+      "headline": "State papers show DUP stayed set on power-sharing after Northern Bank raid",
+      "subtitle": "Files released in Dublin record Jeffrey Donaldson telling an Irish diplomat in 2005 that the party had been deliberately restrained in its reaction, while Tony Blair believed Sinn Féin's leadership knew of the £26.5m heist",
+      "body": "Newly released state papers from the National Archives of Ireland show the DUP was still determined to enter government with Sinn Féin in early 2005, weeks after republicans were blamed for the Northern Bank robbery. Jeffrey Donaldson, then a senior DUP figure, met the Irish diplomat Adrian O'Neill in Lisburn in January 2005 and said the party had been «deliberately restrained in its reaction» to the raid.\n\nMore than £26.5m was taken from the bank's Donegall Square headquarters in December 2004, when armed gangs held the families of two officials hostage and forced the staff to load cash into vans. It was the largest cash robbery in UK history and it threatened to collapse the peace process. Unionist parties had left the Executive in 2002 after a police raid on Sinn Féin's offices at Stormont.\n\nThe files also record that Tony Blair told Gerry Adams and Martin McGuinness at a meeting weeks after the heist that he believed Sinn Féin's leadership had known about it. Irish government papers indicate Dublin was told the operation was organised by an IRA figure and was too complex to have been a single brigade's work, with coordination across south Armagh, west Belfast and Downpatrick.\n\nSinn Féin has rejected those claims. Gerry Adams has always denied the allegation and has denied ever being a member of the IRA. The Independent Monitoring Commission concluded at the time that party members had been involved in sanctioning the raid, a finding Adams called untrue.",
+      "imageURL": "/images/2026-12-28-northernIreland-001.jpg",
+      "sources": [
+        {
+          "name": "BBC News NI",
+          "url": "https://www.bbc.co.uk/news/articles/cvj6ll17g3nyo"
+        },
+        {
+          "name": "Belfast Telegraph",
+          "url": "https://www.belfasttelegraph.co.uk/news/republic-of-ireland/adams-and-mcguinness-knew-about-northern-bank-robbery-blair/a/166785866.html"
+        },
+        {
+          "name": "BBC News NI",
+          "url": "https://www.bbc.com/news/articles/c5y27qd33pvo"
+        }
+      ],
+      "publishedAt": "2026-12-28T05:20:00Z"
+    },
+    {
+      "id": "2026-12-28-global-001",
+      "category": "global",
+      "headline": "Serbia's student movement wins the presidency with more than 80% of the vote",
+      "subtitle": "Chemistry professor Radomir Saičić, backed by the Student List that ousted Aleksandar Vučić in October, took a landslide on turnout of just 33%, weeks after a factory blast killed 20 people",
+      "body": "Serbia's student-led movement declared victory on Sunday night after its candidate, Radomir Saičić, won the presidential election by a landslide. Preliminary figures from the pollster CRTA put the 65-year-old chemistry professor on 83.7%, and the Student List said its own data gave him 86.6%.\n\nThe vote was held to replace Aleksandar Vučić, the long-time nationalist leader who resigned the presidency to contest October's parliamentary election and was defeated by the Student List. Turnout was 33.2%, well below October's level. Vučić's SNS did not field a candidate, saying the party was being politically persecuted.\n\nThe interim interior minister, Ivica Dačić, a Socialist Party leader and former coalition ally of Vučić, took 9.2%. Businessman Bogoljub Karić won 4.1%. Serbia's presidency is largely ceremonial but the office-holder nominates prime ministers and commands the armed forces.\n\nCampaigning was overshadowed by the explosion at the Prva Iskra explosives factory at Barič on 12 December, which killed 20 people and injured about 1,800. The plant was one of the few in Europe still producing TNT, and officials have not ruled out sabotage.\n\nRussia has denied any involvement, contradicting a US media report that Washington's intelligence agencies believed Russian military intelligence was behind it. Ursula von der Leyen congratulated Saičić and called the result a strong mandate for democratic institutions and the rule of law.",
+      "imageURL": "/images/2026-12-28-global-001.jpg",
+      "sources": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro"
+        },
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/internacional/2026/12/27/6b3168e3e9cf4a590e8b4572.html"
+        },
+        {
+          "name": "El Progreso",
+          "url": "https://www.elprogreso.es/mundo/triunfo-universitarios-serbios-presidenciales-confirma-giro-politico/202612272354122023442.html"
+        }
+      ],
+      "publishedAt": "2026-12-28T05:25:00Z"
+    },
+    {
+      "id": "2026-12-28-global-002",
+      "category": "global",
+      "headline": "Ukraine says it has hit Russia for the first time with only its own missiles",
+      "subtitle": "Zelensky says Ukrainian cruise and ballistic missiles struck an electronics plant in Bryansk region, a claim Russia's local governor disputed only in part as deadly Russian strikes continued across 18 regions",
+      "body": "Ukraine has carried out its first strike on Russian territory using only domestically built cruise and ballistic missiles, President Volodymyr Zelensky said on Sunday. The target was the Elektrodetal plant in Karachev, in Russia's Bryansk region, about 120km from the border, which supplies electronics for Russian missiles.\n\nZelensky said the operation combined FP-5 and Neptune cruise missiles with Sapsan and the newly developed FP-7 ballistic missiles. He described putting Ukrainian ballistic missiles into operational use as the goal set for 2026. The Bryansk governor, Egor Kovalchuk, said missiles had hit Karachev, injuring three people and damaging buildings and civilian infrastructure, but did not mention the plant. The extent of the damage has not been independently verified.\n\nUkrainian forces have depended on Western weapons through the war, with supplies limited, and have been trying to build up domestic production without the industrial capacity to match Russia's output of long-range arms.\n\nThe claim came as Russia kept up attacks. Ukraine's emergency service said 18 regions had been hit since early Sunday. One person was killed in Kyiv and another in Kremenchuk, a person died when a drone crashed in Volyn, and at least five people have been killed in Mykolaiv since Saturday night. The first of three short ceasefires ended on Friday; Zelensky has warned of possible massive Russian attacks before New Year's Eve, when the second is due to start.",
+      "imageURL": "/images/2026-12-28-global-002.jpg",
+      "sources": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do"
+        },
+        {
+          "name": "Ukrinform",
+          "url": "https://www.ukrinform.net/rubric-ato/4199355-ukraines-own-ballistic-missiles-strike-russian-military-facility-for-first-time-zelensky.html"
+        },
+        {
+          "name": "Xinhua",
+          "url": "https://english.news.cn/20261227/c9238ad0202a46bb8bd3ab9938dd13f3/c.html"
+        }
+      ],
+      "publishedAt": "2026-12-28T05:28:00Z"
+    },
+    {
+      "id": "2026-12-28-global-003",
+      "category": "global",
+      "headline": "Cameroon detains concert organisers after 21 die in crush before Tiakola show",
+      "subtitle": "The communications minister says an unofficial ticketing system pushed far more fans towards the Ngoa-Ekelle military stadium than its 5,000 capacity, and the rapper has cancelled the rest of his African tour",
+      "body": "Authorities in Cameroon have detained the organisers of a concert in Yaoundé where 21 people died in a crowd crush on Saturday evening. Fans were heading into the Ngoa-Ekelle military stadium to see French rapper Tiakola when the crush happened at the entrance. A further 31 people were injured and are in a stable condition.\n\nCommunications minister René Emmanuel Sadi said the organisers were held for an investigation into the circumstances and to establish responsibility. He said an unofficial ticketing system had likely drawn an excessive number of people, and that the stadium's 5,000 capacity was significantly exceeded. Witnesses described ticket checks being carried out one by one until the crowd lost patience and began pushing.\n\nPresident Paul Biya sent condolences to the families of the victims. Most of those killed were reported by local media to be young women. Tiakola's label, M3LO World, said the remainder of his eight-city African tour was cancelled out of respect for the victims and their families.\n\nThe Yaoundé show was meant to be the fifth date of a sold-out tour promoting his latest album. It was the second stop on the tour to run into serious trouble.",
+      "imageURL": "/images/2026-12-28-global-003.jpg",
+      "sources": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c3n0019vj08do"
+        },
+        {
+          "name": "AP",
+          "url": "https://www.usnews.com/news/world/articles/2026-12-27/several-killed-in-stampede-ahead-of-french-rapper-tiakolas-concert-in-cameroon"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://www.straitstimes.com/world/crush-at-rappers-concert-in-cameroon-results-in-some-casualties-minister-says"
+        }
+      ],
+      "publishedAt": "2026-12-28T05:30:00Z"
+    },
+    {
+      "id": "2026-12-28-global-004",
+      "category": "global",
+      "headline": "US envoy calls Cuba's government 'shaky' as a warship sits off its coast",
+      "subtitle": "Mike Waltz says the island is the most diplomatically isolated it has ever been, while the US military describes amphibious drills near Guantánamo and Díaz-Canel insists his country will not surrender",
+      "body": "The US ambassador to the United Nations, Mike Waltz, has described Cuba's government as «shaky» and «losing its footing», calling the island the most diplomatically isolated it has ever been. His remarks came as speculation grows that the Trump administration is weighing military action against the communist-run state.\n\nThe US military said it was carrying out «maritime and amphibious training events» in the Caribbean, including near Guantánamo Bay, and a US Navy warship was seen off Cuba this week. Footage verified by Reuters placed the USS Hershel «Woody» Williams about 12km off the eastern tip of the island on Thursday morning; the BBC confirmed the position with the satellite tracking firm Kpler.\n\nUS Southern Command described the activity as ongoing training, including maritime interdiction, personnel recovery and casualty evacuation.\n\nPresident Miguel Díaz-Canel said Cuba would not surrender in the face of «the latent danger of aggression». Donald Trump has repeatedly raised the possibility of military action since returning to office and the raid that captured Venezuela's Nicolás Maduro in January, and said this week he would decide «over the next couple of weeks».\n\nWashington argues the island, 145km south of Florida, is a national security threat. Its economy has been squeezed by sanctions and an effective oil blockade since January, with Venezuelan shipments drying up after Maduro's capture, producing nationwide blackouts.",
+      "imageURL": "/images/2026-12-28-global-004.jpg",
+      "sources": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo"
+        },
+        {
+          "name": "20minutos",
+          "url": "https://www.20minutos.es/internacional/estados-unidos-continua-concentrando-fuerzas-militares-cerca-cuba-incluidas-algunas-unidades-que-atacaron-venezuela_7078112_0.html"
+        },
+        {
+          "name": "El Correo Gallego",
+          "url": "https://www.elcorreogallego.es/mundo/2026/12/27/trump-afirma-estados-unidos-oportunidad-liberar-cuba-137865279.html"
+        }
+      ],
+      "publishedAt": "2026-12-28T05:32:00Z"
+    },
+    {
+      "id": "2026-12-28-tech-001",
+      "category": "tech",
+      "headline": "Vodafone says hackers accessed data on fewer than 25,000 UK customers",
+      "subtitle": "The operator found unauthorised access to parts of its systems on 22 December, took them offline and told affected customers five days later; emails circulating online reportedly list bank details and sort codes",
+      "body": "Vodafone has told customers that an unauthorised third party accessed limited information about some of them, in an intrusion it identified on 22 December. The company says it took the affected systems offline immediately to restrict access, and that it has detected no further suspicious activity since.\n\nFewer than 25,000 customers are understood to be affected, according to press reports citing the Press Association; Vodafone has not published an exact number. It operates the largest mobile network in the UK, with roughly 30 million customers, and says its communications services were not disrupted.\n\nAffected customers were emailed on 27 December. Copies of the message shared online list contact details, bank account number, sort code and recent device purchases, though Vodafone's own statement does not enumerate what was taken. The company says it notified law enforcement and regulators, and it has advised those contacted to watch for suspicious activity.\n\nThe incident comes amid a wave of attacks on UK organisations. Vodafone's disclosure is separate from the earlier breach at VodafoneZiggo in the Netherlands.",
+      "imageURL": "/images/2026-12-28-tech-001.jpg",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/"
+        },
+        {
+          "name": "TMC Insight",
+          "url": "https://insight.tmcnet.com/insight/cyberattack-exposes-vodafone-uk-customer-data-without-an-outage-d46573"
+        },
+        {
+          "name": "Gadgets Now",
+          "url": "https://gadgetsnow.indiatimes.com/tech-news/vodafone-cyber-attack-hackers-access-customer-data-emails-and-financial-details-may-be-exposed/articleshow/137086686.cms"
+        }
+      ],
+      "publishedAt": "2026-12-28T05:35:00Z"
+    },
+    {
+      "id": "2026-12-28-tech-002",
+      "category": "tech",
+      "headline": "Ansible Galaxy has been down for two days, and builds that pull from it are failing",
+      "subtitle": "The public hub for roles and collections has returned 503 errors since the afternoon of 26 December, with maintainers describing maintenance and giving no estimate for a fix or a cause",
+      "body": "Ansible Galaxy, the public hub where teams fetch the roles and collections that configure their servers, has been unavailable since the afternoon of 26 December. Requests to galaxy.ansible.com were still returning HTTP 503 errors in the early hours of Monday, roughly a day and a half after the outage began.\n\nThe first notice on the Ansible community forum came at 16:25 UTC on Saturday, saying the site was down for maintenance. A team member returned at 11:00 UTC on Sunday to say work was continuing with no estimate for restoration. No cause has been given, and forum users have complained that describing an unplanned outage of more than a day as maintenance leaves them nothing to plan around.\n\nPipelines that download collections fresh on every run have been the ones to break. The usual workarounds are only partly effective: installing the full Ansible package from PyPI bundles many collections, and collections can be installed straight from Git, but a collection's own dependencies can send the installer back to Galaxy anyway.\n\nA request to galaxy.ansible.com/api/ returning 503 confirms the problem is not a runner, token or YAML issue. The community status page has tracked the incident since 16:30 UTC on 26 December.",
+      "imageURL": "/images/2026-12-28-tech-002.jpg",
+      "sources": [
+        {
+          "name": "Startup Fortune",
+          "url": "https://startupfortune.com/ansible-galaxy-is-down-and-deploys-that-pull-from-it-are-failing"
+        },
+        {
+          "name": "KB Technologies",
+          "url": "https://www.kbytechnologies.com/news-security/ansible-galaxy-down-since-26-december-2026-no-eta-git-install-workaround"
+        },
+        {
+          "name": "exit1.dev",
+          "url": "https://exit1.dev/status/galaxy.ansible.com"
+        }
+      ],
+      "publishedAt": "2026-12-28T05:38:00Z"
+    },
+    {
+      "id": "2026-12-28-tech-003",
+      "category": "tech",
+      "headline": "Tsinghua researchers publish practical collisions for reduced SHA-512",
+      "subtitle": "The preprint gives concrete colliding message pairs at 37 and 38 of the standard's 80 steps, extending the practical record by two and narrowing the measured security margin of a hash used nearly everywhere",
+      "body": "Two researchers at Tsinghua University have published the first practical collisions for SHA-512 reduced to 37 and 38 steps, starting from the algorithm's standard initial value. The paper, by Sitong Yuan and Hongbo Yu, was received by the IACR ePrint archive on 23 December and approved on 25 December.\n\nThe search cost is 2^52.39 calls to the compression function at 37 steps, needing about 99 MiB of memory, and 2^53.58 calls at 38 steps, needing about 7 GiB. Both are backed by concrete colliding message pairs. The previous practical record was 36 steps, set in November; attacks at 37, 38 and 39 steps had existed only on paper, with costs of 2^75 or more that put them out of reach.\n\nThe same paper reports an improved theoretical attack on 39-step SHA-512 at 2^93.01 calls, along with a semi-free-start collision at that length.\n\nNone of this threatens SHA-512 as deployed. The standard, FIPS 180-4, runs 80 steps, and the attacks reach 38 at most, so nobody can forge a full SHA-512 hash with these techniques. The result matters as a measure of how fast the gap between practical and theoretical cryptanalysis of the SHA-2 family is closing, and it has not been peer reviewed.",
+      "imageURL": "/images/2026-12-28-tech-003.jpg",
+      "sources": [
+        {
+          "name": "IACR ePrint",
+          "url": "https://eprint.iacr.org/2026/3595"
+        },
+        {
+          "name": "iMasters",
+          "url": "https://imasters.com/news/reduced-sha-512-gets-first-practical-collisions-at-37-and-38-steps"
+        },
+        {
+          "name": "audiotale",
+          "url": "https://audiotale.net/articles/sha-512-collisions-at-37-and-38-steps-eprint-2026-3595-claims-practical-attacks"
+        }
+      ],
+      "publishedAt": "2026-12-28T05:40:00Z"
+    },
+    {
+      "id": "2026-12-28-tech-004",
+      "category": "tech",
+      "headline": "University of Arizona locks staff out of email after a cyber incident",
+      "subtitle": "Every system that needs a university login, including Outlook, Teams, Brightspace and Box, has been offline since a precautionary shutdown on 24 December, with no word on data or a timeline",
+      "body": "The University of Arizona has cut access to every system that requires a university login after a cybersecurity incident on 24 December. The measure, reported on 26 December, covers Outlook and Teams, file storage, the UAccess administrative systems, EDGE Learning and Brightspace, leaving staff and students at a university with more than $1 billion a year in research activity unable to reach routine tools.\n\nThe university calls the shutdown a precaution and says it temporarily removed access to systems that need a NetID and password. It has not said what kind of incident it was, whether any data was taken, or when access will return. Local broadcasters reported that neither the cause nor a restoration timeline has been disclosed. University police said there was no physical threat to campus.\n\nThe university has asked people to report suspicious email and any Duo two-factor prompt they did not trigger, a wording that points at phishing or credential compromise rather than ransomware.\n\nIts public websites remain up with a banner about the incident. Arizona's Auditor General had already flagged weaknesses in how the university controlled access: an October 2025 report found procedures over IT systems and data «were not sufficient», with systems not properly configured so that login checks were consistently applied. The university accepted the finding and promised changes by 1 June 2026.",
+      "imageURL": "/images/2026-12-28-tech-004.jpg",
+      "sources": [
+        {
+          "name": "CASRAI",
+          "url": "https://casrai.org/news/university-arizona-cybersecurity-incident-systems-offline-2026"
+        },
+        {
+          "name": "University of Arizona",
+          "url": "https://playciso.com/blog/university-of-arizona-cybersecurity-incident-december-2026"
+        },
+        {
+          "name": "PlayCISO",
+          "url": "https://playciso.com/breach-index/university-of-arizona"
+        }
+      ],
+      "publishedAt": "2026-12-28T05:42:00Z"
+    },
+    {
+      "id": "2026-12-28-tech-005",
+      "category": "tech",
+      "headline": "Theranos's Holmes swaps lawyers as she fights to overturn her conviction",
+      "subtitle": "Williams & Connolly has withdrawn from the case without giving a reason, and Kasowitz has taken over the post-conviction phase, in which Holmes claims prosecutors suppressed 28 million files",
+      "body": "Elizabeth Holmes has a new legal team. Her long-time firm, Williams & Connolly, filed paperwork this week to withdraw as counsel for the Theranos founder, without giving a reason and without responding to requests for comment. The filing said lawyers from Kasowitz would represent her through the post-conviction phase of her case.\n\nHolmes, convicted in 2022 of defrauding investors and sentenced to 11 years, is trying to have the conviction thrown out. The current effort centres on a mass of records her side says was preserved in a Box.com account after prosecutors treated the data as lost. Her lawyers put the figure at more than 28 million files of patient information, blood test results and laboratory records, and argue the government «knew, or should have known» they existed.\n\nThe motion, filed on 17 December in the Northern District of California, asks the court to vacate the conviction or at least hold an evidentiary hearing. Holmes has said publicly that she believes the company's inventions worked and that Theranos preserved its data. Prosecutors have not commented.\n\nKasowitz's previous clients include Donald Trump and Bill O'Reilly. Holmes's attempts to reopen the case failed once before, when a 2022 motion based on newly discovered laboratory records was denied.",
+      "imageURL": "/images/2026-12-28-tech-005.jpg",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/27/elizabeth-holmes-has-a-new-legal-team"
+        },
+        {
+          "name": "allaboutlawyer",
+          "url": "https://allaboutlawyer.com/elizabeth-holmes-motion-vacate-conviction"
+        },
+        {
+          "name": "suaragarut",
+          "url": "https://suaragarut.id/en/holmes-overturns-theranos-conviction"
+        }
+      ],
+      "publishedAt": "2026-12-28T05:45:00Z"
+    },
+    {
+      "id": "2026-12-28-ai-001",
+      "category": "ai",
+      "headline": "Trump refuses to sign the AI chip export bill, days after saying he would",
+      "subtitle": "He will let the Export Controls Modernization Act become law without his signature, calling it «hostile and insulting» to China and warning lawmakers privately that it could make an attack on Taiwan «inevitable»",
+      "body": "Donald Trump says he will not sign the Export Controls Modernization Act, the bill Congress passed unanimously in December to tighten limits on AI chip and chipmaking equipment exports to China and other adversaries. He called the legislation «not necessary» and said it would do «serious damage» to the US-China relationship, but he will allow it to move forward without his signature.\n\nThe reversal came days after he said he would sign it. In a post on Truth Social he called the bill «hostile and insulting» to China, argued it would push Beijing to accelerate its own chip industry at America's expense, and warned that it could provoke a wider trade war, citing Chinese purchases of soybeans and corn.\n\nHe also referred to Taiwan as part of China, writing that «almost all Chips are made in China (Taiwan!)», despite Washington's longstanding policy of not recognising Beijing's claim to the island.\n\nPrivately, according to the Wall Street Journal and Axios, Trump warned congressional Republicans that restricting exports could make a Chinese attack on Taiwan «inevitable», and that the controls «could end up, literally, in World War III».\n\nThe bill consolidates five separate measures, restricts sales of semiconductor manufacturing equipment, and asks allies to match US restrictions. China has called it «egregious in nature», warned of «massive disruption and chaos in international supply chains», and said it will take countermeasures. Unless vetoed before the end of the year, the bill becomes law without the president's signature.",
+      "imageURL": "/images/2026-12-28-ai-001.jpg",
+      "sources": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/"
+        },
+        {
+          "name": "El Correo Gallego",
+          "url": "https://www.elcorreogallego.es/mundo/2026/12/27/trump-cambia-opinion-firmara-ley-137865634.html"
+        }
+      ],
+      "publishedAt": "2026-12-28T05:48:00Z"
+    },
+    {
+      "id": "2026-12-28-ai-002",
+      "category": "ai",
+      "headline": "Singapore brings criminal charges against Megaspeed over Nvidia chip case",
+      "subtitle": "The cloud company at the centre of the AI chip diversion scandal faces two counts under Singapore's proceeds-of-crime law, neither of which alleges chip smuggling, in its first prosecution there",
+      "body": "Singapore has brought criminal charges against Megaspeed International, the cloud computing company at the centre of the Nvidia AI chip diversion scandal. The company appeared in court on Monday to face two offences under the law on confiscating the benefits of crime, according to court records reported by Reuters and The Business Times.\n\nOne charge covers moving the benefits of criminal conduct; the other covers moving another person's criminal benefits while knowing, or having reasonable grounds to believe, what they were. Neither charge is for chip smuggling, and the source of the alleged proceeds has not been made public. The maximum penalty is a fine of S$1m or twice the value of the proceeds, whichever is higher.\n\nIt is the first time Singapore has charged Megaspeed itself, though the investigation into the company has been running since February 2025 and several companies and individuals have already been charged over the alleged diversion of servers containing Nvidia chips to China. Megaspeed has consistently denied wrongdoing.\n\nThe case rests on Singapore's own money laundering law rather than US export controls. In the United States, Megaspeed has not been charged, despite being described by American authorities as central to moving restricted chips onward. The company was formerly one of Nvidia's customers in the region.",
+      "imageURL": "/images/2026-12-28-ai-002.jpg",
+      "sources": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo"
+        },
+        {
+          "name": "CASRAI",
+          "url": "https://casrai.org/news/singapore-charge-megaspeed-criminal-proceeds-2026"
+        },
+        {
+          "name": "Post-Cutoff",
+          "url": "https://postcutoff.com/e/2026-12-24-singapore-to-charge-megaspeed-criminal-proceeds"
+        }
+      ],
+      "publishedAt": "2026-12-28T05:50:00Z"
+    },
+    {
+      "id": "2026-12-28-ai-003",
+      "category": "ai",
+      "headline": "Google adds guardrails to stop Gemini helping anyone break encryption",
+      "subtitle": "DeepMind has begun rolling out cryptanalysis safeguards on its newest models, Carbon and Neon, blocking requests to weaken widely used schemes while keeping defensive security work and post-quantum migration allowed",
+      "body": "Google DeepMind has begun adding dedicated cryptanalysis safeguards to its newest Gemini models, currently named Carbon and Neon, to stop them being used to attack the encryption much of the internet depends on. The company said the change followed extensive discussions with security defenders and engagement with the US government.\n\nThe safeguards target three kinds of request: using the models to break widely used cryptographic schemes, weakening the hardness assumptions those schemes rest on, and reducing gaps between computational complexity classes in ways that affect cryptography. Google is also updating its generative AI policy to state explicitly that using its models to reduce the security of widely used cryptography is prohibited.\n\nWork that remains permitted includes migrating code to post-quantum cryptography, checking proofs and other defensive security tasks. DeepMind acknowledged that some legitimate requests may be refused by mistake.\n\nThe timing follows a joint statement from US agencies on 2 December about company-disclosed discoveries affecting some cryptography in use, and rising concern that AI-assisted cryptanalysis is shortening the timeline for replacing ageing algorithms. Google has not said how the safeguards are enforced at the model level or whether they will extend to older Gemini versions.",
+      "imageURL": "/images/2026-12-28-ai-003.jpg",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
+        },
+        {
+          "name": "Superpower Daily",
+          "url": "https://superpowerdaily.com/posts/google-adds-gemini-safeguards-to-restrict-help-that-could-weaken-cryptography"
+        },
+        {
+          "name": "US News Pulse",
+          "url": "https://usnewspulse.com/technology/gemini-cryptanalysis-safeguards-google-blocks-ai-breaking-encryption-sunday"
+        }
+      ],
+      "publishedAt": "2026-12-28T05:52:00Z"
+    }
+  ]
+}
