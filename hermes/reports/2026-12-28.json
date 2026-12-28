@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-28",
+  "published": true,
+  "publishedAt": "2026-12-28T05:05:20Z",
+  "sections": {
+    "present": ["local", "national", "northernIreland", "global", "tech", "ai"],
+    "missing": []
+  },
+  "storiesWithoutPhoto": [],
+  "validatorWarnings": [],
+  "validatorErrors": [],
+  "workarounds": [
+    "El País (elpais.com/rss/elpais/portada.xml) and RTVE (rtve.es/rss/temas_noticias.xml) RSS feeds served stale items (2020 and 2022), so national and global discovery relied on El Mundo, 20minutos, Europa Press, El Progreso and El Correo Gallego feeds instead.",
+    "The Guardian world RSS returned an empty body (9 bytes) on every attempt; global sourcing fell back to BBC world plus Spanish outlets.",
+    "Google News RSS was used as a free coverage signal (which outlets carried a story) but its item links are JS redirects with no canonical URL, so all citations were resolved to real article URLs from the outlets' own feeds or from web_search results.",
+    "Belfast Telegraph article returned 403 to automated fetch (bot-block, per brief.md treated as inconclusive, not a dead link); the story was written from the BBC's account of the same state papers release plus the Belfast Telegraph headline.",
+    "The University of Arizona IT incident page (it.arizona.edu/incident) was rejected by validate.mjs as a section/home page, so it was replaced with two PlayCISO article URLs covering the same incident."
+  ],
+  "needsHumanAttention": false,
+  "humanAttentionReason": null,
+  "notes": "18 articles: local 2, national 3, northernIreland 1, global 4, tech 5, ai 3. AI shipped three stories against the 4-7 target rather than padding a fourth from unverifiable sources; the one candidate (a claimed trojan in Claude Desktop, sourced only to a social-media post) was dropped. A story on Linux on M4 Macs was also dropped because the only usable URL was a blog index rather than an article. Tech's University of Arizona story cites two URLs on the same domain (playciso.com), one article and one breach index, which is weaker than three distinct outlets. Total web_search calls for the run: 15, at the configured cap."
+}
