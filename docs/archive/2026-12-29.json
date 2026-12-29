@@ -1,0 +1,520 @@
+{
+  "generatedAt": "2026-12-29T05:08:42Z",
+  "config": {
+    "sections": {
+      "local": {
+        "min": 1,
+        "max": 3,
+        "sources": [
+          {
+            "name": "El Progreso",
+            "url": "https://www.elprogreso.es/lugo/"
+          },
+          {
+            "name": "La Voz de Galicia",
+            "url": "https://www.lavozdegalicia.es/lugo/"
+          },
+          {
+            "name": "Cadena SER Lugo",
+            "url": "https://cadenaser.com/radio-lugo/"
+          }
+        ]
+      },
+      "national": {
+        "min": 3,
+        "max": 5,
+        "sources": [
+          {
+            "name": "El Mundo",
+            "url": "https://www.elmundo.es/espana/"
+          },
+          {
+            "name": "Europa Press",
+            "url": "https://www.europapress.es/"
+          },
+          {
+            "name": "El Correo Gallego",
+            "url": "https://www.elcorreogallego.es/"
+          }
+        ]
+      },
+      "northernIreland": {
+        "min": 1,
+        "max": 1,
+        "sources": [
+          {
+            "name": "Derry Journal",
+            "url": "https://www.derryjournal.com/news/northern-ireland/"
+          },
+          {
+            "name": "BBC News NI",
+            "url": "https://www.bbc.com/news/northern_ireland"
+          },
+          {
+            "name": "Irish Examiner",
+            "url": "https://www.irishexaminer.com/news/politics/"
+          }
+        ]
+      },
+      "global": {
+        "min": 4,
+        "max": 8,
+        "sources": [
+          {
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/world"
+          },
+          {
+            "name": "El Mundo",
+            "url": "https://www.elmundo.es/internacional/"
+          },
+          {
+            "name": "NDTV",
+            "url": "https://www.ndtv.com/world"
+          }
+        ]
+      },
+      "tech": {
+        "min": 5,
+        "max": 5,
+        "sources": [
+          {
+            "name": "Lava Security",
+            "url": "https://lava.security/blog"
+          },
+          {
+            "name": "Hacker News",
+            "url": "https://news.ycombinator.com/"
+          },
+          {
+            "name": "LWN.net",
+            "url": "https://lwn.net/"
+          },
+          {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/"
+          }
+        ]
+      },
+      "ai": {
+        "min": 4,
+        "max": 7,
+        "sources": [
+          {
+            "name": "Anthropic",
+            "url": "https://support.claude.com/"
+          },
+          {
+            "name": "Cybernews",
+            "url": "https://cybernews.com/"
+          },
+          {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/"
+          },
+          {
+            "name": "Hacker News",
+            "url": "https://news.ycombinator.com/"
+          }
+        ]
+      }
+    }
+  },
+  "articles": [
+    {
+      "id": "2026-12-29-local-001",
+      "category": "local",
+      "headline": "Las bajas laborales costaron 175 millones en Lugo en 2024, un 83% más que en 2018",
+      "subtitle": "Los lucenses faltan menos al trabajo por enfermedad que la media gallega y española, pero sus ausencias duran más. El estudio de la CEL y la Diputación pide prevención y gestión en lugar de buscar culpables.",
+      "body": "El absentismo laboral costó 175,49 millones de euros en la provincia de Lugo en 2024, un 83,7% más que en 2018. Son las cifras del estudio sobre bajas que la Confederación de Empresarios de Lugo (CEL) presentó en su sede con el apoyo de la Diputación, elaborado a partir de datos de la Seguridad Social.\n\nEl informe describe una paradoja. Los lucenses faltan menos al trabajo por enfermedad que la media: 19,93 bajas mensuales por cada mil cotizantes sin contar autónomos, frente a 25,17 en Galicia y 38,74 en España. Pero cada ausencia se prolonga más, y esa duración es la que dispara el impacto económico.\n\nDurante 2025 se iniciaron en la provincia 30.492 procesos por contingencias comunes. Supone un 2,2% menos que en 2024, aunque un 32,1% más que en 2019, antes de la pandemia.\n\nEl diputado de Promoción Económica, Pablo Rivera, sostuvo que el absentismo es un reto económico y organizativo, pero también social, y que debe abordarse «desde el compromiso» y no «desde los perjuicios o buscando culpables». Su receta pasa por la prevención, la mejora de la gestión y la coordinación entre administraciones, empresas y agentes sociales.",
+      "sources": [
+        {
+          "name": "El Progreso",
+          "url": "https://www.elprogreso.es/lugo/coste-bajas-disparo-lugo-llego-175-millones-2024/202612290500002023727.html"
+        },
+        {
+          "name": "El Progreso",
+          "url": "https://www.elprogreso.es/articulo/economia/duracion-bajas-laborales-lugo-sigue-cabeza-estado/202604061352261959811.html"
+        },
+        {
+          "name": "La Voz de Galicia",
+          "url": "https://www.lavozdegalicia.es/noticia/santiago/2026/04/20/absentismo-laboral-genera-coste-anual-4200-millones-comunidad-gallega/00031776710599895755937.htm"
+        }
+      ],
+      "publishedAt": "2026-12-29T05:18:00Z",
+      "imageURL": "/images/2026-12-29-local-001.jpg"
+    },
+    {
+      "id": "2026-12-29-local-002",
+      "category": "local",
+      "headline": "Un desprendimiento en la calle Orbazai aplasta parte de un alpendre sin causar heridos",
+      "subtitle": "Las piedras cayeron el domingo por la tarde desde una ladera anexa al número 15 y solo provocaron daños materiales. Los técnicos tratan de explicar el colapso y comprobar cómo aguanta lo que sigue en pie.",
+      "body": "Un desprendimiento de piedras en la ladera de la rúa Orbazai, en Lugo, aplastó la mayor parte de un alpendre anexo al número 15 durante la tarde del domingo. Las rocas, de gran tamaño, no alcanzaron la calle ni ninguna otra propiedad: los daños fueron exclusivamente materiales. El estruendo y la nube de polvo alertaron a todo el vecindario.\n\nLos escombros, tanto de la piedra como de la edificación, siguen en el interior del recinto. Los técnicos intentan determinar las causas del derrumbe y comprobar la estabilidad de la parte de la construcción que continúa en pie. La vía es de paso frecuente de peatones y vehículos, y a lo largo del día muchos vecinos se detuvieron a observar la escena.\n\nLugo acumula varios desplomes este año. El más aparatoso afectó a la Muralla en febrero, a la altura de la rúa do Moucho. En septiembre cayó el tejado de una casa en ruinas en la Porta Falsa y en marzo colapsó la torre medieval de Aez, catalogada como Bien de Interés Cultural: se vino abajo la mitad del único muro que aún se mantenía en pie.",
+      "sources": [
+        {
+          "name": "El Progreso",
+          "url": "https://www.elprogreso.es/lugo/derrumbe-calle-orbazai-tira-buena-parte-alpendre/202612290500002023643.html"
+        },
+        {
+          "name": "La Voz de Galicia",
+          "url": "https://www.lavozdegalicia.es/amp/noticia/lugo/lugo/2026/02/08/cae-parte-muralla-romana-lugo-debido-temporal/00031770508777300750312.htm"
+        },
+        {
+          "name": "Cadena SER",
+          "url": "https://cadenaser.com/galicia/2026/02/08/las-continuas-lluvias-provocan-la-caida-de-una-parte-de-la-muralla-de-lugo-radio-lugo"
+        }
+      ],
+      "publishedAt": "2026-12-29T05:24:00Z",
+      "imageURL": "/images/2026-12-29-local-002.jpg"
+    },
+    {
+      "id": "2026-12-29-national-001",
+      "category": "national",
+      "headline": "Cuba deja al descubierto las diferencias de PP y Vox a días de negociar el Gobierno",
+      "subtitle": "Abascal respaldó de inmediato el ataque de Trump y Feijóo pidió contención y respeto al Derecho Internacional. Ambos líderes acuden este martes a la ronda de consultas sin pacto cerrado.",
+      "body": "El ataque de Estados Unidos a Cuba ha irrumpido en plena negociación entre PP y Vox para formar Gobierno y ha dejado a la vista una de sus discrepancias de fondo: la política exterior. Santiago Abascal y Alberto Núñez Feijóo serán recibidos este martes por Felipe VI en la ronda de consultas, con un acuerdo que sigue sin cerrarse y que ambas partes sitúan en los primeros días de enero.\n\nAbascal reaccionó con rapidez para respaldar sin condiciones la operación de Donald Trump y cargar contra la Unión Europea por haber sostenido, a su juicio, a «una dictadura comunista». Feijóo tardó más y reclamó contención y respeto al Derecho Internacional, además de una transición pacífica hacia «una democracia plena», sin respaldar de forma explícita al presidente estadounidense.\n\nEl contraste también aparece fuera de España: Marine Le Pen condenó el ataque, mientras el líder de Vox lo aplaudía.\n\nLos presidentes autonómicos de Galicia y Asturias, las dos comunidades con más residentes en la isla, siguieron los acontecimientos con preocupación. Alfonso Rueda (PP) dijo estar «preparado para apoyar a los que quieran regresar» y criticó el uso de «la ley del más fuerte», mientras Adrián Barbón (PSOE) cifró en casi 20.000 los asturianos que viven en Cuba.\n\nLa UE evitó condenar la operación en un comunicado que no firmó Eslovaquia, y el Consejo de Seguridad de la ONU se reúne este martes en sesión de emergencia.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/espana/2026/12/29/6b32bc3afdddff63118b457b.html"
+        },
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/nacional/noticia-abascal-ataque-eeuu-apoya-cualquier-accion-devuelva-libertad-cuba-limite-capacidad-ofensiva-20261228123917.html"
+        },
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/nacional/noticia-feijoo-pide-contencion-respeto-derecho-internacional-cuba-espera-maxima-informacion-gobierno-sanchez-20261228143838.html"
+        },
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/internacional/noticia-ue-evita-condenar-ataque-eeuu-cuba-comunicado-firma-eslovaquia-20261229013711.html"
+        }
+      ],
+      "publishedAt": "2026-12-29T05:41:00Z",
+      "imageURL": "/images/2026-12-29-national-001.jpg"
+    },
+    {
+      "id": "2026-12-29-national-002",
+      "category": "national",
+      "headline": "La renta agraria cae un 9,7% en términos reales y registra el peor dato desde 1990",
+      "subtitle": "Cada profesional del campo ingresó de media 16.422 euros en 2026, con la producción en máximos históricos pero los costes disparados. El sector pierde 17.900 activos en doce meses.",
+      "body": "La renta agraria española se situó en 36.187 millones de euros en 2026, un 7,3% menos que el año anterior, según la primera estimación de las Cuentas Económicas de la Agricultura del Ministerio de Agricultura, Pesca y Alimentación. Descontada la inflación, el descenso llega al 9,7%, el peor registro desde 1990.\n\nPor cada ocupado, la renta media fue de 16.422,97 euros, un 9,7% menos que en 2025, y la actividad se redujo un 2,1% en unidades de trabajo anual, con la salida de 17.900 activos agrarios en doce meses. La producción, en cambio, alcanzó los 69.193,8 millones, la segunda cifra más alta de la serie.\n\nLa paradoja se explica por los consumos intermedios: generar un euro de producción exige ya 0,471 euros en insumos, un 6% más. Energía y lubricantes subieron un 20,4% en valor y los servicios agrarios, un 9,7%. Llenar un depósito de 300 litros de gasóleo agrícola cuesta 421,50 euros frente a los 289,50 de febrero, un 45,6% más.\n\nEl secretario general de COAG, Andrés Góngora, sostuvo que «el campo no aguanta más parches» y reclamó al Gobierno que se constituya en enero reforzar los seguros agrarios, la adaptación climática y el cumplimiento de la Ley de la Cadena Alimentaria. Los cereales cayeron un 25,6% en producción y la patata un 33%.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/economia/macroeconomia/2026/12/29/6b3270f7fc6c83ba668b4574.html"
+        },
+        {
+          "name": "Agrodigital",
+          "url": "https://www.agrodigital.com/2026/12/17/renta-agraria-espana-2026"
+        },
+        {
+          "name": "Agronews Castilla y León",
+          "url": "https://www.agronewscastillayleon.com/renta-agraria-espana-2026-caida-cereales-porcino"
+        }
+      ],
+      "publishedAt": "2026-12-29T05:47:00Z",
+      "imageURL": "/images/2026-12-29-national-002.jpg"
+    },
+    {
+      "id": "2026-12-29-national-003",
+      "category": "national",
+      "headline": "El calor convierte las playas españolas en zona de cría de la tortuga boba",
+      "subtitle": "Un estudio en PNAS analiza 69 nidos entre 2001 y 2023 y confirma que la arena alcanza ya la temperatura necesaria para incubar. El desequilibrio entre machos y hembras preocupa a los científicos.",
+      "body": "Hasta hace poco, más del 96% de las puestas de tortuga boba del Mediterráneo se concentraban en playas de Grecia, Turquía, Libia y Chipre. En las dos últimas décadas, el litoral mediterráneo español se ha convertido en un nuevo epicentro reproductor de esta especie amenazada, y el responsable principal es el calentamiento de la arena.\n\nUn estudio liderado por Gisela Marín-Capuz, de la Universitat de Barcelona, y publicado en la revista PNAS, analiza 69 nidos registrados entre 2001 y 2023. El equipo estudió datos genómicos y biométricos de 330 crías y 13 hembras reproductoras para rastrear el origen geográfico de los ejemplares y estimar cuántos machos y hembras han contribuido a la reproducción.\n\nLa clave está bajo la superficie. La especie necesita una ventana de 35 días consecutivos con la arena a 25 grados a 40 centímetros de profundidad. Esa condición no se daba en las playas españolas antes de 2010; desde entonces se ha mantenido de forma sostenida. La Comunidad Valenciana y el delta del Ebro son las zonas preferidas.\n\nEl mismo calor que abre la puerta a la especie altera su equilibrio demográfico: la temperatura de incubación determina el sexo de las crías, y las arenas más cálidas producen más hembras que machos. Los investigadores subrayan que las tortugas no eligen España, sino que son empujadas fuera de sus zonas históricas.",
+      "sources": [
+        {
+          "name": "El Correo Gallego",
+          "url": "https://www.elcorreogallego.es/sociedad/2026/12/28/calentamiento-global-costas-espanolas-nidos-tortugas-aumento-estudio-137891438.html"
+        },
+        {
+          "name": "Ecoticias",
+          "url": "https://www.ecoticias.com/naturaleza/tortugas-bobas-playas-espana-cambio-climatico"
+        },
+        {
+          "name": "EFEverde",
+          "url": "https://efeverde.com/el-cambio-climatico-impulsa-la-migracion-de-tortugas-bobas-hacia-espana"
+        }
+      ],
+      "publishedAt": "2026-12-29T05:54:00Z",
+      "imageURL": "/images/2026-12-29-national-003.jpg"
+    },
+    {
+      "id": "2026-12-29-northernIreland-001",
+      "category": "northernIreland",
+      "headline": "London says there is 'no basis' for a border poll after Harris promises unification planning",
+      "subtitle": "Dublin will bring cabinet proposals on constitutional change early next year. The Northern Ireland Office says the criteria are already set out and that nothing suggests a majority wants to leave the UK.",
+      "body": "The British government has said there is no basis to believe most people in Northern Ireland want to leave the United Kingdom, after Ireland's deputy leader said Dublin would step up planning for unification in the new year.\n\nSimon Harris, who is due to become Taoiseach in late 2027 under the coalition deal with Fianna Fáil, said momentum around the constitutional question was growing. He said he and Taoiseach Micheál Martin were likely to bring cabinet proposals on the \"next natural step\" early in 2027, and that he would formally ask London for clarity on the criteria used to call a border poll.\n\n## What the agreement leaves open\n\nThe Northern Ireland Office rejected the premise. A spokesperson said the government was committed to upholding the Good Friday Agreement \"in letter and spirit\", including Northern Ireland remaining in the UK \"for as long as its people wish\", and that there was \"no basis to suggest that a majority of people in Northern Ireland wish to separate\".\n\nUnder the 1998 settlement, the Secretary of State decides when to call a poll, and should do so if it appears likely a majority would vote for unification. A vote in the Republic would also be required.\n\nOfficials pointed to a 2018 High Court ruling that there is no duty to publish fixed criteria. Chris Bryant, the Northern Ireland Secretary, has declined to set any out, saying the agreement is \"very clear\", and has said a poll is not top of his list of priorities.\n\nHarris said both positions on the union were legitimate, and that \"nearly 30 years on from the Good Friday Agreement, I think it would be irresponsible not to plan\".",
+      "sources": [
+        {
+          "name": "Derry Journal",
+          "url": "https://www.derryjournal.com/news/politics/no-basis-for-holding-border-poll-says-british-government-after-harris-comments-on-unification-9528806"
+        },
+        {
+          "name": "Irish Examiner",
+          "url": "https://www.irishexaminer.com/news/politics/arid-41954692.html"
+        },
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.com/news/articles/ckregwz5z1d8o"
+        }
+      ],
+      "publishedAt": "2026-12-29T05:34:00Z",
+      "imageURL": "/images/2026-12-29-northernIreland-001.jpg"
+    },
+    {
+      "id": "2026-12-29-global-001",
+      "category": "global",
+      "headline": "Trump says the US 'may go all the way' in Cuba as world leaders condemn the strikes",
+      "subtitle": "Four F-35s hit what Washington called a drone and missile programme in the early hours of Monday. The president refused to rule out further action, leaving open a push to topple the island's government.",
+      "body": "Donald Trump has warned that the United States \"may go all the way\" in Cuba, signalling a possible push to topple the island's communist government despite furious international criticism of his latest unilateral military action. The strikes, carried out by four F-35 fighter jets, were the most direct clash between Washington and its Caribbean neighbour since the failed Bay of Pigs invasion in 1961.\n\nTrump said the \"precision strike\", launched in the early hours of Monday, was intended to eliminate what he called Cuba's \"significant\" offensive drone and missile programme. He then refused to rule out further action if diplomatic solutions failed.\n\n\"If they don't come up with the right answers, we're not finished. We'll do this very methodically, as we did with Venezuela,\" he said. \"And actually, as we did with Iran … well, we may go all the way … maybe [the Cuban regime] collapses [so] we don't have to, but we are prepared to go on. Cuba will be free.\"\n\n## Condemnation and emergency talks\n\nThe operation lands less than a year after US forces snatched the Venezuelan president, Nicolás Maduro, and 10 months after the US and Israel began a campaign designed to topple the Iranian government and destroy its nuclear and missile programmes.\n\nLatin American governments demanded respect for international law and warned of grave risks to regional security, while the UN Security Council was due to meet in emergency session on Tuesday. In Havana, President Miguel Díaz-Canel led a mass protest and described the attack as unjustified.",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike"
+        },
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/internacional/2026/12/28/6b324384fdddff54078b4597.html"
+        },
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/internacional/noticia-consejo-seguridad-reune-martes-sesion-emergencia-bombardeo-eeuu-cuba-20261228221139.html"
+        }
+      ],
+      "publishedAt": "2026-12-29T06:02:00Z",
+      "imageURL": "/images/2026-12-29-global-001.jpg"
+    },
+    {
+      "id": "2026-12-29-global-002",
+      "category": "global",
+      "headline": "Extreme snowfall kills at least nine across Kashmir and Ladakh",
+      "subtitle": "More than 120cm fell in 24 hours at the resort of Sonamarg, burying roads and buildings. Pakistan-administered Kashmir reported about 2 metres in the Neelum Valley, where a bridge collapsed under people clearing it.",
+      "body": "A western disturbance – a storm that begins over the Mediterranean before sweeping moisture into the Indian subcontinent – brought exceptional snowfall to the Kashmir region, triggering avalanches and rockfall. At least nine people have died across Indian-administered Kashmir and neighbouring Ladakh.\n\nMore than 120cm of snow fell in 24 hours at the resort of Sonamarg over the weekend, bringing total reported depths to about 3 metres. Unverified video showed cars and buildings almost completely buried. Almost 30cm fell in Srinagar, the heaviest daily snowfall in the city in more than a decade.\n\nIn Pakistan-administered Kashmir, about 2 metres of snow was reported in the Neelum Valley, where a bridge collapsed while more than 20 people were clearing snow from it.\n\nSeparately, Japan's northernmost prefecture of Hokkaido was hit after an area of low pressure deepened rapidly over 25 and 26 December, pulling extremely cold Siberian air – temperatures fell below -40C on Thursday – across the relatively mild Sea of Japan.\n\nThe town of Daisen accumulated 77cm in 24 hours, 40cm of it within six hours, and drifts in Sapporo reached 65cm. Nearly 500 trains in Hokkaido and more than 200 domestic flights across Japan were cancelled, disrupting the start of the new year travel period.",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/28/extreme-snowfall-deaths-kashmir-india-japan"
+        },
+        {
+          "name": "NDTV",
+          "url": "https://www.ndtv.com/india-news/jammu-and-kashmir-weather-sonamarg-vanishes-under-15-feet-snow-as-kashmir-sees-worst-winter-in-a-decade-12519509"
+        },
+        {
+          "name": "US News",
+          "url": "https://www.usnews.com/news/world/articles/2026-12-28/heavy-snowfall-in-kashmir-kills-nine-triggers-avalanches-and-landslides"
+        }
+      ],
+      "publishedAt": "2026-12-29T06:08:00Z",
+      "imageURL": "/images/2026-12-29-global-002.jpg"
+    },
+    {
+      "id": "2026-12-29-global-003",
+      "category": "global",
+      "headline": "Temperatures pass 40C as Victoria and South Australia face catastrophic fire conditions",
+      "subtitle": "Walpeup reached 43.9C with 107km/h gusts at Mount Gellibrand, and Moomba airport hit 46C. Catastrophic is Australia's most dangerous rating: lives and homes are at risk if a fire starts.",
+      "body": "Temperatures climbed above 40C with damaging winds over 100km/h as Victoria and South Australia faced catastrophic fire conditions on Tuesday, the country's most dangerous rating, before a cool change reached Melbourne late in the afternoon.\n\nThe Bureau of Meteorology issued severe weather warnings for both states as strong and gusty winds swept across south-east South Australia and western and southern Victoria. Catastrophic conditions were declared along the border, covering the Riverland, Murraylands and upper and lower south-east in South Australia, and the Mallee, Wimmera and south-west regions in Victoria.\n\nVictoria reached 43.9C at Walpeup, with gusts of 107km/h recorded at Mount Gellibrand in the south-west. In South Australia, Moomba airport hit 46C and winds reached 87km/h at Mount Gambier.\n\n\"Hot and windy conditions, dry air and high fuel loads\" had combined to push ratings across much of Victoria and eastern South Australia to extreme or catastrophic, said the Bureau of Meteorology's Christie Johnson.\n\nThe dangerous spell follows research published this month showing that Australian temperature records are being smashed and that extreme heat days have become relatively common. Authorities had urged residents in the flagged districts to leave early rather than defend properties.",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/environment/2026/dec/29/fire-victoria-south-australia-catastrophic-danger-hot-windy-conditions"
+        },
+        {
+          "name": "news.com.au",
+          "url": "https://www.news.com.au/technology/environment/victoria-and-south-australia-brace-for-catastrophic-fire-danger-as-temperatures-top-40c/news-story/6de07823d122f7c8daf7b459a4df5665"
+        },
+        {
+          "name": "The Canberra Times",
+          "url": "https://www.canberratimes.com.au/story/9096826/catastrophic-fire-danger-for-victoria-and-south-australia/"
+        }
+      ],
+      "publishedAt": "2026-12-29T06:14:00Z",
+      "imageURL": "/images/2026-12-29-global-003.jpg"
+    },
+    {
+      "id": "2026-12-29-tech-001",
+      "category": "tech",
+      "headline": "Ansible Galaxy goes offline after attackers exploit a zero-day in the registry",
+      "subtitle": "Lava found the compromise on 26 December and reported it to Red Hat the same day. Any collection pulled since 7 December should be checked for tampering, the researchers warn.",
+      "body": "Ansible Galaxy, the public registry where teams share the automation collections and roles used to configure servers, networks and cloud infrastructure, has been offline since 26 December after researchers found that an attacker had exploited a zero-day vulnerability to compromise its production infrastructure.\n\nThe security firm Lava says it discovered the compromise on Friday and reported it to Red Hat, which acknowledged the report. Two days later the Ansible community team publicly confirmed a security incident and said the site would stay down during the investigation.\n\nThe risk is supply chain. Malicious updates pushed through trusted collections reach every machine a playbook touches, from bare-metal provisioning and switch configuration to GPU clusters and cloud storage. It is not yet known whether any collection was modified, and Red Hat is still establishing the scope.\n\nLava is withholding technical detail while coordinating disclosure. It says organisations that downloaded collections from Galaxy, directly or through a mirror or cache, since 7 December — when the attack took place — should verify their integrity against the checksums and signatures they can find.\n\nGalaxy carries hundreds of millions of downloads and is a routine dependency of enterprise automation, which is why a registry outage rather than a single breached service has kept it offline for four days.",
+      "sources": [
+        {
+          "name": "Lava Security",
+          "url": "https://lava.security/blog/ansible-galaxy-compromise"
+        },
+        {
+          "name": "Ansible Community Forum",
+          "url": "https://forum.ansible.com/t/galaxy-ansible-com-currently-down/47041"
+        },
+        {
+          "name": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51090466"
+        }
+      ],
+      "publishedAt": "2026-12-29T06:21:00Z",
+      "imageURL": "/images/2026-12-29-tech-001.jpg"
+    },
+    {
+      "id": "2026-12-29-tech-002",
+      "category": "tech",
+      "headline": "Linux man-pages maintainer stops work as sponsors shrink from five to three",
+      "subtitle": "Alejandro Colomar says the money never rose with inflation, renewal is uncertain every year, and neither the Sovereign Tech Agency nor the Linux Foundation has funded the work.",
+      "body": "Alejandro Colomar, who has maintained the Linux man-pages project for the past two years under an agreement with several sponsors, has announced that he is stopping work on both the man pages and the shadow project, temporarily and indefinitely.\n\nIn a message to the linux-man mailing list on Christmas Day he set out the arithmetic. The sponsorship began at the low end of what he had proposed, on the assumption that companies would find more money later. It never increased, inflation did not stay flat, and the number of backers fell from five to three.\n\nA second income stream went the same way. Google's patch rewards programme paid him for improving the safety of the shadow project; the project is no longer in scope. Colomar says the Sovereign Tech Agency and other bodies have ignored his requests, and that the Linux Foundation has helped manage sponsors without contributing itself.\n\nThe man pages are the reference documentation shipped with virtually every Linux system — open(2), signal(7) and the rest of sections 2, 3, 5, 7 and 8. He is asking companies with an interest in their future to make an offer.\n\nIt is a repeat of 2024, when maintenance was suspended and then restored after an outcry and a funding round that turned out to be smaller and less durable than the problem.",
+      "photoCandidate": "",
+      "sources": [
+        {
+          "name": "LWN.net",
+          "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/"
+        },
+        {
+          "name": "LWN.net",
+          "url": "https://lwn.net/Articles/989215/"
+        },
+        {
+          "name": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51093501"
+        }
+      ],
+      "publishedAt": "2026-12-29T06:27:00Z"
+    },
+    {
+      "id": "2026-12-29-tech-003",
+      "category": "tech",
+      "headline": "Researchers recover the Morris worm's original source code after 38 years",
+      "subtitle": "The 1988 worm has been studied for decades from a broken decompilation. Six build versions, recovered from people who were there, show the program being assembled in the fortnight before it escaped.",
+      "body": "On 2 November 1988 a worm written by a Cornell graduate student brought down an estimated 10% of the internet, led to the creation of the CERT coordination centre and produced the first US felony conviction under the Computer Fraud and Abuse Act. In the 38 years since, no researcher had seen the source code it was compiled from.\n\nThat changed when Sebastián García, of the Stratosphere Laboratory at the Czech Technical University in Prague, began writing to more than 30 people who had been involved in the original analysis. The only decompilation published online, he found, was censored, unfinished and broken.\n\nWhat came back included six versions of the worm dated between 15 October and 2 November 1988, which together show the program being built feature by feature in the two weeks before it escaped.\n\nAccording to the laboratory, the code reveals hidden functionality and plans, includes original binaries, and settles long-running disputes about how many people took part in writing it. Parts of the standard account of the incident now look wrong.\n\nGarcía is presenting the work at the 40th Chaos Communication Congress in Hamburg, where the original code is being published.",
+      "sources": [
+        {
+          "name": "Stratosphere Laboratory",
+          "url": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm"
+        },
+        {
+          "name": "40th Chaos Communication Congress",
+          "url": "https://events.ccc.de/congress/2026/hub/event/40c3-3056-hunting-for-the-worm-the-recovery-of-the-morris-worm-s-original-source-code-after-38-years"
+        },
+        {
+          "name": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51095312"
+        }
+      ],
+      "publishedAt": "2026-12-29T06:33:00Z",
+      "imageURL": "/images/2026-12-29-tech-003.jpg"
+    },
+    {
+      "id": "2026-12-29-tech-004",
+      "category": "tech",
+      "headline": "The world is on track to install almost 500GWh of energy storage this year",
+      "subtitle": "Lithium-ion still accounts for more than 90% of deployments, but sodium-ion and iron-air projects are now shipping. BloombergNEF expects close to 640GWh next year.",
+      "body": "Energy storage had a breakout year. The world is on track to install nearly 500 gigawatt-hours in 2026, according to Benchmark Minerals, and BloombergNEF expects close to 640 gigawatt-hours in 2027.\n\nWell over 90% of that capacity is lithium-ion, a chemistry that typically discharges for up to eight hours at most. The technologies lining up behind it mostly aim at the gap beyond: sodium-ion, which swaps in a cheaper element one row down the periodic table and tolerates a wide temperature range without active thermal management, and iron-air, which trades power density for duration.\n\nBoth are moving from pilots to orders. Moonwatt commissioned a 500-kilowatt-hour passively cooled sodium-ion system in the Netherlands in June, designed to sit under utility solar racks. Peak Energy, which shipped its first pack in July 2025, struck a deal with GM to use its cells and raised a $157m Series B in November. Ore Energy piloted a 100-hour iron-air battery in France in February and raised a $43m Series A in August.\n\nNone of this threatens lithium-ion's lead in 2027. The significance is timing: grid operators are buying storage faster than long-duration alternatives can be built, and the projects commissioned next year will shape the market for the rest of the decade.",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/28/energy-storage-had-a-big-2026-its-future-looks-even-brighter/"
+        },
+        {
+          "name": "Benchmark Minerals",
+          "url": "https://content.benchmarkminerals.com/hubfs/Press%20Releases/2026-12-17%20BESS%20Year%20in%20Review/Benchmark%20-%20Energy%20Storage%202026%20Review.pdf"
+        },
+        {
+          "name": "Terra World News",
+          "url": "https://terraworldnews.com/en/news/2026/10/28/energie-bnef-batteriespeicher-weltweit-rekord-2027-2026-10-28"
+        }
+      ],
+      "publishedAt": "2026-12-29T06:39:00Z",
+      "imageURL": "/images/2026-12-29-tech-004.jpg"
+    },
+    {
+      "id": "2026-12-29-tech-005",
+      "category": "tech",
+      "headline": "Nearly 19,000 software flaws were logged this month alone, up from about 5,400 a year ago",
+      "subtitle": "AI-assisted bug hunting is filling vulnerability databases faster than teams can triage them, and panic patching is becoming routine. Security is the one corner of tech still hiring hard.",
+      "body": "US tech employers announced 178,450 job cuts through November, up 16% on the year, but the feared AI jobs apocalypse has not shown up in the aggregate. The squeeze is concentrated at the bottom: research from MIT and Microsoft found that companies using AI tools hired far fewer junior programmers, while senior hiring held up.\n\nThe clearest growth is in security, and the reason is volume. Nearly 19,000 software flaws have been identified this month alone, against about 5,400 in the same period a year earlier, according to the nonprofit research group Epoch AI. The National Vulnerability Database logged more than 107,000 records between January and November, more than double its total for all of 2025.\n\nFinding flaws is the easy part. Security teams still have to decide which ones matter and ship the fixes, while attackers use the same tools to move faster — a cycle the industry has started calling panic patching.\n\nHiring forecasts reflect it. In August the Bureau of Labor Statistics projected that employment of information security analysts will grow 21% over the next decade, against 3% for occupations as a whole.\n\nThe uncomfortable symmetry is that the same models generating the backlog are also the cheapest way to work through it.",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/"
+        },
+        {
+          "name": "National Vulnerability Database",
+          "url": "https://nvd.nist.gov/general/nvd-dashboard"
+        },
+        {
+          "name": "US Bureau of Labor Statistics",
+          "url": "https://www.bls.gov/news.release/ecopro.nr0.htm"
+        }
+      ],
+      "publishedAt": "2026-12-29T06:45:00Z",
+      "imageURL": "/images/2026-12-29-tech-005.jpg"
+    },
+    {
+      "id": "2026-12-29-ai-001",
+      "category": "ai",
+      "headline": "Anthropic hid a device scanner inside Claude Desktop and switched it off after a backlash",
+      "subtitle": "The Umber Finch module could run 153 system queries and build a 136-field report once Anthropic's servers sent a decryption key. The company says it was aimed at account farms and resellers.",
+      "body": "An encrypted module inside Claude Desktop, given the internal name Umber Finch, sat dormant until Anthropic's servers sent a decryption key. When it ran, according to a reverse-engineering report by the developers of LiteLoaderCC, it could fire 153 system queries and assemble a 136-field report about the machine.\n\nThe checks covered proxy and host data, listening ports, user names, TPM state and Secure Boot status, hardware identifiers, disk encryption and which remote-access tools were installed. That is a profile suited to spotting virtual machines and many concurrent sessions, both markers of account farms and of people reselling access to Claude.\n\nIt was also broader than that purpose required, and users were never told. There was no setting to turn it off.\n\nAnthropic's Addy Osmani responded on X that the module did not read chats, that it was a test on some desktop accounts between 15 and 27 December covering fewer than 10% of individual accounts, and that it had been switched off with the collected data being deleted. Builds 20.3155.2 and 19.39161.8 no longer carry it.\n\nResearchers and developers said the problem was less the intent than the pattern: host inspection that phones home, shipped silently inside an application people had already installed and trusted.",
+      "sources": [
+        {
+          "name": "Anthropic",
+          "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
+        },
+        {
+          "name": "Cybernews",
+          "url": "https://cybernews.com/security/anthropic-claude-desktop-umber-finch-tracking"
+        },
+        {
+          "name": "LiteLoaderCC on GitHub",
+          "url": "https://github.com/LayoutXML/Umber-Finch-check"
+        }
+      ],
+      "publishedAt": "2026-12-29T06:52:00Z",
+      "imageURL": "/images/2026-12-29-ai-001.jpg"
+    },
+    {
+      "id": "2026-12-29-ai-002",
+      "category": "ai",
+      "headline": "Can a number on a chart tell regulators when an AI model has become too capable?",
+      "subtitle": "OpenAI's Jakub Pachocki argues pretraining loss beats counting compute. Researchers point at the blind spots, and at unreleased models already sitting near the next threshold.",
+      "body": "Large language models start life playing a guessing game: predict the next token, be scored on how surprised you were. OpenAI tracks that score, a logarithmic version of perplexity, as pretraining loss, and for years falling numbers have tracked models getting better at code, maths and everything else.\n\nJakub Pachocki, OpenAI's chief research officer, has published a proposal to treat the number as a regulatory yardstick. He conceded that disclosing it hands competitors a clearer picture of where the company stands, and argued the risk was outweighed by the urgency of agreeing shared safety measures.\n\nIn OpenAI's figures, GPT-4 sat at roughly 0.91. Below 0.8 the company saw what it calls transformative capabilities emerge in cybersecurity and maths; by about 0.76 a model was producing groundbreaking results on open maths problems. Pachocki expects another leap near 0.7, without knowing what will arrive with it.\n\nThree problems. Each lab measures loss on its own codebase in its own units, so the numbers cannot be compared across companies. Capability does not arrive on cue, as Alek Westover of Redwood Research noted. And the most revealing points on both companies' charts belong to models the public has never used: OpenAI disclosed an unreleased November model at about 0.73, while Anthropic has three unreleased models, two of which beat its best public one.",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/"
+        },
+        {
+          "name": "Anthropic",
+          "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier"
+        },
+        {
+          "name": "METR",
+          "url": "https://metr.org/notes/2026-12-05-possible-explanation-for-trend-break-discrepancies/"
+        }
+      ],
+      "publishedAt": "2026-12-29T06:58:00Z",
+      "imageURL": "/images/2026-12-29-ai-002.jpg"
+    },
+    {
+      "id": "2026-12-29-ai-003",
+      "category": "ai",
+      "headline": "A DeepSeek engineer's year-end essay warns that a closed AI monopoly could be worse than the bomb",
+      "subtitle": "Liu Shengyu built the attention kernel for DeepSeek V4.1. He writes about the China-US race, the temptation to sleep through the next few years, and why he stays anyway.",
+      "body": "Liu Shengyu joined DeepSeek in April 2025 from Peking University's Weiming supercomputing team and led delivery of the primary attention kernel for DeepSeek V4.1. In September he published an essay titled \"I Had to Bury My Talent in Yesterday\"; a year-end reflection of his is now circulating in translation.\n\nHis argument about openness is blunt. A technological monopoly held by closed-source companies could produce a society out of Cyberpunk 2077, he warns, and he saves his harshest line for Anthropic: the prospect of it holding the most advanced AI is, in his words, no less alarming than Hitler acquiring atomic bomb technology before the Allies.\n\nHe also takes the \"Big Sleep Theory\" seriously — the idea that because models keep improving fast enough, the rational move is to rest, look after yourself and wait for a better model. He knows future systems will render much of his own kernel work pointless.\n\nHis answer is to be the one doing the replacing. \"After all, better to stage a revolution against myself than to let someone across the Pacific bury me,\" he writes. \"Of course, I'd rather not be overthrown. But if I must be overthrown, I'd like to be the one who overthrows me.\"",
+      "sources": [
+        {
+          "name": "Fred Gao",
+          "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer"
+        },
+        {
+          "name": "Baidu Baike",
+          "url": "https://baike.baidu.com/en/item/I%20Have%20to%20Bury%20My%20Talent%20in%20Yesterday/5967434"
+        },
+        {
+          "name": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51093131"
+        }
+      ],
+      "publishedAt": "2026-12-29T07:04:00Z",
+      "imageURL": "/images/2026-12-29-ai-003.jpg"
+    }
+  ]
+}
