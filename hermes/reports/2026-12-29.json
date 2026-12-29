@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-29",
+  "published": true,
+  "publishedAt": "2026-12-29T05:08:42Z",
+  "sections": {
+    "present": ["local", "national", "northernIreland", "global", "tech", "ai"],
+    "missing": []
+  },
+  "storiesWithoutPhoto": [
+    { "id": "2026-12-29-tech-002", "section": "tech" }
+  ],
+  "validatorWarnings": [
+    "1 article(s) publishing without a photo — these render with the category gradient: 2026-12-29-tech-002"
+  ],
+  "validatorErrors": [],
+  "workarounds": [
+    "news.com.au, NDTV, the Derry Journal, Cadena SER, Cybernews and bls.gov all return 403 to a non-browser client; treated as bot-blocks (inconclusive), not dead links.",
+    "The US News syndication of the AP Kashmir snowfall story refused connections twice (curl HTTP/2 internal error, and a read timeout on the first pass) and could not be confirmed live. Left in place as the third source for global-002 rather than dropping a sourced story.",
+    "El Progreso's Orbazai photo path in the page markup differs from the thumbnail the story page serves; used the real asset URL (2026122816115756158.jpg) after the first guess 404'd.",
+    "interestinglsy.github.io was rejected by validate.mjs as a home page; replaced with the Baidu Baike entry for the essay it was cited to support.",
+    "No search budget left for extra outlet coverage after 15 web_search calls, so section counts were set from what the RSS sweep and article fetches produced."
+  ],
+  "needsHumanAttention": false,
+  "humanAttentionReason": null,
+  "notes": "All six sections shipped. ai landed at 3 stories (target 4-7) and global at 3 (target 4-8): the 28-29 December cycle was thin and the remaining candidates were stories already carried on 27-28 December. tech-002 (Linux man-pages) has no photo because neither the LWN thread nor the LWN article carries an og:image. scratch/feeds.py and scratch/feeds.txt were committed by mistake with the edition and have been removed from tracking in a follow-up commit."
+}
