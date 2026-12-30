@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-30",
+  "published": true,
+  "publishedAt": "2026-12-30T05:06:39Z",
+  "sections": {
+    "present": ["local", "national", "northernIreland", "global", "tech", "ai"],
+    "missing": []
+  },
+  "storiesWithoutPhoto": [],
+  "validatorWarnings": [
+    "articles[0].body (2026-12-30-local-001) paragraph 5 is 90 words — over 80, which reads as a wall of text on a phone. Aim for 30–80",
+    "articles[3].body (2026-12-30-national-002) paragraph 2 is 85 words — over 80, which reads as a wall of text on a phone. Aim for 30–80",
+    "articles[15].body (2026-12-30-tech-005) paragraph 2 is 85 words — over 80, which reads as a wall of text on a phone. Aim for 30–80"
+  ],
+  "validatorErrors": [],
+  "workarounds": [
+    "El País and RTVE RSS feeds both served stale items (2020 and 2022); discovery ran off El Progreso, El Correo Gallego, El Mundo, Europa Press, BBC, Sky, NPR, Al Jazeera, RTÉ, Irish Times, TechCrunch, The Verge, Ars Technica and Hacker News instead.",
+    "News Letter, Belfast Telegraph, Derry Journal, Sky News and Neowin all return 403 to curl — bot-blocks, not dead links, so their URLs were kept as sources. NI facts were written from the BBC report of the same announcement.",
+    "The FTC press release for the Roblox suit returns 404 to curl (bot-block page); the BBC report of the same complaint is cited in its place, with Yahoo News and Chip Dispatch as the other two sources.",
+    "Two og:image URLs were unusable: El Mundo's WebP variant returned 204 for one story, so the DGT story uses the El Correo Gallego CDN JPEG, verified 200/image-jpeg before publishing.",
+    "Global section's fourth story cites AP wire copy republished on Sott.net as its third source, alongside BBC and Yahoo; the same reporting appears in all three."
+  ],
+  "needsHumanAttention": false,
+  "humanAttentionReason": null,
+  "notes": "All six sections present, 20 stories, every story has a photo. Three paragraphs run 85–90 words against the 80-word guideline; validator passes with warnings only. Edition commit 68da97f, pushed to main and confirmed live at raw.githubusercontent.com/seandoc66/News-To-Me/main/docs/latest.json (generatedAt 2026-12-30T05:06:03Z, 20 articles)."
+}
