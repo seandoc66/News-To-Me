@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-31",
+  "published": true,
+  "publishedAt": "2026-12-31T05:06:42Z",
+  "sections": {
+    "present": ["local", "national", "northernIreland", "global", "tech", "ai"],
+    "missing": []
+  },
+  "storiesWithoutPhoto": [],
+  "validatorWarnings": [],
+  "validatorErrors": [],
+  "workarounds": [
+    "TheVerge, Wired and Politico pages could not be fetched by the content extractor (domain rejected / bot-block 403). Those stories were written from TechCrunch's and Engadget's full article text plus the Verge/Wired headlines and social descriptions, with the blocked URLs cited as sources.",
+    "Belfast Telegraph, MarketScreener, Politico, Forbes, Android Authority, AppleScoop and tech.news.am all return 403 to curl. Treated as bot-blocks (inconclusive per brief), not dead links; all other 63 source URLs and all 20 photo URLs returned 200.",
+    "First publish passed validation with 5 paragraph-length warnings (two paragraphs of 81-99 words). Paragraphs were split, the edition re-merged and re-published so the final feed is warning-free; that is why there are two edition commits for today.",
+    "Discovery ran almost entirely off outlet RSS plus Bing News RSS (a feed, not the web_search tool) — 0 of the 15 permitted web_search calls were used. Local coverage is thin for multi-outlet sourcing, so the local section ships 2 stories rather than 3."
+  ],
+  "needsHumanAttention": false,
+  "humanAttentionReason": null,
+  "notes": "Sources disagree on the Snapchat settlement total: The Verge puts it at $350m across 39 states and territories rising to $500m if more join, while the Chicago Sun-Times headline gives $337 million for the Illinois-led group. The story follows the Verge/BBC figure. The Fermanagh Herald gives the honoured fostering couple as Robert and Margaret Cranston, BBC as Rita and Robbie Cranston; both spellings are flagged in the story. Two editions were committed today (77b9ade then 12d1219) after the paragraph split."
+}
