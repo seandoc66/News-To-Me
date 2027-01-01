@@ -1,22 +1,18 @@
 {
   "date": "2027-01-01",
   "published": true,
-  "publishedAt": "2027-01-01T05:10:16Z",
+  "publishedAt": "2027-01-01T05:12:03Z",
   "sections": {
     "present": ["local", "national", "northernIreland", "global", "tech", "ai"],
     "missing": []
   },
-  "storiesWithoutPhoto": [
-    { "id": "2027-01-01-northernIreland-001", "section": "northernIreland" }
-  ],
-  "validatorWarnings": [
-    "1 article(s) publishing without a photo — these render with the category gradient: 2027-01-01-northernIreland-001"
-  ],
+  "storiesWithoutPhoto": [],
+  "validatorWarnings": [],
   "validatorErrors": [],
   "workarounds": [
     "El País, Reuters, Sky News, Belfast Telegraph and News Letter returned 403 or 401 to curl (bot-block/paywall, not dead links); those pages were confirmed to exist and their stories were written from the RSS payload plus headline-level detail.",
     "El Progreso, El Mundo, El País, Reuters and both Belfast titles block web_extract ('Domain not supported' or 403); pages were read with curl and a browser user agent instead.",
-    "News Letter and Belfast Telegraph image hosts are bot-blocked as well, so the northernIreland story shipped with no photo rather than a stock substitute. The app renders its category gradient.",
+    "The northernIreland story's photo host (News Letter) blocks bot requests intermittently, so fetch-photos succeeded on some runs and failed on others, flipping the story in and out of the missing-photo state on each publish. Its photoCandidate now points at the copy of the same outlet image already fetched into docs/images, which makes the result stable. Same image, same licence, no substitution.",
     "tech ran 4 stories against a pinned target of 5, and ai ran 3 against a 4–7 range. New Year's Day produced no further stories with three or more citable sources outside the single model-launch cluster, so the sections were left short rather than padded.",
     "The global section omitted the Ukraine prisoner-exchange development: the 2026-12-31 edition already led on the second 48-hour ceasefire taking effect, so it was treated as the same story.",
     "The northernIreland section carries three source URLs across two outlets (one News Letter, two Belfast Telegraph) because BBC NI's lead item of the day was UK-wide tobacco legislation with no NI-specific report of equivalent weight.",
@@ -24,5 +20,5 @@
   ],
   "needsHumanAttention": false,
   "humanAttentionReason": null,
-  "notes": "El País and RTVE feeds configured in hermes/config.json are stale (El País portada returned 2020 items, RTVE 2022) and El Mundo's portada titles are single words; fresh Spanish coverage was pulled from the alternate El País feed and El Mundo's España/Economía section feeds. Worth updating the configured source URLs. Research used 2 web_search calls of the 15 allowed; discovery came from 30+ RSS feeds instead. The edition took several publish cycles: one to replace a BBC .webp image fetch-photos could not decode, one to split an 86-word paragraph that tripped the paragraph-length warning, and later runs to carry report commits. The paragraph warning is resolved; the only remaining warning is the single missing photo."
+  "notes": "El País and RTVE feeds configured in hermes/config.json are stale (El País portada returned 2020 items, RTVE 2022) and El Mundo's portada titles are single words; fresh Spanish coverage was pulled from the alternate El País feed and El Mundo's España/Economía section feeds. Worth updating the configured source URLs. Research used 2 web_search calls of the 15 allowed; discovery came from 30+ RSS feeds instead. The edition needed several publish cycles: one to replace a BBC .webp image fetch-photos could not decode, one to split an 86-word paragraph that tripped the paragraph-length warning, and others to settle the northernIreland photo. Final feed validates clean with no warnings and all 17 stories carrying an image."
 }
