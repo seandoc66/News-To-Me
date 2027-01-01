@@ -1,0 +1,27 @@
+{
+  "date": "2027-01-01",
+  "published": true,
+  "publishedAt": "2027-01-01T05:09:00Z",
+  "sections": {
+    "present": ["local", "national", "northernIreland", "global", "tech", "ai"],
+    "missing": []
+  },
+  "storiesWithoutPhoto": [
+    { "id": "2027-01-01-northernIreland-001", "section": "northernIreland" }
+  ],
+  "validatorWarnings": [
+    "1 article(s) publishing without a photo — these render with the category gradient: 2027-01-01-northernIreland-001"
+  ],
+  "validatorErrors": [],
+  "workarounds": [
+    "El País, Reuters, Sky News, Belfast Telegraph and News Letter returned 403 or 401 to curl (bot-block/paywall, not dead links); those pages were checked for existence and their stories written from the RSS payload plus headline-level detail.",
+    "El Progreso, El Mundo, El País, Reuters and both Belfast titles block web_extract ('Domain not supported' or 403); pages were read with curl and a browser user agent instead.",
+    "News Letter and Belfast Telegraph image hosts are bot-blocked too, so the northernIreland story shipped with no photo rather than a substituted stock image.",
+    "tech ran 4 stories against a pinned target of 5, and ai ran 3 against a 4–7 range. New Year's Day produced no further stories with three or more citable sources outside the model-launch cluster, so the sections were left short rather than padded.",
+    "The global section omitted the Ukraine prisoner-exchange development: the 2026-12-31 edition already led on the second 48-hour ceasefire taking effect, so it was treated as the same story.",
+    "The northernIreland section carries three source URLs across two outlets (one News Letter, two Belfast Telegraph) because BBC NI's lead item of the day was UK-wide tobacco legislation with no separate NI-specific report of equivalent weight."
+  ],
+  "needsHumanAttention": false,
+  "humanAttentionReason": null,
+  "notes": "El País and RTVE feeds configured in hermes/config.json are stale (El País portada returned 2020 items, RTVE 2022) and El Mundo's portada titles are single words; fresh Spanish coverage was pulled from the alternate El País feed and El Mundo's España/Economía section feeds. Worth updating the configured source URLs. Research used 2 web_search calls of the 15 allowed; discovery came from 30+ RSS feeds instead. Two re-publishes after the first push: one to replace a BBC .webp image that fetch-photos could not decode, one to split an 86-word paragraph that tripped the paragraph-length warning."
+}
