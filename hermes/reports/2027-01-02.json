@@ -1,0 +1,23 @@
+{
+  "date": "2027-01-02",
+  "published": true,
+  "publishedAt": "2027-01-02T05:06:03Z",
+  "sections": {
+    "present": ["local", "national", "northernIreland", "global", "tech", "ai"],
+    "missing": []
+  },
+  "storiesWithoutPhoto": [],
+  "validatorWarnings": [],
+  "validatorErrors": [],
+  "workarounds": [
+    "tech ran 4 stories against a pinned target of 5. Three further candidates (Pixel 11 pricing, Travis CI shutdown, 2027 state tech laws) each had only one reputable outlet reporting them, so they could not reach the three-source minimum without citing aggregator sites; the section was left short rather than padded.",
+    "vim.org/security.php was rejected by validate.mjs as a section/home page, so tech-003's third source was replaced with the NIST NVD record for CVE-2026-160591.",
+    "tech-003 and ai-004 were written with empty photoCandidate objects; fetch-photos.mjs auto-discovered each article's own og:image (GitHub advisory card, LessWrong Cloudinary copy) and both resolved.",
+    "Both configured Spanish feeds in hermes/config.json are stale: El País portada returned 2020 items and RTVE returned 2022 items. Fresh Spanish coverage came from El Mundo, Europa Press, 20minutos, El Correo Gallego and El Progreso RSS instead.",
+    "The Guardian's world RSS endpoint returned a 9-byte body on every attempt, so global discovery relied on BBC, Europa Press, 20minutos and El Correo Gallego.",
+    "The northernIreland section cites three sources across two outlets plus the Department of Health press release, because the story (tobacco sales ban) is UK-wide and BBC NI was the only NI outlet with a same-day report."
+  ],
+  "needsHumanAttention": false,
+  "humanAttentionReason": null,
+  "notes": "Commit 00ba8e2. Remote verified: raw.githubusercontent.com/seandoc66/News-To-Me/main/docs/latest.json now serves 18 articles with generatedAt 2027-01-02T05:05:31Z, all six categories present and 18/18 carrying an image. Research used 9 web_search calls of the 15 allowed; discovery came from 18 RSS feeds. Final validation passed with no warnings and no errors. Worth updating the stale El País and RTVE feed URLs in config.json — this is now the second consecutive edition where both returned pre-2025 content."
+}
